@@ -49,6 +49,7 @@ src/
 ├── App.tsx                    # Root component, phase router
 ├── main.tsx                   # React entry point
 ├── styles.css                 # Global styles, themes, animations
+├── pwa.d.ts                   # Type reference for virtual:pwa-register/react
 ├── types/
 │   └── index.ts               # Shared TypeScript types (Song, Player, GameState, ...)
 ├── state/
@@ -70,7 +71,8 @@ src/
 │   ├── RoundReplayModal.tsx    # Round Replay player modal
 │   ├── TrackInfoModal.tsx      # Wikipedia summary + Genius link modal
 │   ├── PlaylistExportModal.tsx # Export liked songs as .m3u / .csv / text
-│   └── LikedSongsFullOverlay.tsx # Overlay shown when 20-song limit is reached
+│   ├── LikedSongsFullOverlay.tsx # Overlay shown when 20-song limit is reached
+│   └── UpdatePrompt.tsx        # PWA update toast (shown outside active rounds)
 ├── hooks/
 │   └── useWakeLock.ts          # Screen Wake Lock hook (prevents screen dimming during game)
 ├── i18n/
@@ -400,7 +402,7 @@ MelodyMatch is a fully installable Progressive Web App, implemented with `vite-p
 | `name` | MelodyMatch |
 | `display` | `standalone` (no browser chrome when installed) |
 | `orientation` | `portrait` |
-| `theme_color` | `#6366f1` (Indigo — matches Default theme) |
+| `theme_color` | `#ae35ff` (Purple — matches Default theme) |
 | `background_color` | `#0f0f1a` (matches default dark background) |
 | `start_url` | `.` |
 
@@ -423,7 +425,21 @@ Three icon files in `public/` (and `dist/` after build), all derived from `og-im
 | Deezer API / audio previews | No cache | Dynamic JSONP, external domain |
 | Wikipedia / MusicBrainz / iTunes | No cache | Dynamic, already covered by in-memory cache |
 
-The Service Worker is registered with `registerType: 'autoUpdate'` — when a new version is deployed, the SW updates automatically in the background on the next page load.
+### Update Notification
+
+The Service Worker is registered with `registerType: 'prompt'` — a new version is downloaded in the background but **not activated** until the user confirms it.
+
+`src/components/UpdatePrompt.tsx` (mounted once in `App.tsx`) uses the `useRegisterSW` hook from `virtual:pwa-register/react` (types referenced in `src/pwa.d.ts`):
+
+- **Update checks**: `registration.update()` runs whenever the app returns to the foreground (`visibilitychange`) and additionally every hour. The resume check matters on iOS, where installed web apps usually resume from the background instead of relaunching, so a plain page-load check would rarely fire.
+- **Phase guard**: The toast is only shown in `LANDING`, `SETUP`, and `FINAL_RESULTS`. An update found mid-round is held back until the round is over — the game is never interrupted.
+- **Actions**: "Update" calls `updateServiceWorker(true)` (activates the waiting SW and reloads the page; game state survives via `localStorage`). "Later" hides the toast for the rest of the session; it reappears on the next app launch.
+- **Styling**: `.update-toast` in `styles.css`, built from theme variables (`--card`, `--primary`, `--border-hover`) so it fits every theme. Respects `prefers-reduced-motion`.
+
+**Testing the update flow** (not possible with `npm run dev`):
+1. `npm run build && npx vite preview`, open the app.
+2. Change something visible, run `npm run build` again (preview keeps serving `dist/`).
+3. Switch to another tab and back (or wait for the hourly check) → the toast appears on Landing/Setup/Final Results.
 
 ### Screen Wake Lock
 

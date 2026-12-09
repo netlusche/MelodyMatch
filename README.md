@@ -72,6 +72,7 @@ A fast-paced, interactive, modern **local multiplayer music quiz** built with Re
 ### 📱 PWA & Installation
 - **Screen stays on**: The app uses the **Wake Lock API** to prevent the screen from dimming or locking during active gameplay (Pass Device, Quiz, and Turn Result screens). The lock is re-acquired automatically if the tab is backgrounded and brought back. Supported on iOS 16.4+ and Android Chrome 84+.
 - **Installable as an app** on iOS and Android — no App Store required.
+- **Update notification**: When a new version is deployed, a small toast offers "Update" / "Later". The app checks for updates on every return to the foreground (important for iOS, where installed apps rarely fully relaunch) and hourly. The toast only appears on the Landing, Setup, and Winner screens — never in the middle of a round.
 - **Offline-capable app shell**: The full UI loads instantly from cache even without a network connection. Music previews and metadata still require internet.
 - **Album art caching**: Deezer album covers are cached locally for 7 days for faster reloads.
 - **Install on iOS**: Safari → Share → "Add to Home Screen"
