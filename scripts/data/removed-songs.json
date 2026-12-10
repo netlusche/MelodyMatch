@@ -1,0 +1,142 @@
+[
+  {
+    "date": "2026-12-10",
+    "genre": "deutschrock",
+    "reason": "not playable",
+    "artist": "Unantastbar",
+    "title": "Unsere Waffen",
+    "year": null,
+    "id": null,
+    "key": "unserewaffen-unantastbar"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutschrock",
+    "reason": "not playable",
+    "artist": "Ost+Front",
+    "title": "Heavy Metal",
+    "year": null,
+    "id": null,
+    "key": "heavymetal-ostfront"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Ino Casablanca",
+    "title": "BUENA ONDA",
+    "year": null,
+    "id": null,
+    "key": "buenaonda-inocasablanca"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Altın Gün",
+    "title": "Goca Dünya",
+    "year": null,
+    "id": null,
+    "key": "gocadnya-altngn"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Acid Arab",
+    "title": "Halim Guelil",
+    "year": null,
+    "id": null,
+    "key": "halimguelil-acidarab"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Acid Arab",
+    "title": "La Hafla",
+    "year": null,
+    "id": null,
+    "key": "lahafla-acidarab"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Taxi Kebab",
+    "title": "Lmchi w Rjou3",
+    "year": null,
+    "id": null,
+    "key": "lmchiwrjou3-taxikebab"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Glass Beams",
+    "title": "Mahal",
+    "year": null,
+    "id": null,
+    "key": "mahal-glassbeams"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Anakronic Electro Orkestra",
+    "title": "(E)Met",
+    "year": null,
+    "id": null,
+    "key": "met-anakronicelectroorkestra"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Anakronic Electro Orkestra",
+    "title": "Noise in Sepher, Pt. 1",
+    "year": null,
+    "id": null,
+    "key": "noiseinsepherpt1-anakronicelectroorkestra"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Taxi Kebab",
+    "title": "Ttabla (Musique de Fëte, Vol. 2)",
+    "year": null,
+    "id": null,
+    "key": "ttabla-taxikebab"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "deutscher rap",
+    "reason": "excluded",
+    "artist": "Taxi Kebab",
+    "title": "Wana",
+    "year": null,
+    "id": null,
+    "key": "wana-taxikebab"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "50s",
+    "reason": "not playable",
+    "artist": "Bobby Vee",
+    "title": "Devil Or Angel",
+    "year": 1960,
+    "id": 3139815,
+    "key": "devilorangel-bobbyvee"
+  },
+  {
+    "date": "2026-12-10",
+    "genre": "60s",
+    "reason": "not playable",
+    "artist": "Bobby Vee",
+    "title": "More Than I Can Say",
+    "year": 1961,
+    "id": 3139804,
+    "key": "morethanicansay-bobbyvee"
+  }
+]

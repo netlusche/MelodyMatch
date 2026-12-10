@@ -50,13 +50,20 @@ src/
 ├── main.tsx                   # React entry point
 ├── styles.css                 # Global styles, themes, animations
 ├── pwa.d.ts                   # Type reference for virtual:pwa-register/react
+├── vite-env.d.ts              # Vite client types (import.meta.glob)
+├── data/
+│   ├── playlists.ts           # PLAYLIST_MAP, GENRE_MAP, DECADE_RANGES, poolSlug (import-free, shared with the script)
+│   ├── pools/*.json           # Generated song pools, one per genre (do not edit — re-run the script)
+│   ├── year-overrides.json    # Manual year corrections (always win)
+│   ├── goldstuecke.txt        # Favourite songs ("Artist – Title" per line), drawn like a big hit
+│   └── pool-exclude.json      # Songs removed from all pools ("*") or a single genre
 ├── types/
 │   └── index.ts               # Shared TypeScript types (Song, Player, GameState, ...)
 ├── state/
 │   ├── GameContext.tsx         # Context provider, localStorage sync
 │   └── gameReducer.ts         # Pure reducer + initialState + GameAction types
 ├── services/
-│   ├── api.ts                  # Deezer JSONP, GENRE_MAP, PLAYLIST_MAP, year lookup
+│   ├── api.ts                  # Deezer JSONP, pool loading, weighted draw, preview prefetch, live year lookup
 │   ├── audio.ts                # AudioManager singleton (iOS unlock, playback)
 │   └── infoService.ts          # Wikipedia cascade, Genius URL generation
 ├── components/
@@ -78,10 +85,25 @@ src/
 ├── i18n/
 │   └── translations.ts         # EN + DE translation strings
 └── utils/
-    ├── arrayUtils.ts            # Fisher-Yates shuffle
+    ├── arrayUtils.ts            # Fisher-Yates shuffle, weightedSample (Efraimidis–Spirakis)
     ├── confettiColors.ts        # Per-theme confetti color sets
     ├── favorites.ts             # localStorage read/write for liked songs (incl. clearFavorites)
-    └── stringUtils.ts           # cleanAndNormalizeTitle, title variation helpers
+    └── stringUtils.ts           # songKey, title cleaning, MusicBrainz/iTunes year helpers (import-free, shared with the script)
+
+scripts/
+├── build-pools.mjs              # Local pool builder (Node ≥ 23, imports the .ts files above directly)
+├── pool-review.md               # Generated start page after every run (summary, genre table, top open checks)
+├── reports/                     # Generated detail reports (rewritten on every run, also --offline)
+│   ├── genres/<slug>.md         # All songs of a genre by popularity (year, rank, year source, notes)
+│   ├── years-to-check.md        # No MB match + sources disagree, MB later than Deezer, pre-1950
+│   ├── held-back.md             # Songs outside their decade — "likely wrong year" section first
+│   ├── gone-from-playlists.md   # Kept songs no longer in any playlist of their genre
+│   └── removed-songs.md         # Readable view of removed-songs.json
+└── data/
+    ├── year-cache.json          # Looked-up years per song key (makes re-runs incremental)
+    ├── held-back.json           # Songs outside their decade, kept out of the decade pools
+    ├── gone.json                # Songs gone from their playlists, with the date first noticed
+    └── removed-songs.json       # Permanent, append-only log of removed songs (date, genre, reason)
 ```
 
 ---
@@ -209,11 +231,40 @@ Before this fix, any failed `play()` call — including a broken preview URL —
 
 See **[api.md — Section 1](api.md#1-initial-song-pool-fetch)** for the full reference, including GENRE_MAP, PLAYLIST_MAP tables, JSONP fetcher, deduplication, Fisher-Yates shuffle, and Hörspiel filtering.
 
-**Summary:**
+**Summary (since 0.8.0):**
 
-- `GENRE_MAP`: Maps a genre key to a Deezer genre ID → queries the live chart endpoint. Only used for `hip-hop` where chart quality is reliable and balanced.
-- `PLAYLIST_MAP`: Maps a genre/decade key to one or more Deezer editorial playlist IDs. Fetched in parallel via `Promise.all`. Used for Rock, Pop, Electronic, R&B, Alternative, Heavy Metal, Goth, and all German genres and decades. Heavy Metal was migrated here from `GENRE_MAP` to fix artist over-concentration in the live chart (see [api.md](api.md#genre_map)).
+- **Source of truth**: `src/data/playlists.ts` — `PLAYLIST_MAP` maps every genre/decade key (incl. `hip-hop` and the new `xmas`) to Deezer playlist IDs. `GENRE_MAP` (live genre charts) is empty but still supported.
+- **Fixed pools**: `scripts/build-pools.mjs` snapshots all playlists completely (paginated, no 300-track cap) into `src/data/pools/<slug>.json`. Entry: `{ id, title, artist, album, cover, rank, year }`. The app loads them lazily via `import.meta.glob` — one chunk per genre.
+- **Order in `fetchSongs`**: `all` (Charts) → live global chart; otherwise pool if present → `GENRE_MAP` live chart → live playlist fallback → search.
+- **Weighted draw (difficulty medium)**: After dedupe (`songKey`), 90 % of each genre's share is drawn with `weightedSample(songs, n, rank³)` and 10 % (`surprise` in `DIFFICULTY_SETTINGS`) completely at random from the rest; the turn itself then picks uniformly from it. Measured (20-song game): 80s round median rank ≈ 710k (≈ 270k if drawn uniformly), ~2.8 songs below 300k and ~0.7 below 100k per game. Songs without rank count as 300k (`DEFAULT_RANK`).
+- **Goldstücke**: Entries of `src/data/goldstuecke.txt` get `gold: true` in the pool and are weighted like rank 700k (`GOLD_RANK`). Unmatched lines are reported in `pool-review.md` (0.8.0: 46 of 46 found).
+- **Unweighted genres**: `UNWEIGHTED_GENRES = ['für kenner']` — drawn completely at random in every difficulty (`drawFromGenre(…, unweighted = true)`).
+- **Pool sizes (0.8.0)**: 16,811 songs in 27 pools — e.g. 80s 2,640, 70s 2,098, Alternative 1,282, 2000+ 977, 90s 479, Indie 389, Goth 307, NDW 215, Deutschpop 172. Current numbers: genre table in `scripts/pool-review.md`.
+- **Equal share per genre**: `fetchSongs` keeps one list per selected genre (dedupe: the genre selected first wins), then fills the pool smallest genre first with `quota = round(left / genresLeft)`; whatever a genre can't fill is passed on. The chart fallback (pool too small) is added as an extra group.
+- **Difficulty** (`GameState.difficulty`, `'easy' | 'medium' | 'hard'`, default `medium`): set via a segmented control above the Start button in `GenreScreen`, passed to `fetchSongs(count, genres, difficulty)` (also for "Play again with same settings"), kept across `RESET_GAME`. `DIFFICULTY_SETTINGS` in `api.ts`:
+
+  | | topShare / minTop | power | surprise |
+  |---|---|---|---|
+  | easy | 0.25 / 100 (and ≥ quota) | 4 | 0 |
+  | medium | 1 | 3 | 0.1 |
+  | hard | 1 | 1 | 0.3 |
+
+  `topShare` keeps only the best-known part of a genre (sorted by effective rank: Goldstücke ≥ 700k, missing rank = 300k), so popularity is relative to the genre. Simulated mixed game (80s, New Wave, Goth, NDW, Rock; 20 songs): >700k easy 9.0 / medium 6.1 / hard 3.1; <300k 0.7 / 2.8 / 7.7; repeats vs. previous game 1.0 / 0.6 / 0.3. Goth-only on easy repeats ~4 of 20 → grow small pools (planned for 0.8.1).
+- **Decade purity**: For keys in `DECADE_RANGES`, the script holds back songs whose year is outside the decade (`scripts/data/held-back.json`). They return automatically when an override moves them inside.
+- **Previews**: Pool songs have `previewUrl: ''`. `PassDeviceScreen` prefetches the next song via `prepareSongForPlayback()` (`/track/{id}`); unplayable tracks are remembered in `unavailableTrackIds` and skipped.
 - Pool size: `Math.max(100, players × rounds + 10)`. If the deduplicated result is smaller, the global top chart fills the gap.
+
+### Pool Maintenance Workflow
+
+1. Edit playlists in `src/data/playlists.ts`.
+2. `node scripts/build-pools.mjs` (`--only=a,b` for some genres). Years come from `scripts/data/year-cache.json`; only new songs are looked up (MusicBrainz ~1 req/s with frequent 503s → ~3 s/song; iTunes ~20 req/min). Ctrl+C saves the cache; re-running continues.
+3. Open `scripts/pool-review.md` (start page) and the detail reports in `scripts/reports/`: years to check (no MusicBrainz match where iTunes and Deezer disagree, MusicBrainz later than Deezer, MusicBrainz more than 2 years earlier than both Deezer and iTunes, before 1950) and held-back songs — all sorted by Deezer rank. A held-back song counts as *likely wrong year* if any source puts it inside the decade. Songs with an override count as reviewed and disappear from the checks.
+4. Corrections: `"<key>": <year>` in `src/data/year-overrides.json`; unwanted songs into `src/data/pool-exclude.json`.
+5. `node scripts/build-pools.mjs --offline` rewrites the pools without network.
+
+Songs whose MusicBrainz year is more than 2 years before Deezer's always get an iTunes second opinion (catches wrongly dated recordings like New Order – Krafty: MB 1994, real 2005).
+
+Run rules: song gone from its playlist → kept (listed in the review); not playable on Deezer (in no playlist version) → removed and appended to `scripts/data/removed-songs.json`; excluded → removed; override → wins and counts as reviewed. Year rule: remaster/extended/edit/sampler → original year; remixes that became their own hit → their own year.
 
 ---
 
@@ -221,7 +272,9 @@ See **[api.md — Section 1](api.md#1-initial-song-pool-fetch)** for the full re
 
 See **[api.md — Section 2](api.md#2-on-the-fly-year-lookup)** for the full cascade logic.
 
-**Summary:** MusicBrainz (earliest `first-release-date` across 100 results) → iTunes (via proxy cascade, minimum year across filtered candidates) → Deezer track metadata (last resort). The lookup runs asynchronously during `PASS_DEVICE` and updates state via `UPDATE_SONG_YEAR` when it resolves.
+**Pool songs** already carry their verified year (see [Section 6](#6-song-pool--genre-system)); no lookup happens in the app.
+
+**Live songs (Charts)**: MusicBrainz (earliest `first-release-date` across 100 results) → iTunes (via proxy cascade, minimum year across filtered candidates) → Deezer track metadata (last resort). The lookup runs during `PASS_DEVICE` with a 4 s timeout. The helpers are shared with the pool script via `src/utils/stringUtils.ts`.
 
 ---
 
@@ -320,6 +373,8 @@ Both player modals render `TrackInfoModal` internally when a song's info icon is
 ### Answer Grid & Blur Mode
 
 `QuizScreen` renders a multiple-choice grid with 4 options. In TITLE and ARTIST steps, answer text is blurred until the player actively reveals them (to prevent accidental spoilers when passing the device). In YEAR step, answers are never blurred.
+
+**Year options** (`getOptions` / `pickYears`): 3 wrong years, drawn from 1950 (or 10 years before the correct year, if earlier) up to the current year, at least 3 years apart. If the song's year falls inside a selected decade genre (`DECADE_RANGES`), 2 of the 3 wrong years come from that same decade (at least 2 years apart), so 3 of 4 options share the decade and the decade alone doesn't give the answer away.
 
 ### Fixed Bottom Navigation
 

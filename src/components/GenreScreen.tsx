@@ -2,7 +2,10 @@ import React, { useState } from 'react';
 import { useGame } from '../state/GameContext';
 import { translations } from '../i18n/translations';
 import { fetchSongs } from '../services/api';
-import { Music, Play, Loader2 } from 'lucide-react';
+import { Music, Play, Loader2, Gauge } from 'lucide-react';
+import { Difficulty } from '../types';
+
+const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard'];
 
 export const GenreScreen: React.FC = () => {
   const { state, dispatch } = useGame();
@@ -40,6 +43,7 @@ export const GenreScreen: React.FC = () => {
     { id: 'deutscher rap', translationKey: 'genre_deutscher_rap' },
     { id: 'ballermann', translationKey: 'genre_ballermann' },
     { id: 'partyhits', translationKey: 'genre_partyhits' },
+    { id: 'xmas', translationKey: 'genre_xmas' },
     { id: 'für kenner', translationKey: 'genre_fuer_kenner' }
   ];
 
@@ -58,6 +62,7 @@ export const GenreScreen: React.FC = () => {
   ];
 
   const [selectedGenres, setSelectedGenres] = useState<string[]>([]);
+  const [difficulty, setDifficulty] = useState<Difficulty>(state.difficulty ?? 'medium');
   const [isLoading, setIsLoading] = useState(false);
   const [showAlert, setShowAlert] = useState(false);
 
@@ -79,7 +84,7 @@ export const GenreScreen: React.FC = () => {
     setIsLoading(true);
     // Size the song pool dynamically based on game configuration, with a safe buffer and a minimum of 100 songs
     const neededSongsCount = Math.max(100, state.players.length * state.totalRounds + 10);
-    const fetchedSongs = await fetchSongs(neededSongsCount, selectedGenres);
+    const fetchedSongs = await fetchSongs(neededSongsCount, selectedGenres, difficulty);
     
     if (fetchedSongs.length > 0) {
       dispatch({ type: 'SET_SONG_POOL', payload: { songs: fetchedSongs } });
@@ -87,7 +92,7 @@ export const GenreScreen: React.FC = () => {
     
     dispatch({
       type: 'START_GAME',
-      payload: { genres: selectedGenres }
+      payload: { genres: selectedGenres, difficulty }
     });
     setIsLoading(false);
   };
@@ -96,7 +101,7 @@ export const GenreScreen: React.FC = () => {
     <div className="screen setup-screen fade-in">
       <h1 className="title-gradient gigantic text-center mb-2">{t.setupGenres}</h1>
       
-      <div className="setup-section w-full max-w-sm mt-2" style={{ maxHeight: 'calc(100vh - 240px)', overflowY: 'auto', paddingRight: '0.25rem' }}>
+      <div className="setup-section w-full max-w-sm mt-2" style={{ maxHeight: 'calc(100vh - 330px)', overflowY: 'auto', paddingRight: '0.25rem' }}>
         <p className="text-muted mb-3" style={{ fontSize: '0.85rem', marginTop: '-0.25rem', lineHeight: '1.2' }}>{t.genreHelper}</p>
 
         <h2 className="section-title flex justify-between w-full" style={{ marginBottom: '0.5rem', fontSize: '1.05rem', borderBottom: '1px solid var(--border)' }}>
@@ -133,6 +138,23 @@ export const GenreScreen: React.FC = () => {
       </div>
 
       <div className="w-full max-w-sm mt-4">
+        <h2 className="section-title" style={{ marginBottom: '0.5rem', fontSize: '1.05rem' }}>
+          <Gauge className="icon" size={18} /> {t.difficulty}
+        </h2>
+        <div className="options-grid" role="radiogroup" aria-label={t.difficulty} style={{ gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.5rem', marginBottom: '1rem' }}>
+          {DIFFICULTIES.map(d => (
+            <button
+              key={d}
+              role="radio"
+              aria-checked={difficulty === d}
+              className={`option-button ${difficulty === d ? 'active' : 'outline'}`}
+              style={{ padding: '0.5rem', minHeight: '44px', fontSize: '0.9rem' }}
+              onClick={() => setDifficulty(d)}
+            >
+              {t[`difficulty_${d}` as const]}
+            </button>
+          ))}
+        </div>
         <button 
           className={`option-button primary large w-full ${selectedGenres.length === 0 ? 'visually-disabled' : ''}`} 
           onClick={handleStart} 

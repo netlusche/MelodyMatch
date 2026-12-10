@@ -130,7 +130,7 @@ export const FinalResultsScreen: React.FC = () => {
     setPlayAgainError(false);
     try {
       const poolSize = Math.max(100, state.players.length * state.totalRounds + 10);
-      const pool = await fetchSongs(poolSize, state.genres);
+      const pool = await fetchSongs(poolSize, state.genres, state.difficulty ?? 'medium');
       if (!pool || pool.length === 0) throw new Error('empty pool');
       dispatch({ type: 'PLAY_AGAIN_SAME', payload: { pool } });
     } catch {

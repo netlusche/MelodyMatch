@@ -1,67 +1,100 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGame } from '../state/GameContext';
 import { translations } from '../i18n/translations';
 import { Smartphone, Play, Loader2 } from 'lucide-react';
 import { normalizeString } from '../utils/stringUtils';
 import { audioManager } from '../services/audio';
-import { fetchTrackYear } from '../services/api';
+import { fetchTrackYear, prepareSongForPlayback, isTrackUnavailable } from '../services/api';
+import { Song } from '../types';
 
 export const PassDeviceScreen: React.FC = () => {
   const { state, dispatch } = useGame();
   const t = translations[state.lang as keyof typeof translations] || translations.en;
   const currentPlayer = state.players[state.currentPlayerIndex];
   const [isBeginning, setIsBeginning] = useState(false);
+  // Song picked and made playable while the device is being passed on.
+  // Pool songs carry no preview URL, so it is fetched here in advance: the audio
+  // must start synchronously inside the "Begin Turn" tap for iOS Safari.
+  const [preparedSong, setPreparedSong] = useState<Song | null>(null);
+
+  const pickRandomSong = (exclude: Set<number>): Song | null => {
+    const playedKeys = new Set(
+      state.history.map((h) => `${normalizeString(h.song.title)}-${normalizeString(h.song.artist)}`)
+    );
+    const usable = state.songPool.filter((s) => !exclude.has(s.id) && !isTrackUnavailable(s.id));
+    const availablePool = usable.filter((s) => {
+      const isPlayedId = state.history.some((h) => h.song.id === s.id);
+      const songKey = `${normalizeString(s.title)}-${normalizeString(s.artist)}`;
+      return !isPlayedId && !playedKeys.has(songKey);
+    });
+    const poolToUse = availablePool.length > 0 ? availablePool : usable;
+    return poolToUse.length > 0 ? poolToUse[Math.floor(Math.random() * poolToUse.length)] : null;
+  };
+
+  /** Picks songs until one is playable (max. 5 attempts). */
+  const pickPlayableSong = async (): Promise<Song | null> => {
+    const tried = new Set<number>();
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const candidate = pickRandomSong(tried);
+      if (!candidate) return null;
+      tried.add(candidate.id);
+      const ready = await prepareSongForPlayback(candidate);
+      if (ready) return ready;
+    }
+    return null;
+  };
+
+  useEffect(() => {
+    let cancelled = false;
+    pickPlayableSong().then((song) => {
+      if (!cancelled && song) setPreparedSong(song);
+    });
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.currentRound, state.currentPlayerIndex]);
 
   const handleBeginTurn = () => {
     if (isBeginning) return;
     setIsBeginning(true);
 
-    const playedKeys = new Set(
-      state.history.map((h) => `${normalizeString(h.song.title)}-${normalizeString(h.song.artist)}`)
-    );
-    
-    const availablePool = state.songPool.filter((s) => {
-      const isPlayedId = state.history.some((h) => h.song.id === s.id);
-      const songKey = `${normalizeString(s.title)}-${normalizeString(s.artist)}`;
-      return !isPlayedId && !playedKeys.has(songKey);
-    });
+    const demoSong: Song = { id: 1, title: 'Demo Song', artist: 'Demo Artist', year: '2023', previewUrl: '', artworkUrl: '' };
 
-    const poolToUse = availablePool.length > 0 ? availablePool : state.songPool;
-
-    const randomSong = poolToUse.length > 0 
-      ? poolToUse[Math.floor(Math.random() * poolToUse.length)]
-      : { id: 1, title: 'Demo Song', artist: 'Demo Artist', year: '2023', previewUrl: '', artworkUrl: '' };
-
-    // Play the song immediately and synchronously inside the user gesture handler
-    // to preserve the gesture token for iOS Safari.
-    if (randomSong.previewUrl) {
-      audioManager.playSong(randomSong.previewUrl).catch(err => {
+    // Normally the song is already prepared. If not (very fast tap / slow network),
+    // pick one now and prepare it asynchronously — audio then starts once the quiz shows.
+    let songPromise: Promise<Song>;
+    if (preparedSong?.previewUrl) {
+      // Play the song immediately and synchronously inside the user gesture handler
+      // to preserve the gesture token for iOS Safari.
+      audioManager.playSong(preparedSong.previewUrl).catch(err => {
         console.warn("Autoplay initiation failed on user gesture:", err);
       });
+      songPromise = Promise.resolve(preparedSong);
+    } else {
+      songPromise = pickPlayableSong().then((s) => s || pickRandomSong(new Set()) || demoSong);
     }
 
-    // 1. Create a promise that resolves after 4 seconds
+    // 1. Minimum delay for the loading animation
     const delayPromise = new Promise(resolve => setTimeout(resolve, 4000));
 
-    // 2. Fetch the correct release year in the background, with a strict 4-second timeout
-    let yearPromise: Promise<string>;
-    if (randomSong.id && randomSong.id !== 1) {
-      const timeoutPromise = new Promise<string>((_, reject) => 
+    // 2. Resolve the release year: pooled songs already carry a verified year,
+    //    live songs (Charts) are looked up on-the-fly with a strict 4-second timeout
+    const yearPromise: Promise<string> = songPromise.then((song) => {
+      if (song.year) return song.year;
+      if (!song.id || song.id === 1) return '2023';
+      const timeoutPromise = new Promise<string>((_, reject) =>
         setTimeout(() => reject(new Error("Year fetch timeout")), 4000)
       );
-      yearPromise = Promise.race([
-        fetchTrackYear(randomSong.id, randomSong.title, randomSong.artist),
+      return Promise.race([
+        fetchTrackYear(song.id, song.title, song.artist),
         timeoutPromise
       ]).catch(() => new Date().getFullYear().toString());
-    } else {
-      yearPromise = Promise.resolve(randomSong.year || '2023');
-    }
+    });
 
-    // 3. Wait for both the minimum 2-second delay and year fetch to complete
-    Promise.all([delayPromise, yearPromise]).then(([_, year]) => {
+    // 3. Wait for the delay, the song and its year
+    Promise.all([delayPromise, songPromise, yearPromise]).then(([_, song, year]) => {
       dispatch({
         type: 'BEGIN_TURN',
-        payload: { song: { ...randomSong, year } }
+        payload: { song: { ...song, year } }
       });
     });
   };

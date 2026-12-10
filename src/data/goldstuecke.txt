@@ -1,0 +1,54 @@
+# Goldstücke — songs that should come up like a big hit, however unknown they are on Deezer.
+#
+# One song per line:  Interpret – Titel   (– or - between them; case, umlauts and punctuation don't matter)
+# Lines starting with # are comments. After editing run:  node scripts/build-pools.mjs --offline
+# Songs that can't be found are listed in scripts/pool-review.md.
+
+New Order – Krafty
+Fields of the Nephilim – Moonchild
+Camouflage – The Great Commandment
+The Smiths – What Difference Does It Make?
+A Flock of Seagulls – I Ran (So Far Away)
+Joy Division – Transmission
+Talking Heads – Psycho Killer
+Golden Earring – Radar Love
+Sweet – Ballroom Blitz
+Supertramp – The Logical Song
+Pink Floyd – Another Brick in the Wall, Pt. 3
+ABBa – Summer Night City
+Meat Loaf – Bat Out of Hell
+The Buggles – Video Killed The Radio Star
+Lou Reed – Perfect Day
+Smokie – Living Next Door to Alice
+ABBA – When I Kissed The Teacher
+Ram Jam – Black Betty
+ABBA – Mamma Mia
+Meat Loaf – Paradise By the Dashboard Light
+AC/DC – T.N.T.
+ABBA – SOS
+Dolly Parton – Jolene
+Simple Minds – Alive and Kicking
+Big Country – Look Away
+Camouflage – Love is A Shield
+Marillion – Kayleigh
+Alphaville – Sounds Like a Melody
+Nena – 99 Luftballons
+Depeche Mode – Everything Counts
+David Bowie – China Girl
+Depeche Mode – Black Celebration
+Bon Jovi – Wanted Dead Or Alive
+Morrissey – Suedehead
+The Smiths – How Soon Is Now?
+Depeche Mode – Strangelove
+Simple Minds – Love Song
+Simple Minds – Up On The Catwalk
+Joy Division – Love Will Tear Us Apart
+The Cure – Why Can't I Be You?
+The Cure – The Lovecats
+R.E.M. – Orange Crush
+Pet Shop Boys – Always on My Mind
+Depeche Mode – Photographic
+Sandra – Maria Magdalena
+Amyl and The Sniffers – U Should Not Be Doing That
+
+# Not in any pool yet (no playlist contains it): Clan of Xymox – Alex

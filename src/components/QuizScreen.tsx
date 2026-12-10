@@ -6,44 +6,51 @@ import { Disc, PlayCircle, PauseCircle } from 'lucide-react';
 import { normalizeString } from '../utils/stringUtils';
 import { shuffleArray } from '../utils/arrayUtils';
 import { audioManager } from '../services/audio';
+import { DECADE_RANGES } from '../data/playlists';
+
+/** Picks up to `count` random years in [from, to], each at least `minGap` away from `taken` and from each other. */
+const pickYears = (count: number, from: number, to: number, minGap: number, taken: number[]): number[] => {
+  const picked: number[] = [];
+  for (let attempts = 0; picked.length < count && attempts < 200; attempts++) {
+    const y = Math.floor(Math.random() * (to - from + 1)) + from;
+    if ([...taken, ...picked].some(t => Math.abs(t - y) < minGap)) continue;
+    picked.push(y);
+  }
+  return picked;
+};
 
 // Generates 3 random wrong answers
-const getOptions = (correct: string, pool: any[], field: string) => {
+const getOptions = (correct: string, pool: any[], field: string, genres: string[] = []) => {
   const normalizedCorrect = normalizeString(correct);
   const uniqueOthers = new Map<string, string>();
   
   if (field === 'year') {
-    const correctYear = parseInt(correct, 10) || new Date().getFullYear();
     const currentYear = new Date().getFullYear();
-    
-    // Generate years from 1970 to currentYear, ensuring they are at least 3 years apart
-    const generatedYears: number[] = [];
-    let attempts = 0;
-    while (generatedYears.length < 3 && attempts < 100) {
-      attempts++;
-      const randomYear = Math.floor(Math.random() * (currentYear - 1970 + 1)) + 1970;
-      
-      // Check if it's at least 3 years apart from correctYear
-      if (Math.abs(randomYear - correctYear) < 3) continue;
-      
-      // Check if it's at least 3 years apart from already generated years
-      const isTooClose = generatedYears.some(y => Math.abs(y - randomYear) < 3);
-      if (isTooClose) continue;
-      
-      generatedYears.push(randomYear);
-    }
-    
+    const correctYear = parseInt(correct, 10) || currentYear;
+    const earliest = Math.min(1950, correctYear - 10);
+
+    // Decade genres: two wrong years from the song's own decade, so that 3 of 4 options
+    // share the decade and the answer can't be guessed from the decade alone.
+    const decade = genres
+      .map(g => DECADE_RANGES[g])
+      .find(r => r && correctYear >= r[0] && correctYear <= r[1]);
+    const generatedYears = decade
+      ? pickYears(2, decade[0], Math.min(decade[1], currentYear), 2, [correctYear])
+      : [];
+    generatedYears.push(...pickYears(3 - generatedYears.length, earliest, currentYear, 3, [correctYear, ...generatedYears]));
+
     // Fallback if we failed to generate spaced years
-    while (generatedYears.length < 3) {
-      const fallbackYear = correctYear + (generatedYears.length + 1) * 5;
-      if (!generatedYears.includes(fallbackYear)) {
-        generatedYears.push(fallbackYear);
+    for (let step = 1; generatedYears.length < 3; step++) {
+      for (const candidate of [correctYear - step * 5, correctYear + step * 5]) {
+        if (generatedYears.length < 3 && candidate <= currentYear && !generatedYears.includes(candidate)) {
+          generatedYears.push(candidate);
+        }
       }
     }
     
     const selected = generatedYears.map(y => y.toString());
     selected.push(correct);
-    return selected.sort(() => 0.5 - Math.random());
+    return shuffleArray(selected);
   }
 
   for (const s of pool) {
@@ -138,8 +145,8 @@ export const QuizScreen: React.FC = () => {
       ARTIST: 'artist',
       YEAR: 'year'
     };
-    return getOptions(song[fieldMap[step]], state.songPool, fieldMap[step]);
-  }, [song, step, state.songPool]);
+    return getOptions(song[fieldMap[step]], state.songPool, fieldMap[step], state.genres);
+  }, [song, step, state.songPool, state.genres]);
 
   const getQuestionText = () => {
     switch (step) {

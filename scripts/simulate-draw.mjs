@@ -1,0 +1,100 @@
+#!/usr/bin/env node
+/**
+ * Simulates games to check how the song draw feels per difficulty.
+ * Mirrors fetchSongs/drawFromGenre in src/services/api.ts (keep DIFFICULTY in sync).
+ *
+ * Usage (Node ≥ 23, from the project root):
+ *   node scripts/simulate-draw.mjs '["80s","new wave","goth","ndw","rock"]' [--sample] [--games=2000]
+ *
+ * Per difficulty it prints songs per 20-song game by popularity bucket, how many come from
+ * the top 10 % of their genre, Goldstücke, and repeats compared to the previous game.
+ * Pool genres only (Charts are live and not simulated).
+ */
+import fs from 'node:fs';
+import { weightedSample, shuffleArray } from '../src/utils/arrayUtils.ts';
+import { songKey, cleanSongTitle } from '../src/utils/stringUtils.ts';
+import { poolSlug } from '../src/data/playlists.ts';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const DIFFICULTY = {
+  easy:   { topShare: 0.25, minTop: 100, power: 4, surprise: 0 },
+  medium: { topShare: 1,    minTop: 0,   power: 3, surprise: 0.1 },
+  hard:   { topShare: 1,    minTop: 0,   power: 1, surprise: 0.3 },
+};
+const UNWEIGHTED = ['für kenner'];
+
+const args = process.argv.slice(2);
+const genres = JSON.parse(args.find(a => a.startsWith('[')) || '["80s"]');
+const showSample = args.includes('--sample');
+const N = parseInt((args.find(a => a.startsWith('--games=')) || '--games=2000').split('=')[1], 10);
+const PLAYERS = 2, ROUNDS = 10, TURNS = PLAYERS * ROUNDS, COUNT = Math.max(100, TURNS + 10);
+
+const gold = new Set(fs.readFileSync(ROOT + 'src/data/goldstuecke.txt', 'utf8').split('\n')
+  .map(l => l.trim()).filter(l => l && !l.startsWith('#'))
+  .map(l => l.match(/^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/))
+  .filter(Boolean).map(m => songKey(cleanSongTitle(m[2]), m[1])));
+const load = g => JSON.parse(fs.readFileSync(ROOT + 'src/data/pools/' + poolSlug(g) + '.json', 'utf8'));
+const eff = s => s.gold ? Math.max(s.rank || 0, 700000) : (s.rank > 0 ? s.rank : 300000);
+
+function drawFromGenre(list, q, d, unweighted) {
+  if (unweighted) return shuffleArray(list).slice(0, q);
+  let cand = list;
+  if (d.topShare < 1) {
+    const top = Math.min(list.length, Math.max(d.minTop, Math.round(list.length * d.topShare), q));
+    cand = [...list].sort((a, b) => eff(b) - eff(a)).slice(0, top);
+  }
+  const sc = Math.round(q * d.surprise);
+  const wt = weightedSample(cand, q - sc, s => Math.max(eff(s), 1000) ** d.power);
+  const picked = new Set(wt);
+  return [...wt, ...shuffleArray(cand.filter(s => !picked.has(s))).slice(0, sc)];
+}
+
+function fetchSongs(d) {
+  const seen = new Set(), per = [];
+  for (const g of genres) {
+    const songs = [];
+    for (const s0 of load(g)) {
+      const k = songKey(s0.title, s0.artist);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      songs.push({ ...s0, g, gold: gold.has(k) });
+    }
+    per.push({ songs, unweighted: UNWEIGHTED.includes(g) });
+  }
+  const bySize = [...per].sort((a, b) => a.songs.length - b.songs.length);
+  const out = [];
+  let left = COUNT;
+  bySize.forEach((grp, i) => {
+    const q = Math.min(grp.songs.length, Math.round(left / (bySize.length - i)));
+    left -= q;
+    out.push(...drawFromGenre(grp.songs, q, d, grp.unweighted));
+  });
+  return { per, songs: shuffleArray(out) };
+}
+
+console.log(`\n## ${genres.join(', ')} — ${N} games, ${TURNS} songs each`);
+for (const [name, d] of Object.entries(DIFFICULTY)) {
+  const buckets = { '>700k': 0, '500-700k': 0, '300-500k': 0, '100-300k': 0, '<100k': 0 };
+  let goldN = 0, topDecile = 0, overlap = 0, sample, prev;
+  const pct = new Map();
+  for (const { songs } of fetchSongs(d).per) {
+    [...songs].sort((a, b) => eff(b) - eff(a)).forEach((s, i, arr) => pct.set(songKey(s.title, s.artist), i / arr.length));
+  }
+  for (let i = 0; i < N; i++) {
+    const game = shuffleArray(fetchSongs(d).songs).slice(0, TURNS);
+    if (i === 0) sample = game;
+    const keys = new Set(game.map(s => songKey(s.title, s.artist)));
+    if (prev) overlap += [...keys].filter(k => prev.has(k)).length;
+    prev = keys;
+    for (const s of game) {
+      const r = eff(s);
+      buckets[r > 700e3 ? '>700k' : r > 500e3 ? '500-700k' : r > 300e3 ? '300-500k' : r > 100e3 ? '100-300k' : '<100k']++;
+      if (s.gold) goldN++;
+      if (pct.get(songKey(s.title, s.artist)) < 0.1) topDecile++;
+    }
+  }
+  const f = v => (v / N).toFixed(1);
+  console.log(`\n### ${name}: ${Object.entries(buckets).map(([k, v]) => k + ' ' + f(v)).join(' · ')}` +
+    ` | top-10% of genre ${f(topDecile)} | Goldstücke ${f(goldN)} | repeats vs previous game ${(overlap / Math.max(1, N - 1)).toFixed(1)}`);
+  if (showSample) sample.forEach((s, i) => console.log(`  ${i + 1}. ${s.artist} – ${s.title} (${s.year}) [${s.g}, ${Math.round(eff(s) / 1000)}k${s.gold ? ' ⭐' : ''}]`));
+}

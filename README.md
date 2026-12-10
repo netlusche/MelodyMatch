@@ -9,6 +9,7 @@ A fast-paced, interactive, modern **local multiplayer music quiz** built with Re
 ### 🎮 Gameplay
 - **Landing Screen**: A branded splash screen greets new sessions with the MelodyMatch logo (softly pulsing), app title, tagline, a "Let's Play!" CTA, and a social share bar. Existing sessions from `localStorage` are restored directly to the active game phase.
 - **Local Multiplayer**: Pass one device between players — each player gets their own turn to guess title, artist, and release year.
+- **Tricky Year Options**: Wrong years range from the 1950s to today. In decade genres, 3 of the 4 year options come from the same decade — knowing it's an 80s song isn't enough.
 - **Double-Click & Rapid-Tap Protection**: State transition buttons and answer grids are guarded against rapid consecutive taps, preventing accidental step skips or out-of-sync audio.
 
 ### 🎧 Music & Audio
@@ -16,29 +17,41 @@ A fast-paced, interactive, modern **local multiplayer music quiz** built with Re
 - **Safari Autoplay Unlock**: Synchronously anchors the audio play promise to the user gesture (e.g., clicking "Begin Turn"), ensuring previews play instantly on iOS Safari. A dedicated error-type check (`NotAllowedError` vs. resource errors) prevents permanent audio lockout when preview URLs are broken or unavailable.
 
 ### 🗂️ Song Pool & Genre System
-- **Curated Playlists for almost all Genres**: Every genre and decade pulls from multiple hand-picked editorial playlists via `PLAYLIST_MAP` rather than relying on Deezer's genre charts (which can mix in unrelated content or over-concentrate on a handful of trending acts). Hip-Hop is the one exception still using a live chart, since Deezer's Hip-Hop chart is reliably genre-pure and well-balanced. Genre coverage:
-  - 🎸 **Rock** — 13 playlists, ~600 unique songs
-  - 🎤 **Pop** — 10 playlists, ~500 unique songs
-  - 🎛️ **Electronic** — 8 playlists, ~300 unique songs
-  - 🎷 **R&B** — 10 playlists, ~300 unique songs
-  - 🌀 **Alternative** — 11 playlists, ~1100 unique songs
-  - 🤘 **Heavy Metal** — 10 playlists, ~713 unique songs
-  - 🎸 **Classic Rock**, **Indie**, **New Wave / Post-Punk**, **Goth**, **K-Pop** — curated playlists
-  - 🧐 **Für Kenner / For Connoisseurs** — 17 playlists, ~940 unique songs. A curation concept rather than a musical style: deep cuts and lesser-known album tracks from massively famous artists (Beatles, Led Zeppelin, Bowie, Queen, Prince, U2, R.E.M., The Cure, Depeche Mode, Madonna, and more) across Rock, Metal, Hip-Hop, New Wave, and Post-Punk — for players who know the artist but not necessarily every song.
+- **Fixed Song Pools from Curated Playlists**: Every genre and decade is built from multiple hand-picked playlists (`src/data/playlists.ts`). A local script snapshots them — complete, not just the first 300 tracks — into song pools (`src/data/pools/*.json`) with a verified original release year per song. Only **Charts** stays live. Genre coverage (pool sizes as of 0.8.0):
+  - 🎸 **Rock** — 13 playlists, ~840 songs
+  - 🎤 **Pop** — 10 playlists, ~560 songs
+  - 🎛️ **Electronic** — 8 playlists, ~420 songs
+  - 🎷 **R&B** — 10 playlists, ~500 songs
+  - 🌀 **Alternative** — 11 playlists, ~1,280 songs
+  - 🤘 **Heavy Metal** — 10 playlists, ~650 songs
+  - 🎸 **Classic Rock** — 4 playlists, ~830 songs
+  - 🎶 **Indie** — 7 playlists, ~390 songs (incl. Wet Leg, Brigitte Calls Me Baby)
+  - 🖤 **New Wave / Post-Punk** (~340 songs), **Goth** (~310), **K-Pop** (~260) — curated playlists
+  - 🧐 **Für Kenner / For Connoisseurs** — 17 playlists, ~700 songs. A curation concept rather than a musical style: deep cuts and lesser-known album tracks from massively famous artists (Beatles, Led Zeppelin, Bowie, Queen, Prince, U2, R.E.M., The Cure, Depeche Mode, Madonna, and more) across Rock, Metal, Hip-Hop, New Wave, and Post-Punk — for players who know the artist but not necessarily every song.
+  - 🎧 **Hip-Hop** — 7 playlists (East Coast, West Coast, '90s → 2020s Rap, Rap Bangers), ~300 songs. Curated since 0.8.0 instead of the live Deezer chart.
+  - 🎄 **X-Mas / Weihnachten** — 5 playlists (Christmas Hits, Classics, Pop, Weihnachten Hits, Weihnachten Rock Hits), ~320 songs. New in 0.8.0.
   - 🇩🇪 **NDW**, **Schlager**, **Deutschpop**, **Deutschrock**, **Deutscher Rap**, **Ballermann**, **Partyhits** — curated German playlists
-  - 📅 **Decades** (50s → 2000+) — curated decade playlists, all using official Deezer editorial playlists. All decade pools have been audited for cross-decade contamination: 50s and 60s were cleaned up (removed shared and explicitly mixed-era playlists, added clean replacements); 70s had one mislabeled playlist replaced; 90s had two playlists removed that mixed in 2000s tracks; 2000+ was fully restructured into three balanced sub-decades (4 playlists each for 2000–2009 and 2010–2019, 1 for 2020+).
+  - 📅 **Decades** (50s → 2000+) — curated decade playlists. Since 0.8.0 every decade pool only contains songs whose verified release year lies inside the decade (50s ~310, 60s ~380, 70s ~2,100, 80s ~2,640, 90s ~480 from 14 playlists, 2000+ ~980 from 22 playlists); out-of-decade tracks from the playlists are held back automatically.
   - 📊 **Charts** — Deezer global top hits (live chart, intentionally uncurated)
-- **Parallel Fetching**: All playlist IDs for a genre are fetched simultaneously using `Promise.all` for fast pool assembly.
+- **Lazy Pool Loading**: Each genre's pool is its own small chunk, loaded only when the genre is selected.
+- **Popularity-Weighted Draw**: Songs are drawn weighted by Deezer's popularity rank (weight = rank³), so rounds stay guessable even in large pools. On top, **10 % of every game is drawn completely at random** — real deep cuts show up now and then (80s: ~3 songs below 300k and ~1 rarity below 100k per 20-song game).
+- **Goldstücke**: Favourite songs that are obscure on Deezer can be listed in `src/data/goldstuecke.txt` (one `Artist – Title` per line) — they are drawn like a big hit.
+- **Für Kenner is unweighted**: the deep-cuts genre ignores popularity on purpose (in every difficulty).
+- **Difficulty (Easy / Medium / Hard)**: Chosen on the genre screen right above the Start button; Medium is the default and the last choice is remembered. Popularity is measured *within* each genre, so "easy Goth" still means well-known Goth.
+  - **Easy** — only the best-known 25 % of each genre (at least 100 songs), weighted even more strongly (rank⁴), no random share. Mixed 80s/New Wave/Goth/NDW/Rock game: ~9 of 20 songs are big hits, practically none below 300k.
+  - **Medium** — the draw described above (rank³ + 10 % at random): ~6 big hits, ~3 below 300k.
+  - **Hard** — only lightly weighted (rank¹) plus 30 % at random: ~3 big hits, ~8 below 300k.
+  - Small pools (Goth, NDW) repeat a few more songs between games on Easy (~4 of 20 in a Goth-only game).
+- **Equal share per genre**: Every selected genre gets the same share of the game, so small genres (Goth, NDW) don't drown in big pools (80s, Rock). A genre that can't fill its share passes the rest on to the others. A song in several selected genres counts for the genre selected first.
+- **Just-in-Time Previews**: Deezer preview links expire after ~1–2 hours, so pools store no audio URL. The preview of the next song is fetched while the *Pass the device* screen is shown (keeping iOS playback inside the tap gesture). Tracks that are no longer playable are skipped automatically.
 - **Dynamic Pool Sizing & Fallback**: Pool size is calculated as `Math.max(100, players × rounds + 10)`. If the deduplicated result is still smaller, the app fills the gap from Deezer's global top chart automatically.
-- **Fisher-Yates Shuffle**: When mixing multiple genres, the combined pool is shuffled with a mathematically unbiased algorithm — no single genre dominates.
 - **Hörspiel Filter**: German audio dramas (*Die drei ???*, *Bibi Blocksberg*, *TKKG*, etc.) are filtered out via a title/artist blacklist.
 
 ### 📅 Release Year Accuracy
-- **MusicBrainz → iTunes → Deezer Cascade**: Fetches the true original release year on-the-fly using a three-level fallback:
-  1. **MusicBrainz** (primary): Lucene-syntax query with double-quoted title variations, selects the earliest `first-release-date` from up to 100 results.
-  2. **iTunes** (fallback): Candidate-filtered `limit=10` search via dev proxy → `proxy.php` → AllOrigins CORS proxy; returns the minimum year across matching tracks.
-  3. **Deezer track metadata** (last resort): Parses `release_date` directly from the track object.
-- Prevents remastered or compilation dates (e.g. *Don't Stop Believin'* showing 2001 instead of 1981).
+- **Verified Years in the Pools**: The pool script determines each song's original release year once, from **MusicBrainz** (earliest `first-release-date`), **Deezer** and **iTunes**. If MusicBrainz reports a year *after* Deezer's own release date (= likely a wrong match), the earliest of the three wins. Suspicious songs get an iTunes second opinion and are listed in a review report.
+- **Manual Corrections**: `src/data/year-overrides.json` always wins (e.g. *Billie Jean* 1982, not a 1978 demo; *Der Kommissar* from a 2012 sampler → 1981). `src/data/pool-exclude.json` removes songs that don't belong.
+- **Rule of thumb**: Remasters, extended versions, radio edits and sampler re-releases get the year of the original. Remixes that became hits of their own keep their own year.
+- **Live Fallback for Charts**: Charts songs aren't pooled, so their year is still looked up on-the-fly (MusicBrainz → iTunes via dev proxy / `proxy.php` / AllOrigins → Deezer metadata).
 
 ### ❤️ Liked Songs & Player
 - **Save Songs**: Heart any song during a turn or on the results screen to add it to your persistent Liked Songs list (backed by `localStorage`). The list is capped at **20 songs** — a dismissible overlay appears when the limit is reached, with an expandable export section (Download .m3u, Download .csv, Clear List with confirmation).
@@ -105,6 +118,20 @@ Outputs a static bundle to `dist/`. Because all Deezer fetches use client-side J
 - On **PHP-enabled hosting** (e.g. Strato), the included `proxy.php` handles iTunes year queries server-side.
 - On **Vercel / Netlify**, rewrite rules in `vercel.json` / `_redirects` are automatically active.
 - On **purely static hosting**, the app falls back to AllOrigins CORS proxy and Deezer metadata — fully functional without any server config.
+
+### Maintaining the Song Pools
+The pools are built **locally** (never by the app) with Node ≥ 23:
+```bash
+node scripts/build-pools.mjs              # full run — only new songs hit the APIs (years are cached)
+node scripts/build-pools.mjs --only=xmas  # limit to some genres
+node scripts/build-pools.mjs --offline    # no network: re-apply overrides/excludes in seconds
+```
+Workflow: edit `src/data/playlists.ts` → run the script → check `scripts/pool-review.md` (start page with summary, top open checks and links) → add corrections to `src/data/year-overrides.json` / `src/data/pool-exclude.json` → `--offline` → build & release. Songs that disappear from a playlist stay in the pool; songs Deezer no longer plays are removed and logged permanently in `scripts/data/removed-songs.json`.
+
+**Reports** (regenerated on every run, never shipped in `dist/`):
+- `scripts/pool-review.md` — start page: what changed in this run, genre table, decade audit, top 25 open checks
+- `scripts/reports/genres/<genre>.md` — every song of a genre, sorted by popularity, with year source and notes (⭐ Goldstück, ✏️ override, ⚠️ to check, 👻 gone from playlist)
+- `scripts/reports/years-to-check.md` — suspicious years · `held-back.md` — songs outside their decade (likely wrong years first) · `gone-from-playlists.md` — songs kept although their playlist dropped them · `removed-songs.md` — everything ever removed A first full run takes many hours (MusicBrainz allows ~1 request/s); later runs only look up new songs.
 
 ---
 

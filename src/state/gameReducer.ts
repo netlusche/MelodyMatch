@@ -1,8 +1,8 @@
-import { GameState, Language, Theme, Player, Song, QuestionStep, GamePhase } from '../types';
+import { GameState, Language, Theme, Player, Song, QuestionStep, GamePhase, Difficulty } from '../types';
 
 export type GameAction =
   | { type: 'CONTINUE_TO_GENRES'; payload: { players: Player[]; totalRounds: number; lang: Language; } }
-  | { type: 'START_GAME'; payload: { genres: string[] } }
+  | { type: 'START_GAME'; payload: { genres: string[]; difficulty: Difficulty } }
   | { type: 'SET_SONG_POOL'; payload: { songs: Song[] } }
   | { type: 'BEGIN_TURN'; payload: { song: Song } }
   | { type: 'ANSWER_STEP'; payload: { correct: boolean; points: number } }
@@ -31,6 +31,7 @@ export const initialState: GameState = {
   turnResults: { title: 0, artist: 0, year: 0 },
   history: [],
   genres: ['all'],
+  difficulty: 'medium',
 };
 
 export const gameReducer = (state: GameState, action: GameAction): GameState => {
@@ -47,6 +48,7 @@ export const gameReducer = (state: GameState, action: GameAction): GameState => 
       return {
         ...state,
         genres: action.payload.genres,
+        difficulty: action.payload.difficulty,
         currentPlayerIndex: 0,
         currentRound: 1,
         phase: 'PASS_DEVICE',
@@ -164,6 +166,8 @@ export const gameReducer = (state: GameState, action: GameAction): GameState => 
       return {
         ...initialState,
         theme: state.theme,
+        // Keep the last chosen difficulty for the next game
+        difficulty: state.difficulty ?? 'medium',
       };
     case 'SET_THEME':
       return {

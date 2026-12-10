@@ -5,6 +5,8 @@ MelodyMatch fetches music metadata and audio previews primarily utilizing the **
 
 To obtain original release years (rather than compilation release dates), the app performs an on-the-fly query to the **MusicBrainz API** as the primary source, and cascades to the **iTunes Search API** and **Deezer API** when a player starts their turn.
 
+> **Since 0.8.0 — fixed song pools.** All genres except Charts are served from pre-built pools (`src/data/pools/*.json`) that `scripts/build-pools.mjs` generates locally from the playlists below, with verified years, Deezer popularity rank and a popularity-weighted draw. The live fetching described in this manual now only applies to **Charts** and as a fallback for genres without a pool. Hip-Hop moved from `GENRE_MAP` to curated playlists, X-Mas was added. Playlist IDs live in `src/data/playlists.ts`; the per-playlist size notes below describe the pre-0.8.0 state (`limit=300`). See [documentation.md — Section 6](documentation.md#6-song-pool--genre-system) for the current architecture and pool workflow.
+
 ---
 
 ## 1. Initial Song Pool Fetch
