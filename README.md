@@ -29,7 +29,7 @@ A fast-paced, interactive, modern **local multiplayer music quiz** built with Re
   - 🖤 **New Wave / Post-Punk** (~340 songs), **Goth** (~310), **K-Pop** (~260) — curated playlists
   - 🧐 **Für Kenner / For Connoisseurs** — 17 playlists, ~700 songs. A curation concept rather than a musical style: deep cuts and lesser-known album tracks from massively famous artists (Beatles, Led Zeppelin, Bowie, Queen, Prince, U2, R.E.M., The Cure, Depeche Mode, Madonna, and more) across Rock, Metal, Hip-Hop, New Wave, and Post-Punk — for players who know the artist but not necessarily every song.
   - 🎧 **Hip-Hop** — 7 playlists (East Coast, West Coast, '90s → 2020s Rap, Rap Bangers), ~300 songs. Curated since 0.8.0 instead of the live Deezer chart.
-  - 🎄 **X-Mas / Weihnachten** — 5 playlists (Christmas Hits, Classics, Pop, Weihnachten Hits, Weihnachten Rock Hits), ~320 songs. New in 0.8.0.
+  - 🎄 **X-Mas / Weihnachten** — 5 playlists (Christmas Hits, Classics, Pop, Weihnachten Hits, Weihnachten Rock Hits), ~320 songs. New in 0.8.0. During the Christmas season (1st Sunday of Advent to 6 January) it moves to the very front of the genre list, ahead of Charts, and wears a small Santa hat (since 0.8.1).
   - 🇩🇪 **NDW**, **Schlager**, **Deutschpop**, **Deutschrock**, **Deutscher Rap**, **Ballermann**, **Partyhits** — curated German playlists
   - 📅 **Decades** (50s → 2000+) — curated decade playlists. Since 0.8.0 every decade pool only contains songs whose verified release year lies inside the decade (50s ~310, 60s ~380, 70s ~2,100, 80s ~2,640, 90s ~480 from 14 playlists, 2000+ ~980 from 22 playlists); out-of-decade tracks from the playlists are held back automatically.
   - 📊 **Charts** — Deezer global top hits (live chart, intentionally uncurated)

@@ -7,6 +7,34 @@ import { Difficulty } from '../types';
 
 const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard'];
 
+/**
+ * Christmas season: first Sunday of Advent up to and including Epiphany (6 January).
+ * During the season X-Mas moves to the front and wears a Santa hat.
+ * `?xmas=1` / `?xmas=0` forces it on/off for testing.
+ */
+const isChristmasSeason = (now = new Date()): boolean => {
+  const force = new URLSearchParams(window.location.search).get('xmas');
+  if (force === '1') return true;
+  if (force === '0') return false;
+  const year = now.getFullYear();
+  const day = new Date(year, now.getMonth(), now.getDate());
+  if (day <= new Date(year, 0, 6)) return true; // 1–6 January
+  // 4th Advent = last Sunday on or before 24 December, 1st Advent three weeks earlier
+  const christmasEve = new Date(year, 11, 24);
+  const firstAdvent = new Date(year, 11, 24 - christmasEve.getDay() - 21);
+  return day >= firstAdvent;
+};
+
+/** Small decorative Santa hat that sits on the button's top-left corner. */
+const SantaHat: React.FC = () => (
+  <svg className="santa-hat" viewBox="0 0 40 32" width="30" height="24" aria-hidden="true" focusable="false">
+    <path d="M6 24 C 8 12, 18 3, 30 5 C 34 6, 36 10, 35 14 C 31 11, 26 12, 24 16 L 26 24 Z" fill="#d42a2a" />
+    <path d="M18 6 C 24 3, 31 4, 34 9" fill="none" stroke="#ff6b6b" strokeWidth="1.5" strokeLinecap="round" opacity="0.6" />
+    <rect x="3" y="21" width="26" height="7" rx="3.5" fill="#fafafa" />
+    <circle cx="35" cy="15" r="4" fill="#fafafa" />
+  </svg>
+);
+
 export const GenreScreen: React.FC = () => {
   const { state, dispatch } = useGame();
   const t = translations[state.lang as keyof typeof translations] || translations.en;
@@ -52,7 +80,8 @@ export const GenreScreen: React.FC = () => {
     label: state.lang === 'de' ? d.label.de : d.label.en
   }));
 
-  const availableGenres = [
+  const christmasSeason = isChristmasSeason();
+  const allGenres = [
     { id: 'all', label: 'Charts' },
     ...BASE_GENRES,
     ...DE_EXTRAS.map(g => ({
@@ -60,6 +89,10 @@ export const GenreScreen: React.FC = () => {
       label: (t as any)[g.translationKey] || g.id
     }))
   ];
+  // In the Christmas season X-Mas comes first, even before Charts
+  const availableGenres = christmasSeason
+    ? [...allGenres.filter(g => g.id === 'xmas'), ...allGenres.filter(g => g.id !== 'xmas')]
+    : allGenres;
 
   const [selectedGenres, setSelectedGenres] = useState<string[]>([]);
   const [difficulty, setDifficulty] = useState<Difficulty>(state.difficulty ?? 'medium');
@@ -127,10 +160,11 @@ export const GenreScreen: React.FC = () => {
           {availableGenres.map(g => (
             <button
               key={g.id}
-              className={`option-button ${selectedGenres.includes(g.id) ? 'active' : 'outline'} ${g.id === 'für kenner' ? 'genre-kenner' : ''}`}
+              className={`option-button ${selectedGenres.includes(g.id) ? 'active' : 'outline'} ${g.id === 'für kenner' ? 'genre-kenner' : ''} ${christmasSeason && g.id === 'xmas' ? 'genre-xmas-season' : ''}`}
               style={{ padding: '0.5rem', minHeight: '44px', fontSize: '0.9rem' }}
               onClick={() => handleGenreToggle(g.id)}
             >
+              {christmasSeason && g.id === 'xmas' && <SantaHat />}
               {g.label}
             </button>
           ))}

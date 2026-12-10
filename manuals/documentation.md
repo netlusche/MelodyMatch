@@ -69,7 +69,7 @@ src/
 ├── components/
 │   ├── BackgroundEffects.tsx   # Canvas animation loop (theme-specific)
 │   ├── SetupScreen.tsx         # Player setup, genre selection entry, liked songs
-│   ├── GenreScreen.tsx         # Genre/decade multi-select
+│   ├── GenreScreen.tsx         # Genre/decade multi-select, difficulty, Christmas season
 │   ├── PassDeviceScreen.tsx    # Pass-the-device interstitial, year pre-fetch
 │   ├── QuizScreen.tsx          # Active quiz: audio playback, answer grid
 │   ├── TurnResultScreen.tsx    # Per-turn score summary
@@ -360,7 +360,7 @@ Both player modals render `TrackInfoModal` internally when a song's info icon is
 |---|---|---|
 | `LandingScreen` | LANDING | Splash: logo, title, tagline, CTA, Social Share Bar |
 | `SetupScreen` | SETUP | Player names, round count, language, liked songs list |
-| `GenreScreen` | GENRE_SELECTION | Multi-select genre/decade tiles |
+| `GenreScreen` | GENRE_SELECTION | Multi-select genre/decade tiles, difficulty control. Christmas season (`isChristmasSeason`: 1st Sunday of Advent → 6 January, device date; `?xmas=1`/`?xmas=0` forces it): X-Mas moves to the front (before Charts) and gets the inline-SVG `SantaHat` (`.genre-xmas-season`, `.santa-hat` in `styles.css`) |
 | `PassDeviceScreen` | PASS_DEVICE | Pass-the-device interstitial, year lookup runs here |
 | `QuizScreen` | QUIZ | Audio playback, answer grid, timer, blur mode |
 | `TurnResultScreen` | TURN_RESULT | Per-turn score breakdown |
