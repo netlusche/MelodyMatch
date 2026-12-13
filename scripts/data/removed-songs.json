@@ -1648,5 +1648,25 @@
     "year": 2012,
     "id": 107206024,
     "key": "trompetenecho-oktoberfest"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "pop",
+    "reason": "excluded",
+    "artist": "Lana Del Rey",
+    "title": "Calico Christmas",
+    "year": 2026,
+    "id": 4452299201,
+    "key": "calicochristmas-lanadelrey"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "pop",
+    "reason": "excluded",
+    "artist": "Olivia Rodrigo",
+    "title": "take me home (4 christmas)",
+    "year": 2026,
+    "id": 4389891511,
+    "key": "takemehome-oliviarodrigo"
   }
 ]

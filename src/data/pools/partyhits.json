@@ -1107,6 +1107,15 @@
     "year": 2010
   },
   {
+    "id": 788708262,
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "album": "Don't Start Now",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ed09baa6f27de521f9837d22545ee5b/500x500-000000-80-0-0.jpg",
+    "rank": 551426,
+    "year": 2019
+  },
+  {
     "id": 97094250,
     "title": "Don't Worry",
     "artist": "Madcon",
@@ -1384,6 +1393,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/45db415a9431df0f4a579aa233284986/500x500-000000-80-0-0.jpg",
     "rank": 737924,
     "year": 2008
+  },
+  {
+    "id": 15608663,
+    "title": "Everybody",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back (European Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f5bf0b5232ddc0f8453c3014c83a592/500x500-000000-80-0-0.jpg",
+    "rank": 852799,
+    "year": 1997
   },
   {
     "id": 1262871382,
@@ -2421,6 +2439,15 @@
     "year": 2024
   },
   {
+    "id": 13141169,
+    "title": "Larger Than Life",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/500x500-000000-80-0-0.jpg",
+    "rank": 679102,
+    "year": 1999
+  },
+  {
     "id": 1777525717,
     "title": "Layla",
     "artist": "DJ Robin",
@@ -2446,6 +2473,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8cf4ec9adb6e5fcc00edfac9bd586555/500x500-000000-80-0-0.jpg",
     "rank": 433219,
     "year": 2022
+  },
+  {
+    "id": 3087542,
+    "title": "Let Me Entertain You",
+    "artist": "Robbie Williams",
+    "album": "Life Thru A Lens",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bbbf3f78a76b07b834ed7c0271b30be/500x500-000000-80-0-0.jpg",
+    "rank": 592030,
+    "year": 1997
   },
   {
     "id": 2530468831,
@@ -2491,6 +2527,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/30bc3d8c348ddddb00c44f28d3120ac5/500x500-000000-80-0-0.jpg",
     "rank": 863914,
     "year": 2011
+  },
+  {
+    "id": 1122003492,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/24bd258ef3f363d8fb2621f396a23ea1/500x500-000000-80-0-0.jpg",
+    "rank": 522518,
+    "year": 2020
   },
   {
     "id": 493834302,
@@ -2678,7 +2723,7 @@
     "artist": "Calvin Kleinen",
     "album": "Mallegeil",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3952d11e09d8062c3974a8b6a038b408/500x500-000000-80-0-0.jpg",
-    "rank": 328812,
+    "rank": 363603,
     "year": 2025
   },
   {
@@ -3321,6 +3366,15 @@
     "year": 2023
   },
   {
+    "id": 3788156152,
+    "title": "Padam Padam",
+    "artist": "Kylie Minogue",
+    "album": "Padam Padam",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69381991ab002c0184150df1ab23cc29/500x500-000000-80-0-0.jpg",
+    "rank": 617245,
+    "year": 2023
+  },
+  {
     "id": 2321056295,
     "title": "Paradise",
     "artist": "Sophie and the Giants",
@@ -3418,6 +3472,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/33b2cb1331fa6c36079aaba5e1ab1588/500x500-000000-80-0-0.jpg",
     "rank": 533100,
     "year": 2023
+  },
+  {
+    "id": 860771562,
+    "title": "Physical",
+    "artist": "Dua Lipa",
+    "album": "Physical",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/30236ed2faf55691eed8677fd5e8e39e/500x500-000000-80-0-0.jpg",
+    "rank": 445067,
+    "year": 2020
   },
   {
     "id": 623723282,
@@ -3562,6 +3625,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ae77afc7bb7dc4a511e85625293f33e0/500x500-000000-80-0-0.jpg",
     "rank": 398439,
     "year": 2021
+  },
+  {
+    "id": 3102419,
+    "title": "Rock DJ",
+    "artist": "Robbie Williams",
+    "album": "Sing When You're Winning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d260fa442f925e1eb1c95bb29941f636/500x500-000000-80-0-0.jpg",
+    "rank": 632715,
+    "year": 2000
   },
   {
     "id": 3034858221,
@@ -3786,7 +3858,7 @@
     "album": "S&M",
     "cover": "https://cdn-images.dzcdn.net/images/cover/31d1611e28e53aa614f8e4c3a498c08a/500x500-000000-80-0-0.jpg",
     "rank": 338897,
-    "year": 2011
+    "year": 2010
   },
   {
     "id": 2349752085,
@@ -3886,6 +3958,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a314e1094c5dc0ec63c77b77a26e9857/500x500-000000-80-0-0.jpg",
     "rank": 214789,
     "year": 2017
+  },
+  {
+    "id": 3134155,
+    "title": "Spice Up Your Life",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 646559,
+    "year": 1997
+  },
+  {
+    "id": 3151534,
+    "title": "Spinning Around",
+    "artist": "Kylie Minogue",
+    "album": "Light Years",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9739769057203c37f03d6fc5a92a9909/500x500-000000-80-0-0.jpg",
+    "rank": 576929,
+    "year": 2000
   },
   {
     "id": 964220422,
@@ -4293,6 +4383,15 @@
     "year": 2017
   },
   {
+    "id": 92734438,
+    "title": "Uptown Funk (feat. Bruno Mars)",
+    "artist": "Mark Ronson",
+    "album": "Uptown Special",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3734366a73152d0367a83a4b09fd163f/500x500-000000-80-0-0.jpg",
+    "rank": 951385,
+    "year": 2014
+  },
+  {
     "id": 3930656971,
     "title": "Verdammt",
     "artist": "DJ Ötzi",
@@ -4417,6 +4516,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3a4594c8b2c1cdd5fde20da952cc0f2d/500x500-000000-80-0-0.jpg",
     "rank": 408248,
     "year": 2024
+  },
+  {
+    "id": 3133738,
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 920655,
+    "year": 1996
   },
   {
     "id": 84206953,

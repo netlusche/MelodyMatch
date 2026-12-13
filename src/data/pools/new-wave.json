@@ -243,6 +243,15 @@
     "year": 1984
   },
   {
+    "id": 3122982,
+    "title": "Being Boring",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 535589,
+    "year": 1990
+  },
+  {
     "id": 559910652,
     "title": "Bela Lugosi's Dead",
     "artist": "Bauhaus",
@@ -712,6 +721,15 @@
     "year": 2021
   },
   {
+    "id": 3122978,
+    "title": "Domino Dancing",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 629279,
+    "year": 1988
+  },
+  {
     "id": 582091,
     "title": "Don't Dream It's Over",
     "artist": "Paul Young",
@@ -1109,6 +1127,15 @@
     "year": 1989
   },
   {
+    "id": 424565892,
+    "title": "Head Over Heels",
+    "artist": "Tears for Fears",
+    "album": "Rule The World: The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daa2caead59575a02daaa6ba32da2b1f/500x500-000000-80-0-0.jpg",
+    "rank": 762418,
+    "year": 1985
+  },
+  {
     "id": 5094181,
     "title": "Heartbeat City",
     "artist": "The Cars",
@@ -1143,6 +1170,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/641c9d7c6cea7c6648343ce44af2bec1/500x500-000000-80-0-0.jpg",
     "rank": 516061,
     "year": 1982
+  },
+  {
+    "id": 561793,
+    "title": "Here Comes the Rain Again",
+    "artist": "Eurythmics",
+    "album": "Touch (Reissue - Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5059bd39dff8865d1eabd1bbdaca63b/500x500-000000-80-0-0.jpg",
+    "rank": 643850,
+    "year": 1983
   },
   {
     "id": 121664392,
@@ -1198,6 +1234,15 @@
     "rank": 723923,
     "year": 1984,
     "gold": true
+  },
+  {
+    "id": 3130433,
+    "title": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 603279,
+    "year": 1982
   },
   {
     "id": 6592991,
@@ -1571,6 +1616,15 @@
     "year": 1981
   },
   {
+    "id": 15645537,
+    "title": "Love Is a Stranger",
+    "artist": "Eurythmics",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c13a733eacdd919ca7eb6269ab41158/500x500-000000-80-0-0.jpg",
+    "rank": 494406,
+    "year": 1982
+  },
+  {
     "id": 10686757,
     "title": "Love My Way",
     "artist": "The Psychedelic Furs",
@@ -1934,6 +1988,15 @@
     "year": 1983
   },
   {
+    "id": 3130439,
+    "title": "Notorious",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 518115,
+    "year": 1986
+  },
+  {
     "id": 3014888501,
     "title": "no way out",
     "artist": "hinfort",
@@ -2231,6 +2294,15 @@
     "year": 1980
   },
   {
+    "id": 4127462,
+    "title": "Rio",
+    "artist": "Duran Duran",
+    "album": "Rio (Collector's Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef1ffaad88a51594e210a1075c2f1c/500x500-000000-80-0-0.jpg",
+    "rank": 694763,
+    "year": 1982
+  },
+  {
     "id": 141827139,
     "title": "Rip It Up",
     "artist": "Orange Juice",
@@ -2265,6 +2337,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0659fcf25d08fe9181e11b3a9882b5df/500x500-000000-80-0-0.jpg",
     "rank": 378027,
     "year": 2012
+  },
+  {
+    "id": 3130431,
+    "title": "Save a Prayer",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 702434,
+    "year": 1982
   },
   {
     "id": 61087139,
@@ -2960,7 +3041,7 @@
     "artist": "Joy Division",
     "album": "Substance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bcdeb5e0909b3d470e9aebae593c2f09/500x500-000000-80-0-0.jpg",
-    "rank": 316510,
+    "rank": 348773,
     "year": 1979,
     "gold": true
   },

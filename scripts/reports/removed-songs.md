@@ -1,6 +1,6 @@
 # Removed songs (permanent log)
 
-Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).
 
@@ -8,10 +8,12 @@ Every song ever removed from a pool — newest first. Source: `scripts/data/remo
 - **excluded** — listed in `src/data/excludes.txt`
 - **karaoke** — karaoke / sound-alike version (artist or title says "karaoke", "made popular by", "originally performed by" …)
 
-**165** entries.
+**167** entries.
 
 | Date | Genre | Artist | Title | Year | Reason | Key |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | pop | Olivia Rodrigo | take me home (4 christmas) | 2026 | excluded | `takemehome-oliviarodrigo` |
+| 2026-12-13 | pop | Lana Del Rey | Calico Christmas | 2026 | excluded | `calicochristmas-lanadelrey` |
 | 2026-12-13 | ballermann | Oktoberfest | Trompetenecho | 2012 | excluded | `trompetenecho-oktoberfest` |
 | 2026-12-13 | ballermann | Platzhirsch | Fürstenfeld | 2017 | excluded | `frstenfeld-platzhirsch` |
 | 2026-12-13 | ballermann | Oktoberfest | Fürstenfeld | 2010 | excluded | `frstenfeld-oktoberfest` |

@@ -12490,7 +12490,7 @@
       "artist": "New Order",
       "album": "Substance (2023 Expanded Reissue)",
       "cover": "https://cdn-images.dzcdn.net/images/cover/872ffb89eef7804f3ecb941107a72ff2/500x500-000000-80-0-0.jpg",
-      "rank": 72225,
+      "rank": 38639,
       "year": 2023
     },
     {
@@ -18221,6 +18221,15 @@
       "year": 2005
     },
     {
+      "id": 762334342,
+      "title": "Velvet",
+      "artist": "a-ha",
+      "album": "Minor Earth, Major Sky (Deluxe Edition)",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/060d9ae1c6c4575bacd65c7e6c578fc2/500x500-000000-80-0-0.jpg",
+      "rank": 382718,
+      "year": 2000
+    },
+    {
       "id": 945382,
       "title": "Wave of Mutilation",
       "artist": "Pixies",
@@ -18274,6 +18283,15 @@
       "album": "Issues",
       "cover": "https://cdn-images.dzcdn.net/images/cover/07bce5d08c8e0fb246e64211fb8cea86/500x500-000000-80-0-0.jpg",
       "rank": 747199,
+      "year": 1999
+    },
+    {
+      "id": 985722962,
+      "title": "Go Let It Out",
+      "artist": "Oasis",
+      "album": "Standing On The Shoulder Of Giants",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/6bdaf7d5a27fa156806e4522181b43a1/500x500-000000-80-0-0.jpg",
+      "rank": 491022,
       "year": 1999
     },
     {

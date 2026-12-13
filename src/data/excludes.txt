@@ -170,3 +170,8 @@ Buddy – Der Wellerman Song (Geil Geil Es ist so geil)
 Tobee – Cordula Grün
 Ingo ohne Flamingo – Der Zug hat keine Bremse
 DJ Bash – 7 Sünden
+
+# Christmas songs: classics may stay in their decade/Pop, small new Christmas songs only under X-Mas (2026-12-13)
+[pop]
+Olivia Rodrigo – take me home (4 christmas)
+Lana Del Rey – Calico Christmas

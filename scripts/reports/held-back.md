@@ -1,6 +1,6 @@
 # Held back from decade pools
 
-Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs from the decade playlists whose year lies outside the decade. They are **not** in the decade pool. Most are simply in the wrong playlist — but a popular song here may have a wrong year (e.g. a sampler date): add an override with the original year and it returns to its pool automatically. Songs with an override are not listed.
 
@@ -307,7 +307,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 60s | The Manhattans – Shining Star | **1980** | 1980 | 1975 | 2001 | 11k | `shiningstar-themanhattans` |
 | 60s | Friday Night At The Movies – What I Like About You (From "Surf's Up") | **2014** | – | – | 2014 | 2k | `whatilikeaboutyou-fridaynightatthemovies` |
 
-## 70s — all sources agree it's outside the decade (619)
+## 70s — all sources agree it's outside the decade (615)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -325,7 +325,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | John Parr – St. Elmos Fire (Man in Motion) | **1985** | 1985 | 1985 | 1985 | 580k | `stelmosfire-johnparr` |
 | 70s | Galantis – Peanut Butter Jelly | **2015** | 2015 | 2015 | 2015 | 577k | `peanutbutterjelly-galantis` |
 | 70s | M People – Moving on Up | **1993** | 1993 | 1991 | 2005 | 577k | `movingonup-mpeople` |
-| 70s | Eurythmics – Sexcrime (Nineteen Eighty-Four) | **1984** | 1984 | – | 2007 | 576k | `sexcrime-eurythmics` |
 | 70s | Jim Diamond – I Should Have Known Better | **1985** | 1985 | 1980 | 2010 | 576k | `ishouldhaveknownbetter-jimdiamond` |
 | 70s | Heinz Rudolf Kunze – Dein ist mein ganzes Herz | **1985** | 1985 | 2012 | 1986 | 575k | `deinistmeinganzesherz-heinzrudolfkunze` |
 | 70s | Matt Bianco – More Than I Can Bear | **1984** | 1984 | 1984 | 1990 | 575k | `morethanicanbear-mattbianco` |
@@ -677,14 +676,12 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | The Blow Monkeys – Digging Your Scene | **1986** | 1986 | 1986 | 2010 | 239k | `diggingyourscene-theblowmonkeys` |
 | 70s | Paul McCartney – Say Say Say | **1983** | 1983 | 1983 | 2022 | 238k | `saysaysay-paulmccartney` |
 | 70s | Peter Tosh – Glass House | **1997** | 1997 | 1983 | 2002 | 237k | `glasshouse-petertosh` |
-| 70s | Eurythmics – There Must Be an Angel | **1985** | 1985 | 1985 | 2018 | 237k | `theremustbeanangel-eurythmics` |
 | 70s | Jona Lewie – Louise | **1982** | 1982 | 1982 | 2018 | 236k | `louise-jonalewie` |
 | 70s | Westernhagen – Fertig | **1989** | 1989 | 1989 | 2000 | 236k | `fertig-westernhagen` |
 | 70s | Falco – Maschine brennt | **1982** | 1982 | 1982 | 2017 | 232k | `maschinebrennt-falco` |
 | 70s | Fine Young Cannibals – It's Ok (It's Alright) | **1988** | – | 1988 | 1988 | 231k | `itsok-fineyoungcannibals` |
 | 70s | Kool & The Gang – Straight Ahead | **1983** | – | 1983 | 2018 | 231k | `straightahead-koolthegang` |
 | 70s | Ricchi e Poveri – Mamma Maria | **1982** | 1982 | 1982 | 1994 | 231k | `mammamaria-ricchiepoveri` |
-| 70s | Eurythmics – When Tomorrow Comes | **1986** | 1986 | 1986 | 2018 | 230k | `whentomorrowcomes-eurythmics` |
 | 70s | Kid Creole and The Coconuts – Annie, I'm Not Your Daddy | **1982** | 1982 | 1982 | 2002 | 229k | `annieimnotyourdaddy-kidcreoleandthecoconuts` |
 | 70s | Aneka – Little Lady | **1981** | 1981 | 1981 | 2008 | 229k | `littlelady-aneka` |
 | 70s | King – Love & Pride | **1984** | – | 1984 | 2010 | 228k | `lovepride-king` |
@@ -901,7 +898,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Jaki Graham – Set Me Free | **1986** | 1986 | 1986 | 2017 | 39k | `setmefree-jakigraham` |
 | 70s | Bad Manners – Just a Feeling | **1980** | 1980 | 1981 | 2014 | 38k | `justafeeling-badmanners` |
 | 70s | Wolf Maahn – Fieber | **1984** | 1984 | 2017 | 2015 | 38k | `fieber-wolfmaahn` |
-| 70s | a-ha – The Living Daylights | **1987** | 1987 | 1987 | 1988 | 37k | `thelivingdaylights-aha` |
 | 70s | Garland Jeffreys – Surrender | **1982** | 1982 | 1983 | 2025 | 36k | `surrender-garlandjeffreys` |
 | 70s | Jethro Tull – Crossword | **1988** | 1988 | – | 2004 | 34k | `crossword-jethrotull` |
 | 70s | Divine – Shake It Up | **1983** | 1983 | 1982 | 2009 | 33k | `shakeitup-divine` |
@@ -931,7 +927,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Stevie Nicks – Rooms on Fire | **1989** | 1989 | 1989 | 2020 | 3k | `roomsonfire-stevienicks` |
 | 70s | Dion – Runaround Sue | **1961** | 1961 | 1961 | 2015 | 2k | `runaroundsue-dion` |
 
-## 80s — all sources agree it's outside the decade (623)
+## 80s — all sources agree it's outside the decade (622)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -1076,7 +1072,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | $6 Million Dollar Weirdo – Horror Amor | **2006** | – | 2006 | 2014 | 201k | `horroramor-6milliondollarweirdo` |
 | 80s | Robin Cook – I Won't Let The Sun Go Down On Me (7" Original Radio) | **2009** | – | – | 2009 | 201k | `iwontletthesungodownonme-robincook` |
 | 80s | The Human League – The Lebanon (12'' Extended) | **2005** | 2005 | 2023 | 2005 | 197k | `thelebanon-thehumanleague` |
-| 80s | Pet Shop Boys – So Hard | **1990** | 1990 | 1990 | 1990 | 194k | `sohard-petshopboys` |
 | 80s | The Agnes Circle – Porcelain | **2016** | 2016 | 2016 | 2016 | 193k | `porcelain-theagnescircle` |
 | 80s | Francesc Picas – Locos Por Amor | **1994** | 1994 | 1994 | 1994 | 191k | `locosporamor-francescpicas` |
 | 80s | No Doubt – Stand And Deliver | **2012** | 2012 | 2012 | 2012 | 188k | `standanddeliver-nodoubt` |
@@ -1218,7 +1213,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | OBK – Yo sé que no | **2000** | 2000 | 2010 | 2010 | 76k | `yosqueno-obk` |
 | 80s | Calaverx – Acércate | **2025** | 2025 | 2025 | 2025 | 76k | `acrcate-calaverx` |
 | 80s | Calaverx – Tenochtitlan | **2022** | 2022 | 2022 | 2023 | 72k | `tenochtitlan-calaverx` |
-| 80s | New Order – Confusion '87 (2023 Digital Master) | **2023** | – | 2023 | 2023 | 72k | `confusion87-neworder` |
 | 80s | B-Movie – Crowds | **2025** | 2025 | 2025 | 2025 | 72k | `crowds-bmovie` |
 | 80s | Pop Will Eat Itself – Bulletproof | **1992** | 1992 | 1992 | 1993 | 71k | `bulletproof-popwilleatitself` |
 | 80s | Vocoder – What Happens Now? | **2012** | 2012 | 2012 | 2012 | 71k | `whathappensnow-vocoder` |
@@ -1302,6 +1296,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Victimas Del Doctor Cerebro – Hot Lover | **2014** | 2014 | 2014 | 2014 | 40k | `hotlover-victimasdeldoctorcerebro` |
 | 80s | Moenia – Otra Oportunidad | **2019** | 2019 | 2018 | 2022 | 39k | `otraoportunidad-moenia` |
 | 80s | Freddie Morales – Si Me Dejas | **2021** | – | 2021 | 2021 | 39k | `simedejas-freddiemorales` |
+| 80s | New Order – Confusion '87 (2023 Digital Master) | **2023** | – | 2023 | 2023 | 39k | `confusion87-neworder` |
 | 80s | UB40 – Don't Want To See You Cry | **2009** | 2009 | 2010 | 2014 | 39k | `dontwanttoseeyoucry-ub40` |
 | 80s | Zedna – Tal Vez (Versión Original 2006) | **2008** | – | 2008 | 2008 | 38k | `talvez-zedna` |
 | 80s | Nórdika – Solo un Error | **2017** | 2017 | 2017 | 2017 | 38k | `solounerror-nrdika` |

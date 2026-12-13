@@ -1,23 +1,23 @@
 # Song pool review
 
-Generated 2026-12-13 20:33 by `scripts/build-pools.mjs`. Do not edit — re-run the script instead.
+Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
 
 ## This run
 
-- Songs added: 109 — see [added-songs.md](reports/added-songs.md)
-- Songs removed: 109 (The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony) [electronic, excluded]; Nina Hagen – Du hast den Farbfilm vergessen [classic rock, excluded]; Falco – Der Kommissar [schlager, excluded]; BAP – Kristallnaach [schlager, excluded]; Falco – Vienna Calling [schlager, excluded]; Trio – Da Da Da ich lieb dich nicht du liebst mich nicht Aha Aha Aha [schlager, excluded]; Geier Sturzflug – Bruttosozialprodukt [schlager, excluded]; Extrabreit – Polizisten [schlager, excluded]; Fehlfarben – Ein Jahr (Es geht voran) [schlager, excluded]; Spider Murphy Gang – Schickeria [schlager, excluded]; Peter Schilling – Major Tom [schlager, excluded]; Rheingold – Dreiklangsdimensionen [schlager, excluded]; Extrabreit – Hurra, hurra, die Schule brennt [schlager, excluded]; Hubert Kah – Sternenhimmel [schlager, excluded]; Markus – Ich will Spass [schlager, excluded]; Ideal – Monotonie [schlager, excluded]; Trio – Anna - Lassmichreinlassmichraus [schlager, excluded]; Ideal – Berlin [schlager, excluded]; DJ Herzbeat – Verliebt, Verlobt, Verflixt nochmal [schlager, excluded]; Stereoact – Idiot [schlager, excluded]; Julia Lindholm – Mamma Mia [schlager, excluded]; Olaf Henning – Ibiza (feat. Ibo) [schlager, excluded]; Die Draufgänger – Cordula Grün 2020 [schlager, excluded]; Crystal Rock – Sarà perché ti amo [schlager, excluded]; Francine Jordi – Voyage Voyage [schlager, excluded]; Kerstin Ott – Die immer lacht [schlager, excluded]; Julia Lindholm – Super Trouper [schlager, excluded]; Udo Lindenberg & Das Panikorchester – Sonderzug nach Pankow [ndw, excluded]; Rheingold – Fluss 2010 [ndw, excluded]; Wolfgang Petry – Wahnsinn [ndw, excluded]; Marianne Rosenberg – Er gehört zu mir [ndw, excluded]; Lollies – Wahnsinn [ndw, excluded]; Nina Hagen – Du hast den Farbfilm vergessen [ndw, excluded]; Puhdys – Alt wie ein Baum [ndw, excluded]; Frank Zander – Marlene (Das Original) [ndw, excluded]; Drafi Deutscher – Marmor, Stein und Eisen bricht [ndw, excluded]; Die Ärzte – Westerland [ndw, excluded]; Deutscher Schlager – Aloha Heja He [ndw, excluded]; Juliane Werding – Wenn du denkst du denkst dann denkst du nur du denkst [ndw, excluded]; Daliah Lavi – Willst du mit mir geh'n [ndw, excluded]; Wolkenfänger und Sternenreiter – Computerliebe (Die Module spielen verrückt) [ndw, excluded]; Extrabreit – Hart wie Marmelade (2012) [ndw, excluded]; Abstürzende Brieftauben – Blaue Augen [ndw, excluded]; Abstürzende Brieftauben – Goldener Reiter [ndw, excluded]; Partysingers - The United Dance People – Kleine Taschenlampe Brenn [ndw, excluded]; Wolkenfänger und Sternenreiter – Detlev [ndw, excluded]; Wolkenfänger und Sternenreiter – Ab und los [ndw, excluded]; Wolkenfänger und Sternenreiter – Pogo in Togo [ndw, excluded]; The Eight Group – Rock Me Amadeus - 1986 [ndw, excluded]; Wolkenfänger und Sternenreiter – Schön sind wir sowieso [ndw, excluded]; Karaoke Star Explosion – Pogo in Togo [ndw, karaoke]; Rheingold – Das steht Dir gut 2010 [ndw, excluded]; The Dogcatmouse Singers – Fan-Fan-Fantastisch [ndw, excluded]; The Karaoke Channel – Major Tom [ndw, karaoke]; Falco – Jeanny / Coming Home (Falco Symphonic) [ndw, excluded]; Geier Sturzflug – Hit-Revue: Die pure Lust am Leben / Bruttosozialprodukt / Wolfgang / Hasse ma 'ne Mark / Besuchen Sie Europa [ndw, excluded]; Westernhagen – Freiheit [ndw, excluded]; Die Anstalt – Schon OK [ndw, excluded]; Die Firma – Die Eine 2005 [deutschpop, excluded]; Massive Töne – Cruisen [deutschpop, excluded]; K.I.Z – Hurra die Welt geht unter [deutschpop, excluded]; Bonez MC – Ohne mein Team [deutschpop, excluded]; Beginner – Ahnma [deutschpop, excluded]; Kontra K – Erfolg ist kein Glück [deutschpop, excluded]; SDP – Männer und Frauen [deutschrock, excluded]; Die Firma – Die Eine 2005 [deutschrock, excluded]; Ich + Ich – Vom selben Stern [deutschrock, excluded]; Sarah Connor – From Sarah With Love [deutschrock, excluded]; Rosenstolz – Ich bin ich (Wir sind wir) [deutschrock, excluded]; Jan Delay – Oh Jonny [deutschrock, excluded]; Die Fantastischen Vier – Troy [deutschrock, excluded]; Massive Töne – Cruisen [deutschrock, excluded]; DJ Bash – 7 Sünden [ballermann, excluded]; Almklausi & Specktakel – Mama Laudaaa [ballermann, excluded]; Apres Ski 2017 – Die immer lacht [ballermann, excluded]; Platzhirsch – Fürstenfeld [ballermann, excluded]; Oktoberfest – Fürstenfeld [ballermann, excluded]; Oktoberfest – Trompetenecho [ballermann, excluded]; DJ Ötzi – TIROL 2026 [ballermann, excluded]; Tobee – Cordula Grün [ballermann, excluded]; Isi Glück & Bianca Hill – Die Kinder von Malle [ballermann, excluded]; Buddy – Der Wellerman Song (Geil Geil Es ist so geil) [ballermann, excluded]; Ingo ohne Flamingo – Der Zug hat keine Bremse [ballermann, excluded]; DJ Herzbeat – Verliebt, Verlobt, Verflixt nochmal [partyhits, excluded]; Stereoact – Idiot [partyhits, excluded]; Julia Lindholm – Mamma Mia [partyhits, excluded]; Olaf Henning – Ibiza (feat. Ibo) [partyhits, excluded]; Mary J. Blige – Harden My Heart [new wave, excluded]; Coco & Clair Clair – Pop Star [k-pop, excluded]; Genesis – Turn It on Again [für kenner, excluded]; Eagles – One of These Nights [für kenner, excluded]; Eagles – New Kid in Town [für kenner, excluded]; The Cure – Lovesong [für kenner, excluded]; The Cure – Just Like Heaven [für kenner, excluded]; Joy Division – Atmosphere [für kenner, excluded]; New Order – Temptation [für kenner, excluded]; The Smiths – This Charming Man [für kenner, excluded]; The Smiths – Heaven Knows I'm Miserable Now [für kenner, excluded]; The Smiths – Please, Please, Please, Let Me Get What I Want [für kenner, excluded]; The Smiths – How Soon Is Now? [für kenner, excluded]; David Bowie – Dancing in the Street [für kenner, excluded]; U2 – One (Songs Of Surrender) [für kenner, excluded]; U2 – Pride (In The Name Of Love) (Songs Of Surrender) [für kenner, excluded]; Ameritz Karaoke Entertainment – Tallahassee Lassie (In the Style of Freddie Cannon) [50s, karaoke]; Ray Anthony & His Orchestra – Peter Gunn [50s, excluded]; Les Humphries Singers – Mama Loo [70s, excluded]; The Polecats – Make a Circuit with Me [80s, excluded]; Jimmy Somerville – Smalltown Boy [80s, excluded]; Go-Go's – Head Over Heels [80s, excluded])
+- Songs added: – (offline run; last online run 2026-12-13: 200, see [added-songs.md](reports/added-songs.md))
+- Songs removed: 0
 - Gone from playlists (kept): 45
 - Goldstücke: 46 of 46 found
 
 ## Reports
 
-- [Possible duplicates](reports/duplicates.md) — 313 titles twice in one genre (1 with a shared artist)
+- [Possible duplicates](reports/duplicates.md) — 336 titles twice in one genre (1 with a shared artist)
 - [Genre outliers](reports/genre-outliers.md) — 428 songs whose artist mostly appears in other genres
-- [Songs added in the last online run](reports/added-songs.md) — 0 (2026-12-13), check their years before a release
+- [Songs added in the last online run](reports/added-songs.md) — 200 (2026-12-13), check their years before a release
 - [Years to check](reports/years-to-check.md) — 1653 open (no-year: 0, no-mb: 869, mb-after-deezer: 217, mb-too-early: 564, pre-1950: 3)
-- [Held back from decade pools](reports/held-back.md) — 1538, of which 26 likely have a wrong year
+- [Held back from decade pools](reports/held-back.md) — 1533, of which 26 likely have a wrong year
 - [Gone from playlists](reports/gone-from-playlists.md) — 45
-- [Removed songs](reports/removed-songs.md) — 165 in total
+- [Removed songs](reports/removed-songs.md) — 167 in total
 
 ## Einzelsongs
 
@@ -1757,48 +1757,1111 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | für kenner | Linkin Park – Leave Out All the Rest | Linkin Park – Leave Out All The Rest (id 676838) | Minutes to Midnight | 807k |
 | für kenner | Linkin Park – With You | Linkin Park – With You (id 676165) | Hybrid Theory (Bonus Edition) | 739k |
 | für kenner | Linkin Park – Cure for the Itch | Linkin Park – Cure for the Itch (id 676193) | Hybrid Theory (Bonus Edition) | 584k |
+| 80s | a-ha – The Living Daylights | a-ha – The Living Daylights (id 4094807) | Stay on These Roads | 589k |
+| 80s | a-ha – Stay on These Roads | a-ha – Stay on These Roads (id 4094802) | Stay on These Roads | 704k |
+| 80s | a-ha – Manhattan Skyline | a-ha – Manhattan Skyline (2016 Remaster) (id 120434350) | Time and Again: The Ultimate a-ha | 424k |
+| 80s | a-ha – Touchy! | a-ha – Touchy! (id 4094804) | Stay on These Roads | 434k |
+| 80s | a-ha – You Are the One | a-ha – You Are the One (id 4094810) | Stay on These Roads | 575k |
+| 80s | Duran Duran – A View to a Kill | Duran Duran – A View to a Kill (id 3130429) | Greatest | 714k |
+| 80s | Duran Duran – Notorious | Duran Duran – Notorious (id 3130439) | Greatest | 518k |
+| 80s | Duran Duran – Skin Trade | Duran Duran – Skin Trade (Radio Cut) (id 3130444) | Greatest | 399k |
+| 80s | Duran Duran – I Don't Want Your Love | Duran Duran – I Don't Want Your Love (id 3444829) | Big Thing | 336k |
+| 80s | Duran Duran – All She Wants Is | Duran Duran – All She Wants Is (Single Mix) (id 3130441) | Greatest | 314k |
+| 80s | Duran Duran – Union of the Snake | Duran Duran – Union of the Snake (id 3130436) | Greatest | 418k |
+| 80s | Tears for Fears – Woman in Chains | Tears for Fears – Woman In Chains (id 424565902) | Rule The World: The Greatest Hits | 784k |
+| 80s | Eurythmics – Here Comes the Rain Again | Eurythmics – Here Comes the Rain Again (Remastered Version) (id 561793) | Touch (Reissue - Deluxe Edition) | 644k |
+| 80s | Eurythmics – There Must Be an Angel (Playing with My Heart) | Eurythmics – There Must Be an Angel (Playing with My Heart) (id 561785) | Be Yourself Tonight | 644k |
+| 80s | Eurythmics – Love Is a Stranger | Eurythmics – Love Is a Stranger (id 15645537) | Greatest Hits | 494k |
+| 80s | Eurythmics – Who's That Girl? | Eurythmics – Who's That Girl? (id 15645260) | Greatest Hits | 433k |
+| 80s | Eurythmics – Right by Your Side | Eurythmics – Right By Your Side (Remastered Version) (id 576093) | Ultimate Collection | 271k |
+| 80s | Eurythmics – Thorn in My Side | Eurythmics – Thorn In My Side (id 15645267) | Greatest Hits | 414k |
+| 80s | Eurythmics – Missionary Man | Eurythmics – Missionary Man (id 15645264) | Greatest Hits | 379k |
+| 80s | Eurythmics – When Tomorrow Comes | Eurythmics – When Tomorrow Comes (id 15645258) | Greatest Hits | 511k |
+| 80s | Eurythmics – Would I Lie to You? | Eurythmics – Would I Lie to You? (id 15645261) | Greatest Hits | 375k |
+| 80s | Eurythmics – Sexcrime (Nineteen Eighty-Four) | Eurythmics – Sexcrime (Nineteen Eighty-Four) (id 3457106) | 1984 - For The Love Of Big Brother | 576k |
+| 80s | Roxette – Listen to Your Heart | Roxette – Listen To Your Heart (id 1663983562) | Look Sharp! 30th Anniversary Edition | 788k |
+| 80s | Roxette – Dressed for Success | Roxette – Dressed for Success (US Single Mix) (id 89388945) | The 30 Biggest Hits XXX | 492k |
+| 80s | Roxette – Dangerous | Roxette – Dangerous (id 89388947) | The 30 Biggest Hits XXX | 537k |
+| 80s | Roxette – Paint | Roxette – Paint (id 1663983472) | Look Sharp! 30th Anniversary Edition | 332k |
+| 80s | Kylie Minogue – I Should Be So Lucky | Kylie Minogue – I Should Be so Lucky (id 3785971252) | Kylie | 547k |
+| 80s | Kylie Minogue – The Loco-Motion | Kylie Minogue – The Loco-Motion (id 3785971272) | Kylie | 585k |
+| 80s | Kylie Minogue – Hand on Your Heart | Kylie Minogue – Hand On Your Heart (id 3786417602) | Enjoy Yourself | 356k |
+| 80s | Kylie Minogue – Got to Be Certain | Kylie Minogue – Got to Be Certain (id 3785971322) | Kylie | 369k |
+| 80s | Kylie Minogue – Never Too Late | Kylie Minogue – Never Too Late (id 3786417622) | Enjoy Yourself | 260k |
+| 80s | Kylie Minogue – Je ne sais pas pourquoi | Kylie Minogue – Je ne sais pas pourquoi (id 3785971292) | Kylie | 278k |
+| 80s | Nirvana – About a Girl | Nirvana – About A Girl (id 529900441) | Nirvana | 712k |
+| 80s | Nirvana – Love Buzz | Nirvana – Love Buzz (id 1137168502) | Bleach (Deluxe Edition) | 590k |
+| 80s | Nirvana – Negative Creep | Nirvana – Negative Creep (id 1137168522) | Bleach (Deluxe Edition) | 487k |
+| 80s | Nirvana – School | Nirvana – School (id 1137168492) | Bleach (Deluxe Edition) | 542k |
+| 80s | Red Hot Chili Peppers – Higher Ground | Red Hot Chili Peppers – Higher Ground (id 785270) | Greatest Hits | 610k |
+| 80s | Red Hot Chili Peppers – Knock Me Down | Red Hot Chili Peppers – Knock Me Down (Remastered 2003) (id 3098923) | Mother's Milk | 407k |
+| 80s | Red Hot Chili Peppers – Fight Like A Brave | Red Hot Chili Peppers – Fight Like A Brave (id 118996232) | The Uplift Mofo Party Plan | 420k |
+| 80s | Red Hot Chili Peppers – Behind The Sun | Red Hot Chili Peppers – Behind The Sun (id 118996242) | The Uplift Mofo Party Plan | 342k |
+| 80s | Guns N' Roses – Sweet Child O' Mine | Guns N' Roses – Sweet Child O' Mine (id 518458172) | Appetite For Destruction (Super Deluxe Edition) | 934k |
+| 80s | Guns N' Roses – Paradise City | Guns N' Roses – Paradise City (id 518458142) | Appetite For Destruction (Super Deluxe Edition) | 839k |
+| 80s | Guns N' Roses – Patience | Guns N' Roses – Patience (id 1091041532) | Greatest Hits | 765k |
+| 80s | Guns N' Roses – Nightrain | Guns N' Roses – Nightrain (id 518458112) | Appetite For Destruction (Super Deluxe Edition) | 606k |
+| 80s | Guns N' Roses – Mr. Brownstone | Guns N' Roses – Mr. Brownstone (id 518458132) | Appetite For Destruction (Super Deluxe Edition) | 537k |
+| 80s | Guns N' Roses – It's So Easy | Guns N' Roses – It's So Easy (id 518457262) | Appetite For Destruction | 577k |
+| 80s | Guns N' Roses – Used To Love Her | Guns N' Roses – Used To Love Her (Album Version) (id 1089948) | G N' R Lies | 583k |
+| 90s | a-ha – Dark Is the Night | a-ha – Dark Is the Night for All (2015 Remaster) (id 109187302) | Memorial Beach (Deluxe Edition; 2015 Remaster) | 333k |
+| 90s | a-ha – Velvet | a-ha – Velvet (2019 Remaster) (id 762334342) | Minor Earth, Major Sky (Deluxe Edition) | 383k |
+| 90s | Pet Shop Boys – Being Boring | Pet Shop Boys – Being Boring (id 3122982) | Discography - Complete Singles Collection | 536k |
+| 90s | Pet Shop Boys – Go West | Pet Shop Boys – Go West (Radio Edit) (id 7460106) | Ultimate | 726k |
+| 90s | Pet Shop Boys – So Hard | Pet Shop Boys – So Hard (id 3122981) | Discography - Complete Singles Collection | 364k |
+| 90s | Pet Shop Boys – Can You Forgive Her? | Pet Shop Boys – Can You Forgive Her? (2018 Remaster) (id 1912808447) | Very (2018 Remaster) | 332k |
+| 90s | Pet Shop Boys – Se a vida é (That's the Way Life Is) | Pet Shop Boys – Se a Vida E (That's the Way Life Is) (2001 Remaster) (id 3147742) | PopArt: The Hits | 379k |
+| 90s | Pet Shop Boys – Where the Streets Have No Name (I Can't Take My Eyes off You) | Pet Shop Boys – Where the Streets Have No Name / I Can't Take My Eyes off You (Medley) (id 3122983) | Discography - Complete Singles Collection | 379k |
+| 90s | Duran Duran – Come Undone | Duran Duran – Come Undone (id 3166606) | Duran Duran | 691k |
+| 90s | Duran Duran – Too Much Information | Duran Duran – Too Much Information (id 3166601) | Duran Duran | 293k |
+| 90s | Duran Duran – Electric Barbarella | Duran Duran – Electric Barbarella (Radio Edit) (id 3130442) | Greatest | 260k |
+| 90s | Tears for Fears – Laid So Low | **not found** |  | – |
+| 90s | Tears for Fears – Goodnight Song | Tears for Fears – Goodnight Song (id 2266871) | Elemental | 518k |
+| 90s | Tears for Fears – Raoul and the Kings of Spain | Tears for Fears – Raoul and the Kings of Spain (id 1014183) | Raoul and The Kings of Spain | 454k |
+| 90s | Eurythmics – I Saved the World Today | Eurythmics – I Saved The World Today (Remastered Version) (id 561826) | Peace | 558k |
+| 90s | Eurythmics – 17 Again | Eurythmics – 17 Again (Remastered) (id 578475662) | Peace (2018 Remastered) | 277k |
+| 90s | Roxette – It Must Have Been Love | Roxette – It Must Have Been Love (From the Film "Pretty Woman") (id 3098301) | The Ballad Hits | 861k |
+| 90s | Roxette – Fading Like a Flower (Every Time You Leave) | Roxette – Fading Like A Flower (Every Time You Leave) (id 3098303) | The Ballad Hits | 623k |
+| 90s | Roxette – Spending My Time | Roxette – Spending My Time (id 3098304) | The Ballad Hits | 710k |
+| 90s | Roxette – The Big L. | Roxette – The Big L. (id 89388959) | The 30 Biggest Hits XXX | 416k |
+| 90s | Roxette – Church of Your Heart | Roxette – Church Of Your Heart (id 1523248572) | Joyride 30th Anniversary Edition | 280k |
+| 90s | Roxette – How Do You Do! | Roxette – How Do You Do! (id 89388951) | The 30 Biggest Hits XXX | 612k |
+| 90s | Roxette – Sleeping in My Car | Roxette – Sleeping In My Car (id 3355885621) | Crash! Boom! Bang! 30th Anniversary Edition | 453k |
+| 90s | Roxette – Almost Unreal | Roxette – Almost Unreal (id 89388957) | The 30 Biggest Hits XXX | 432k |
+| 90s | Roxette – Crash! Boom! Bang! | Roxette – Crash! Boom! Bang! (Radio Edit) (id 3098307) | The Ballad Hits | 521k |
+| 90s | Roxette – Run to You | Roxette – Run to You (id 89388979) | The 30 Biggest Hits XXX | 379k |
+| 90s | Roxette – You Don't Understand Me | Roxette – You Don't Understand Me (id 126423985) | Don't Bore Us - Get to the Chorus! Roxette's Greatest Hits | 402k |
+| 90s | Roxette – Wish I Could Fly | Roxette – Wish I Could Fly (id 89388953) | The 30 Biggest Hits XXX | 535k |
+| 90s | Kylie Minogue – Better the Devil You Know | Kylie Minogue – Better the Devil You Know (id 3786418692) | Rhythm of Love | 402k |
+| 90s | Kylie Minogue – Shocked | Kylie Minogue – Shocked (id 3786418752) | Rhythm of Love | 181k |
+| 90s | Kylie Minogue – Confide in Me | Kylie Minogue – Confide In Me (Master Mix) (id 3786096922) | Hits + | 705k |
+| 90s | Kylie Minogue – Step Back in Time | Kylie Minogue – Step Back in Time (id 3786418702) | Rhythm of Love | 236k |
+| 90s | Kylie Minogue – Give Me Just a Little More Time | Kylie Minogue – Give Me Just a Little More Time (id 3786419232) | Let's Get to It | 156k |
+| 90s | Nick Cave & The Bad Seeds – Where the Wild Roses Grow | Nick Cave & The Bad Seeds – Where the Wild Roses Grow (id 68927080) | The Best of... | 639k |
+| 90s | Spice Girls – Say You'll Be There | Spice Girls – Say You'll Be There (Single Mix) (id 3133739) | Spice | 647k |
+| 90s | Spice Girls – Spice Up Your Life | Spice Girls – Spice Up Your Life (id 3134155) | Spiceworld | 647k |
+| 90s | Spice Girls – Stop | Spice Girls – Stop (id 3134156) | Spiceworld | 587k |
+| 90s | Spice Girls – Viva Forever | Spice Girls – Viva Forever (id 3134163) | Spiceworld | 672k |
+| 90s | Spice Girls – Too Much | Spice Girls – Too Much (id 3134157) | Spiceworld | 503k |
+| 90s | Spice Girls – Goodbye | Spice Girls – Goodbye (id 3135706) | Forever | 508k |
+| 90s | Spice Girls – Mama | Spice Girls – Mama (id 3133743) | Spice | 501k |
+| 90s | Backstreet Boys – As Long As You Love Me | Backstreet Boys – As Long as You Love Me (id 15608664) | Backstreet's Back (European Version) | 717k |
+| 90s | Backstreet Boys – All I Have To Give | Backstreet Boys – All I Have to Give (id 15396989) | The Hits--Chapter One | 581k |
+| 90s | Backstreet Boys – Show Me The Meaning Of Being Lonely | Backstreet Boys – Show Me the Meaning of Being Lonely (id 13141171) | Millennium | 684k |
+| 90s | Backstreet Boys – We've Got It Goin' On | Backstreet Boys – We've Got It Goin' On (Radio Edit) (id 4274208) | Backstreet Boys | 633k |
+| 90s | Mariah Carey – Vision of Love | Mariah Carey – Vision of Love (id 596011) | Greatest Hits | 506k |
+| 90s | Mariah Carey – Hero | Mariah Carey – Hero (id 596015) | Greatest Hits | 784k |
+| 90s | Mariah Carey – Always Be My Baby | Mariah Carey – Always Be My Baby (id 1012940) | Daydream | 664k |
+| 90s | Mariah Carey – One Sweet Day | Mariah Carey – One Sweet Day (id 1013811) | Daydream | 642k |
+| 90s | Mariah Carey – Dreamlover | Mariah Carey – Dreamlover (id 99408470) | #1 to Infinity | 480k |
+| 90s | Mariah Carey – Emotions | Mariah Carey – Emotions (id 1054624) | Emotions | 576k |
+| 90s | Mariah Carey – Heartbreaker | Mariah Carey – Heartbreaker (feat. JAŸ-Z) (id 830200) | Rainbow | 759k |
+| 90s | Mariah Carey – My All | Mariah Carey – My All (id 596046) | Greatest Hits | 769k |
+| 90s | Mariah Carey – Butterfly | Mariah Carey – Butterfly (id 1911482177) | Butterfly: 25th Anniversary Expanded Edition | 433k |
+| 90s | Mariah Carey – Endless Love | Luther Vandross & Mariah Carey – Endless Love 無盡的愛 (id 1283763542) | Top 10 Adertisement Songs (十大抒情精選) | 37k |
+| 90s | Mariah Carey – Can't Let Go | Mariah Carey – Can't Let Go (id 1057133) | Emotions | 354k |
+| 90s | Mariah Carey – Someday | Mariah Carey – Someday (id 1056637) | Mariah Carey | 419k |
+| 90s | Mariah Carey – I'll Be There | Mariah Carey – I'll Be There (Album Version) (id 596012) | Greatest Hits | 525k |
+| 90s | Mariah Carey – Thank God I Found You | Mariah Carey – Thank God I Found You (feat. Joe & 98°) (id 15178434) | Greatest Hits | 406k |
+| 90s | Céline Dion – The Power of Love | Céline Dion – The Power of Love (id 70627953) | The Colour Of My Love | 809k |
+| 90s | Céline Dion – Think Twice | Céline Dion – Think Twice (id 70627955) | The Colour Of My Love | 620k |
+| 90s | R. Kelly – I'm Your Angel | R. Kelly – I'm Your Angel (with Céline Dion) (id 629288) | The R. In R&B Collection: Volume 1 | 428k |
+| 90s | Céline Dion – To Love You More | Céline Dion – To Love You More (Radio Edit) (id 619757092) | The Very Best of Celine Dion | 611k |
+| 90s | Céline Dion – Pour que tu m'aimes encore | Céline Dion – Pour que tu m'aimes encore (id 4762933) | D'eux - Édition 15ème Anniversaire | 966k |
+| 90s | Céline Dion – Falling into You | Céline Dion – Falling Into You (id 714269212) | Falling into You | 472k |
+| 90s | Robbie Williams – Let Me Entertain You | Robbie Williams – Let Me Entertain You (id 3087542) | Life Thru A Lens | 592k |
+| 90s | Robbie Williams – Millennium | Robbie Williams – Millennium (id 3099002) | I've Been Expecting You | 610k |
+| 90s | Robbie Williams – Strong | Robbie Williams – Strong (id 3099000) | I've Been Expecting You | 436k |
+| 90s | Robbie Williams – No Regrets | Robbie Williams – No Regrets (id 3099001) | I've Been Expecting You | 417k |
+| 90s | Robbie Williams – She's the One | Robbie Williams – She's The One (id 3099009) | I've Been Expecting You | 725k |
+| 90s | Robbie Williams – Old Before I Die | Robbie Williams – Old Before I Die (2004 Mix) (id 7703617) | In And Out Of Consciousness: Greatest Hits 1990 - 2010 | 278k |
+| 90s | Robbie Williams – Lazy Days | Robbie Williams – Lazy Days (id 3087535) | Life Thru A Lens | 227k |
+| 90s | Take That – Pray | Take That – Pray (id 12754190) | Never Forget: The Ultimate Collection | 390k |
+| 90s | Take That – Babe | Take That – Babe (id 848872352) | Everything Changes (Expanded Edition) | 350k |
+| 90s | Take That – Relight My Fire | Take That – Relight My Fire (feat. Lulu) (UK Radio Edit) (id 12754191) | Never Forget: The Ultimate Collection | 438k |
+| 90s | Take That – Everything Changes | Take That – Everything Changes (id 12754192) | Never Forget: The Ultimate Collection | 339k |
+| 90s | Take That – Never Forget | Take That – Never Forget (Single Version) (id 12754187) | Never Forget: The Ultimate Collection | 476k |
+| 90s | Take That – How Deep Is Your Love | Take That – How Deep Is Your Love (id 12754189) | Never Forget: The Ultimate Collection | 552k |
+| 90s | Take That – Could It Be Magic | Take That – Could It Be Magic (Rapino Radio Mix) (id 12754197) | Never Forget: The Ultimate Collection | 379k |
+| 90s | Take That – A Million Love Songs | Take That – A Million Love Songs (id 12754196) | Never Forget: The Ultimate Collection | 359k |
+| 90s | Take That – It Only Takes a Minute | Take That – It Only Takes a Minute (id 12754195) | Never Forget: The Ultimate Collection | 268k |
+| 90s | Take That – Sure | Take That – Sure (id 12754194) | Never Forget: The Ultimate Collection | 248k |
+| 90s | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| 90s | Oasis – Champagne Supernova | Oasis – Champagne Supernova (id 985985942) | Stop The Clocks | 737k |
+| 90s | Oasis – Live Forever | Oasis – Live Forever (Remastered) (id 987064552) | Definitely Maybe (Deluxe Edition Remastered) | 688k |
+| 90s | Oasis – Whatever | Oasis – Whatever (id 985704102) | Whatever | 752k |
+| 90s | Oasis – Some Might Say | Oasis – Some Might Say (id 985745742) | (What's The Story) Morning Glory? | 571k |
+| 90s | Oasis – Cigarettes & Alcohol | Oasis – Cigarettes & Alcohol (Remastered) (id 2785951472) | Definitely Maybe (30th Anniversary Deluxe Edition) | 527k |
+| 90s | Oasis – Morning Glory | Oasis – Morning Glory (id 985745772) | (What's The Story) Morning Glory? | 617k |
+| 90s | Oasis – Shakermaker | Oasis – Shakermaker (id 985979392) | Definitely Maybe | 389k |
+| 90s | Oasis – All Around the World | Oasis – All Around The World (id 985721212) | Be Here Now | 527k |
+| 90s | Oasis – Don't Go Away | Oasis – Don't Go Away (id 985721192) | Be Here Now | 563k |
+| 90s | Oasis – Acquiesce | Oasis – Acquiesce (id 985711432) | The Masterplan | 565k |
+| 90s | Oasis – Supersonic | Oasis – Supersonic (id 985938122) | Supersonic | 822k |
+| 90s | Blur – Country House | Blur – Country House (id 3102141) | Blur: The Best Of | 614k |
+| 90s | Blur – The Universal | Blur – The Universal (id 3102132) | Blur: The Best Of | 517k |
+| 90s | Blur – Charmless Man | Blur – Charmless Man (id 3102139) | Blur: The Best Of | 651k |
+| 90s | Blur – Beetlebum | Blur – Beetlebum (2012 Remaster) (id 44133761) | Blur | 563k |
+| 90s | Blur – Tender | Blur – Tender (id 38442111) | 13 (Special Edition) | 508k |
+| 90s | Blur – Coffee & TV | Blur – Coffee & TV (Radio Edit) (id 3102133) | Blur: The Best Of | 582k |
+| 90s | Blur – There's No Other Way | Blur – There's No Other Way (2012 Remaster) (id 44134181) | Leisure | 494k |
+| 90s | Blur – End of a Century | Blur – End of a Century (id 3102135) | Blur: The Best Of | 399k |
+| 90s | Blur – This Is a Low | Blur – This Is a Low (id 3102144) | Blur: The Best Of | 348k |
+| 90s | Nirvana – Lithium | Nirvana – Lithium (id 13791934) | Nevermind (Remastered) | 833k |
+| 90s | Nirvana – All Apologies | Nirvana – All Apologies (id 70466236) | In Utero | 657k |
+| 90s | Nirvana – Dumb | Nirvana – Dumb (id 70466230) | In Utero | 734k |
+| 90s | Nirvana – Polly | Nirvana – Polly (id 13791935) | Nevermind (Remastered) | 702k |
+| 90s | Nirvana – Breed | Nirvana – Breed (id 13791933) | Nevermind (Remastered) | 712k |
+| 90s | Nirvana – Sliver | Nirvana – Sliver (id 529900461) | Nirvana | 520k |
+| 90s | Nirvana – Where Did You Sleep Last Night | Nirvana – Where Did You Sleep Last Night' (id 835549232) | Palladium, Hollywood 1990 | 224k |
+| 90s | Nirvana – Pennyroyal Tea | Nirvana – Pennyroyal Tea (id 70466233) | In Utero | 528k |
+| 90s | Nirvana – Aneurysm | Nirvana – Aneurysm (id 549265772) | Incesticide | 568k |
+| 90s | Nirvana – Drain You | Nirvana – Drain You (id 13791937) | Nevermind (Remastered) | 701k |
+| 90s | Nirvana – In Bloom | Nirvana – In Bloom (id 13791931) | Nevermind (Remastered) | 773k |
+| 90s | Nirvana – Something In The Way | Nirvana – Something In The Way (id 13791941) | Nevermind (Remastered) | 815k |
+| 90s | Red Hot Chili Peppers – Give It Away | Red Hot Chili Peppers – Give It Away (id 725837) | Blood Sugar Sex Magik (Deluxe Edition) | 791k |
+| 90s | Red Hot Chili Peppers – Suck My Kiss | Red Hot Chili Peppers – Suck My Kiss (id 725813) | Blood Sugar Sex Magik (Deluxe Edition) | 656k |
+| 90s | Red Hot Chili Peppers – Breaking the Girl | Red Hot Chili Peppers – Breaking the Girl (id 725800) | Blood Sugar Sex Magik (Deluxe Edition) | 611k |
+| 90s | Red Hot Chili Peppers – Soul to Squeeze | Red Hot Chili Peppers – Soul to Squeeze (id 785207) | Greatest Hits | 624k |
+| 90s | Red Hot Chili Peppers – My Friends | Red Hot Chili Peppers – My Friends (id 725486) | One Hot Minute (Deluxe Edition) | 713k |
+| 90s | Red Hot Chili Peppers – Aeroplane | Red Hot Chili Peppers – Aeroplane (id 725476) | One Hot Minute (Deluxe Edition) | 692k |
+| 90s | Red Hot Chili Peppers – Around the World | Red Hot Chili Peppers – Around the World (id 725241) | Californication (Deluxe Edition) | 725k |
+| 90s | Red Hot Chili Peppers – Road Trippin' | Red Hot Chili Peppers – Road Trippin' (id 725320) | Californication (Deluxe Edition) | 752k |
+| 90s | Red Hot Chili Peppers – Parallel Universe | Red Hot Chili Peppers – Parallel Universe (id 725249) | Californication (Deluxe Edition) | 729k |
+| 90s | Guns N' Roses – Civil War | Guns N' Roses – Civil War (id 505510202) | Use Your Illusion II | 741k |
+| 90s | Guns N' Roses – Live And Let Die | Guns N' Roses – Live And Let Die (id 1169676) | Use Your Illusion I | 711k |
+| 90s | Guns N' Roses – Yesterdays | Guns N' Roses – Yesterdays (id 505510222) | Use Your Illusion II | 593k |
+| 90s | Guns N' Roses – Estranged | Guns N' Roses – Estranged (id 505510302) | Use Your Illusion II | 697k |
+| 90s | Guns N' Roses – Since I Don't Have You | Guns N' Roses – Since I Don't Have You (id 119519234) | The Spaghetti Incident? | 636k |
+| 90s | Guns N' Roses – Sympathy For The Devil | Guns N' Roses – Sympathy For The Devil (id 1091041642) | Greatest Hits | 636k |
+| 90s | Guns N' Roses – Garden of Eden | Guns N' Roses – Garden Of Eden (id 1169685) | Use Your Illusion I | 378k |
+| 2000+ | a-ha – Summer Moved On | a-ha – Summer Moved On (2016 Remaster) (id 120434364) | Time and Again: The Ultimate a-ha | 496k |
+| 2000+ | a-ha – Analogue (All I Want) | a-ha – Analogue (All I Want) (id 7574494) | Analogue | 368k |
+| 2000+ | a-ha – Forever Not Yours | a-ha – Forever Not Yours (2016 Remaster) (id 120434366) | Time and Again: The Ultimate a-ha | 335k |
+| 2000+ | Pet Shop Boys – Home and Dry | Pet Shop Boys – Home and Dry (2017 Remaster) (id 1912775457) | Release (2017 Remaster) | 268k |
+| 2000+ | Pet Shop Boys – Love etc. | Pet Shop Boys – Love etc. (2018 Remaster) (id 414746462) | Yes: Further Listening 2008 - 2010 (2018 Remaster) | 440k |
+| 2000+ | Pet Shop Boys – Miracles | Pet Shop Boys – Miracles (Radio Edit) (id 3308923) | Miracles | 125k |
+| 2000+ | Kylie Minogue – Spinning Around | Kylie Minogue – Spinning Around (id 3151534) | Light Years | 577k |
+| 2000+ | Kylie Minogue – On a Night Like This | Kylie Minogue – On a Night like This (id 3151535) | Light Years | 439k |
+| 2000+ | Kylie Minogue – Love at First Sight | Kylie Minogue – Love at First Sight (id 3098099) | Fever | 573k |
+| 2000+ | Kylie Minogue – Slow | Kylie Minogue – Slow (id 6588262) | Body Language | 430k |
+| 2000+ | Kylie Minogue – In Your Eyes | Kylie Minogue – In Your Eyes (id 3098105) | Fever | 667k |
+| 2000+ | Kylie Minogue – Come into My World | Kylie Minogue – Come into My World (Fischerspooner Mix) (id 3155743) | Fever | 528k |
+| 2000+ | Kylie Minogue – Padam Padam | Kylie Minogue – Padam Padam (id 3788156152) | Padam Padam | 617k |
+| 2000+ | Kylie Minogue – Dancing | Kylie Minogue – Dancing (id 3788267232) | Golden | 361k |
+| 2000+ | Kylie Minogue – 2 Hearts | Kylie Minogue – 2 Hearts (id 3141526) | X | 462k |
+| 2000+ | Kylie Minogue – All the Lovers | Kylie Minogue – All the Lovers (id 6493788) | Aphrodite | 381k |
+| 2000+ | Kylie Minogue – Get Outta My Way | Kylie Minogue – Get Outta My Way (id 6493789) | Aphrodite | 547k |
+| 2000+ | Spice Girls – Holler | Spice Girls – Holler (id 3135696) | Forever | 460k |
+| 2000+ | Backstreet Boys – Shape Of My Heart | Backstreet Boys – Shape of My Heart (id 71179778) | Black & Blue | 678k |
+| 2000+ | Backstreet Boys – The Call | Backstreet Boys – The Call (id 71179777) | Black & Blue | 617k |
+| 2000+ | Backstreet Boys – Incomplete | Backstreet Boys – Incomplete (id 15043431) | Never Gone | 701k |
+| 2000+ | Backstreet Boys – Drowning | Backstreet Boys – Drowning (id 15397480) | The Hits--Chapter One | 639k |
+| 2000+ | Backstreet Boys – Straight Through My Heart | Backstreet Boys – Straight Through My Heart (id 15593982) | This Is Us | 429k |
+| 2000+ | Britney Spears – Lucky | Britney Spears – Lucky (id 13142668) | Oops!... I Did It Again | 667k |
+| 2000+ | Britney Spears – Stronger | Britney Spears – Stronger (id 13142618) | Oops!... I Did It Again | 668k |
+| 2000+ | Britney Spears – I'm a Slave 4 U | Britney Spears – I'm A Slave 4 U (id 540191) | Britney (Digital Deluxe Version) | 742k |
+| 2000+ | Britney Spears – I'm Not a Girl, Not Yet a Woman | Britney Spears – I'm Not a Girl, Not Yet a Woman (id 540194) | Britney (Digital Deluxe Version) | 639k |
+| 2000+ | Britney Spears – Me Against the Music | Britney Spears – Me Against the Music (feat. Madonna) (LP Version / Video Mix) (id 15392959) | In The Zone | 600k |
+| 2000+ | Britney Spears – Womanizer | Britney Spears – Womanizer (id 82199332) | Circus (Deluxe Version) | 912k |
+| 2000+ | Britney Spears – 3 | Britney Spears – 3 (id 70016998) | The Essential Britney Spears | 673k |
+| 2000+ | Britney Spears – Piece of Me | Britney Spears – Piece of Me (id 15589894) | Blackout | 736k |
+| 2000+ | Britney Spears – Hold It Against Me | Britney Spears – Hold It Against Me (id 10287260) | Femme Fatale (Deluxe Version) | 544k |
+| 2000+ | Britney Spears – Work Bitch | Britney Spears – Work Bitch (id 72569034) | Britney Jean (Deluxe Version) | 795k |
+| 2000+ | Britney Spears – Radar | Britney Spears – Radar (id 15589895) | Blackout | 641k |
+| 2000+ | Mariah Carey – Touch My Body | Mariah Carey – Touch My Body (id 1225539462) | E=MC2 (Deluxe Version) | 719k |
+| 2000+ | Mariah Carey – Shake It Off | Mariah Carey – Shake It Off (id 2511971) | The Emancipation of Mimi | 607k |
+| 2000+ | Mariah Carey – Don't Forget About Us | Mariah Carey – Don't Forget About Us (id 2261617) | Don't Forget About Us | 436k |
+| 2000+ | Mariah Carey – It's Like That | Mariah Carey – It's Like That (id 2511969) | The Emancipation of Mimi | 675k |
+| 2000+ | Céline Dion – A New Day Has Come | Céline Dion – A New Day Has Come (id 763662102) | A New Day Has Come | 681k |
+| 2000+ | Céline Dion – I'm Alive | Céline Dion – I'm Alive (id 14552292) | My Love Essential Collection | 889k |
+| 2000+ | Céline Dion – I Drove All Night | Céline Dion – I Drove All Night (id 14552291) | My Love Essential Collection | 522k |
+| 2000+ | Céline Dion – Ashes | Céline Dion – Ashes (from "Deadpool 2" Motion Picture Soundtrack) (id 495635702) | Ashes (from "Deadpool 2" Motion Picture Soundtrack) | 725k |
+| 2000+ | Robbie Williams – Rock DJ | Robbie Williams – Rock DJ (id 3102419) | Sing When You're Winning | 633k |
+| 2000+ | Robbie Williams – Supreme | Robbie Williams – Supreme (id 3102420) | Sing When You're Winning | 713k |
+| 2000+ | Robbie Williams – Feel | Robbie Williams – Feel (id 3098217) | Escapology | 863k |
+| 2000+ | Robbie Williams – Somethin' Stupid | Robbie Williams – Somethin' Stupid (id 3099826) | Swing When You're Winning | 614k |
+| 2000+ | Robbie Williams – Kids | Robbie Williams – Kids (id 3102421) | Sing When You're Winning | 480k |
+| 2000+ | Robbie Williams – Eternity | Robbie Williams – Eternity (id 3290522) | Eternity/The Road To Mandalay | 392k |
+| 2000+ | Robbie Williams – Tripping | Robbie Williams – Tripping (id 3119900) | Intensive Care | 632k |
+| 2000+ | Robbie Williams – Advertising Space | Robbie Williams – Advertising Space (id 3119903) | Intensive Care | 601k |
+| 2000+ | Robbie Williams – Sexed Up | Robbie Williams – Sexed Up (id 3098220) | Escapology | 577k |
+| 2000+ | Robbie Williams – Come Undone | Robbie Williams – Come Undone (id 3098224) | Escapology | 549k |
+| 2000+ | Robbie Williams – Candy | Robbie Williams – Candy (id 621418512) | Take The Crown (Deluxe Edition) | 693k |
+| 2000+ | Robbie Williams – Love My Life | Robbie Williams – Love My Life (id 134524340) | Love My Life | 554k |
+| 2000+ | Robbie Williams – Bodies | Robbie Williams – Bodies (id 4621664) | Reality Killed The Video Star | 454k |
+| 2000+ | Robbie Williams – Party Like a Russian | Robbie Williams – Party Like a Russian (id 133103978) | Party Like a Russian | 443k |
+| 2000+ | Take That – Patience | Take That – Patience (id 1574788) | Patience | 616k |
+| 2000+ | Take That – Shine | Take That – Shine (id 60725345) | Beautiful World | 465k |
+| 2000+ | Take That – Rule the World | Take That – Rule The World (Radio Edit) (id 1241180012) | Love Songs | 369k |
+| 2000+ | Take That – Greatest Day | Take That – Greatest Day (Robin Schulz Rework) (id 2256746547) | Greatest Day (Robin Schulz Rework) | 462k |
+| 2000+ | Take That – The Flood | Take That – The Flood (id 7575005) | Progress | 551k |
+| 2000+ | Take That – These Days | Take That – These Days (id 113412766) | III (2015 Edition) | 366k |
+| 2000+ | Oasis – Go Let It Out | Oasis – Go Let It Out (id 985722962) | Standing On The Shoulder Of Giants | 491k |
+| 2000+ | Oasis – Little by Little | Oasis – Little By Little (id 985938442) | Little By Little / She Is Love | 565k |
+| 2000+ | Oasis – Stop Crying Your Heart Out | Oasis – Stop Crying Your Heart Out (id 985938082) | Stop Crying Your Heart Out | 813k |
+| 2000+ | Oasis – Songbird | Oasis – Songbird (id 985985922) | Stop The Clocks | 486k |
+| 2000+ | Oasis – The Importance of Being Idle | Oasis – The Importance Of Being Idle (id 985938412) | The Importance Of Being Idle | 497k |
+| 2000+ | Oasis – Lyla | Oasis – Lyla (id 985985812) | Stop The Clocks | 474k |
+| 2000+ | Oasis – The Shock of the Lightning | Oasis – The Shock Of The Lightning (id 985952882) | Dig Out Your Soul | 393k |
+| 2000+ | Blur – Out of Time | Blur – Out of Time (id 38442391) | Think Tank (Special Edition) | 476k |
+| 2000+ | Blur – Crazy Beat | Blur – Crazy Beat (id 38442401) | Think Tank (Special Edition) | 291k |
+| 2000+ | Blur – Music Is My Radar | Blur – Music Is My Radar (id 3102146) | Blur: The Best Of | 303k |
+| 2000+ | Blur – The Narcissist | Blur – The Narcissist (id 2363947085) | The Ballad of Darren | 563k |
+| 2000+ | Nirvana – You Know You're Right | Nirvana – You Know You're Right (id 529900431) | Nirvana | 656k |
+| 2000+ | Red Hot Chili Peppers – Tell Me Baby | Red Hot Chili Peppers – Tell Me Baby (id 680542) | Stadium Arcadium | 667k |
+| 2000+ | Red Hot Chili Peppers – Universally Speaking | Red Hot Chili Peppers – Universally Speaking (id 725937) | By the Way (Deluxe Edition) | 577k |
+| 2000+ | Red Hot Chili Peppers – The Zephyr Song | Red Hot Chili Peppers – The Zephyr Song (id 725965) | By the Way (Deluxe Edition) | 776k |
+| 2000+ | Red Hot Chili Peppers – Dosed | Red Hot Chili Peppers – Dosed (id 725950) | By the Way (Deluxe Edition) | 680k |
+| 2000+ | Red Hot Chili Peppers – Hump de Bump | Red Hot Chili Peppers – Hump de Bump (id 680524) | Stadium Arcadium | 519k |
+| 2000+ | Red Hot Chili Peppers – Black Summer | Red Hot Chili Peppers – Black Summer (id 1683706687) | Unlimited Love | 727k |
+| 2000+ | Red Hot Chili Peppers – The Adventures of Rain Dance Maggie | Red Hot Chili Peppers – The Adventures of Rain Dance Maggie (id 14500375) | I'm with You | 596k |
+| 2000+ | Red Hot Chili Peppers – Dark Necessities | Red Hot Chili Peppers – Dark Necessities (id 126534873) | The Getaway | 813k |
+| 2000+ | Guns N' Roses – Chinese Democracy | Guns N' Roses – Chinese Democracy (id 120513042) | Chinese Democracy | 413k |
+| 2000+ | Guns N' Roses – Better | Guns N' Roses – Better (id 120513046) | Chinese Democracy | 511k |
+| 2000+ | Coldplay – Speed of Sound | Coldplay – Speed of Sound (id 3106508) | X&Y | 769k |
+| 2000+ | Coldplay – Talk | Coldplay – Talk (id 3106506) | X&Y | 718k |
+| 2000+ | Coldplay – Trouble | Coldplay – Trouble (id 3128097) | Parachutes | 832k |
+| 2000+ | Coldplay – In My Place | Coldplay – In My Place (id 3098838) | A Rush of Blood to the Head | 810k |
+| 2000+ | Coldplay – Shiver | Coldplay – Shiver (id 3128093) | Parachutes | 691k |
+| 2000+ | Coldplay – Don't Panic | Coldplay – Don't Panic (id 3128092) | Parachutes | 765k |
+| 2000+ | Coldplay – Every Teardrop Is a Waterfall | Coldplay – Every Teardrop Is a Waterfall (id 14299593) | Mylo Xyloto | 697k |
+| 2000+ | Coldplay – Magic | Coldplay – Magic (id 75716617) | Magic | 715k |
+| 2000+ | Coldplay – Adventure of a Lifetime | Coldplay – Adventure of a Lifetime (id 111482314) | Adventure of a Lifetime | 876k |
+| 2000+ | Coldplay – Higher Power | Coldplay – Higher Power (id 1518077822) | Music Of The Spheres | 706k |
+| 2000+ | Coldplay – Orphans | Coldplay – Orphans (id 782371642) | Orphans / Arabesque | 577k |
+| 2000+ | Coldplay – Lost! | Coldplay – Lost! (id 3142300) | Lost! | 335k |
+| 2000+ | Coldplay – Violet Hill | Coldplay – Violet Hill (id 13444257) | Viva La Vida or Death and All His Friends | 354k |
+| 2000+ | Coldplay – Charlie Brown | Coldplay – Charlie Brown (id 14299590) | Mylo Xyloto | 696k |
+| 2000+ | Coldplay – Clocks | Coldplay – Clocks (id 3098841) | A Rush of Blood to the Head | 922k |
+| 2000+ | Rihanna – SOS | Rihanna – SOS (Album Version) (id 1574660) | A Girl Like Me | 852k |
+| 2000+ | Rihanna – We Found Love | Rihanna – We Found Love (id 14525574) | Talk That Talk (Deluxe) | 953k |
+| 2000+ | Rihanna – Rude Boy | Rihanna – Rude Boy (id 4670273) | Rated R | 855k |
+| 2000+ | Rihanna – Russian Roulette | Rihanna – Russian Roulette (Album Version) (id 4633623) | Russian Roulette (German 2 trk) | 771k |
+| 2000+ | Rihanna – Take a Bow | Rihanna – Take A Bow (id 925119) | Good Girl Gone Bad: Reloaded | 756k |
+| 2000+ | Rihanna – Hate That I Love You | Rihanna – Hate That I Love You (id 925111) | Good Girl Gone Bad: Reloaded | 718k |
+| 2000+ | Rihanna – What's My Name? | Rihanna – What's My Name? (id 13529560) | Loud | 848k |
+| 2000+ | Rihanna – Man Down | Rihanna – Man Down (Album Version) (id 13529565) | Loud | 907k |
+| 2000+ | Rihanna – Cheers (Drink to That) | Rihanna – Cheers (Drink To That) (id 13529561) | Loud | 596k |
+| 2000+ | Rihanna – You Da One | Rihanna – You Da One (Album Version) (id 14525572) | Talk That Talk (Deluxe) | 696k |
+| 2000+ | Rihanna – FourFiveSeconds | Rihanna – FourFiveSeconds (id 95965912) | FourFiveSeconds | 837k |
+| 2000+ | Rihanna – Bitch Better Have My Money | Rihanna – Bitch Better Have My Money (id 98087618) | Bitch Better Have My Money | 850k |
+| 2000+ | Rihanna – Lift Me Up | Rihanna – Lift Me Up (From Black Panther: Wakanda Forever - Music From and Inspired By) (id 1988270837) | Lift Me Up (From Black Panther: Wakanda Forever - Music From and Inspired By) | 846k |
+| 2000+ | Rihanna – S&M | Rihanna – S&M (id 13529559) | Loud | 949k |
+| 2000+ | Beyoncé – Crazy in Love | Beyoncé – Crazy In Love (feat. JAŸ-Z) (id 13138698) | Dangerously In Love | 647k |
+| 2000+ | Beyoncé – Irreplaceable | Beyoncé – Irreplaceable (id 2169153) | B'Day | 482k |
+| 2000+ | Beyoncé – Deja Vu | Beyoncé – Deja Vu (feat. JAŸ-Z) (Album Version) (id 2169145) | B'Day | 720k |
+| 2000+ | Beyoncé – Beautiful Liar | Beyoncé – Beautiful Liar (id 568003) | Beautiful Liar | 806k |
+| 2000+ | Beyoncé – Baby Boy | Beyoncé – Baby Boy (feat. Sean Paul) (id 13138700) | Dangerously In Love | 472k |
+| 2000+ | Beyoncé – Naughty Girl | Beyoncé – Naughty Girl (id 13138699) | Dangerously In Love | 778k |
+| 2000+ | Beyoncé – Listen | Beyoncé – Listen (From the Motion Picture "Dreamgirls") (id 5429931) | Listen | 665k |
+| 2000+ | Beyoncé – Formation | Beyoncé – Formation (id 669486732) | Lemonade | 623k |
+| 2000+ | Beyoncé – 7/11 | Beyoncé – 7/11 (id 90408897) | BEYONCÉ [Platinum Edition] | 741k |
+| 2000+ | Beyoncé – Partition | Beyoncé – Partition (id 90408879) | BEYONCÉ [Platinum Edition] | 690k |
+| 2000+ | Beyoncé – Countdown | Beyoncé – Countdown (id 66190258) | 4 | 581k |
+| 2000+ | Beyoncé – Me, Myself and I | Beyoncé – Me, Myself and I (id 13138703) | Dangerously In Love | 609k |
+| 2000+ | Adele – Skyfall | Adele – Skyfall (id 82715364) | Skyfall | 954k |
+| 2000+ | Adele – Make You Feel My Love | Adele – Make You Feel My Love (id 940347) | 19 | 739k |
+| 2000+ | Adele – Turning Tables | Adele – Turning Tables (id 8086128) | 21 | 777k |
+| 2000+ | Adele – Send My Love (To Your New Lover) | Adele – Send My Love (To Your New Lover) (id 138545997) | 25 | 769k |
+| 2000+ | Adele – When We Were Young | Adele – When We Were Young (id 138546001) | 25 | 803k |
+| 2000+ | Adele – Water Under the Bridge | Adele – Water Under the Bridge (id 138546005) | 25 | 706k |
+| 2000+ | Adele – I Drink Wine | Adele – I Drink Wine (id 1557137152) | 30 | 747k |
+| 2000+ | Adele – Rumour Has It | Adele – Rumour Has It (id 8086127) | 21 | 745k |
+| 2000+ | Ed Sheeran – The A Team | Ed Sheeran – The A Team (id 13651702) | + | 767k |
+| 2000+ | Ed Sheeran – Lego House | Ed Sheeran – Lego House (id 13651710) | + | 626k |
+| 2000+ | Ed Sheeran – Sing | Ed Sheeran – Sing (id 79875048) | x (Deluxe Edition) | 762k |
+| 2000+ | Ed Sheeran – Photograph | Ed Sheeran – Photograph (id 79875054) | x (Deluxe Edition) | 884k |
+| 2000+ | Ed Sheeran – Castle on the Hill | Ed Sheeran – Castle on the Hill (id 142986200) | ÷ (Deluxe) | 809k |
+| 2000+ | Ed Sheeran – Galway Girl | Ed Sheeran – Galway Girl (id 142986208) | ÷ (Deluxe) | 840k |
+| 2000+ | Ed Sheeran – Happier | Ed Sheeran – Happier (id 142986210) | ÷ (Deluxe) | 794k |
+| 2000+ | Ed Sheeran – Don't | Ed Sheeran – Don't (id 79875050) | x (Deluxe Edition) | 705k |
+| 2000+ | Ed Sheeran – I See Fire | Ed Sheeran – I See Fire (id 647297732) | The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack) (Special Edition) | 751k |
+| 2000+ | Ed Sheeran – Give Me Love | Ed Sheeran – Give Me Love (id 13651713) | + | 652k |
+| 2000+ | Ed Sheeran – Afterglow | Ed Sheeran – Afterglow (id 1185987322) | Afterglow | 680k |
+| 2000+ | Ed Sheeran – Eyes Closed | Ed Sheeran – Eyes Closed (id 2196044807) | Eyes Closed | 796k |
+| 2000+ | Ed Sheeran – I Don't Care | Ed Sheeran – I Don't Care (id 678017492) | I Don't Care | 810k |
+| 2000+ | Taylor Swift – Love Story | Taylor Swift – Love Story (id 2917264) | Fearless (International Version) | 777k |
+| 2000+ | Taylor Swift – You Belong With Me | Taylor Swift – You Belong With Me (Taylor’s Version) (id 1332677012) | Fearless (Taylor's Version) | 737k |
+| 2000+ | Taylor Swift – Blank Space | Taylor Swift – Blank Space (id 89077547) | 1989 (Deluxe) | 856k |
+| 2000+ | Taylor Swift – Style | Taylor Swift – Style (id 89077549) | 1989 (Deluxe) | 761k |
+| 2000+ | Taylor Swift – Bad Blood | Taylor Swift – Bad Blood (id 89077559) | 1989 (Deluxe) | 752k |
+| 2000+ | Taylor Swift – Delicate | Taylor Swift – Delicate (id 435491482) | reputation | 717k |
+| 2000+ | Taylor Swift – Look What You Made Me Do | Taylor Swift – Look What You Made Me Do (id 435491492) | reputation | 789k |
+| 2000+ | Taylor Swift – ME! | Taylor Swift – ME! (feat. Brendon Urie of Panic! At The Disco) (id 737967432) | Lover | 636k |
+| 2000+ | Taylor Swift – cardigan | Taylor Swift – cardigan (id 1031382712) | folklore | 818k |
+| 2000+ | Taylor Swift – willow | Taylor Swift – willow (id 1199760462) | evermore (deluxe version) | 671k |
+| 2000+ | Taylor Swift – Anti-Hero | Taylor Swift – Anti-Hero (id 1976903157) | Midnights | 806k |
+| 2000+ | Taylor Swift – Lavender Haze | Taylor Swift – Lavender Haze (id 1976903137) | Midnights | 713k |
+| 2000+ | Taylor Swift – Fortnight | Taylor Swift – Fortnight (id 2753115381) | THE TORTURED POETS DEPARTMENT | 761k |
+| 2000+ | Taylor Swift – Karma | Taylor Swift – Karma (id 1977132317) | Midnights (3am Edition) | 653k |
+| 2000+ | Taylor Swift – Wildest Dreams | Taylor Swift – Wildest Dreams (id 89077561) | 1989 (Deluxe) | 785k |
+| 2000+ | Taylor Swift – 22 | Taylor Swift – 22 (Taylor's Version) (id 1550966362) | Red (Taylor's Version) | 633k |
+| 2000+ | Taylor Swift – Enchanted | Taylor Swift – Enchanted (Taylor's Version) (id 2355587775) | Speak Now (Taylor's Version) | 678k |
+| 2000+ | Taylor Swift – I Knew You Were Trouble. | Taylor Swift – I Knew You Were Trouble (Taylor's Version) (id 1550966342) | Red (Taylor's Version) | 796k |
+| 2000+ | Taylor Swift – We Are Never Ever Getting Back Together | Taylor Swift – We Are Never Ever Getting Back Together (id 529117841) | Red (Deluxe Edition) | 744k |
+| 2000+ | Lady Gaga – Poker Face | Lady Gaga – Poker Face (id 2603558) | The Fame | 919k |
+| 2000+ | Lady Gaga – Born This Way | Lady Gaga – Born This Way (id 11747931) | Born This Way (International Special Edition Version) | 733k |
+| 2000+ | Lady Gaga – Judas | Lady Gaga – Judas (id 11747933) | Born This Way (International Special Edition Version) | 916k |
+| 2000+ | Lady Gaga – The Edge of Glory | Lady Gaga – The Edge Of Glory (id 11747946) | Born This Way (International Special Edition Version) | 702k |
+| 2000+ | Lady Gaga – Applause | Lady Gaga – Applause (id 629561092) | ARTPOP | 833k |
+| 2000+ | Lady Gaga – Million Reasons | Lady Gaga – Million Reasons (id 134525904) | Joanne (Deluxe) | 802k |
+| 2000+ | Lady Gaga – Stupid Love | Lady Gaga – Stupid Love (id 973317052) | Chromatica | 651k |
+| 2000+ | Lady Gaga – Hold My Hand | Lady Gaga – Hold My Hand (id 1738831217) | Hold My Hand (Music From The Motion Picture "Top Gun: Maverick") | 823k |
+| 2000+ | Lady Gaga – Bloody Mary | Lady Gaga – Bloody Mary (id 11747937) | Born This Way (International Special Edition Version) | 841k |
+| 2000+ | Lady Gaga – LoveGame | Lady Gaga – LoveGame (id 4709948) | The Fame Monster (International Deluxe) | 796k |
+| 2000+ | Lady Gaga – Eh, Eh (Nothing Else I Can Say) | Lady Gaga – Eh, Eh (Nothing Else I Can Say) (id 4709953) | The Fame Monster (International Deluxe) | 618k |
+| 2000+ | Lady Gaga – Marry The Night | Lady Gaga – Marry The Night (id 11747930) | Born This Way (International Special Edition Version) | 599k |
+| 2000+ | Lady Gaga – Yoü And I | Lady Gaga – Yoü And I (id 1414907412) | BORN THIS WAY THE TENTH ANNIVERSARY | 322k |
+| 2000+ | Lady Gaga – Telephone | Lady Gaga – Telephone (id 4709944) | The Fame Monster (International Deluxe) | 907k |
+| 2000+ | Bruno Mars – Grenade | Bruno Mars – Grenade (id 8011849) | Doo-Wops & Hooligans | 913k |
+| 2000+ | Bruno Mars – The Lazy Song | Bruno Mars – The Lazy Song (id 8011853) | Doo-Wops & Hooligans | 892k |
+| 2000+ | Bruno Mars – Treasure | Bruno Mars – Treasure (id 62724017) | Unorthodox Jukebox | 890k |
+| 2000+ | Mark Ronson – Uptown Funk | Mark Ronson – Uptown Funk (feat. Bruno Mars) (id 92734438) | Uptown Special | 951k |
+| 2000+ | Bruno Mars – Finesse | Bruno Mars – Finesse (id 136336124) | 24K Magic | 705k |
+| 2000+ | Bruno Mars – Count on Me | Bruno Mars – Count on Me (id 8011857) | Doo-Wops & Hooligans | 812k |
+| 2000+ | Bruno Mars – It Will Rain | Bruno Mars – It Will Rain (id 13978270) | It Will Rain | 798k |
+| 2000+ | Bruno Mars – Versace on the Floor | Bruno Mars – Versace on the Floor (id 136336118) | 24K Magic | 748k |
+| 2000+ | Bruno Mars – Marry You | Bruno Mars – Marry You (id 8011854) | Doo-Wops & Hooligans | 933k |
+| 2000+ | Bruno Mars – Leave the Door Open | Bruno Mars – Leave The Door Open (id 1666877272) | An Evening With Silk Sonic | 871k |
+| 2000+ | The Killers – When You Were Young | The Killers – When You Were Young (id 1109953) | Sam's Town | 721k |
+| 2000+ | The Killers – Read My Mind | The Killers – Read My Mind (id 1109956) | Sam's Town | 639k |
+| 2000+ | The Killers – All These Things That I've Done | The Killers – All These Things That I've Done (id 71955241) | Direct Hits | 679k |
+| 2000+ | The Killers – Spaceman | The Killers – Spaceman (id 71955255) | Direct Hits | 523k |
+| 2000+ | The Killers – Runaways | The Killers – Runaways (Album Version) (id 60741563) | Battle Born | 534k |
+| 2000+ | The Killers – Shot At The Night | The Killers – Shot At The Night (id 71955267) | Direct Hits | 531k |
+| 2000+ | The Killers – Caution | The Killers – Caution (Radio Edit) (id 901365712) | Caution (Radio Edit) | 507k |
+| 2000+ | The Killers – Smile Like You Mean It | The Killers – Smile Like You Mean It (id 2947341) | Hot Fuss | 635k |
+| 2000+ | The Killers – Human | The Killers – Human (id 71955252) | Direct Hits | 726k |
+| 2000+ | The Killers – For Reasons Unknown | The Killers – For Reasons Unknown (id 1109955) | Sam's Town | 490k |
+| 2000+ | The Killers – Bones | The Killers – Bones (id 1109959) | Sam's Town | 425k |
+| 2000+ | The Killers – Jenny Was A Friend Of Mine | The Killers – Jenny Was A Friend Of Mine (id 2947339) | Hot Fuss | 551k |
+| 2000+ | The Killers – A Dustland Fairytale | The Killers – A Dustland Fairytale (id 71955257) | Direct Hits | 394k |
+| 2000+ | Arctic Monkeys – Brianstorm | Arctic Monkeys – Brianstorm (id 4315378) | Favourite Worst Nightmare | 686k |
+| 2000+ | Arctic Monkeys – Crying Lightning | Arctic Monkeys – Crying Lightning (id 4315578) | Humbug | 642k |
+| 2000+ | Arctic Monkeys – Cornerstone | Arctic Monkeys – Cornerstone (id 4315583) | Humbug | 584k |
+| 2000+ | Arctic Monkeys – Teddy Picker | Arctic Monkeys – Teddy Picker (id 4315379) | Favourite Worst Nightmare | 635k |
+| 2000+ | Arctic Monkeys – Mardy Bum | Arctic Monkeys – Mardy Bum (id 4315317) | Whatever People Say I Am, That's What I'm Not | 704k |
+| 2000+ | Arctic Monkeys – Arabella | Arctic Monkeys – Arabella (id 70322134) | AM | 731k |
+| 2000+ | Arctic Monkeys – Snap Out Of It | Arctic Monkeys – Snap Out Of It (id 70322140) | AM | 763k |
+| 2000+ | Arctic Monkeys – Four Out Of Five | Arctic Monkeys – Four Out Of Five (id 497736992) | Tranquility Base Hotel & Casino | 592k |
+| 2000+ | Arctic Monkeys – Tranquility Base Hotel & Casino | Arctic Monkeys – Tranquility Base Hotel & Casino (id 497736972) | Tranquility Base Hotel & Casino | 522k |
+| 2000+ | Arctic Monkeys – There'd Better Be A Mirrorball | Arctic Monkeys – There’d Better Be A Mirrorball (id 1953333087) | The Car | 572k |
+| 2000+ | Arctic Monkeys – Body Paint | Arctic Monkeys – Body Paint (id 1953333127) | The Car | 629k |
+| 2000+ | Arctic Monkeys – A Certain Romance | Arctic Monkeys – A Certain Romance (id 4315321) | Whatever People Say I Am, That's What I'm Not | 585k |
+| 2000+ | Arctic Monkeys – 505 | Arctic Monkeys – 505 (id 4315389) | Favourite Worst Nightmare | 956k |
+| 2000+ | Arctic Monkeys – Fluorescent Adolescent | Arctic Monkeys – Fluorescent Adolescent (id 4315382) | Favourite Worst Nightmare | 814k |
+| 2000+ | Arctic Monkeys – R U Mine? | Arctic Monkeys – R U Mine? (id 70322132) | AM | 857k |
+| 2000+ | Billie Eilish – Happier Than Ever | Billie Eilish – Happier Than Ever (id 1449740592) | Happier Than Ever | 862k |
+| 2000+ | Billie Eilish – Therefore I Am | Billie Eilish – Therefore I Am (id 1449740582) | Happier Than Ever | 697k |
+| 2000+ | Billie Eilish – No Time To Die | Billie Eilish – No Time To Die (id 877873612) | No Time To Die | 858k |
+| 2000+ | Billie Eilish – bury a friend | Billie Eilish – bury a friend (id 655095992) | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? | 774k |
+| 2000+ | Billie Eilish – Your Power | Billie Eilish – Your Power (id 1449740562) | Happier Than Ever | 756k |
+| 2000+ | Billie Eilish – CHIHIRO | Billie Eilish – CHIHIRO (id 2801558042) | HIT ME HARD AND SOFT | 931k |
+| 2000+ | Billie Eilish – idontwannabeyouanymore | Billie Eilish – idontwannabeyouanymore (id 441178812) | dont smile at me | 822k |
+| 2000+ | Billie Eilish – my future | Billie Eilish – my future (id 1449727412) | Happier Than Ever | 595k |
+| 2000+ | Billie Eilish – Lost Cause | Billie Eilish – Lost Cause (id 1449740502) | Happier Than Ever | 673k |
+| 2000+ | Billie Eilish – xanny | Billie Eilish – xanny (id 655095922) | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? | 664k |
+| 2000+ | Billie Eilish – WILDFLOWER | Billie Eilish – WILDFLOWER (id 2801558062) | HIT ME HARD AND SOFT | 932k |
+| 2000+ | Billie Eilish – L'AMOUR DE MA VIE | Billie Eilish – L’AMOUR DE MA VIE (id 2801558082) | HIT ME HARD AND SOFT | 818k |
+| 2000+ | Dua Lipa – New Rules | Dua Lipa – New Rules (id 1065583332) | Lieblings... Kinder Hits | 487k |
+| 2000+ | Dua Lipa – Don't Start Now | Dua Lipa – Don't Start Now (id 788708262) | Don't Start Now | 551k |
+| 2000+ | Dua Lipa – Levitating | Dua Lipa – Levitating (id 1122003492) | Future Nostalgia | 523k |
+| 2000+ | Dua Lipa – Physical | Dua Lipa – Physical (id 860771562) | Physical | 445k |
+| 2000+ | Dua Lipa – IDGAF | Dua Lipa – IDGAF (id 828923622) | Mood Booster | 414k |
+| 2000+ | Dua Lipa – Be the One | Dua Lipa – Be The One (id 119918290) | Be The One (EP) | 479k |
+| 2000+ | Dua Lipa – Break My Heart | Dua Lipa – Break My Heart (id 910173472) | Break My Heart | 474k |
+| 2000+ | Dua Lipa – Hallucinate | Dua Lipa – Hallucinate (id 1122003512) | Future Nostalgia | 388k |
+| 2000+ | Dua Lipa – Dance The Night | Dua Lipa – Dance The Night (From Barbie The Album) (id 2299840635) | Dance The Night (From Barbie The Album) | 855k |
+| 2000+ | Dua Lipa – Training Season | Dua Lipa – Training Season (id 2661230532) | Training Season | 629k |
+| 2000+ | Dua Lipa – Houdini | Dua Lipa – Houdini (id 2525537871) | Houdini | 910k |
+| 2000+ | Dua Lipa – Illusion | Dua Lipa – Illusion (id 2773383751) | Radical Optimism | 347k |
+| 2000+ | Dua Lipa – Love Again | Dua Lipa – Love Again (id 1122003522) | Future Nostalgia | 510k |
+| 2000+ | Dua Lipa – We're Good | Dua Lipa – We're Good (id 1240047592) | Future Nostalgia (The Moonlight Edition) | 342k |
+| 2000+ | Dua Lipa – Blow Your Mind (Mwah) | Dua Lipa – Blow Your Mind (Mwah) (id 3254510801) | Radical Optimism Tour Deutschland | 429k |
+| 2000+ | Dua Lipa – Hotter Than Hell | Dua Lipa – Hotter Than Hell (id 3254510821) | Radical Optimism Tour Deutschland | 365k |
+| 2000+ | The Weeknd – Blinding Lights | The Weeknd – Blinding Lights (id 908604612) | After Hours | 985k |
+| 2000+ | The Weeknd – Can't Feel My Face | The Weeknd – Can't Feel My Face (id 106506516) | Beauty Behind The Madness | 849k |
+| 2000+ | The Weeknd – Earned It | The Weeknd – Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) (id 92826786) | Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) | 865k |
+| 2000+ | The Weeknd – In The Night | The Weeknd – In The Night (id 106506522) | Beauty Behind The Madness | 706k |
+| 2000+ | The Weeknd – Often | The Weeknd – Often (id 106506510) | Beauty Behind The Madness | 838k |
+| 2000+ | The Weeknd – Wicked Games | The Weeknd – Wicked Games (id 62070468) | Trilogy | 788k |
+| 2000+ | The Weeknd – Heartless | The Weeknd – Heartless (id 908859832) | After Hours | 771k |
+| 2000+ | The Weeknd – After Hours | The Weeknd – After Hours (id 908604652) | After Hours | 846k |
+| 2000+ | The Weeknd – Sacrifice | The Weeknd – Sacrifice (id 1614228192) | Dawn FM | 758k |
+| 2000+ | The Weeknd – Take My Breath | The Weeknd – Take My Breath (Single Version) (id 1457107762) | Take My Breath | 802k |
+| 2000+ | The Weeknd – Popular | The Weeknd – Popular (From The Idol Vol. 1 Music from the HBO Original Series) (id 2321977215) | Popular (Music from the HBO Original Series) | 855k |
+| 2000+ | The Weeknd – Pray For Me | The Weeknd – Pray For Me (id 456011702) | Pray For Me | 870k |
+| 2000+ | The Weeknd – Less Than Zero | The Weeknd – Less Than Zero (id 1614228292) | Dawn FM | 749k |
+| 2000+ | The Weeknd – Timeless | The Weeknd – Timeless (id 3210598501) | Hurry Up Tomorrow | 923k |
+| 2000+ | Harry Styles – Sign of the Times | Harry Styles – Sign of the Times (id 360301951) | Harry Styles | 963k |
+| 2000+ | Harry Styles – Watermelon Sugar | Harry Styles – Watermelon Sugar (id 830336922) | Fine Line | 913k |
+| 2000+ | Harry Styles – Adore You | Harry Styles – Adore You (id 830336932) | Fine Line | 824k |
+| 2000+ | Harry Styles – Falling | Harry Styles – Falling (id 830336962) | Fine Line | 760k |
+| 2000+ | Harry Styles – Golden | Harry Styles – Golden (id 830336912) | Fine Line | 702k |
+| 2000+ | Harry Styles – Late Night Talking | Harry Styles – Late Night Talking (id 1756569577) | Harry's House | 784k |
+| 2000+ | Harry Styles – Satellite | Harry Styles – Satellite (id 1756569667) | Harry's House | 742k |
+| 2000+ | Harry Styles – Kiwi | Harry Styles – Kiwi (id 360302001) | Harry Styles | 617k |
+| 2000+ | Harry Styles – Lights Up | Harry Styles – Lights Up (id 830336942) | Fine Line | 576k |
+| 2000+ | Harry Styles – Music For a Sushi Restaurant | Harry Styles – Music For a Sushi Restaurant (id 1756569567) | Harry's House | 663k |
+| 2000+ | Harry Styles – Daylight | Harry Styles – Daylight (id 1756569607) | Harry's House | 635k |
+| 2000+ | Harry Styles – Matilda | Harry Styles – Matilda (id 1756569627) | Harry's House | 801k |
+| 2000+ | Harry Styles – Treat People With Kindness | Harry Styles – Treat People With Kindness (id 830337012) | Fine Line | 539k |
+| 2000+ | Harry Styles – Sweet Creature | Harry Styles – Sweet Creature (id 360301981) | Harry Styles | 642k |
+| pop | a-ha – The Sun Always Shines on T.V. | a-ha – The Sun Always Shines on T.V. (id 5932514) | The Singles: 1984-2004 | 455k |
+| pop | a-ha – Hunting High and Low | a-ha – Hunting High and Low (id 6592991) | Hunting High and Low (Deluxe Edition) | 672k |
+| pop | a-ha – Crying in the Rain | a-ha – Crying in the Rain (id 6463613) | East of the Sun, West of the Moon | 751k |
+| pop | a-ha – Stay on These Roads | a-ha – Stay on These Roads (id 4094802) | Stay on These Roads | 704k |
+| pop | Pet Shop Boys – West End Girls | Pet Shop Boys – West End Girls (2018 Remaster) (id 462775272) | Please: Further Listening 1984 - 1986 (2018 Remaster) | 734k |
+| pop | Pet Shop Boys – It's a Sin | Pet Shop Boys – It's a Sin (id 3122973) | Discography - Complete Singles Collection | 787k |
+| pop | Pet Shop Boys – Always on My Mind | Pet Shop Boys – Always on My Mind (id 3122976) | Discography - Complete Singles Collection | 736k |
+| pop | Pet Shop Boys – Go West | Pet Shop Boys – Go West (Radio Edit) (id 7460106) | Ultimate | 726k |
+| pop | Pet Shop Boys – Domino Dancing | Pet Shop Boys – Domino Dancing (id 3122978) | Discography - Complete Singles Collection | 629k |
+| pop | Duran Duran – A View to a Kill | Duran Duran – A View to a Kill (id 3130429) | Greatest | 714k |
+| pop | Duran Duran – Rio | Duran Duran – Rio (2009 Remaster) (id 4127462) | Rio (Collector's Edition) | 695k |
+| pop | Duran Duran – Ordinary World | Duran Duran – Ordinary World (id 3130430) | Greatest | 825k |
+| pop | Duran Duran – Girls on Film | Duran Duran – Girls On Film (id 3362898) | Duran Duran | 545k |
+| pop | Duran Duran – Notorious | Duran Duran – Notorious (id 3130439) | Greatest | 518k |
+| pop | Duran Duran – The Reflex | Duran Duran – The Reflex (id 3130428) | Greatest | 654k |
+| pop | Tears for Fears – Shout | Tears for Fears – Shout (id 88845907) | Songs From The Big Chair (Deluxe) | 824k |
+| pop | Tears for Fears – Mad World | Tears for Fears – Mad World (id 1090633) | The Hurting | 820k |
+| pop | Tears for Fears – Head Over Heels | Tears for Fears – Head Over Heels (id 424565892) | Rule The World: The Greatest Hits | 762k |
+| pop | Tears for Fears – Woman in Chains | Tears for Fears – Woman In Chains (id 424565902) | Rule The World: The Greatest Hits | 784k |
+| pop | Tears for Fears – Sowing The Seeds Of Love | Tears for Fears – Sowing The Seeds Of Love (id 424565872) | Rule The World: The Greatest Hits | 745k |
+| pop | Eurythmics – Here Comes the Rain Again | Eurythmics – Here Comes the Rain Again (Remastered Version) (id 561793) | Touch (Reissue - Deluxe Edition) | 644k |
+| pop | Eurythmics – There Must Be an Angel (Playing with My Heart) | Eurythmics – There Must Be an Angel (Playing with My Heart) (id 561785) | Be Yourself Tonight | 644k |
+| pop | Eurythmics – Thorn in My Side | Eurythmics – Thorn In My Side (id 15645267) | Greatest Hits | 414k |
+| pop | Eurythmics – Love Is a Stranger | Eurythmics – Love Is a Stranger (id 15645537) | Greatest Hits | 494k |
+| pop | Eurythmics – Would I Lie to You? | Eurythmics – Would I Lie to You? (id 15645261) | Greatest Hits | 375k |
+| pop | Roxette – Listen to Your Heart | Roxette – Listen To Your Heart (id 1663983562) | Look Sharp! 30th Anniversary Edition | 788k |
+| pop | Roxette – It Must Have Been Love | Roxette – It Must Have Been Love (From the Film "Pretty Woman") (id 3098301) | The Ballad Hits | 861k |
+| pop | Roxette – Joyride | Roxette – Joyride (id 1523248472) | Joyride 30th Anniversary Edition | 578k |
+| pop | Roxette – The Look | Roxette – The Look (id 3092167) | The Pop Hits | 778k |
+| pop | Roxette – Fading Like a Flower (Every Time You Leave) | Roxette – Fading Like A Flower (Every Time You Leave) (id 3098303) | The Ballad Hits | 623k |
+| pop | Roxette – How Do You Do! | Roxette – How Do You Do! (id 89388951) | The 30 Biggest Hits XXX | 612k |
+| pop | Roxette – Sleeping in My Car | Roxette – Sleeping In My Car (id 3355885621) | Crash! Boom! Bang! 30th Anniversary Edition | 453k |
+| pop | Roxette – Dangerous | Roxette – Dangerous (id 89388947) | The 30 Biggest Hits XXX | 537k |
+| pop | Kylie Minogue – I Should Be So Lucky | Kylie Minogue – I Should Be so Lucky (id 3785971252) | Kylie | 547k |
+| pop | Kylie Minogue – The Loco-Motion | Kylie Minogue – The Loco-Motion (id 3785971272) | Kylie | 585k |
+| pop | Kylie Minogue – Spinning Around | Kylie Minogue – Spinning Around (id 3151534) | Light Years | 577k |
+| pop | Kylie Minogue – Love at First Sight | Kylie Minogue – Love at First Sight (id 3098099) | Fever | 573k |
+| pop | Kylie Minogue – Better the Devil You Know | Kylie Minogue – Better the Devil You Know (id 3786418692) | Rhythm of Love | 402k |
+| pop | Kylie Minogue – Padam Padam | Kylie Minogue – Padam Padam (id 3788156152) | Padam Padam | 617k |
+| pop | Kylie Minogue – Slow | Kylie Minogue – Slow (id 6588262) | Body Language | 430k |
+| pop | Kylie Minogue – All the Lovers | Kylie Minogue – All the Lovers (id 6493788) | Aphrodite | 381k |
+| pop | Spice Girls – Wannabe | Spice Girls – Wannabe (id 3133738) | Spice | 921k |
+| pop | Spice Girls – Say You'll Be There | Spice Girls – Say You'll Be There (Single Mix) (id 3133739) | Spice | 647k |
+| pop | Spice Girls – Spice Up Your Life | Spice Girls – Spice Up Your Life (id 3134155) | Spiceworld | 647k |
+| pop | Spice Girls – Stop | Spice Girls – Stop (id 3134156) | Spiceworld | 587k |
+| pop | Spice Girls – Viva Forever | Spice Girls – Viva Forever (id 3134163) | Spiceworld | 672k |
+| pop | Spice Girls – 2 Become 1 | Spice Girls – 2 Become 1 (id 3133740) | Spice | 819k |
+| pop | Backstreet Boys – I Want It That Way | Backstreet Boys – I Want It That Way (id 13141170) | Millennium | 900k |
+| pop | Backstreet Boys – As Long As You Love Me | Backstreet Boys – As Long as You Love Me (id 15608664) | Backstreet's Back (European Version) | 717k |
+| pop | Backstreet Boys – Larger Than Life | Backstreet Boys – Larger Than Life (id 13141169) | Millennium | 679k |
+| pop | Backstreet Boys – Shape Of My Heart | Backstreet Boys – Shape of My Heart (id 71179778) | Black & Blue | 678k |
+| pop | Backstreet Boys – Show Me The Meaning Of Being Lonely | Backstreet Boys – Show Me the Meaning of Being Lonely (id 13141171) | Millennium | 684k |
+| pop | Britney Spears – Womanizer | Britney Spears – Womanizer (id 82199332) | Circus (Deluxe Version) | 912k |
+| pop | Britney Spears – Lucky | Britney Spears – Lucky (id 13142668) | Oops!... I Did It Again | 667k |
+| pop | Britney Spears – Stronger | Britney Spears – Stronger (id 13142618) | Oops!... I Did It Again | 668k |
+| pop | Britney Spears – Everytime | Britney Spears – Everytime (id 2168030) | Greatest Hits: My Prerogative | 779k |
+| pop | Britney Spears – (You Drive Me) Crazy | Britney Spears – (You Drive Me) Crazy (id 540176) | ...Baby One More Time (Digital Deluxe Version) | 694k |
+| pop | Britney Spears – Piece of Me | Britney Spears – Piece of Me (id 15589894) | Blackout | 736k |
+| pop | Britney Spears – I'm a Slave 4 U | Britney Spears – I'm A Slave 4 U (id 540191) | Britney (Digital Deluxe Version) | 742k |
+| pop | Mariah Carey – Hero | Mariah Carey – Hero (id 596015) | Greatest Hits | 784k |
+| pop | Mariah Carey – Without You | Mariah Carey – Without You (id 595920) | Greatest Hits | 780k |
+| pop | Mariah Carey – Always Be My Baby | Mariah Carey – Always Be My Baby (id 1012940) | Daydream | 664k |
+| pop | Mariah Carey – One Sweet Day | Mariah Carey – One Sweet Day (id 1013811) | Daydream | 642k |
+| pop | Mariah Carey – Dreamlover | Mariah Carey – Dreamlover (id 99408470) | #1 to Infinity | 480k |
+| pop | Mariah Carey – We Belong Together | Mariah Carey – We Belong Together (id 2511970) | The Emancipation of Mimi | 797k |
+| pop | Mariah Carey – Touch My Body | Mariah Carey – Touch My Body (id 1225539462) | E=MC2 (Deluxe Version) | 719k |
+| pop | Mariah Carey – Emotions | Mariah Carey – Emotions (id 1054624) | Emotions | 576k |
+| pop | Céline Dion – My Heart Will Go On (Love Theme from "Titanic") | Céline Dion – My Heart Will Go On (Love Theme from "Titanic") (id 14552280) | My Love Essential Collection | 853k |
+| pop | Céline Dion – The Power of Love | Céline Dion – The Power of Love (id 70627953) | The Colour Of My Love | 809k |
+| pop | Céline Dion – Because You Loved Me (Theme from "Up Close and Personal") | Céline Dion – Because You Loved Me (Theme from "Up Close and Personal") (id 14552288) | My Love Essential Collection | 790k |
+| pop | Céline Dion – It's All Coming Back to Me Now | Céline Dion – It's All Coming Back to Me Now (id 714269192) | Falling into You | 813k |
+| pop | Céline Dion – Think Twice | Céline Dion – Think Twice (id 70627955) | The Colour Of My Love | 620k |
+| pop | Céline Dion – That's the Way It Is | Céline Dion – That's the Way It Is (id 14552286) | My Love Essential Collection | 752k |
+| pop | Robbie Williams – Angels | Robbie Williams – Angels (id 3138729) | Angels | 846k |
+| pop | Robbie Williams – Feel | Robbie Williams – Feel (id 3098217) | Escapology | 863k |
+| pop | Robbie Williams – Rock DJ | Robbie Williams – Rock DJ (id 3102419) | Sing When You're Winning | 633k |
+| pop | Robbie Williams – Let Me Entertain You | Robbie Williams – Let Me Entertain You (id 3087542) | Life Thru A Lens | 592k |
+| pop | Robbie Williams – Millennium | Robbie Williams – Millennium (id 3099002) | I've Been Expecting You | 610k |
+| pop | Robbie Williams – She's the One | Robbie Williams – She's The One (id 3099009) | I've Been Expecting You | 725k |
+| pop | Robbie Williams – Supreme | Robbie Williams – Supreme (id 3102420) | Sing When You're Winning | 713k |
+| pop | Robbie Williams – Candy | Robbie Williams – Candy (id 621418512) | Take The Crown (Deluxe Edition) | 693k |
+| pop | Robbie Williams – Somethin' Stupid | Robbie Williams – Somethin' Stupid (id 3099826) | Swing When You're Winning | 614k |
+| pop | Take That – Back for Good | Take That – Back for Good (Radio Mix) (id 848836952) | Nobody Else (Expanded Edition) | 710k |
+| pop | Take That – Pray | Take That – Pray (id 12754190) | Never Forget: The Ultimate Collection | 390k |
+| pop | Take That – Never Forget | Take That – Never Forget (Single Version) (id 12754187) | Never Forget: The Ultimate Collection | 476k |
+| pop | Take That – Patience | Take That – Patience (id 1574788) | Patience | 616k |
+| pop | Take That – Rule the World | Take That – Rule The World (Radio Edit) (id 1241180012) | Love Songs | 369k |
+| pop | Take That – Shine | Take That – Shine (id 60725345) | Beautiful World | 465k |
+| pop | Take That – Relight My Fire | Take That – Relight My Fire (feat. Lulu) (UK Radio Edit) (id 12754191) | Never Forget: The Ultimate Collection | 438k |
+| pop | Take That – Babe | Take That – Babe (id 848872352) | Everything Changes (Expanded Edition) | 350k |
+| pop | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| pop | Coldplay – Fix You | Coldplay – Fix You (id 3106505) | X&Y | 908k |
+| pop | Coldplay – Yellow | Coldplay – Yellow (id 3128096) | Parachutes | 972k |
+| pop | Coldplay – The Scientist | Coldplay – The Scientist (id 3098840) | A Rush of Blood to the Head | 947k |
+| pop | Coldplay – Paradise | Coldplay – Paradise (id 14299589) | Mylo Xyloto | 928k |
+| pop | Coldplay – A Sky Full of Stars | Coldplay – A Sky Full of Stars (id 78129603) | A Sky Full of Stars | 846k |
+| pop | Coldplay – Adventure of a Lifetime | Coldplay – Adventure of a Lifetime (id 111482314) | Adventure of a Lifetime | 876k |
+| pop | Rihanna – We Found Love | Rihanna – We Found Love (id 14525574) | Talk That Talk (Deluxe) | 953k |
+| pop | Rihanna – SOS | Rihanna – SOS (Album Version) (id 1574660) | A Girl Like Me | 852k |
+| pop | Rihanna – Take a Bow | Rihanna – Take A Bow (id 925119) | Good Girl Gone Bad: Reloaded | 756k |
+| pop | Rihanna – What's My Name? | Rihanna – What's My Name? (id 13529560) | Loud | 848k |
+| pop | Rihanna – Umbrella | Rihanna – Umbrella (id 925106) | Good Girl Gone Bad: Reloaded | 959k |
+| pop | Rihanna – Only Girl (In The World) | Rihanna – Only Girl (In The World) (id 13529563) | Loud | 966k |
+| pop | Rihanna – S&M | Rihanna – S&M (id 13529559) | Loud | 949k |
+| pop | Rihanna – FourFiveSeconds | Rihanna – FourFiveSeconds (id 95965912) | FourFiveSeconds | 837k |
+| pop | Beyoncé – Crazy in Love | Beyoncé – Crazy In Love (feat. JAŸ-Z) (id 13138698) | Dangerously In Love | 647k |
+| pop | Beyoncé – Irreplaceable | Beyoncé – Irreplaceable (id 2169153) | B'Day | 482k |
+| pop | Beyoncé – Deja Vu | Beyoncé – Deja Vu (feat. JAŸ-Z) (Album Version) (id 2169145) | B'Day | 720k |
+| pop | Beyoncé – Baby Boy | Beyoncé – Baby Boy (feat. Sean Paul) (id 13138700) | Dangerously In Love | 472k |
+| pop | Beyoncé – Beautiful Liar | Beyoncé – Beautiful Liar (id 568003) | Beautiful Liar | 806k |
+| pop | Beyoncé – Formation | Beyoncé – Formation (id 669486732) | Lemonade | 623k |
+| pop | Beyoncé – Listen | Beyoncé – Listen (From the Motion Picture "Dreamgirls") (id 5429931) | Listen | 665k |
+| pop | Adele – Skyfall | Adele – Skyfall (id 82715364) | Skyfall | 954k |
+| pop | Adele – Make You Feel My Love | Adele – Make You Feel My Love (id 940347) | 19 | 739k |
+| pop | Adele – Set Fire to the Rain | Adele – Set Fire to the Rain (id 8086130) | 21 | 972k |
+| pop | Adele – Chasing Pavements | Adele – Chasing Pavements (id 940332) | 19 | 794k |
+| pop | Adele – Send My Love (To Your New Lover) | Adele – Send My Love (To Your New Lover) (id 138545997) | 25 | 769k |
+| pop | Adele – When We Were Young | Adele – When We Were Young (id 138546001) | 25 | 803k |
+| pop | Adele – Easy On Me | Adele – Easy On Me (id 1522223672) | Easy On Me | 921k |
+| pop | Ed Sheeran – Perfect | Ed Sheeran – Perfect (id 142986206) | ÷ (Deluxe) | 930k |
+| pop | Ed Sheeran – Thinking out Loud | Ed Sheeran – Thinking out Loud (id 79875064) | x (Deluxe Edition) | 878k |
+| pop | Ed Sheeran – Photograph | Ed Sheeran – Photograph (id 79875054) | x (Deluxe Edition) | 884k |
+| pop | Ed Sheeran – Castle on the Hill | Ed Sheeran – Castle on the Hill (id 142986200) | ÷ (Deluxe) | 809k |
+| pop | Ed Sheeran – Galway Girl | Ed Sheeran – Galway Girl (id 142986208) | ÷ (Deluxe) | 840k |
+| pop | Ed Sheeran – Bad Habits | Ed Sheeran – Bad Habits (id 1409072752) | Bad Habits | 856k |
+| pop | Ed Sheeran – Shivers | Ed Sheeran – Shivers (id 1529509452) | = | 825k |
+| pop | Ed Sheeran – The A Team | Ed Sheeran – The A Team (id 13651702) | + | 767k |
+| pop | Ed Sheeran – Sing | Ed Sheeran – Sing (id 79875048) | x (Deluxe Edition) | 762k |
+| pop | Taylor Swift – Love Story | Taylor Swift – Love Story (id 2917264) | Fearless (International Version) | 777k |
+| pop | Taylor Swift – You Belong With Me | Taylor Swift – You Belong With Me (Taylor’s Version) (id 1332677012) | Fearless (Taylor's Version) | 737k |
+| pop | Taylor Swift – Blank Space | Taylor Swift – Blank Space (id 89077547) | 1989 (Deluxe) | 856k |
+| pop | Taylor Swift – Style | Taylor Swift – Style (id 89077549) | 1989 (Deluxe) | 761k |
+| pop | Taylor Swift – Bad Blood | Taylor Swift – Bad Blood (id 89077559) | 1989 (Deluxe) | 752k |
+| pop | Taylor Swift – Shake It Off | Taylor Swift – Shake It Off (id 89077555) | 1989 (Deluxe) | 893k |
+| pop | Taylor Swift – Anti-Hero | Taylor Swift – Anti-Hero (id 1976903157) | Midnights | 806k |
+| pop | Taylor Swift – Look What You Made Me Do | Taylor Swift – Look What You Made Me Do (id 435491492) | reputation | 789k |
+| pop | Taylor Swift – 22 | Taylor Swift – 22 (Taylor's Version) (id 1550966362) | Red (Taylor's Version) | 633k |
+| pop | Taylor Swift – Wildest Dreams | Taylor Swift – Wildest Dreams (id 89077561) | 1989 (Deluxe) | 785k |
+| pop | Lady Gaga – Poker Face | Lady Gaga – Poker Face (id 2603558) | The Fame | 919k |
+| pop | Lady Gaga – Just Dance | Lady Gaga – Just Dance (id 4709947) | The Fame Monster (International Deluxe) | 810k |
+| pop | Lady Gaga – Born This Way | Lady Gaga – Born This Way (id 11747931) | Born This Way (International Special Edition Version) | 733k |
+| pop | Lady Gaga – The Edge of Glory | Lady Gaga – The Edge Of Glory (id 11747946) | Born This Way (International Special Edition Version) | 702k |
+| pop | Lady Gaga – Applause | Lady Gaga – Applause (id 629561092) | ARTPOP | 833k |
+| pop | Lady Gaga – Million Reasons | Lady Gaga – Million Reasons (id 134525904) | Joanne (Deluxe) | 802k |
+| pop | Lady Gaga – Stupid Love | Lady Gaga – Stupid Love (id 973317052) | Chromatica | 651k |
+| pop | Lady Gaga – Hold My Hand | Lady Gaga – Hold My Hand (id 1738831217) | Hold My Hand (Music From The Motion Picture "Top Gun: Maverick") | 823k |
+| pop | Bruno Mars – Grenade | Bruno Mars – Grenade (id 8011849) | Doo-Wops & Hooligans | 913k |
+| pop | Bruno Mars – The Lazy Song | Bruno Mars – The Lazy Song (id 8011853) | Doo-Wops & Hooligans | 892k |
+| pop | Bruno Mars – Treasure | Bruno Mars – Treasure (id 62724017) | Unorthodox Jukebox | 890k |
+| pop | Mark Ronson – Uptown Funk | Mark Ronson – Uptown Funk (feat. Bruno Mars) (id 92734438) | Uptown Special | 951k |
+| pop | Bruno Mars – Marry You | Bruno Mars – Marry You (id 8011854) | Doo-Wops & Hooligans | 933k |
+| pop | Bruno Mars – Count on Me | Bruno Mars – Count on Me (id 8011857) | Doo-Wops & Hooligans | 812k |
+| pop | Billie Eilish – Happier Than Ever | Billie Eilish – Happier Than Ever (id 1449740592) | Happier Than Ever | 862k |
+| pop | Billie Eilish – No Time To Die | Billie Eilish – No Time To Die (id 877873612) | No Time To Die | 858k |
+| pop | Billie Eilish – Therefore I Am | Billie Eilish – Therefore I Am (id 1449740582) | Happier Than Ever | 697k |
+| pop | Billie Eilish – everything i wanted | Billie Eilish – everything i wanted (id 803010392) | everything i wanted | 891k |
+| pop | Billie Eilish – WILDFLOWER | Billie Eilish – WILDFLOWER (id 2801558062) | HIT ME HARD AND SOFT | 932k |
+| pop | Dua Lipa – New Rules | Dua Lipa – New Rules (id 1065583332) | Lieblings... Kinder Hits | 487k |
+| pop | Dua Lipa – Don't Start Now | Dua Lipa – Don't Start Now (id 788708262) | Don't Start Now | 551k |
+| pop | Dua Lipa – Levitating | Dua Lipa – Levitating (id 1122003492) | Future Nostalgia | 523k |
+| pop | Dua Lipa – Physical | Dua Lipa – Physical (id 860771562) | Physical | 445k |
+| pop | Dua Lipa – IDGAF | Dua Lipa – IDGAF (id 828923622) | Mood Booster | 414k |
+| pop | Dua Lipa – Be the One | Dua Lipa – Be The One (id 119918290) | Be The One (EP) | 479k |
+| pop | Dua Lipa – Dance The Night | Dua Lipa – Dance The Night (From Barbie The Album) (id 2299840635) | Dance The Night (From Barbie The Album) | 855k |
+| pop | Dua Lipa – Training Season | Dua Lipa – Training Season (id 2661230532) | Training Season | 629k |
+| pop | Dua Lipa – Break My Heart | Dua Lipa – Break My Heart (id 910173472) | Break My Heart | 474k |
+| pop | The Weeknd – Can't Feel My Face | The Weeknd – Can't Feel My Face (id 106506516) | Beauty Behind The Madness | 849k |
+| pop | The Weeknd – Save Your Tears | The Weeknd – Save Your Tears (id 908604632) | After Hours | 956k |
+| pop | The Weeknd – Starboy | The Weeknd – Starboy (id 136889400) | Starboy | 976k |
+| pop | The Weeknd – Earned It | The Weeknd – Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) (id 92826786) | Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) | 865k |
+| pop | The Weeknd – Die For You | The Weeknd – Die For You (id 136889432) | Starboy | 918k |
+| pop | The Weeknd – Take My Breath | The Weeknd – Take My Breath (Single Version) (id 1457107762) | Take My Breath | 802k |
+| pop | Harry Styles – Sign of the Times | Harry Styles – Sign of the Times (id 360301951) | Harry Styles | 963k |
+| pop | Harry Styles – Late Night Talking | Harry Styles – Late Night Talking (id 1756569577) | Harry's House | 784k |
+| pop | Harry Styles – Golden | Harry Styles – Golden (id 830336912) | Fine Line | 702k |
+| pop | Harry Styles – Falling | Harry Styles – Falling (id 830336962) | Fine Line | 760k |
+| r&b | Mariah Carey – Hero | Mariah Carey – Hero (id 596015) | Greatest Hits | 784k |
+| r&b | Mariah Carey – Always Be My Baby | Mariah Carey – Always Be My Baby (id 1012940) | Daydream | 664k |
+| r&b | Mariah Carey – Dreamlover | Mariah Carey – Dreamlover (id 99408470) | #1 to Infinity | 480k |
+| r&b | Mariah Carey – My All | Mariah Carey – My All (id 596046) | Greatest Hits | 769k |
+| r&b | Mariah Carey – Heartbreaker | Mariah Carey – Heartbreaker (feat. JAŸ-Z) (id 830200) | Rainbow | 759k |
+| r&b | Mariah Carey – Shake It Off | Mariah Carey – Shake It Off (id 2511971) | The Emancipation of Mimi | 607k |
+| r&b | Rihanna – Rude Boy | Rihanna – Rude Boy (id 4670273) | Rated R | 855k |
+| r&b | Rihanna – Take a Bow | Rihanna – Take A Bow (id 925119) | Good Girl Gone Bad: Reloaded | 756k |
+| r&b | Rihanna – Hate That I Love You | Rihanna – Hate That I Love You (id 925111) | Good Girl Gone Bad: Reloaded | 718k |
+| r&b | Rihanna – What's My Name? | Rihanna – What's My Name? (id 13529560) | Loud | 848k |
+| r&b | Rihanna – Love On The Brain | Rihanna – Love On The Brain (id 118190312) | ANTI (Deluxe) | 940k |
+| r&b | Beyoncé – Crazy in Love | Beyoncé – Crazy In Love (feat. JAŸ-Z) (id 13138698) | Dangerously In Love | 647k |
+| r&b | Beyoncé – Irreplaceable | Beyoncé – Irreplaceable (id 2169153) | B'Day | 482k |
+| r&b | Beyoncé – Deja Vu | Beyoncé – Deja Vu (feat. JAŸ-Z) (Album Version) (id 2169145) | B'Day | 720k |
+| r&b | Beyoncé – Baby Boy | Beyoncé – Baby Boy (feat. Sean Paul) (id 13138700) | Dangerously In Love | 472k |
+| r&b | Beyoncé – Naughty Girl | Beyoncé – Naughty Girl (id 13138699) | Dangerously In Love | 778k |
+| r&b | Bruno Mars – Finesse | Bruno Mars – Finesse (id 136336124) | 24K Magic | 705k |
+| r&b | Bruno Mars – Leave the Door Open | Bruno Mars – Leave The Door Open (id 1666877272) | An Evening With Silk Sonic | 871k |
+| r&b | Bruno Mars – Versace on the Floor | Bruno Mars – Versace on the Floor (id 136336118) | 24K Magic | 748k |
+| r&b | Bruno Mars – Treasure | Bruno Mars – Treasure (id 62724017) | Unorthodox Jukebox | 890k |
+| r&b | The Weeknd – Earned It | The Weeknd – Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) (id 92826786) | Earned It (Fifty Shades Of Grey) (From The "Fifty Shades Of Grey" Soundtrack) | 865k |
+| r&b | The Weeknd – Wicked Games | The Weeknd – Wicked Games (id 62070468) | Trilogy | 788k |
+| r&b | The Weeknd – Often | The Weeknd – Often (id 106506510) | Beauty Behind The Madness | 838k |
+| r&b | The Weeknd – In The Night | The Weeknd – In The Night (id 106506522) | Beauty Behind The Madness | 706k |
+| r&b | The Weeknd – Call Out My Name | The Weeknd – Call Out My Name (id 477452252) | My Dear Melancholy, | 920k |
+| new wave | Duran Duran – Rio | Duran Duran – Rio (2009 Remaster) (id 4127462) | Rio (Collector's Edition) | 695k |
+| new wave | Duran Duran – Hungry Like the Wolf | Duran Duran – Hungry Like the Wolf (id 3130433) | Greatest | 603k |
+| new wave | Duran Duran – Save a Prayer | Duran Duran – Save a Prayer (Single Version) (id 3130431) | Greatest | 702k |
+| new wave | Duran Duran – Notorious | Duran Duran – Notorious (id 3130439) | Greatest | 518k |
+| new wave | Tears for Fears – Head Over Heels | Tears for Fears – Head Over Heels (id 424565892) | Rule The World: The Greatest Hits | 762k |
+| new wave | Tears for Fears – Everybody Wants To Rule The World | Tears for Fears – Everybody Wants To Rule The World (id 2234314) | Classic 80's | 910k |
+| new wave | Eurythmics – Love Is a Stranger | Eurythmics – Love Is a Stranger (id 15645537) | Greatest Hits | 494k |
+| new wave | Eurythmics – Here Comes the Rain Again | Eurythmics – Here Comes the Rain Again (Remastered Version) (id 561793) | Touch (Reissue - Deluxe Edition) | 644k |
+| new wave | Eurythmics – Sweet Dreams (Are Made of This) | Eurythmics – Sweet Dreams (Are Made of This) (2005 Remaster) (id 561836) | Sweet Dreams (Are Made Of This) | 966k |
+| new wave | Pet Shop Boys – Being Boring | Pet Shop Boys – Being Boring (id 3122982) | Discography - Complete Singles Collection | 536k |
+| new wave | Pet Shop Boys – Domino Dancing | Pet Shop Boys – Domino Dancing (id 3122978) | Discography - Complete Singles Collection | 629k |
+| electronic | Pet Shop Boys – West End Girls | Pet Shop Boys – West End Girls (2018 Remaster) (id 462775272) | Please: Further Listening 1984 - 1986 (2018 Remaster) | 734k |
+| electronic | Pet Shop Boys – Go West | Pet Shop Boys – Go West (Radio Edit) (id 7460106) | Ultimate | 726k |
+| electronic | Pet Shop Boys – It's a Sin | Pet Shop Boys – It's a Sin (id 3122973) | Discography - Complete Singles Collection | 787k |
+| electronic | Pet Shop Boys – Being Boring | Pet Shop Boys – Being Boring (id 3122982) | Discography - Complete Singles Collection | 536k |
+| electronic | Kylie Minogue – Padam Padam | Kylie Minogue – Padam Padam (id 3788156152) | Padam Padam | 617k |
+| electronic | Kylie Minogue – Spinning Around | Kylie Minogue – Spinning Around (id 3151534) | Light Years | 577k |
+| electronic | Dua Lipa – Don't Start Now | Dua Lipa – Don't Start Now (id 788708262) | Don't Start Now | 551k |
+| electronic | Dua Lipa – Physical | Dua Lipa – Physical (id 860771562) | Physical | 445k |
+| electronic | Dua Lipa – Hallucinate | Dua Lipa – Hallucinate (id 1122003512) | Future Nostalgia | 388k |
+| partyhits | Kylie Minogue – Padam Padam | Kylie Minogue – Padam Padam (id 3788156152) | Padam Padam | 617k |
+| partyhits | Kylie Minogue – Spinning Around | Kylie Minogue – Spinning Around (id 3151534) | Light Years | 577k |
+| partyhits | Spice Girls – Wannabe | Spice Girls – Wannabe (id 3133738) | Spice | 921k |
+| partyhits | Spice Girls – Spice Up Your Life | Spice Girls – Spice Up Your Life (id 3134155) | Spiceworld | 647k |
+| partyhits | Backstreet Boys – Everybody | Backstreet Boys – Everybody (Backstreet's Back) (Radio Edit) (id 15608663) | Backstreet's Back (European Version) | 853k |
+| partyhits | Backstreet Boys – Larger Than Life | Backstreet Boys – Larger Than Life (id 13141169) | Millennium | 679k |
+| partyhits | Robbie Williams – Rock DJ | Robbie Williams – Rock DJ (id 3102419) | Sing When You're Winning | 633k |
+| partyhits | Robbie Williams – Let Me Entertain You | Robbie Williams – Let Me Entertain You (id 3087542) | Life Thru A Lens | 592k |
+| partyhits | Mark Ronson – Uptown Funk | Mark Ronson – Uptown Funk (feat. Bruno Mars) (id 92734438) | Uptown Special | 951k |
+| partyhits | Dua Lipa – Levitating | Dua Lipa – Levitating (id 1122003492) | Future Nostalgia | 523k |
+| partyhits | Dua Lipa – Don't Start Now | Dua Lipa – Don't Start Now (id 788708262) | Don't Start Now | 551k |
+| partyhits | Dua Lipa – Physical | Dua Lipa – Physical (id 860771562) | Physical | 445k |
+| alternative | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| alternative | Oasis – Champagne Supernova | Oasis – Champagne Supernova (id 985985942) | Stop The Clocks | 737k |
+| alternative | Oasis – Live Forever | Oasis – Live Forever (Remastered) (id 987064552) | Definitely Maybe (Deluxe Edition Remastered) | 688k |
+| alternative | Oasis – Whatever | Oasis – Whatever (id 985704102) | Whatever | 752k |
+| alternative | Oasis – Some Might Say | Oasis – Some Might Say (id 985745742) | (What's The Story) Morning Glory? | 571k |
+| alternative | Oasis – Morning Glory | Oasis – Morning Glory (id 985745772) | (What's The Story) Morning Glory? | 617k |
+| alternative | Oasis – Stop Crying Your Heart Out | Oasis – Stop Crying Your Heart Out (id 985938082) | Stop Crying Your Heart Out | 813k |
+| alternative | Oasis – Lyla | Oasis – Lyla (id 985985812) | Stop The Clocks | 474k |
+| alternative | Blur – Coffee & TV | Blur – Coffee & TV (Radio Edit) (id 3102133) | Blur: The Best Of | 582k |
+| alternative | Blur – Tender | Blur – Tender (id 38442111) | 13 (Special Edition) | 508k |
+| alternative | Blur – Beetlebum | Blur – Beetlebum (2012 Remaster) (id 44133761) | Blur | 563k |
+| alternative | Blur – The Universal | Blur – The Universal (id 3102132) | Blur: The Best Of | 517k |
+| alternative | Blur – Country House | Blur – Country House (id 3102141) | Blur: The Best Of | 614k |
+| alternative | Blur – Girls & Boys | Blur – Girls & Boys (id 3102138) | Blur: The Best Of | 818k |
+| alternative | Nirvana – Lithium | Nirvana – Lithium (id 13791934) | Nevermind (Remastered) | 833k |
+| alternative | Nirvana – All Apologies | Nirvana – All Apologies (id 70466236) | In Utero | 657k |
+| alternative | Nirvana – Heart-Shaped Box | Nirvana – Heart-Shaped Box (id 70466227) | In Utero | 792k |
+| alternative | Nirvana – About a Girl | Nirvana – About A Girl (id 529900441) | Nirvana | 712k |
+| alternative | Nirvana – Where Did You Sleep Last Night | Nirvana – Where Did You Sleep Last Night' (id 835549232) | Palladium, Hollywood 1990 | 224k |
+| alternative | Red Hot Chili Peppers – Give It Away | Red Hot Chili Peppers – Give It Away (id 725837) | Blood Sugar Sex Magik (Deluxe Edition) | 791k |
+| alternative | Red Hot Chili Peppers – Higher Ground | Red Hot Chili Peppers – Higher Ground (id 785270) | Greatest Hits | 610k |
+| alternative | Red Hot Chili Peppers – Suck My Kiss | Red Hot Chili Peppers – Suck My Kiss (id 725813) | Blood Sugar Sex Magik (Deluxe Edition) | 656k |
+| alternative | Red Hot Chili Peppers – Around the World | Red Hot Chili Peppers – Around the World (id 725241) | Californication (Deluxe Edition) | 725k |
+| alternative | Red Hot Chili Peppers – The Zephyr Song | Red Hot Chili Peppers – The Zephyr Song (id 725965) | By the Way (Deluxe Edition) | 776k |
+| alternative | Red Hot Chili Peppers – Dark Necessities | Red Hot Chili Peppers – Dark Necessities (id 126534873) | The Getaway | 813k |
+| alternative | Coldplay – Speed of Sound | Coldplay – Speed of Sound (id 3106508) | X&Y | 769k |
+| alternative | Coldplay – In My Place | Coldplay – In My Place (id 3098838) | A Rush of Blood to the Head | 810k |
+| alternative | Coldplay – Viva La Vida | Coldplay – Viva La Vida (id 13444256) | Viva La Vida or Death and All His Friends | 722k |
+| alternative | Coldplay – Fix You | Coldplay – Fix You (id 3106505) | X&Y | 908k |
+| alternative | Coldplay – Yellow | Coldplay – Yellow (id 3128096) | Parachutes | 972k |
+| alternative | Coldplay – The Scientist | Coldplay – The Scientist (id 3098840) | A Rush of Blood to the Head | 947k |
+| alternative | The Killers – When You Were Young | The Killers – When You Were Young (id 1109953) | Sam's Town | 721k |
+| alternative | The Killers – Read My Mind | The Killers – Read My Mind (id 1109956) | Sam's Town | 639k |
+| alternative | The Killers – All These Things That I've Done | The Killers – All These Things That I've Done (id 71955241) | Direct Hits | 679k |
+| alternative | The Killers – Human | The Killers – Human (id 71955252) | Direct Hits | 726k |
+| alternative | The Killers – Spaceman | The Killers – Spaceman (id 71955255) | Direct Hits | 523k |
+| alternative | Arctic Monkeys – Brianstorm | Arctic Monkeys – Brianstorm (id 4315378) | Favourite Worst Nightmare | 686k |
+| alternative | Arctic Monkeys – Crying Lightning | Arctic Monkeys – Crying Lightning (id 4315578) | Humbug | 642k |
+| alternative | Arctic Monkeys – Arabella | Arctic Monkeys – Arabella (id 70322134) | AM | 731k |
+| alternative | Arctic Monkeys – Teddy Picker | Arctic Monkeys – Teddy Picker (id 4315379) | Favourite Worst Nightmare | 635k |
+| alternative | Arctic Monkeys – Mardy Bum | Arctic Monkeys – Mardy Bum (id 4315317) | Whatever People Say I Am, That's What I'm Not | 704k |
+| alternative | Arctic Monkeys – Cornerstone | Arctic Monkeys – Cornerstone (id 4315583) | Humbug | 584k |
+| alternative | Billie Eilish – Happier Than Ever | Billie Eilish – Happier Than Ever (id 1449740592) | Happier Than Ever | 862k |
+| alternative | Billie Eilish – bury a friend | Billie Eilish – bury a friend (id 655095992) | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? | 774k |
+| alternative | Billie Eilish – Therefore I Am | Billie Eilish – Therefore I Am (id 1449740582) | Happier Than Ever | 697k |
+| indie | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| indie | Oasis – Champagne Supernova | Oasis – Champagne Supernova (id 985985942) | Stop The Clocks | 737k |
+| indie | Oasis – Live Forever | Oasis – Live Forever (Remastered) (id 987064552) | Definitely Maybe (Deluxe Edition Remastered) | 688k |
+| indie | Oasis – Some Might Say | Oasis – Some Might Say (id 985745742) | (What's The Story) Morning Glory? | 571k |
+| indie | Blur – Coffee & TV | Blur – Coffee & TV (Radio Edit) (id 3102133) | Blur: The Best Of | 582k |
+| indie | Blur – Tender | Blur – Tender (id 38442111) | 13 (Special Edition) | 508k |
+| indie | Blur – Beetlebum | Blur – Beetlebum (2012 Remaster) (id 44133761) | Blur | 563k |
+| indie | Blur – Parklife | Blur – Parklife (2012 Remaster) (id 44134631) | Parklife | 611k |
+| indie | Blur – Song 2 | Blur – Song 2 (id 3102130) | Blur: The Best Of | 897k |
+| indie | The Killers – When You Were Young | The Killers – When You Were Young (id 1109953) | Sam's Town | 721k |
+| indie | The Killers – Read My Mind | The Killers – Read My Mind (id 1109956) | Sam's Town | 639k |
+| indie | The Killers – All These Things That I've Done | The Killers – All These Things That I've Done (id 71955241) | Direct Hits | 679k |
+| indie | The Killers – Human | The Killers – Human (id 71955252) | Direct Hits | 726k |
+| indie | Arctic Monkeys – Brianstorm | Arctic Monkeys – Brianstorm (id 4315378) | Favourite Worst Nightmare | 686k |
+| indie | Arctic Monkeys – Crying Lightning | Arctic Monkeys – Crying Lightning (id 4315578) | Humbug | 642k |
+| indie | Arctic Monkeys – Arabella | Arctic Monkeys – Arabella (id 70322134) | AM | 731k |
+| indie | Arctic Monkeys – Teddy Picker | Arctic Monkeys – Teddy Picker (id 4315379) | Favourite Worst Nightmare | 635k |
+| indie | Arctic Monkeys – Mardy Bum | Arctic Monkeys – Mardy Bum (id 4315317) | Whatever People Say I Am, That's What I'm Not | 704k |
+| indie | Arctic Monkeys – Cornerstone | Arctic Monkeys – Cornerstone (id 4315583) | Humbug | 584k |
+| indie | Arctic Monkeys – Do I Wanna Know? | Arctic Monkeys – Do I Wanna Know? (id 70322130) | AM | 962k |
+| indie | Arctic Monkeys – R U Mine? | Arctic Monkeys – R U Mine? (id 70322132) | AM | 857k |
+| indie | Coldplay – Yellow | Coldplay – Yellow (id 3128096) | Parachutes | 972k |
+| indie | Coldplay – The Scientist | Coldplay – The Scientist (id 3098840) | A Rush of Blood to the Head | 947k |
+| rock | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| rock | Oasis – Champagne Supernova | Oasis – Champagne Supernova (id 985985942) | Stop The Clocks | 737k |
+| rock | Oasis – Live Forever | Oasis – Live Forever (Remastered) (id 987064552) | Definitely Maybe (Deluxe Edition Remastered) | 688k |
+| rock | Oasis – Some Might Say | Oasis – Some Might Say (id 985745742) | (What's The Story) Morning Glory? | 571k |
+| rock | Oasis – Lyla | Oasis – Lyla (id 985985812) | Stop The Clocks | 474k |
+| rock | Blur – Song 2 | Blur – Song 2 (id 3102130) | Blur: The Best Of | 897k |
+| rock | Blur – Beetlebum | Blur – Beetlebum (2012 Remaster) (id 44133761) | Blur | 563k |
+| rock | Nirvana – Lithium | Nirvana – Lithium (id 13791934) | Nevermind (Remastered) | 833k |
+| rock | Nirvana – All Apologies | Nirvana – All Apologies (id 70466236) | In Utero | 657k |
+| rock | Nirvana – In Bloom | Nirvana – In Bloom (id 13791931) | Nevermind (Remastered) | 773k |
+| rock | Nirvana – Heart-Shaped Box | Nirvana – Heart-Shaped Box (id 70466227) | In Utero | 792k |
+| rock | Red Hot Chili Peppers – Give It Away | Red Hot Chili Peppers – Give It Away (id 725837) | Blood Sugar Sex Magik (Deluxe Edition) | 791k |
+| rock | Red Hot Chili Peppers – Around the World | Red Hot Chili Peppers – Around the World (id 725241) | Californication (Deluxe Edition) | 725k |
+| rock | Red Hot Chili Peppers – The Zephyr Song | Red Hot Chili Peppers – The Zephyr Song (id 725965) | By the Way (Deluxe Edition) | 776k |
+| rock | Red Hot Chili Peppers – Dark Necessities | Red Hot Chili Peppers – Dark Necessities (id 126534873) | The Getaway | 813k |
+| rock | Red Hot Chili Peppers – Under the Bridge | Red Hot Chili Peppers – Under the Bridge (id 785176) | Greatest Hits | 951k |
+| rock | Guns N' Roses – Patience | Guns N' Roses – Patience (id 1091041532) | Greatest Hits | 765k |
+| rock | Guns N' Roses – November Rain | Guns N' Roses – November Rain (id 1169683) | Use Your Illusion I | 918k |
+| rock | Guns N' Roses – Civil War | Guns N' Roses – Civil War (id 505510202) | Use Your Illusion II | 741k |
+| rock | Guns N' Roses – Live And Let Die | Guns N' Roses – Live And Let Die (id 1169676) | Use Your Illusion I | 711k |
+| rock | Guns N' Roses – Nightrain | Guns N' Roses – Nightrain (id 518458112) | Appetite For Destruction (Super Deluxe Edition) | 606k |
+| rock | Guns N' Roses – Estranged | Guns N' Roses – Estranged (id 505510302) | Use Your Illusion II | 697k |
+| rock | Coldplay – Viva La Vida | Coldplay – Viva La Vida (id 13444256) | Viva La Vida or Death and All His Friends | 722k |
+| rock | Coldplay – Fix You | Coldplay – Fix You (id 3106505) | X&Y | 908k |
+| rock | Coldplay – Speed of Sound | Coldplay – Speed of Sound (id 3106508) | X&Y | 769k |
+| rock | Coldplay – In My Place | Coldplay – In My Place (id 3098838) | A Rush of Blood to the Head | 810k |
+| rock | The Killers – When You Were Young | The Killers – When You Were Young (id 1109953) | Sam's Town | 721k |
+| rock | The Killers – Read My Mind | The Killers – Read My Mind (id 1109956) | Sam's Town | 639k |
+| rock | The Killers – Runaways | The Killers – Runaways (Album Version) (id 60741563) | Battle Born | 534k |
+| rock | The Killers – Spaceman | The Killers – Spaceman (id 71955255) | Direct Hits | 523k |
+| rock | Arctic Monkeys – Brianstorm | Arctic Monkeys – Brianstorm (id 4315378) | Favourite Worst Nightmare | 686k |
+| rock | Arctic Monkeys – Crying Lightning | Arctic Monkeys – Crying Lightning (id 4315578) | Humbug | 642k |
+| rock | Arctic Monkeys – Arabella | Arctic Monkeys – Arabella (id 70322134) | AM | 731k |
+| rock | Arctic Monkeys – Snap Out Of It | Arctic Monkeys – Snap Out Of It (id 70322140) | AM | 763k |
+| rock | Roxette – The Look | Roxette – The Look (id 3092167) | The Pop Hits | 778k |
+| rock | Roxette – Dressed for Success | Roxette – Dressed for Success (US Single Mix) (id 89388945) | The 30 Biggest Hits XXX | 492k |
+| classic rock | Oasis – Wonderwall | Oasis – Wonderwall (id 985745702) | (What's The Story) Morning Glory? | 988k |
+| classic rock | Oasis – Champagne Supernova | Oasis – Champagne Supernova (id 985985942) | Stop The Clocks | 737k |
+| classic rock | Oasis – Live Forever | Oasis – Live Forever (Remastered) (id 987064552) | Definitely Maybe (Deluxe Edition Remastered) | 688k |
+| classic rock | Nirvana – Lithium | Nirvana – Lithium (id 13791934) | Nevermind (Remastered) | 833k |
+| classic rock | Nirvana – All Apologies | Nirvana – All Apologies (id 70466236) | In Utero | 657k |
+| classic rock | Nirvana – In Bloom | Nirvana – In Bloom (id 13791931) | Nevermind (Remastered) | 773k |
+| classic rock | Red Hot Chili Peppers – Give It Away | Red Hot Chili Peppers – Give It Away (id 725837) | Blood Sugar Sex Magik (Deluxe Edition) | 791k |
+| classic rock | Red Hot Chili Peppers – Higher Ground | Red Hot Chili Peppers – Higher Ground (id 785270) | Greatest Hits | 610k |
+| classic rock | Red Hot Chili Peppers – Scar Tissue | Red Hot Chili Peppers – Scar Tissue (id 725254) | Californication (Deluxe Edition) | 914k |
+| classic rock | Guns N' Roses – Patience | Guns N' Roses – Patience (id 1091041532) | Greatest Hits | 765k |
+| classic rock | Guns N' Roses – November Rain | Guns N' Roses – November Rain (id 1169683) | Use Your Illusion I | 918k |
+| classic rock | Guns N' Roses – Civil War | Guns N' Roses – Civil War (id 505510202) | Use Your Illusion II | 741k |
+| classic rock | Guns N' Roses – Paradise City | Guns N' Roses – Paradise City (id 518458142) | Appetite For Destruction (Super Deluxe Edition) | 839k |
+| classic rock | Blur – Song 2 | Blur – Song 2 (id 3102130) | Blur: The Best Of | 897k |
+| für kenner | a-ha – Manhattan Skyline | a-ha – Manhattan Skyline (2016 Remaster) (id 120434350) | Time and Again: The Ultimate a-ha | 424k |
+| für kenner | a-ha – Scoundrel Days | a-ha – Scoundrel Days (id 6592709) | Scoundrel Days (Deluxe Edition) | 543k |
+| für kenner | a-ha – Touchy! | a-ha – Touchy! (id 4094804) | Stay on These Roads | 434k |
+| für kenner | a-ha – Forever Not Yours | a-ha – Forever Not Yours (2016 Remaster) (id 120434366) | Time and Again: The Ultimate a-ha | 335k |
+| für kenner | a-ha – Analogue (All I Want) | a-ha – Analogue (All I Want) (id 7574494) | Analogue | 368k |
+| für kenner | a-ha – Dark Is the Night | a-ha – Dark Is the Night for All (2015 Remaster) (id 109187302) | Memorial Beach (Deluxe Edition; 2015 Remaster) | 333k |
+| für kenner | Pet Shop Boys – So Hard | Pet Shop Boys – So Hard (id 3122981) | Discography - Complete Singles Collection | 364k |
+| für kenner | Pet Shop Boys – Can You Forgive Her? | Pet Shop Boys – Can You Forgive Her? (2018 Remaster) (id 1912808447) | Very (2018 Remaster) | 332k |
+| für kenner | Pet Shop Boys – Home and Dry | Pet Shop Boys – Home and Dry (2017 Remaster) (id 1912775457) | Release (2017 Remaster) | 268k |
+| für kenner | Pet Shop Boys – Love etc. | Pet Shop Boys – Love etc. (2018 Remaster) (id 414746462) | Yes: Further Listening 2008 - 2010 (2018 Remaster) | 440k |
+| für kenner | Pet Shop Boys – Rent | Pet Shop Boys – Rent (id 3122975) | Discography - Complete Singles Collection | 532k |
+| für kenner | Pet Shop Boys – Left to My Own Devices | Pet Shop Boys – Left to My Own Devices (id 3122979) | Discography - Complete Singles Collection | 428k |
+| für kenner | Duran Duran – Skin Trade | Duran Duran – Skin Trade (Radio Cut) (id 3130444) | Greatest | 399k |
+| für kenner | Duran Duran – I Don't Want Your Love | Duran Duran – I Don't Want Your Love (id 3444829) | Big Thing | 336k |
+| für kenner | Duran Duran – All She Wants Is | Duran Duran – All She Wants Is (Single Mix) (id 3130441) | Greatest | 314k |
+| für kenner | Duran Duran – Electric Barbarella | Duran Duran – Electric Barbarella (Radio Edit) (id 3130442) | Greatest | 260k |
+| für kenner | Duran Duran – Too Much Information | Duran Duran – Too Much Information (id 3166601) | Duran Duran | 293k |
+| für kenner | Duran Duran – Union of the Snake | Duran Duran – Union of the Snake (id 3130436) | Greatest | 418k |
+| für kenner | Duran Duran – My Own Way | Duran Duran – My Own Way (2009 Remaster) (id 4127463) | Rio (Collector's Edition) | 321k |
+| für kenner | Tears for Fears – Laid So Low | **not found** |  | – |
+| für kenner | Tears for Fears – Goodnight Song | Tears for Fears – Goodnight Song (id 2266871) | Elemental | 518k |
+| für kenner | Tears for Fears – Raoul and the Kings of Spain | Tears for Fears – Raoul and the Kings of Spain (id 1014183) | Raoul and The Kings of Spain | 454k |
+| für kenner | Tears for Fears – Advice for the Young at Heart | Tears for Fears – Advice For The Young At Heart (id 424565882) | Rule The World: The Greatest Hits | 666k |
+| für kenner | Eurythmics – Right by Your Side | Eurythmics – Right By Your Side (Remastered Version) (id 576093) | Ultimate Collection | 271k |
+| für kenner | Eurythmics – Who's That Girl? | Eurythmics – Who's That Girl? (id 15645260) | Greatest Hits | 433k |
+| für kenner | Eurythmics – Missionary Man | Eurythmics – Missionary Man (id 15645264) | Greatest Hits | 379k |
+| für kenner | Eurythmics – When Tomorrow Comes | Eurythmics – When Tomorrow Comes (id 15645258) | Greatest Hits | 511k |
+| für kenner | Eurythmics – I Saved the World Today | Eurythmics – I Saved The World Today (Remastered Version) (id 561826) | Peace | 558k |
+| für kenner | Eurythmics – 17 Again | Eurythmics – 17 Again (Remastered) (id 578475662) | Peace (2018 Remastered) | 277k |
+| für kenner | Eurythmics – Julia | Eurythmics – Julia (Extended Mix) (id 3457110) | 1984 - For The Love Of Big Brother | 216k |
+| für kenner | Roxette – Spending My Time | Roxette – Spending My Time (id 3098304) | The Ballad Hits | 710k |
+| für kenner | Roxette – The Big L. | Roxette – The Big L. (id 89388959) | The 30 Biggest Hits XXX | 416k |
+| für kenner | Roxette – Church of Your Heart | Roxette – Church Of Your Heart (id 1523248572) | Joyride 30th Anniversary Edition | 280k |
+| für kenner | Roxette – Almost Unreal | Roxette – Almost Unreal (id 89388957) | The 30 Biggest Hits XXX | 432k |
+| für kenner | Roxette – Run to You | Roxette – Run to You (id 89388979) | The 30 Biggest Hits XXX | 379k |
+| für kenner | Roxette – Wish I Could Fly | Roxette – Wish I Could Fly (id 89388953) | The 30 Biggest Hits XXX | 535k |
+| für kenner | Roxette – Stars | Roxette – Stars (id 89388985) | The 30 Biggest Hits XXX | 380k |
+| für kenner | Roxette – Crash! Boom! Bang! | Roxette – Crash! Boom! Bang! (Radio Edit) (id 3098307) | The Ballad Hits | 521k |
+| für kenner | Kylie Minogue – Confide in Me | Kylie Minogue – Confide In Me (Master Mix) (id 3786096922) | Hits + | 705k |
+| für kenner | Kylie Minogue – Shocked | Kylie Minogue – Shocked (id 3786418752) | Rhythm of Love | 181k |
+| für kenner | Nick Cave & The Bad Seeds – Where the Wild Roses Grow | Nick Cave & The Bad Seeds – Where the Wild Roses Grow (id 68927080) | The Best of... | 639k |
+| für kenner | Kylie Minogue – Come into My World | Kylie Minogue – Come into My World (Fischerspooner Mix) (id 3155743) | Fever | 528k |
+| für kenner | Kylie Minogue – 2 Hearts | Kylie Minogue – 2 Hearts (id 3141526) | X | 462k |
+| für kenner | Kylie Minogue – Get Outta My Way | Kylie Minogue – Get Outta My Way (id 6493789) | Aphrodite | 547k |
+| für kenner | Kylie Minogue – Dancing | Kylie Minogue – Dancing (id 3788267232) | Golden | 361k |
+| für kenner | Kylie Minogue – Step Back in Time | Kylie Minogue – Step Back in Time (id 3786418702) | Rhythm of Love | 236k |
+| für kenner | Spice Girls – Mama | Spice Girls – Mama (id 3133743) | Spice | 501k |
+| für kenner | Spice Girls – Too Much | Spice Girls – Too Much (id 3134157) | Spiceworld | 503k |
+| für kenner | Spice Girls – Goodbye | Spice Girls – Goodbye (id 3135706) | Forever | 508k |
+| für kenner | Spice Girls – Holler | Spice Girls – Holler (id 3135696) | Forever | 460k |
+| für kenner | Spice Girls – Let Love Lead the Way | Spice Girls – Let Love Lead The Way (id 3135698) | Forever | 344k |
+| für kenner | Backstreet Boys – All I Have To Give | Backstreet Boys – All I Have to Give (id 15396989) | The Hits--Chapter One | 581k |
+| für kenner | Backstreet Boys – The Call | Backstreet Boys – The Call (id 71179777) | Black & Blue | 617k |
+| für kenner | Backstreet Boys – Drowning | Backstreet Boys – Drowning (id 15397480) | The Hits--Chapter One | 639k |
+| für kenner | Backstreet Boys – Incomplete | Backstreet Boys – Incomplete (id 15043431) | Never Gone | 701k |
+| für kenner | Backstreet Boys – We've Got It Goin' On | Backstreet Boys – We've Got It Goin' On (Radio Edit) (id 4274208) | Backstreet Boys | 633k |
+| für kenner | Backstreet Boys – Straight Through My Heart | Backstreet Boys – Straight Through My Heart (id 15593982) | This Is Us | 429k |
+| für kenner | Britney Spears – Radar | Britney Spears – Radar (id 15589895) | Blackout | 641k |
+| für kenner | Britney Spears – Work Bitch | Britney Spears – Work Bitch (id 72569034) | Britney Jean (Deluxe Version) | 795k |
+| für kenner | Britney Spears – Hold It Against Me | Britney Spears – Hold It Against Me (id 10287260) | Femme Fatale (Deluxe Version) | 544k |
+| für kenner | Britney Spears – 3 | Britney Spears – 3 (id 70016998) | The Essential Britney Spears | 673k |
+| für kenner | Britney Spears – Me Against the Music | Britney Spears – Me Against the Music (feat. Madonna) (LP Version / Video Mix) (id 15392959) | In The Zone | 600k |
+| für kenner | Britney Spears – I'm Not a Girl, Not Yet a Woman | Britney Spears – I'm Not a Girl, Not Yet a Woman (id 540194) | Britney (Digital Deluxe Version) | 639k |
+| für kenner | Mariah Carey – Butterfly | Mariah Carey – Butterfly (id 1911482177) | Butterfly: 25th Anniversary Expanded Edition | 433k |
+| für kenner | Mariah Carey – My All | Mariah Carey – My All (id 596046) | Greatest Hits | 769k |
+| für kenner | Mariah Carey – Can't Let Go | Mariah Carey – Can't Let Go (id 1057133) | Emotions | 354k |
+| für kenner | Mariah Carey – Someday | Mariah Carey – Someday (id 1056637) | Mariah Carey | 419k |
+| für kenner | Mariah Carey – Thank God I Found You | Mariah Carey – Thank God I Found You (feat. Joe & 98°) (id 15178434) | Greatest Hits | 406k |
+| für kenner | Mariah Carey – Don't Forget About Us | Mariah Carey – Don't Forget About Us (id 2261617) | Don't Forget About Us | 436k |
+| für kenner | Mariah Carey – It's Like That | Mariah Carey – It's Like That (id 2511969) | The Emancipation of Mimi | 675k |
+| für kenner | Mariah Carey – Shake It Off | Mariah Carey – Shake It Off (id 2511971) | The Emancipation of Mimi | 607k |
+| für kenner | Céline Dion – To Love You More | Céline Dion – To Love You More (Radio Edit) (id 619757092) | The Very Best of Celine Dion | 611k |
+| für kenner | R. Kelly – I'm Your Angel | R. Kelly – I'm Your Angel (with Céline Dion) (id 629288) | The R. In R&B Collection: Volume 1 | 428k |
+| für kenner | Céline Dion – Falling into You | Céline Dion – Falling Into You (id 714269212) | Falling into You | 472k |
+| für kenner | Céline Dion – Ashes | Céline Dion – Ashes (from "Deadpool 2" Motion Picture Soundtrack) (id 495635702) | Ashes (from "Deadpool 2" Motion Picture Soundtrack) | 725k |
+| für kenner | Céline Dion – I'm Alive | Céline Dion – I'm Alive (id 14552292) | My Love Essential Collection | 889k |
+| für kenner | Céline Dion – Pour que tu m'aimes encore | Céline Dion – Pour que tu m'aimes encore (id 4762933) | D'eux - Édition 15ème Anniversaire | 966k |
+| für kenner | Céline Dion – A New Day Has Come | Céline Dion – A New Day Has Come (id 763662102) | A New Day Has Come | 681k |
+| für kenner | Robbie Williams – Strong | Robbie Williams – Strong (id 3099000) | I've Been Expecting You | 436k |
+| für kenner | Robbie Williams – No Regrets | Robbie Williams – No Regrets (id 3099001) | I've Been Expecting You | 417k |
+| für kenner | Robbie Williams – Lazy Days | Robbie Williams – Lazy Days (id 3087535) | Life Thru A Lens | 227k |
+| für kenner | Robbie Williams – Old Before I Die | Robbie Williams – Old Before I Die (2004 Mix) (id 7703617) | In And Out Of Consciousness: Greatest Hits 1990 - 2010 | 278k |
+| für kenner | Robbie Williams – Eternity | Robbie Williams – Eternity (id 3290522) | Eternity/The Road To Mandalay | 392k |
+| für kenner | Robbie Williams – Advertising Space | Robbie Williams – Advertising Space (id 3119903) | Intensive Care | 601k |
+| für kenner | Robbie Williams – Come Undone | Robbie Williams – Come Undone (id 3098224) | Escapology | 549k |
+| für kenner | Robbie Williams – Sexed Up | Robbie Williams – Sexed Up (id 3098220) | Escapology | 577k |
+| für kenner | Robbie Williams – Bodies | Robbie Williams – Bodies (id 4621664) | Reality Killed The Video Star | 454k |
+| für kenner | Robbie Williams – Party Like a Russian | Robbie Williams – Party Like a Russian (id 133103978) | Party Like a Russian | 443k |
+| für kenner | Robbie Williams – Love My Life | Robbie Williams – Love My Life (id 134524340) | Love My Life | 554k |
+| für kenner | Robbie Williams – Tripping | Robbie Williams – Tripping (id 3119900) | Intensive Care | 632k |
+| für kenner | Take That – Everything Changes | Take That – Everything Changes (id 12754192) | Never Forget: The Ultimate Collection | 339k |
+| für kenner | Take That – Sure | Take That – Sure (id 12754194) | Never Forget: The Ultimate Collection | 248k |
+| für kenner | Take That – Could It Be Magic | Take That – Could It Be Magic (Rapino Radio Mix) (id 12754197) | Never Forget: The Ultimate Collection | 379k |
+| für kenner | Take That – A Million Love Songs | Take That – A Million Love Songs (id 12754196) | Never Forget: The Ultimate Collection | 359k |
+| für kenner | Take That – It Only Takes a Minute | Take That – It Only Takes a Minute (id 12754195) | Never Forget: The Ultimate Collection | 268k |
+| für kenner | Take That – Greatest Day | Take That – Greatest Day (Robin Schulz Rework) (id 2256746547) | Greatest Day (Robin Schulz Rework) | 462k |
+| für kenner | Take That – The Flood | Take That – The Flood (id 7575005) | Progress | 551k |
+| für kenner | Take That – These Days | Take That – These Days (id 113412766) | III (2015 Edition) | 366k |
+| für kenner | Oasis – Acquiesce | Oasis – Acquiesce (id 985711432) | The Masterplan | 565k |
+| für kenner | Oasis – Talk Tonight | Oasis – Talk Tonight (id 985721522) | Some Might Say | 556k |
+| für kenner | Oasis – Half the World Away | Oasis – Half The World Away (id 985985902) | Stop The Clocks | 528k |
+| für kenner | Oasis – Rock 'n' Roll Star | Oasis – Rock 'n' Roll Star (Remastered) (id 2785951382) | Definitely Maybe (30th Anniversary Deluxe Edition) | 492k |
+| für kenner | Oasis – Columbia | Oasis – Columbia (id 985979422) | Definitely Maybe | 450k |
+| für kenner | Oasis – Cigarettes & Alcohol | Oasis – Cigarettes & Alcohol (Remastered) (id 2785951472) | Definitely Maybe (30th Anniversary Deluxe Edition) | 527k |
+| für kenner | Oasis – Shakermaker | Oasis – Shakermaker (id 985979392) | Definitely Maybe | 389k |
+| für kenner | Oasis – The Masterplan | Oasis – The Masterplan (id 985938352) | Stop The Clocks | 542k |
+| für kenner | Oasis – Little by Little | Oasis – Little By Little (id 985938442) | Little By Little / She Is Love | 565k |
+| für kenner | Oasis – Songbird | Oasis – Songbird (id 985985922) | Stop The Clocks | 486k |
+| für kenner | Oasis – The Importance of Being Idle | Oasis – The Importance Of Being Idle (id 985938412) | The Importance Of Being Idle | 497k |
+| für kenner | Blur – End of a Century | Blur – End of a Century (id 3102135) | Blur: The Best Of | 399k |
+| für kenner | Blur – This Is a Low | Blur – This Is a Low (id 3102144) | Blur: The Best Of | 348k |
+| für kenner | Blur – Charmless Man | Blur – Charmless Man (id 3102139) | Blur: The Best Of | 651k |
+| für kenner | Blur – Music Is My Radar | Blur – Music Is My Radar (id 3102146) | Blur: The Best Of | 303k |
+| für kenner | Blur – Out of Time | Blur – Out of Time (id 38442391) | Think Tank (Special Edition) | 476k |
+| für kenner | Blur – The Narcissist | Blur – The Narcissist (id 2363947085) | The Ballad of Darren | 563k |
+| für kenner | Blur – Popscene | Blur – Popscene (2012 Remaster) (id 38440671) | Modern Life Is Rubbish (Special Edition) | 256k |
+| für kenner | Blur – To the End | Blur – To the End (id 3102142) | Blur: The Best Of | 410k |
+| für kenner | Nirvana – Dumb | Nirvana – Dumb (id 70466230) | In Utero | 734k |
+| für kenner | Nirvana – Polly | Nirvana – Polly (id 13791935) | Nevermind (Remastered) | 702k |
+| für kenner | Nirvana – Breed | Nirvana – Breed (id 13791933) | Nevermind (Remastered) | 712k |
+| für kenner | Nirvana – Sliver | Nirvana – Sliver (id 529900461) | Nirvana | 520k |
+| für kenner | Nirvana – Pennyroyal Tea | Nirvana – Pennyroyal Tea (id 70466233) | In Utero | 528k |
+| für kenner | Nirvana – Aneurysm | Nirvana – Aneurysm (id 549265772) | Incesticide | 568k |
+| für kenner | Nirvana – Drain You | Nirvana – Drain You (id 13791937) | Nevermind (Remastered) | 701k |
+| für kenner | Nirvana – Negative Creep | Nirvana – Negative Creep (id 1137168522) | Bleach (Deluxe Edition) | 487k |
+| für kenner | Nirvana – Love Buzz | Nirvana – Love Buzz (id 1137168502) | Bleach (Deluxe Edition) | 590k |
+| für kenner | Nirvana – School | Nirvana – School (id 1137168492) | Bleach (Deluxe Edition) | 542k |
+| für kenner | Nirvana – Territorial Pissings | Nirvana – Territorial Pissings (id 13791936) | Nevermind (Remastered) | 672k |
+| für kenner | Red Hot Chili Peppers – Breaking the Girl | Red Hot Chili Peppers – Breaking the Girl (id 725800) | Blood Sugar Sex Magik (Deluxe Edition) | 611k |
+| für kenner | Red Hot Chili Peppers – Soul to Squeeze | Red Hot Chili Peppers – Soul to Squeeze (id 785207) | Greatest Hits | 624k |
+| für kenner | Red Hot Chili Peppers – My Friends | Red Hot Chili Peppers – My Friends (id 725486) | One Hot Minute (Deluxe Edition) | 713k |
+| für kenner | Red Hot Chili Peppers – Aeroplane | Red Hot Chili Peppers – Aeroplane (id 725476) | One Hot Minute (Deluxe Edition) | 692k |
+| für kenner | Red Hot Chili Peppers – Road Trippin' | Red Hot Chili Peppers – Road Trippin' (id 725320) | Californication (Deluxe Edition) | 752k |
+| für kenner | Red Hot Chili Peppers – Parallel Universe | Red Hot Chili Peppers – Parallel Universe (id 725249) | Californication (Deluxe Edition) | 729k |
+| für kenner | Red Hot Chili Peppers – Universally Speaking | Red Hot Chili Peppers – Universally Speaking (id 725937) | By the Way (Deluxe Edition) | 577k |
+| für kenner | Red Hot Chili Peppers – Dosed | Red Hot Chili Peppers – Dosed (id 725950) | By the Way (Deluxe Edition) | 680k |
+| für kenner | Red Hot Chili Peppers – Hump de Bump | Red Hot Chili Peppers – Hump de Bump (id 680524) | Stadium Arcadium | 519k |
+| für kenner | Red Hot Chili Peppers – Black Summer | Red Hot Chili Peppers – Black Summer (id 1683706687) | Unlimited Love | 727k |
+| für kenner | Red Hot Chili Peppers – Fight Like A Brave | Red Hot Chili Peppers – Fight Like A Brave (id 118996232) | The Uplift Mofo Party Plan | 420k |
+| für kenner | Red Hot Chili Peppers – Behind The Sun | Red Hot Chili Peppers – Behind The Sun (id 118996242) | The Uplift Mofo Party Plan | 342k |
+| für kenner | Red Hot Chili Peppers – Knock Me Down | Red Hot Chili Peppers – Knock Me Down (Remastered 2003) (id 3098923) | Mother's Milk | 407k |
+| für kenner | Guns N' Roses – Mr. Brownstone | Guns N' Roses – Mr. Brownstone (id 518458132) | Appetite For Destruction (Super Deluxe Edition) | 537k |
+| für kenner | Guns N' Roses – It's So Easy | Guns N' Roses – It's So Easy (id 518457262) | Appetite For Destruction | 577k |
+| für kenner | Guns N' Roses – Used To Love Her | Guns N' Roses – Used To Love Her (Album Version) (id 1089948) | G N' R Lies | 583k |
+| für kenner | Guns N' Roses – Estranged | Guns N' Roses – Estranged (id 505510302) | Use Your Illusion II | 697k |
+| für kenner | Guns N' Roses – Yesterdays | Guns N' Roses – Yesterdays (id 505510222) | Use Your Illusion II | 593k |
+| für kenner | Guns N' Roses – Garden of Eden | Guns N' Roses – Garden Of Eden (id 1169685) | Use Your Illusion I | 378k |
+| für kenner | Guns N' Roses – Since I Don't Have You | Guns N' Roses – Since I Don't Have You (id 119519234) | The Spaghetti Incident? | 636k |
+| für kenner | Guns N' Roses – Chinese Democracy | Guns N' Roses – Chinese Democracy (id 120513042) | Chinese Democracy | 413k |
+| für kenner | Guns N' Roses – Better | Guns N' Roses – Better (id 120513046) | Chinese Democracy | 511k |
+| für kenner | Guns N' Roses – Rocket Queen | Guns N' Roses – Rocket Queen (id 518458202) | Appetite For Destruction (Super Deluxe Edition) | 560k |
+| für kenner | Guns N' Roses – Coma | Guns N' Roses – Coma (id 1169689) | Use Your Illusion I | 476k |
+| für kenner | Coldplay – Shiver | Coldplay – Shiver (id 3128093) | Parachutes | 691k |
+| für kenner | Coldplay – Don't Panic | Coldplay – Don't Panic (id 3128092) | Parachutes | 765k |
+| für kenner | Coldplay – Trouble | Coldplay – Trouble (id 3128097) | Parachutes | 832k |
+| für kenner | Coldplay – Violet Hill | Coldplay – Violet Hill (id 13444257) | Viva La Vida or Death and All His Friends | 354k |
+| für kenner | Coldplay – Charlie Brown | Coldplay – Charlie Brown (id 14299590) | Mylo Xyloto | 696k |
+| für kenner | Coldplay – Lovers in Japan | Coldplay – Lovers in Japan (id 13444254) | Viva La Vida or Death and All His Friends | 244k |
+| für kenner | Coldplay – Lost! | Coldplay – Lost! (id 3142300) | Lost! | 335k |
+| für kenner | Coldplay – Orphans | Coldplay – Orphans (id 782371642) | Orphans / Arabesque | 577k |
+| für kenner | Coldplay – Magic | Coldplay – Magic (id 75716617) | Magic | 715k |
+| für kenner | Coldplay – Talk | Coldplay – Talk (id 3106506) | X&Y | 718k |
+| für kenner | Coldplay – Every Teardrop Is a Waterfall | Coldplay – Every Teardrop Is a Waterfall (id 14299593) | Mylo Xyloto | 697k |
+| für kenner | Rihanna – Russian Roulette | Rihanna – Russian Roulette (Album Version) (id 4633623) | Russian Roulette (German 2 trk) | 771k |
+| für kenner | Rihanna – Man Down | Rihanna – Man Down (Album Version) (id 13529565) | Loud | 907k |
+| für kenner | Rihanna – Cheers (Drink to That) | Rihanna – Cheers (Drink To That) (id 13529561) | Loud | 596k |
+| für kenner | Rihanna – You Da One | Rihanna – You Da One (Album Version) (id 14525572) | Talk That Talk (Deluxe) | 696k |
+| für kenner | Rihanna – Hate That I Love You | Rihanna – Hate That I Love You (id 925111) | Good Girl Gone Bad: Reloaded | 718k |
+| für kenner | Rihanna – Lift Me Up | Rihanna – Lift Me Up (From Black Panther: Wakanda Forever - Music From and Inspired By) (id 1988270837) | Lift Me Up (From Black Panther: Wakanda Forever - Music From and Inspired By) | 846k |
+| für kenner | Rihanna – Bitch Better Have My Money | Rihanna – Bitch Better Have My Money (id 98087618) | Bitch Better Have My Money | 850k |
+| für kenner | Beyoncé – Naughty Girl | Beyoncé – Naughty Girl (id 13138699) | Dangerously In Love | 778k |
+| für kenner | Beyoncé – Me, Myself and I | Beyoncé – Me, Myself and I (id 13138703) | Dangerously In Love | 609k |
+| für kenner | Beyoncé – Countdown | Beyoncé – Countdown (id 66190258) | 4 | 581k |
+| für kenner | Beyoncé – 7/11 | Beyoncé – 7/11 (id 90408897) | BEYONCÉ [Platinum Edition] | 741k |
+| für kenner | Beyoncé – Partition | Beyoncé – Partition (id 90408879) | BEYONCÉ [Platinum Edition] | 690k |
+| für kenner | Beyoncé – Freedom | Beyoncé – Freedom (feat. Kendrick Lamar) (id 669486712) | Lemonade | 537k |
+| für kenner | Adele – Turning Tables | Adele – Turning Tables (id 8086128) | 21 | 777k |
+| für kenner | Adele – Water Under the Bridge | Adele – Water Under the Bridge (id 138546005) | 25 | 706k |
+| für kenner | Adele – I Drink Wine | Adele – I Drink Wine (id 1557137152) | 30 | 747k |
+| für kenner | Adele – Remedy | Adele – Remedy (id 138546003) | 25 | 610k |
+| für kenner | Adele – Million Years Ago | Adele – Million Years Ago (id 138546011) | 25 | 684k |
+| für kenner | Adele – Daydreamer | Adele – Daydreamer (id 940328) | 19 | 523k |
+| für kenner | Ed Sheeran – Lego House | Ed Sheeran – Lego House (id 13651710) | + | 626k |
+| für kenner | Ed Sheeran – Give Me Love | Ed Sheeran – Give Me Love (id 13651713) | + | 652k |
+| für kenner | Ed Sheeran – I See Fire | Ed Sheeran – I See Fire (id 647297732) | The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack) (Special Edition) | 751k |
+| für kenner | Ed Sheeran – Don't | Ed Sheeran – Don't (id 79875050) | x (Deluxe Edition) | 705k |
+| für kenner | Ed Sheeran – Happier | Ed Sheeran – Happier (id 142986210) | ÷ (Deluxe) | 794k |
+| für kenner | Ed Sheeran – Afterglow | Ed Sheeran – Afterglow (id 1185987322) | Afterglow | 680k |
+| für kenner | Ed Sheeran – Eyes Closed | Ed Sheeran – Eyes Closed (id 2196044807) | Eyes Closed | 796k |
+| für kenner | Taylor Swift – Delicate | Taylor Swift – Delicate (id 435491482) | reputation | 717k |
+| für kenner | Taylor Swift – ME! | Taylor Swift – ME! (feat. Brendon Urie of Panic! At The Disco) (id 737967432) | Lover | 636k |
+| für kenner | Taylor Swift – cardigan | Taylor Swift – cardigan (id 1031382712) | folklore | 818k |
+| für kenner | Taylor Swift – willow | Taylor Swift – willow (id 1199760462) | evermore (deluxe version) | 671k |
+| für kenner | Taylor Swift – Lavender Haze | Taylor Swift – Lavender Haze (id 1976903137) | Midnights | 713k |
+| für kenner | Taylor Swift – Fortnight | Taylor Swift – Fortnight (id 2753115381) | THE TORTURED POETS DEPARTMENT | 761k |
+| für kenner | Taylor Swift – Karma | Taylor Swift – Karma (id 1977132317) | Midnights (3am Edition) | 653k |
+| für kenner | Taylor Swift – Enchanted | Taylor Swift – Enchanted (Taylor's Version) (id 2355587775) | Speak Now (Taylor's Version) | 678k |
+| für kenner | Taylor Swift – Getaway Car | Taylor Swift – Getaway Car (id 435491522) | reputation | 648k |
+| für kenner | Taylor Swift – august | Taylor Swift – august (id 1053765282) | folklore (deluxe version) | 740k |
+| für kenner | Taylor Swift – exile | Taylor Swift – exile (id 1031382392) | folklore | 730k |
+| für kenner | Lady Gaga – Eh, Eh (Nothing Else I Can Say) | Lady Gaga – Eh, Eh (Nothing Else I Can Say) (id 4709953) | The Fame Monster (International Deluxe) | 618k |
+| für kenner | Lady Gaga – LoveGame | Lady Gaga – LoveGame (id 4709948) | The Fame Monster (International Deluxe) | 796k |
+| für kenner | Lady Gaga – Judas | Lady Gaga – Judas (id 11747933) | Born This Way (International Special Edition Version) | 916k |
+| für kenner | Lady Gaga – Marry The Night | Lady Gaga – Marry The Night (id 11747930) | Born This Way (International Special Edition Version) | 599k |
+| für kenner | Lady Gaga – Yoü And I | Lady Gaga – Yoü And I (id 1414907412) | BORN THIS WAY THE TENTH ANNIVERSARY | 322k |
+| für kenner | Lady Gaga – Bloody Mary | Lady Gaga – Bloody Mary (id 11747937) | Born This Way (International Special Edition Version) | 841k |
+| für kenner | Lady Gaga – Do What U Want | Lady Gaga – Do What U Want (id 73942324) | Do What U Want | 623k |
+| für kenner | Lady Gaga – Perfect Illusion | Lady Gaga – Perfect Illusion (id 134525902) | Joanne (Deluxe) | 585k |
+| für kenner | Bruno Mars – It Will Rain | Bruno Mars – It Will Rain (id 13978270) | It Will Rain | 798k |
+| für kenner | Bruno Mars – Gorilla | Bruno Mars – Gorilla (id 62724016) | Unorthodox Jukebox | 607k |
+| für kenner | Bruno Mars – Young Girls | Bruno Mars – Young Girls (id 62724014) | Unorthodox Jukebox | 637k |
+| für kenner | Bruno Mars – Chunky | Bruno Mars – Chunky (id 136336112) | 24K Magic | 687k |
+| für kenner | Bruno Mars – Calling All My Lovelies | Bruno Mars – Calling All My Lovelies (id 136336122) | 24K Magic | 520k |
+| für kenner | The Killers – Bones | The Killers – Bones (id 1109959) | Sam's Town | 425k |
+| für kenner | The Killers – For Reasons Unknown | The Killers – For Reasons Unknown (id 1109955) | Sam's Town | 490k |
+| für kenner | The Killers – Jenny Was A Friend Of Mine | The Killers – Jenny Was A Friend Of Mine (id 2947339) | Hot Fuss | 551k |
+| für kenner | The Killers – Shot At The Night | The Killers – Shot At The Night (id 71955267) | Direct Hits | 531k |
+| für kenner | The Killers – Caution | The Killers – Caution (Radio Edit) (id 901365712) | Caution (Radio Edit) | 507k |
+| für kenner | The Killers – A Dustland Fairytale | The Killers – A Dustland Fairytale (id 71955257) | Direct Hits | 394k |
+| für kenner | Arctic Monkeys – Four Out Of Five | Arctic Monkeys – Four Out Of Five (id 497736992) | Tranquility Base Hotel & Casino | 592k |
+| für kenner | Arctic Monkeys – Tranquility Base Hotel & Casino | Arctic Monkeys – Tranquility Base Hotel & Casino (id 497736972) | Tranquility Base Hotel & Casino | 522k |
+| für kenner | Arctic Monkeys – There'd Better Be A Mirrorball | Arctic Monkeys – There’d Better Be A Mirrorball (id 1953333087) | The Car | 572k |
+| für kenner | Arctic Monkeys – Body Paint | Arctic Monkeys – Body Paint (id 1953333127) | The Car | 629k |
+| für kenner | Arctic Monkeys – A Certain Romance | Arctic Monkeys – A Certain Romance (id 4315321) | Whatever People Say I Am, That's What I'm Not | 585k |
+| für kenner | Arctic Monkeys – Do Me A Favour | Arctic Monkeys – Do Me a Favour (id 4315384) | Favourite Worst Nightmare | 583k |
+| für kenner | Arctic Monkeys – Fake Tales Of San Francisco | Arctic Monkeys – Fake Tales Of San Francisco (id 4315311) | Whatever People Say I Am, That's What I'm Not | 601k |
+| für kenner | Arctic Monkeys – Pretty Visitors | Arctic Monkeys – Pretty Visitors (id 4315585) | Humbug | 457k |
+| für kenner | Billie Eilish – idontwannabeyouanymore | Billie Eilish – idontwannabeyouanymore (id 441178812) | dont smile at me | 822k |
+| für kenner | Billie Eilish – my future | Billie Eilish – my future (id 1449727412) | Happier Than Ever | 595k |
+| für kenner | Billie Eilish – Lost Cause | Billie Eilish – Lost Cause (id 1449740502) | Happier Than Ever | 673k |
+| für kenner | Billie Eilish – xanny | Billie Eilish – xanny (id 655095922) | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? | 664k |
+| für kenner | Billie Eilish – Your Power | Billie Eilish – Your Power (id 1449740562) | Happier Than Ever | 756k |
+| für kenner | Billie Eilish – L'AMOUR DE MA VIE | Billie Eilish – L’AMOUR DE MA VIE (id 2801558082) | HIT ME HARD AND SOFT | 818k |
+| für kenner | Billie Eilish – TV | Billie Eilish – TV (id 1833875727) | Guitar Songs | 816k |
+| für kenner | Billie Eilish – Getting Older | Billie Eilish – Getting Older (id 1449727382) | Happier Than Ever | 690k |
+| für kenner | Billie Eilish – THE GREATEST | Billie Eilish – THE GREATEST (id 2801558072) | HIT ME HARD AND SOFT | 801k |
+| für kenner | Dua Lipa – Blow Your Mind (Mwah) | Dua Lipa – Blow Your Mind (Mwah) (id 3254510801) | Radical Optimism Tour Deutschland | 429k |
+| für kenner | Dua Lipa – Hotter Than Hell | Dua Lipa – Hotter Than Hell (id 3254510821) | Radical Optimism Tour Deutschland | 365k |
+| für kenner | Dua Lipa – Love Again | Dua Lipa – Love Again (id 1122003522) | Future Nostalgia | 510k |
+| für kenner | Dua Lipa – We're Good | Dua Lipa – We're Good (id 1240047592) | Future Nostalgia (The Moonlight Edition) | 342k |
+| für kenner | Dua Lipa – Illusion | Dua Lipa – Illusion (id 2773383751) | Radical Optimism | 347k |
+| für kenner | Dua Lipa – Pretty Please | Dua Lipa – Pretty Please (id 1122003502) | Future Nostalgia | 298k |
+| für kenner | The Weeknd – Wicked Games | The Weeknd – Wicked Games (id 62070468) | Trilogy | 788k |
+| für kenner | The Weeknd – Often | The Weeknd – Often (id 106506510) | Beauty Behind The Madness | 838k |
+| für kenner | The Weeknd – Heartless | The Weeknd – Heartless (id 908859832) | After Hours | 771k |
+| für kenner | The Weeknd – After Hours | The Weeknd – After Hours (id 908604652) | After Hours | 846k |
+| für kenner | The Weeknd – Sacrifice | The Weeknd – Sacrifice (id 1614228192) | Dawn FM | 758k |
+| für kenner | The Weeknd – Less Than Zero | The Weeknd – Less Than Zero (id 1614228292) | Dawn FM | 749k |
+| für kenner | The Weeknd – Pray For Me | The Weeknd – Pray For Me (id 456011702) | Pray For Me | 870k |
+| für kenner | The Weeknd – Popular | The Weeknd – Popular (From The Idol Vol. 1 Music from the HBO Original Series) (id 2321977215) | Popular (Music from the HBO Original Series) | 855k |
+| für kenner | The Weeknd – Timeless | The Weeknd – Timeless (id 3210598501) | Hurry Up Tomorrow | 923k |
+| für kenner | The Weeknd – In The Night | The Weeknd – In The Night (id 106506522) | Beauty Behind The Madness | 706k |
+| für kenner | Harry Styles – Kiwi | Harry Styles – Kiwi (id 360302001) | Harry Styles | 617k |
+| für kenner | Harry Styles – Lights Up | Harry Styles – Lights Up (id 830336942) | Fine Line | 576k |
+| für kenner | Harry Styles – Sweet Creature | Harry Styles – Sweet Creature (id 360301981) | Harry Styles | 642k |
+| für kenner | Harry Styles – Music For a Sushi Restaurant | Harry Styles – Music For a Sushi Restaurant (id 1756569567) | Harry's House | 663k |
+| für kenner | Harry Styles – Daylight | Harry Styles – Daylight (id 1756569607) | Harry's House | 635k |
+| für kenner | Harry Styles – Satellite | Harry Styles – Satellite (id 1756569667) | Harry's House | 742k |
+| für kenner | Harry Styles – Matilda | Harry Styles – Matilda (id 1756569627) | Harry's House | 801k |
+| für kenner | Harry Styles – Treat People With Kindness | Harry Styles – Treat People With Kindness (id 830337012) | Fine Line | 539k |
+| für kenner | Harry Styles – Carolina | Harry Styles – Carolina (id 360301961) | Harry Styles | 517k |
 
 ## Genres
 
 | Genre | Songs | Held back | Gone (kept) | Playlists |
 |---|---|---|---|---|
-| [rock](reports/genres/rock.md) | 974 | – | – | 13 |
-| [pop](reports/genres/pop.md) | 635 | – | 5 | 10 |
-| [electronic](reports/genres/electronic.md) | 433 | – | 10 | 8 |
-| [r&b](reports/genres/r-and-b.md) | 517 | – | – | 10 |
-| [alternative](reports/genres/alternative.md) | 1613 | – | 16 | 16 |
+| [rock](reports/genres/rock.md) | 1009 | – | – | 13 |
+| [pop](reports/genres/pop.md) | 807 | – | 5 | 10 |
+| [electronic](reports/genres/electronic.md) | 442 | – | 10 | 8 |
+| [r&b](reports/genres/r-and-b.md) | 542 | – | – | 10 |
+| [alternative](reports/genres/alternative.md) | 1658 | – | 16 | 16 |
 | [heavy metal](reports/genres/heavy-metal.md) | 741 | – | – | 10 |
-| [indie](reports/genres/indie.md) | 427 | – | – | 7 |
-| [classic rock](reports/genres/classic-rock.md) | 915 | – | – | 4 |
+| [indie](reports/genres/indie.md) | 450 | – | – | 7 |
+| [classic rock](reports/genres/classic-rock.md) | 928 | – | – | 4 |
 | [schlager](reports/genres/schlager.md) | 364 | – | – | 5 |
 | [ndw](reports/genres/ndw.md) | 198 | – | – | 7 |
 | [deutschpop](reports/genres/deutschpop.md) | 229 | – | – | 5 |
 | [deutschrock](reports/genres/deutschrock.md) | 292 | – | – | 3 |
 | [deutscher rap](reports/genres/deutscher-rap.md) | 299 | – | – | 5 |
 | [ballermann](reports/genres/ballermann.md) | 432 | – | – | 4 |
-| [partyhits](reports/genres/partyhits.md) | 534 | – | – | 6 |
-| [new wave](reports/genres/new-wave.md) | 357 | – | – | 5 |
+| [partyhits](reports/genres/partyhits.md) | 546 | – | – | 6 |
+| [new wave](reports/genres/new-wave.md) | 366 | – | – | 5 |
 | [goth](reports/genres/goth.md) | 348 | – | – | 6 |
 | [k-pop](reports/genres/k-pop.md) | 342 | – | – | 10 |
 | [hip-hop](reports/genres/hip-hop.md) | 396 | – | 6 | 10 |
 | [xmas](reports/genres/xmas.md) | 319 | – | – | 5 |
-| [für kenner](reports/genres/fuer-kenner.md) | 936 | – | – | 17 |
+| [für kenner](reports/genres/fuer-kenner.md) | 1196 | – | – | 17 |
 | [50s](reports/genres/50s.md) | 344 | 182 | – | 4 |
 | [60s](reports/genres/60s.md) | 481 | 152 | – | 7 |
 | [70s](reports/genres/70s.md) | 2204 | 951 | – | 7 |
-| [80s](reports/genres/80s.md) | 2890 | 709 | – | 7 |
-| [90s](reports/genres/90s.md) | 730 | 30 | 8 | 14 |
-| [2000+](reports/genres/2000-plus.md) | 1163 | 11 | – | 22 |
-| **Total** | **19113** | | | |
+| [80s](reports/genres/80s.md) | 2937 | 709 | – | 7 |
+| [90s](reports/genres/90s.md) | 859 | 31 | 8 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 1434 | 12 | – | 22 |
+| **Total** | **20163** | | | |
 
 ## Decade audit
 
 - **50s** — 526 songs, 65% in range (344/526, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 344, 1960s: 125, 1970s: 8, 1980s: 7, 1990s: 19, 2000s: 14, 2010s: 5
 - **60s** — 633 songs, 76% in range (481/633, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 481, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
 - **70s** — 3155 songs, 70% in range (2204/3155, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2204, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
-- **80s** — 3599 songs, 80% in range (2890/3599, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 78, 1980s: 2890, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
-- **90s** — 760 songs, 96% in range (730/760, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 730, 2000s: 13, 2010s: 4
-- **2000+** — 1174 songs, 99% in range (1163/1174, 0 without year) — 1970s: 1, 1990s: 10, 2000s: 503, 2010s: 401, 2020s: 259
+- **80s** — 3646 songs, 81% in range (2937/3646, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 78, 1980s: 2937, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
+- **90s** — 890 songs, 97% in range (859/890, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 859, 2000s: 14, 2010s: 4
+- **2000+** — 1446 songs, 99% in range (1434/1446, 0 without year) — 1970s: 1, 1990s: 11, 2000s: 618, 2010s: 507, 2020s: 309
 
 ## Top 25 open checks by popularity
 

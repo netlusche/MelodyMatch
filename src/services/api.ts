@@ -258,8 +258,25 @@ const effectiveRank = (s: Song): number =>
  * Draws `count` songs from one genre according to the difficulty.
  * Unweighted genres ("Für Kenner") are always drawn completely at random.
  */
+/**
+ * Artist damping: each song's weight is divided by (songs of its artist in this genre)^ARTIST_DAMPING.
+ * Without it, an artist with 48 songs (Pink Floyd in the 70s) showed up in ~3 of 4 games just
+ * because of the sheer number of songs. 0.75 (simulated): big catalogues count ~n^0.25 instead of n,
+ * popularity per game stays the same — 1.0 would let one-hit wonders dominate instead.
+ */
+const ARTIST_DAMPING = 0.75;
+const artistCounts = (songs: Song[]): Map<string, number> => {
+  const counts = new Map<string, number>();
+  for (const s of songs) counts.set(s.artist, (counts.get(s.artist) || 0) + 1);
+  return counts;
+};
+
 const drawFromGenre = (songs: Song[], count: number, difficulty: Difficulty, unweighted: boolean): Song[] => {
-  if (unweighted) return shuffleArray(songs).slice(0, count);
+  if (unweighted) {
+    // still random (no popularity), but big catalogues don't crowd out everyone else
+    const counts = artistCounts(songs);
+    return weightedSample(songs, count, s => 1 / counts.get(s.artist)! ** ARTIST_DAMPING);
+  }
   const { topShare, minTop, power, surprise } = DIFFICULTY_SETTINGS[difficulty];
   let candidates = songs;
   if (topShare < 1) {
@@ -267,7 +284,9 @@ const drawFromGenre = (songs: Song[], count: number, difficulty: Difficulty, unw
     candidates = [...songs].sort((a, b) => effectiveRank(b) - effectiveRank(a)).slice(0, topCount);
   }
   const surpriseCount = Math.round(count * surprise);
-  const weighted = weightedSample(candidates, count - surpriseCount, s => Math.max(effectiveRank(s), MIN_RANK) ** power);
+  const counts = artistCounts(candidates);
+  const weighted = weightedSample(candidates, count - surpriseCount,
+    s => Math.max(effectiveRank(s), MIN_RANK) ** power / counts.get(s.artist)! ** ARTIST_DAMPING);
   const picked = new Set(weighted);
   const extra = shuffleArray(candidates.filter(s => !picked.has(s))).slice(0, surpriseCount);
   return [...weighted, ...extra];

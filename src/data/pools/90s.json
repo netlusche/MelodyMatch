@@ -1,5 +1,14 @@
 [
   {
+    "id": 578475662,
+    "title": "17 Again",
+    "artist": "Eurythmics",
+    "album": "Peace (2018 Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b62b76cb8b5116d769b93a8e224485/500x500-000000-80-0-0.jpg",
+    "rank": 276504,
+    "year": 1999
+  },
+  {
     "id": 1065124,
     "title": "1916",
     "artist": "Motörhead",
@@ -63,6 +72,15 @@
     "year": 1993
   },
   {
+    "id": 985711432,
+    "title": "Acquiesce",
+    "artist": "Oasis",
+    "album": "The Masterplan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/814cdcaef232a4d317c7e732ca990636/500x500-000000-80-0-0.jpg",
+    "rank": 564927,
+    "year": 1995
+  },
+  {
     "id": 95292468,
     "title": "A.D.I.D.A.S.",
     "artist": "KoЯn",
@@ -70,6 +88,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/55e90ea4fd633256b90c27578b583f68/500x500-000000-80-0-0.jpg",
     "rank": 647058,
     "year": 1996
+  },
+  {
+    "id": 725476,
+    "title": "Aeroplane",
+    "artist": "Red Hot Chili Peppers",
+    "album": "One Hot Minute (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c180338f0287476b3cc2babdecfb2289/500x500-000000-80-0-0.jpg",
+    "rank": 691982,
+    "year": 1995
   },
   {
     "id": 585608782,
@@ -135,6 +162,24 @@
     "year": 1991
   },
   {
+    "id": 70466236,
+    "title": "All Apologies",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+    "rank": 657197,
+    "year": 1993
+  },
+  {
+    "id": 985721212,
+    "title": "All Around The World",
+    "artist": "Oasis",
+    "album": "Be Here Now",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/500x500-000000-80-0-0.jpg",
+    "rank": 527370,
+    "year": 1997
+  },
+  {
     "id": 85755976,
     "title": "All Cried Out",
     "artist": "Allure",
@@ -151,6 +196,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7856515f9e28265943f125fad02f63b1/500x500-000000-80-0-0.jpg",
     "rank": 790472,
     "year": 1996
+  },
+  {
+    "id": 15396989,
+    "title": "All I Have to Give",
+    "artist": "Backstreet Boys",
+    "album": "The Hits--Chapter One",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52f58f75fc623f6202d1825cc0081dcd/500x500-000000-80-0-0.jpg",
+    "rank": 580862,
+    "year": 1997
   },
   {
     "id": 922014,
@@ -216,6 +270,15 @@
     "year": 1999
   },
   {
+    "id": 89388957,
+    "title": "Almost Unreal",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 431522,
+    "year": 1993
+  },
+  {
     "id": 7314707,
     "title": "Alone",
     "artist": "Bee Gees",
@@ -234,6 +297,24 @@
     "year": 1994
   },
   {
+    "id": 1012940,
+    "title": "Always Be My Baby",
+    "artist": "Mariah Carey",
+    "album": "Daydream",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/500x500-000000-80-0-0.jpg",
+    "rank": 664275,
+    "year": 1995
+  },
+  {
+    "id": 12754196,
+    "title": "A Million Love Songs",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 359178,
+    "year": 1992
+  },
+  {
     "id": 3963789,
     "title": "Analogue Bubblebath",
     "artist": "Aphex Twin",
@@ -241,6 +322,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/398aea11fbce5eb2bd04596b7a75eb5c/500x500-000000-80-0-0.jpg",
     "rank": 114619,
     "year": 1993
+  },
+  {
+    "id": 549265772,
+    "title": "Aneurysm",
+    "artist": "Nirvana",
+    "album": "Incesticide",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6ca145561feaf750192c8c5a4eca1b38/500x500-000000-80-0-0.jpg",
+    "rank": 568401,
+    "year": 1991
   },
   {
     "id": 429149402,
@@ -315,6 +405,24 @@
     "year": 1997
   },
   {
+    "id": 725241,
+    "title": "Around the World",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Californication (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg",
+    "rank": 725245,
+    "year": 1999
+  },
+  {
+    "id": 15608664,
+    "title": "As Long as You Love Me",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back (European Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f5bf0b5232ddc0f8453c3014c83a592/500x500-000000-80-0-0.jpg",
+    "rank": 717064,
+    "year": 1997
+  },
+  {
     "id": 3963791,
     "title": "At Les",
     "artist": "Carl Craig",
@@ -376,6 +484,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8009c032df18acf91c651fa6001bb985/500x500-000000-80-0-0.jpg",
     "rank": 700190,
     "year": 1995
+  },
+  {
+    "id": 848872352,
+    "title": "Babe",
+    "artist": "Take That",
+    "album": "Everything Changes (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0068fc2123277ef700493d6fa6c0fc34/500x500-000000-80-0-0.jpg",
+    "rank": 350497,
+    "year": 1993
   },
   {
     "id": 3145500,
@@ -567,6 +684,15 @@
     "year": 1997
   },
   {
+    "id": 44133761,
+    "title": "Beetlebum",
+    "artist": "Blur",
+    "album": "Blur",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c171487c2b0cd14f12b015aa76304394/500x500-000000-80-0-0.jpg",
+    "rank": 563484,
+    "year": 1997
+  },
+  {
     "id": 2112294,
     "title": "Be Happy",
     "artist": "Mary J. Blige",
@@ -574,6 +700,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0853b7f17d197aa9549ded621d4c826d/500x500-000000-80-0-0.jpg",
     "rank": 509288,
     "year": 1994
+  },
+  {
+    "id": 3122982,
+    "title": "Being Boring",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 535589,
+    "year": 1990
   },
   {
     "id": 786717,
@@ -628,6 +763,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe6bb4fba9c1a3892e0dcacf5df5465e/500x500-000000-80-0-0.jpg",
     "rank": 636291,
     "year": 1994
+  },
+  {
+    "id": 3786418692,
+    "title": "Better the Devil You Know",
+    "artist": "Kylie Minogue",
+    "album": "Rhythm of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c9b75bff474592ea6b7037950c9b5bf4/500x500-000000-80-0-0.jpg",
+    "rank": 401724,
+    "year": 1990
   },
   {
     "id": 92720338,
@@ -891,6 +1035,15 @@
     "year": 1995
   },
   {
+    "id": 725800,
+    "title": "Breaking the Girl",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg",
+    "rank": 610827,
+    "year": 1991
+  },
+  {
     "id": 94613616,
     "title": "Break Stuff",
     "artist": "Limp Bizkit",
@@ -907,6 +1060,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/566d28d32080a6d82a2d4d145ea5ea7e/500x500-000000-80-0-0.jpg",
     "rank": 761328,
     "year": 1996
+  },
+  {
+    "id": 13791933,
+    "title": "Breed",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 712458,
+    "year": 1991
   },
   {
     "id": 582003,
@@ -990,6 +1152,15 @@
     "year": 1998
   },
   {
+    "id": 1911482177,
+    "title": "Butterfly",
+    "artist": "Mariah Carey",
+    "album": "Butterfly: 25th Anniversary Expanded Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df991f526239ebcfd6f09b646100565e/500x500-000000-80-0-0.jpg",
+    "rank": 433380,
+    "year": 1997
+  },
+  {
     "id": 87960517,
     "title": "California Love",
     "artist": "2Pac",
@@ -1053,6 +1224,15 @@
     "year": 1996
   },
   {
+    "id": 1057133,
+    "title": "Can't Let Go",
+    "artist": "Mariah Carey",
+    "album": "Emotions",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/13dcc11389c5e843c86dd85d9452e2a1/500x500-000000-80-0-0.jpg",
+    "rank": 354057,
+    "year": 1991
+  },
+  {
     "id": 1182150,
     "title": "Can't Stop This Thing We Started",
     "artist": "Bryan Adams",
@@ -1080,6 +1260,15 @@
     "year": 1994
   },
   {
+    "id": 1912808447,
+    "title": "Can You Forgive Her?",
+    "artist": "Pet Shop Boys",
+    "album": "Very (2018 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c36053b8275a30565149f703357c63a9/500x500-000000-80-0-0.jpg",
+    "rank": 332147,
+    "year": 1991
+  },
+  {
     "id": 61891432,
     "title": "Captain Jack",
     "artist": "Captain Jack",
@@ -1098,6 +1287,15 @@
     "year": 1998
   },
   {
+    "id": 985985942,
+    "title": "Champagne Supernova",
+    "artist": "Oasis",
+    "album": "Stop The Clocks",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/500x500-000000-80-0-0.jpg",
+    "rank": 736664,
+    "year": 1995
+  },
+  {
     "id": 910693,
     "title": "Changes",
     "artist": "2Pac",
@@ -1105,6 +1303,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/49856d92a31e284c7fe34b7971dba0b0/500x500-000000-80-0-0.jpg",
     "rank": 878014,
     "year": 1998
+  },
+  {
+    "id": 3102139,
+    "title": "Charmless Man",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 651261,
+    "year": 1995
   },
   {
     "id": 531967,
@@ -1152,6 +1359,24 @@
     "year": 1993
   },
   {
+    "id": 1523248572,
+    "title": "Church Of Your Heart",
+    "artist": "Roxette",
+    "album": "Joyride 30th Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1375eae126a3629004398d86a7519a00/500x500-000000-80-0-0.jpg",
+    "rank": 280398,
+    "year": 1991
+  },
+  {
+    "id": 2785951472,
+    "title": "Cigarettes & Alcohol",
+    "artist": "Oasis",
+    "album": "Definitely Maybe (30th Anniversary Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/62f871c0944ba89eb9308507de7b5cc1/500x500-000000-80-0-0.jpg",
+    "rank": 526623,
+    "year": 1994
+  },
+  {
     "id": 81105456,
     "title": "Circle of Life",
     "artist": "Elton John",
@@ -1159,6 +1384,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ec88571537fa93f94faed58875e729f7/500x500-000000-80-0-0.jpg",
     "rank": 520040,
     "year": 1994
+  },
+  {
+    "id": 505510202,
+    "title": "Civil War",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg",
+    "rank": 740714,
+    "year": 1991
   },
   {
     "id": 1169907,
@@ -1177,6 +1411,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dae8923f6ed33a9ea3368b2efdbeff55/500x500-000000-80-0-0.jpg",
     "rank": 598929,
     "year": 1996
+  },
+  {
+    "id": 3102133,
+    "title": "Coffee & TV",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 581585,
+    "year": 1999
   },
   {
     "id": 3893208,
@@ -1215,6 +1458,15 @@
     "year": 1994
   },
   {
+    "id": 3166606,
+    "title": "Come Undone",
+    "artist": "Duran Duran",
+    "album": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26e42a1a8eee2426482b026471cbc317/500x500-000000-80-0-0.jpg",
+    "rank": 690789,
+    "year": 1993
+  },
+  {
     "id": 116914200,
     "title": "Coming Back to Life",
     "artist": "Pink Floyd",
@@ -1231,6 +1483,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d9ad01bd9de95f5a8ed88ea31799c81c/500x500-000000-80-0-0.jpg",
     "rank": 675841,
     "year": 1995
+  },
+  {
+    "id": 3786096922,
+    "title": "Confide In Me",
+    "artist": "Kylie Minogue",
+    "album": "Hits +",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b07a1e32e7637ea3a2652a93d41d378a/500x500-000000-80-0-0.jpg",
+    "rank": 704895,
+    "year": 1994
   },
   {
     "id": 14639836,
@@ -1260,6 +1521,24 @@
     "year": 1994
   },
   {
+    "id": 12754197,
+    "title": "Could It Be Magic",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 378766,
+    "year": 1992
+  },
+  {
+    "id": 3102141,
+    "title": "Country House",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 614410,
+    "year": 1995
+  },
+  {
     "id": 984277,
     "title": "Cowboys",
     "artist": "Portishead",
@@ -1285,6 +1564,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/38a065da1b4efcb6e9ef41794ee220c2/500x500-000000-80-0-0.jpg",
     "rank": 463255,
     "year": 1990
+  },
+  {
+    "id": 3098307,
+    "title": "Crash! Boom! Bang!",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 521112,
+    "year": 1994
   },
   {
     "id": 582258,
@@ -1402,6 +1690,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
     "rank": 421800,
     "year": 1996
+  },
+  {
+    "id": 109187302,
+    "title": "Dark Is the Night for All",
+    "artist": "a-ha",
+    "album": "Memorial Beach (Deluxe Edition; 2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/83ba3fa684846b75eba774e9f1c9e50a/500x500-000000-80-0-0.jpg",
+    "rank": 332681,
+    "year": 1993
   },
   {
     "id": 10273980,
@@ -1593,6 +1890,15 @@
     "year": 1996
   },
   {
+    "id": 985721192,
+    "title": "Don't Go Away",
+    "artist": "Oasis",
+    "album": "Be Here Now",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/500x500-000000-80-0-0.jpg",
+    "rank": 563059,
+    "year": 1997
+  },
+  {
     "id": 772257,
     "title": "Don't Let Go (Love)",
     "artist": "En Vogue",
@@ -1656,6 +1962,24 @@
     "year": 1992
   },
   {
+    "id": 13791937,
+    "title": "Drain You",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 701339,
+    "year": 1991
+  },
+  {
+    "id": 99408470,
+    "title": "Dreamlover",
+    "artist": "Mariah Carey",
+    "album": "#1 to Infinity",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/608dcac5f547cd39e1caa441e64f33e8/500x500-000000-80-0-0.jpg",
+    "rank": 480438,
+    "year": 1993
+  },
+  {
     "id": 25574781,
     "title": "Dreams",
     "artist": "2 Brothers on the 4th Floor",
@@ -1681,6 +2005,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8f9e1252bb3ee900f342a2c83a378922/500x500-000000-80-0-0.jpg",
     "rank": 649774,
     "year": 1992
+  },
+  {
+    "id": 70466230,
+    "title": "Dumb",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+    "rank": 734098,
+    "year": 1993
   },
   {
     "id": 8164645,
@@ -1710,6 +2043,15 @@
     "year": 1993
   },
   {
+    "id": 3130442,
+    "title": "Electric Barbarella",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 259556,
+    "year": 1997
+  },
+  {
     "id": 121922430,
     "title": "Electrolite",
     "artist": "R.E.M.",
@@ -1726,6 +2068,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7afcacc90a6157f3cc4e4f8c6b95f3a6/500x500-000000-80-0-0.jpg",
     "rank": 405766,
     "year": 1996
+  },
+  {
+    "id": 1054624,
+    "title": "Emotions",
+    "artist": "Mariah Carey",
+    "album": "Emotions",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/13dcc11389c5e843c86dd85d9452e2a1/500x500-000000-80-0-0.jpg",
+    "rank": 576174,
+    "year": 1991
+  },
+  {
+    "id": 1283763542,
+    "title": "Endless Love 無盡的愛",
+    "artist": "Luther Vandross & Mariah Carey",
+    "album": "Top 10 Adertisement Songs (十大抒情精選)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89efa70969d9484de4850ef6c933074e/500x500-000000-80-0-0.jpg",
+    "rank": 36987,
+    "year": 1994
+  },
+  {
+    "id": 3102135,
+    "title": "End of a Century",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 399314,
+    "year": 1994
   },
   {
     "id": 4109156,
@@ -1762,6 +2131,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0209c35e7379d1533f6db3ce902de447/500x500-000000-80-0-0.jpg",
     "rank": 479124,
     "year": 1992
+  },
+  {
+    "id": 505510302,
+    "title": "Estranged",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg",
+    "rank": 696892,
+    "year": 1991
   },
   {
     "id": 14343465,
@@ -1827,6 +2205,15 @@
     "year": 1999
   },
   {
+    "id": 12754192,
+    "title": "Everything Changes",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 339453,
+    "year": 1993
+  },
+  {
     "id": 1895560297,
     "title": "Every You Every Me",
     "artist": "Placebo",
@@ -1863,6 +2250,15 @@
     "year": 1993
   },
   {
+    "id": 3098303,
+    "title": "Fading Like A Flower (Every Time You Leave)",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 622905,
+    "year": 1991
+  },
+  {
     "id": 138544263,
     "title": "Fake Plastic Trees",
     "artist": "Radiohead",
@@ -1879,6 +2275,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/07bce5d08c8e0fb246e64211fb8cea86/500x500-000000-80-0-0.jpg",
     "rank": 747199,
     "year": 1999
+  },
+  {
+    "id": 714269212,
+    "title": "Falling Into You",
+    "artist": "Céline Dion",
+    "album": "Falling into You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/348692abbdb9950a998c8d58cbba78b7/500x500-000000-80-0-0.jpg",
+    "rank": 471500,
+    "year": 1996
   },
   {
     "id": 596023,
@@ -2133,6 +2538,15 @@
     "year": 1995
   },
   {
+    "id": 1169685,
+    "title": "Garden Of Eden",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg",
+    "rank": 377784,
+    "year": 1991
+  },
+  {
     "id": 15627386,
     "title": "Genie In a Bottle",
     "artist": "Christina Aguilera",
@@ -2184,6 +2598,24 @@
     "album": "Dangerous",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/500x500-000000-80-0-0.jpg",
     "rank": 735353,
+    "year": 1991
+  },
+  {
+    "id": 725837,
+    "title": "Give It Away",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg",
+    "rank": 790816,
+    "year": 1991
+  },
+  {
+    "id": 3786419232,
+    "title": "Give Me Just a Little More Time",
+    "artist": "Kylie Minogue",
+    "album": "Let's Get to It",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/09668ff47e2167f7e4ce5bd42a439053/500x500-000000-80-0-0.jpg",
+    "rank": 156381,
     "year": 1991
   },
   {
@@ -2250,6 +2682,15 @@
     "year": 1997
   },
   {
+    "id": 3135706,
+    "title": "Goodbye",
+    "artist": "Spice Girls",
+    "album": "Forever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b0cbf02d23485527c29fc1039e4da138/500x500-000000-80-0-0.jpg",
+    "rank": 507845,
+    "year": 1998
+  },
+  {
     "id": 3103097,
     "title": "Goodnight Moon",
     "artist": "Shivaree",
@@ -2257,6 +2698,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0888589bff3da3fff5383fc4f188639a/500x500-000000-80-0-0.jpg",
     "rank": 786714,
     "year": 1999
+  },
+  {
+    "id": 2266871,
+    "title": "Goodnight Song",
+    "artist": "Tears for Fears",
+    "album": "Elemental",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/798541a8024eed902da5cea050ef94ed/500x500-000000-80-0-0.jpg",
+    "rank": 517607,
+    "year": 1993
   },
   {
     "id": 778429,
@@ -2302,6 +2752,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a376e9f750f2a16846c5d84f9af37a6d/500x500-000000-80-0-0.jpg",
     "rank": 657007,
     "year": 1999
+  },
+  {
+    "id": 7460106,
+    "title": "Go West",
+    "artist": "Pet Shop Boys",
+    "album": "Ultimate",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fd30a6de217305241a50ce904a87b07a/500x500-000000-80-0-0.jpg",
+    "rank": 726021,
+    "year": 1993
   },
   {
     "id": 3858775,
@@ -2421,6 +2880,15 @@
     "year": 1991
   },
   {
+    "id": 830200,
+    "title": "Heartbreaker (feat. JAŸ-Z)",
+    "artist": "Mariah Carey",
+    "album": "Rainbow",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f90495128acbb4808b6fe43ef12a3912/500x500-000000-80-0-0.jpg",
+    "rank": 759359,
+    "year": 1999
+  },
+  {
     "id": 70466227,
     "title": "Heart-Shaped Box",
     "artist": "Nirvana",
@@ -2473,6 +2941,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1a194bb4bb562b6be0b8224edbfb5620/500x500-000000-80-0-0.jpg",
     "rank": 754978,
     "year": 1994
+  },
+  {
+    "id": 596015,
+    "title": "Hero",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 784457,
+    "year": 1993
   },
   {
     "id": 3354176721,
@@ -2599,6 +3076,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df991f526239ebcfd6f09b646100565e/500x500-000000-80-0-0.jpg",
     "rank": 608870,
     "year": 1997
+  },
+  {
+    "id": 12754189,
+    "title": "How Deep Is Your Love",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 551869,
+    "year": 1996
+  },
+  {
+    "id": 89388951,
+    "title": "How Do You Do!",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 612409,
+    "year": 1992
   },
   {
     "id": 2629697122,
@@ -2799,6 +3294,15 @@
     "year": 1997
   },
   {
+    "id": 596012,
+    "title": "I'll Be There",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 525080,
+    "year": 1992
+  },
+  {
     "id": 769477,
     "title": "I'll Be There for You",
     "artist": "The Rembrandts",
@@ -2853,6 +3357,15 @@
     "year": 1997
   },
   {
+    "id": 629288,
+    "title": "I'm Your Angel (with Céline Dion)",
+    "artist": "R. Kelly",
+    "album": "The R. In R&B Collection: Volume 1",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7637895e982429854e76d654fbf0fc/500x500-000000-80-0-0.jpg",
+    "rank": 427594,
+    "year": 1998
+  },
+  {
     "id": 2795617,
     "title": "I'm Your Baby Tonight",
     "artist": "Whitney Houston",
@@ -2860,6 +3373,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
     "rank": 488926,
     "year": 1990
+  },
+  {
+    "id": 13791931,
+    "title": "In Bloom",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 772620,
+    "year": 1991
   },
   {
     "id": 3129749,
@@ -2988,6 +3510,15 @@
     "year": 1992
   },
   {
+    "id": 561826,
+    "title": "I Saved The World Today",
+    "artist": "Eurythmics",
+    "album": "Peace",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08c425865279376dd68e7bd941c1dc21/500x500-000000-80-0-0.jpg",
+    "rank": 557757,
+    "year": 1999
+  },
+  {
     "id": 2629694222,
     "title": "Isobel",
     "artist": "Björk",
@@ -3013,6 +3544,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b45b7a2c24f8481a976a15d98bb39784/500x500-000000-80-0-0.jpg",
     "rank": 679426,
     "year": 1991
+  },
+  {
+    "id": 3098301,
+    "title": "It Must Have Been Love (From the Film \"Pretty Woman\")",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 861281,
+    "year": 1990
+  },
+  {
+    "id": 12754195,
+    "title": "It Only Takes a Minute",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 268198,
+    "year": 1992
   },
   {
     "id": 3152715,
@@ -3420,6 +3969,15 @@
     "year": 1999
   },
   {
+    "id": 3087535,
+    "title": "Lazy Days",
+    "artist": "Robbie Williams",
+    "album": "Life Thru A Lens",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bbbf3f78a76b07b834ed7c0271b30be/500x500-000000-80-0-0.jpg",
+    "rank": 226663,
+    "year": 1997
+  },
+  {
     "id": 2293281,
     "title": "Learning To Fly",
     "artist": "Tom Petty and the Heartbreakers",
@@ -3463,6 +4021,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/269d141e05d38d3bad414f16b8f047fe/500x500-000000-80-0-0.jpg",
     "rank": 413696,
     "year": 1999
+  },
+  {
+    "id": 3087542,
+    "title": "Let Me Entertain You",
+    "artist": "Robbie Williams",
+    "album": "Life Thru A Lens",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bbbf3f78a76b07b834ed7c0271b30be/500x500-000000-80-0-0.jpg",
+    "rank": 592030,
+    "year": 1997
   },
   {
     "id": 15475937,
@@ -3528,6 +4095,15 @@
     "year": 1997
   },
   {
+    "id": 13791934,
+    "title": "Lithium",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 832921,
+    "year": 1991
+  },
+  {
     "id": 2157805,
     "title": "Little Fluffy Clouds",
     "artist": "The Orb",
@@ -3544,6 +4120,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3eea38adf5dae544c5d0f2498265308c/500x500-000000-80-0-0.jpg",
     "rank": 88635,
     "year": 1999
+  },
+  {
+    "id": 1169676,
+    "title": "Live And Let Die",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg",
+    "rank": 710540,
+    "year": 1991
+  },
+  {
+    "id": 987064552,
+    "title": "Live Forever",
+    "artist": "Oasis",
+    "album": "Definitely Maybe (Deluxe Edition Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/500x500-000000-80-0-0.jpg",
+    "rank": 687886,
+    "year": 1994
   },
   {
     "id": 2307304,
@@ -3672,6 +4266,15 @@
     "year": 1999
   },
   {
+    "id": 3133743,
+    "title": "Mama",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 500899,
+    "year": 1996
+  },
+  {
     "id": 434625962,
     "title": "Mambo No. 5 (a Little Bit of...)",
     "artist": "Lou Bega",
@@ -3771,6 +4374,15 @@
     "year": 1992
   },
   {
+    "id": 3099002,
+    "title": "Millennium",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 609750,
+    "year": 1998
+  },
+  {
     "id": 1143642,
     "title": "Mint Car",
     "artist": "The Cure",
@@ -3832,6 +4444,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/55053ac3f523c231fb7850e67731b9e6/500x500-000000-80-0-0.jpg",
     "rank": 679466,
     "year": 1992
+  },
+  {
+    "id": 985745772,
+    "title": "Morning Glory",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 616703,
+    "year": 1995
   },
   {
     "id": 662875,
@@ -3903,6 +4524,24 @@
     "album": "Da Funk",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a1056aeed9c91e28359836c6eb89793c/500x500-000000-80-0-0.jpg",
     "rank": 200823,
+    "year": 1995
+  },
+  {
+    "id": 596046,
+    "title": "My All",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 768879,
+    "year": 1997
+  },
+  {
+    "id": 725486,
+    "title": "My Friends",
+    "artist": "Red Hot Chili Peppers",
+    "album": "One Hot Minute (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c180338f0287476b3cc2babdecfb2289/500x500-000000-80-0-0.jpg",
+    "rank": 712700,
     "year": 1995
   },
   {
@@ -4032,6 +4671,15 @@
     "year": 1997
   },
   {
+    "id": 12754187,
+    "title": "Never Forget",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 475652,
+    "year": 1995
+  },
+  {
     "id": 864766,
     "title": "Night Crawler",
     "artist": "Judas Priest",
@@ -4111,6 +4759,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6265afe1813263a7b7e82fde2c9aa22c/500x500-000000-80-0-0.jpg",
     "rank": 655015,
     "year": 1992
+  },
+  {
+    "id": 3099001,
+    "title": "No Regrets",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 417019,
+    "year": 1998
   },
   {
     "id": 1075781,
@@ -4257,6 +4914,15 @@
     "year": 1993
   },
   {
+    "id": 7703617,
+    "title": "Old Before I Die",
+    "artist": "Robbie Williams",
+    "album": "In And Out Of Consciousness: Greatest Hits 1990 - 2010",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be6eff1549d39e792a908ae64444006a/500x500-000000-80-0-0.jpg",
+    "rank": 277571,
+    "year": 1997
+  },
+  {
     "id": 14343282,
     "title": "One",
     "artist": "U2",
@@ -4290,6 +4956,15 @@
     "album": "Relish",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6fcf1bc7b0971b8718c51a73b33ca5e1/500x500-000000-80-0-0.jpg",
     "rank": 843075,
+    "year": 1995
+  },
+  {
+    "id": 1013811,
+    "title": "One Sweet Day",
+    "artist": "Mariah Carey",
+    "album": "Daydream",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/500x500-000000-80-0-0.jpg",
+    "rank": 641608,
     "year": 1995
   },
   {
@@ -4419,6 +5094,15 @@
     "year": 1991
   },
   {
+    "id": 725249,
+    "title": "Parallel Universe",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Californication (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg",
+    "rank": 729313,
+    "year": 1999
+  },
+  {
     "id": 138539973,
     "title": "Paranoid Android",
     "artist": "Radiohead",
@@ -4435,6 +5119,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
     "rank": 554939,
     "year": 1994
+  },
+  {
+    "id": 70466233,
+    "title": "Pennyroyal Tea",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+    "rank": 527587,
+    "year": 1993
   },
   {
     "id": 3100807,
@@ -4491,6 +5184,15 @@
     "year": 1990
   },
   {
+    "id": 13791935,
+    "title": "Polly",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 702000,
+    "year": 1991
+  },
+  {
     "id": 938197,
     "title": "Polyesterday",
     "artist": "GusGus",
@@ -4516,6 +5218,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/967d9ff8976b791a63520d3e9742b517/500x500-000000-80-0-0.jpg",
     "rank": 774776,
     "year": 1996
+  },
+  {
+    "id": 4762933,
+    "title": "Pour que tu m'aimes encore",
+    "artist": "Céline Dion",
+    "album": "D'eux - Édition 15ème Anniversaire",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc5cd6526b7b34cfc0eb5a6ed46b5524/500x500-000000-80-0-0.jpg",
+    "rank": 966289,
+    "year": 1995
+  },
+  {
+    "id": 12754190,
+    "title": "Pray",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 389526,
+    "year": 1993
   },
   {
     "id": 137233982,
@@ -4588,6 +5308,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0209c35e7379d1533f6db3ce902de447/500x500-000000-80-0-0.jpg",
     "rank": 450281,
     "year": 1992
+  },
+  {
+    "id": 1014183,
+    "title": "Raoul and the Kings of Spain",
+    "artist": "Tears for Fears",
+    "album": "Raoul and The Kings of Spain",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9e0ad3c2e8e1c31c2d4717818d2de91/500x500-000000-80-0-0.jpg",
+    "rank": 453749,
+    "year": 1995
   },
   {
     "id": 70466228,
@@ -4671,6 +5400,15 @@
     "year": 1997
   },
   {
+    "id": 12754191,
+    "title": "Relight My Fire",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 437702,
+    "year": 1993
+  },
+  {
     "id": 15593563,
     "title": "Remember the Time",
     "artist": "Michael Jackson",
@@ -4743,6 +5481,15 @@
     "year": 1997
   },
   {
+    "id": 725320,
+    "title": "Road Trippin'",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Californication (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg",
+    "rank": 751770,
+    "year": 1999
+  },
+  {
     "id": 882408,
     "title": "Roll To Me",
     "artist": "Del Amitri",
@@ -4804,6 +5551,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/518b3872eb41d98ca9c78edf4e55c8f7/500x500-000000-80-0-0.jpg",
     "rank": 792079,
     "year": 1992
+  },
+  {
+    "id": 89388979,
+    "title": "Run to You",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 379003,
+    "year": 1994
   },
   {
     "id": 7675406,
@@ -4887,6 +5643,15 @@
     "year": 1999
   },
   {
+    "id": 3133739,
+    "title": "Say You'll Be There",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 647029,
+    "year": 1996
+  },
+  {
     "id": 725254,
     "title": "Scar Tissue",
     "artist": "Red Hot Chili Peppers",
@@ -4930,6 +5695,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d7f7f64179ad3549bdb94270c4649a63/500x500-000000-80-0-0.jpg",
     "rank": 559273,
     "year": 1990
+  },
+  {
+    "id": 3147742,
+    "title": "Se a Vida E",
+    "artist": "Pet Shop Boys",
+    "album": "PopArt: The Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dfc1edc4b84659467b3b2bd556de7fc7/500x500-000000-80-0-0.jpg",
+    "rank": 378676,
+    "year": 1996
   },
   {
     "id": 775609,
@@ -5004,6 +5778,15 @@
     "year": 1998
   },
   {
+    "id": 985979392,
+    "title": "Shakermaker",
+    "artist": "Oasis",
+    "album": "Definitely Maybe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/500x500-000000-80-0-0.jpg",
+    "rank": 389331,
+    "year": 1994
+  },
+  {
     "id": 678045,
     "title": "She",
     "artist": "Green Day",
@@ -5031,6 +5814,15 @@
     "year": 1992
   },
   {
+    "id": 3099009,
+    "title": "She's The One",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 724951,
+    "year": 1998
+  },
+  {
     "id": 4288219,
     "title": "Shimmy Shimmy Ya",
     "artist": "Ol' Dirty Bastard",
@@ -5049,6 +5841,15 @@
     "year": 1991
   },
   {
+    "id": 3786418752,
+    "title": "Shocked",
+    "artist": "Kylie Minogue",
+    "album": "Rhythm of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c9b75bff474592ea6b7037950c9b5bf4/500x500-000000-80-0-0.jpg",
+    "rank": 180971,
+    "year": 1990
+  },
+  {
     "id": 1044157,
     "title": "Shook Ones, Pt. II",
     "artist": "Mobb Deep",
@@ -5065,6 +5866,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/31d699a638ac32ba2100a993f5e69dce/500x500-000000-80-0-0.jpg",
     "rank": 600816,
     "year": 1994
+  },
+  {
+    "id": 13141171,
+    "title": "Show Me the Meaning of Being Lonely",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/500x500-000000-80-0-0.jpg",
+    "rank": 684015,
+    "year": 1999
   },
   {
     "id": 477587662,
@@ -5103,6 +5913,15 @@
     "year": 1997
   },
   {
+    "id": 119519234,
+    "title": "Since I Don't Have You",
+    "artist": "Guns N' Roses",
+    "album": "The Spaghetti Incident?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7d2814d6c110b68afb3efd5573624666/500x500-000000-80-0-0.jpg",
+    "rank": 636057,
+    "year": 1993
+  },
+  {
     "id": 3134928,
     "title": "Sitting Down Here",
     "artist": "Lene Marlin",
@@ -5112,6 +5931,15 @@
     "year": 1999
   },
   {
+    "id": 3355885621,
+    "title": "Sleeping In My Car",
+    "artist": "Roxette",
+    "album": "Crash! Boom! Bang! 30th Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/161a7c1f45524bf001ce73a5ff3962c5/500x500-000000-80-0-0.jpg",
+    "rank": 452634,
+    "year": 1993
+  },
+  {
     "id": 15176223,
     "title": "Sleep Now In the Fire",
     "artist": "Rage Against the Machine",
@@ -5119,6 +5947,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2cec0fa04bf4fe49a6ad539ddfbae77d/500x500-000000-80-0-0.jpg",
     "rank": 618583,
     "year": 1999
+  },
+  {
+    "id": 529900461,
+    "title": "Sliver",
+    "artist": "Nirvana",
+    "album": "Nirvana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/500x500-000000-80-0-0.jpg",
+    "rank": 520164,
+    "year": 1990
   },
   {
     "id": 13791930,
@@ -5166,6 +6003,24 @@
     "year": 1993
   },
   {
+    "id": 3122981,
+    "title": "So Hard",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 364183,
+    "year": 1990
+  },
+  {
+    "id": 1056637,
+    "title": "Someday",
+    "artist": "Mariah Carey",
+    "album": "Mariah Carey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6842e0e44e02fae9cc5bfa666ffe435/500x500-000000-80-0-0.jpg",
+    "rank": 419453,
+    "year": 1990
+  },
+  {
     "id": 538586972,
     "title": "Someday I'll Be Saturday Night",
     "artist": "Bon Jovi",
@@ -5175,6 +6030,15 @@
     "year": 1994
   },
   {
+    "id": 985745742,
+    "title": "Some Might Say",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 570701,
+    "year": 1995
+  },
+  {
     "id": 1999271067,
     "title": "Something About The Way You Look Tonight",
     "artist": "Elton John",
@@ -5182,6 +6046,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4b153a543cd5f14e3264af3fe1c4404c/500x500-000000-80-0-0.jpg",
     "rank": 505134,
     "year": 1997
+  },
+  {
+    "id": 13791941,
+    "title": "Something In The Way",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 815212,
+    "year": 1991
   },
   {
     "id": 540177,
@@ -5211,6 +6084,15 @@
     "year": 1998
   },
   {
+    "id": 785207,
+    "title": "Soul to Squeeze",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3f1bee87b1d5d1313641762f375a3fb/500x500-000000-80-0-0.jpg",
+    "rank": 623933,
+    "year": 1993
+  },
+  {
     "id": 982648,
     "title": "Sour Times",
     "artist": "Portishead",
@@ -5218,6 +6100,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5942b88996f33c82790023d5d99395d3/500x500-000000-80-0-0.jpg",
     "rank": 635173,
     "year": 1994
+  },
+  {
+    "id": 3098304,
+    "title": "Spending My Time",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 709603,
+    "year": 1991
+  },
+  {
+    "id": 3134155,
+    "title": "Spice Up Your Life",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 646559,
+    "year": 1997
   },
   {
     "id": 70996748,
@@ -5292,6 +6192,15 @@
     "year": 1999
   },
   {
+    "id": 3786418702,
+    "title": "Step Back in Time",
+    "artist": "Kylie Minogue",
+    "album": "Rhythm of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c9b75bff474592ea6b7037950c9b5bf4/500x500-000000-80-0-0.jpg",
+    "rank": 236100,
+    "year": 1990
+  },
+  {
     "id": 428849902,
     "title": "Step On",
     "artist": "Happy Mondays",
@@ -5306,7 +6215,7 @@
     "artist": "Big Pun",
     "album": "Capital Punishment",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b314d2ddc5fba003b504475adbe8f8d8/500x500-000000-80-0-0.jpg",
-    "rank": 605913,
+    "rank": 642055,
     "year": 1998
   },
   {
@@ -5317,6 +6226,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e90118319cd2ca4c7cdbae4cfe847d05/500x500-000000-80-0-0.jpg",
     "rank": 438954,
     "year": 1995
+  },
+  {
+    "id": 3134156,
+    "title": "Stop",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 586714,
+    "year": 1997
   },
   {
     "id": 8164643,
@@ -5355,6 +6273,15 @@
     "year": 1990
   },
   {
+    "id": 3099000,
+    "title": "Strong",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 436115,
+    "year": 1998
+  },
+  {
     "id": 786748,
     "title": "Strong Enough",
     "artist": "Cher",
@@ -5362,6 +6289,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/af263778ad6ef2f3f5be381292ed02a8/500x500-000000-80-0-0.jpg",
     "rank": 690061,
     "year": 1998
+  },
+  {
+    "id": 725813,
+    "title": "Suck My Kiss",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg",
+    "rank": 655658,
+    "year": 1991
   },
   {
     "id": 70996746,
@@ -5380,6 +6316,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab5c531e608be415c1efcf2877c66c5a/500x500-000000-80-0-0.jpg",
     "rank": 507067,
     "year": 1992
+  },
+  {
+    "id": 985938122,
+    "title": "Supersonic",
+    "artist": "Oasis",
+    "album": "Supersonic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c1c6ebb93069d1a4781a27e47cb5b0c5/500x500-000000-80-0-0.jpg",
+    "rank": 821583,
+    "year": 1994
+  },
+  {
+    "id": 12754194,
+    "title": "Sure",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 247746,
+    "year": 1994
   },
   {
     "id": 4197812,
@@ -5415,6 +6369,15 @@
     "album": "Symbolic (Remastered Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d3d936848e43937c0e8fe3d436e422f/500x500-000000-80-0-0.jpg",
     "rank": 324069,
+    "year": 1994
+  },
+  {
+    "id": 1091041642,
+    "title": "Sympathy For The Devil",
+    "artist": "Guns N' Roses",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e4598a2fe01c6f65b0a2520aec20656e/500x500-000000-80-0-0.jpg",
+    "rank": 635647,
     "year": 1994
   },
   {
@@ -5463,6 +6426,15 @@
     "year": 1995
   },
   {
+    "id": 38442111,
+    "title": "Tender",
+    "artist": "Blur",
+    "album": "13 (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8ca3605465df71d54cd5204b7d2a38f/500x500-000000-80-0-0.jpg",
+    "rank": 508462,
+    "year": 1999
+  },
+  {
     "id": 2851464,
     "title": "Territory",
     "artist": "Sepultura",
@@ -5479,6 +6451,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2cec0fa04bf4fe49a6ad539ddfbae77d/500x500-000000-80-0-0.jpg",
     "rank": 564003,
     "year": 1999
+  },
+  {
+    "id": 15178434,
+    "title": "Thank God I Found You (feat. Joe & 98°)",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/44ac4180a7b09eff8c9be3cc70d99dfb/500x500-000000-80-0-0.jpg",
+    "rank": 406302,
+    "year": 1998
   },
   {
     "id": 779009,
@@ -5524,6 +6505,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ecff532dd84c6538099b58baefccb8fb/500x500-000000-80-0-0.jpg",
     "rank": 558447,
     "year": 1999
+  },
+  {
+    "id": 89388959,
+    "title": "The Big L.",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 416365,
+    "year": 1991
   },
   {
     "id": 2104708077,
@@ -5661,6 +6651,15 @@
     "year": 1996
   },
   {
+    "id": 70627953,
+    "title": "The Power of Love",
+    "artist": "Céline Dion",
+    "album": "The Colour Of My Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ce8408b33a172ca9ccefed1b5f7dec9/500x500-000000-80-0-0.jpg",
+    "rank": 808526,
+    "year": 1993
+  },
+  {
     "id": 2803643,
     "title": "The Rain (Supa Dupa Fly)",
     "artist": "Missy Elliott",
@@ -5668,6 +6667,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b51ae3d912667b9ca2b948c1699d8866/500x500-000000-80-0-0.jpg",
     "rank": 509319,
     "year": 1997
+  },
+  {
+    "id": 44134181,
+    "title": "There's No Other Way",
+    "artist": "Blur",
+    "album": "Leisure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abd1f1ada503a2fe6dc67246f19927b2/500x500-000000-80-0-0.jpg",
+    "rank": 494020,
+    "year": 1991
   },
   {
     "id": 61419158,
@@ -5733,6 +6741,15 @@
     "year": 1991
   },
   {
+    "id": 3102132,
+    "title": "The Universal",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 516550,
+    "year": 1995
+  },
+  {
     "id": 8164642,
     "title": "They Don't Care About Us",
     "artist": "Michael Jackson",
@@ -5740,6 +6757,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
     "rank": 676349,
     "year": 1995
+  },
+  {
+    "id": 70627955,
+    "title": "Think Twice",
+    "artist": "Céline Dion",
+    "album": "The Colour Of My Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ce8408b33a172ca9ccefed1b5f7dec9/500x500-000000-80-0-0.jpg",
+    "rank": 619907,
+    "year": 1993
   },
   {
     "id": 62738625,
@@ -5767,6 +6793,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/da95768f4665d49f198ddab137d128a7/500x500-000000-80-0-0.jpg",
     "rank": 569241,
     "year": 1995
+  },
+  {
+    "id": 3102144,
+    "title": "This Is a Low",
+    "artist": "Blur",
+    "album": "Blur: The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
+    "rank": 347887,
+    "year": 1994
   },
   {
     "id": 2522953,
@@ -5841,6 +6876,15 @@
     "year": 1997
   },
   {
+    "id": 619757092,
+    "title": "To Love You More",
+    "artist": "Céline Dion",
+    "album": "The Very Best of Celine Dion",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d9aefbd2f8e649216eeb315fb427925/500x500-000000-80-0-0.jpg",
+    "rank": 610990,
+    "year": 1995
+  },
+  {
     "id": 62791734,
     "title": "Tonight, Tonight",
     "artist": "The Smashing Pumpkins",
@@ -5848,6 +6892,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/604cf65ac87ccca2870943a04b26e95e/500x500-000000-80-0-0.jpg",
     "rank": 693240,
     "year": 1995
+  },
+  {
+    "id": 3134157,
+    "title": "Too Much",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 502775,
+    "year": 1997
+  },
+  {
+    "id": 3166601,
+    "title": "Too Much Information",
+    "artist": "Duran Duran",
+    "album": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26e42a1a8eee2426482b026471cbc317/500x500-000000-80-0-0.jpg",
+    "rank": 292950,
+    "year": 1993
   },
   {
     "id": 4092326081,
@@ -6039,6 +7101,24 @@
     "year": 1990
   },
   {
+    "id": 596011,
+    "title": "Vision of Love",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 505647,
+    "year": 1990
+  },
+  {
+    "id": 3134163,
+    "title": "Viva Forever",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 672039,
+    "year": 1997
+  },
+  {
     "id": 723903,
     "title": "Vogue",
     "artist": "Madonna",
@@ -6201,6 +7281,24 @@
     "year": 1998
   },
   {
+    "id": 4274208,
+    "title": "We've Got It Goin' On",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet Boys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b5aee6dcf462365a328d9dd8c97bd4b/500x500-000000-80-0-0.jpg",
+    "rank": 632780,
+    "year": 1995
+  },
+  {
+    "id": 985704102,
+    "title": "Whatever",
+    "artist": "Oasis",
+    "album": "Whatever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0e51f92cce37282970086d1f639fe9e5/500x500-000000-80-0-0.jpg",
+    "rank": 752291,
+    "year": 1994
+  },
+  {
     "id": 3136316,
     "title": "Whatever You Want",
     "artist": "Tina Turner",
@@ -6264,6 +7362,15 @@
     "year": 1999
   },
   {
+    "id": 835549232,
+    "title": "Where Did You Sleep Last Night'",
+    "artist": "Nirvana",
+    "album": "Palladium, Hollywood 1990",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8cb7cdfb9f6659a5afe8f22edd0498f/500x500-000000-80-0-0.jpg",
+    "rank": 223887,
+    "year": 1994
+  },
+  {
     "id": 1158915,
     "title": "Where It's At",
     "artist": "Beck",
@@ -6280,6 +7387,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/42a52b79682eaac37bef1192dc2f62cc/500x500-000000-80-0-0.jpg",
     "rank": 542195,
     "year": 1999
+  },
+  {
+    "id": 3122983,
+    "title": "Where the Streets Have No Name / I Can't Take My Eyes off You (Medley)",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 378991,
+    "year": 1991
+  },
+  {
+    "id": 68927080,
+    "title": "Where the Wild Roses Grow",
+    "artist": "Nick Cave & The Bad Seeds",
+    "album": "The Best of...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c7839056a5f7ca7038cbec8f5af7344/500x500-000000-80-0-0.jpg",
+    "rank": 639407,
+    "year": 1995
   },
   {
     "id": 1483825252,
@@ -6363,6 +7488,15 @@
     "year": 1990
   },
   {
+    "id": 89388953,
+    "title": "Wish I Could Fly",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 535353,
+    "year": 1999
+  },
+  {
     "id": 3104924,
     "title": "Witch Doctor",
     "artist": "Cartoons",
@@ -6397,6 +7531,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
     "rank": 443044,
     "year": 1993
+  },
+  {
+    "id": 985745702,
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 988464,
+    "year": 1995
   },
   {
     "id": 3589948,
@@ -6444,6 +7587,15 @@
     "year": 1992
   },
   {
+    "id": 505510222,
+    "title": "Yesterdays",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg",
+    "rank": 592568,
+    "year": 1991
+  },
+  {
     "id": 8164649,
     "title": "You Are Not Alone",
     "artist": "Michael Jackson",
@@ -6487,6 +7639,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ff5ad8759214769ed6dc0e045d59e391/500x500-000000-80-0-0.jpg",
     "rank": 684718,
     "year": 1998
+  },
+  {
+    "id": 126423985,
+    "title": "You Don't Understand Me",
+    "artist": "Roxette",
+    "album": "Don't Bore Us - Get to the Chorus! Roxette's Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c08b88c24e097206630a3e46bccfcb/500x500-000000-80-0-0.jpg",
+    "rank": 401630,
+    "year": 1995
   },
   {
     "id": 2441438,

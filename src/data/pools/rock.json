@@ -189,6 +189,15 @@
     "year": 1968
   },
   {
+    "id": 70466236,
+    "title": "All Apologies",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+    "rank": 657197,
+    "year": 1993
+  },
+  {
     "id": 3786363902,
     "title": "All Day And All Of The Night",
     "artist": "The Kinks",
@@ -405,6 +414,15 @@
     "year": 2013
   },
   {
+    "id": 70322134,
+    "title": "Arabella",
+    "artist": "Arctic Monkeys",
+    "album": "AM",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg",
+    "rank": 731001,
+    "year": 2013
+  },
+  {
     "id": 3107395,
     "title": "Are You Gonna Go My Way",
     "artist": "Lenny Kravitz",
@@ -412,6 +430,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/92fc3b56541e6af90105452f8e3cf510/500x500-000000-80-0-0.jpg",
     "rank": 852266,
     "year": 1993
+  },
+  {
+    "id": 725241,
+    "title": "Around the World",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Californication (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg",
+    "rank": 725245,
+    "year": 1999
   },
   {
     "id": 3460072291,
@@ -620,6 +647,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b3c13f6fddafdab5e9325888ba565e02/500x500-000000-80-0-0.jpg",
     "rank": 859552,
     "year": 1987
+  },
+  {
+    "id": 44133761,
+    "title": "Beetlebum",
+    "artist": "Blur",
+    "album": "Blur",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c171487c2b0cd14f12b015aa76304394/500x500-000000-80-0-0.jpg",
+    "rank": 563484,
+    "year": 1997
   },
   {
     "id": 3819914,
@@ -1019,6 +1055,15 @@
     "year": 2000
   },
   {
+    "id": 4315378,
+    "title": "Brianstorm",
+    "artist": "Arctic Monkeys",
+    "album": "Favourite Worst Nightmare",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d7a4f9f1af8736457de34f28d50ef496/500x500-000000-80-0-0.jpg",
+    "rank": 686436,
+    "year": 2007
+  },
+  {
     "id": 2929629481,
     "title": "Bright Lights",
     "artist": "The Killers",
@@ -1379,6 +1424,15 @@
     "year": 2021
   },
   {
+    "id": 985985942,
+    "title": "Champagne Supernova",
+    "artist": "Oasis",
+    "album": "Stop The Clocks",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/500x500-000000-80-0-0.jpg",
+    "rank": 736664,
+    "year": 1995
+  },
+  {
     "id": 846705,
     "title": "Change (In the House of Flies)",
     "artist": "Deftones",
@@ -1431,6 +1485,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9a26018a2c9bf0eed86e6c5ae6b3decb/500x500-000000-80-0-0.jpg",
     "rank": 940438,
     "year": 2001
+  },
+  {
+    "id": 505510202,
+    "title": "Civil War",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg",
+    "rank": 740714,
+    "year": 1991
   },
   {
     "id": 3100444,
@@ -1640,6 +1703,15 @@
     "year": 1993
   },
   {
+    "id": 4315578,
+    "title": "Crying Lightning",
+    "artist": "Arctic Monkeys",
+    "album": "Humbug",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/13cdeb23547351f3ea543a2f5b4b9a4b/500x500-000000-80-0-0.jpg",
+    "rank": 641985,
+    "year": 2009
+  },
+  {
     "id": 626119,
     "title": "Cum on Feel the Noize",
     "artist": "Quiet Riot",
@@ -1728,6 +1800,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6e794cfb1ce8ea70b19002be6bf31877/500x500-000000-80-0-0.jpg",
     "rank": 572073,
     "year": 2024
+  },
+  {
+    "id": 126534873,
+    "title": "Dark Necessities",
+    "artist": "Red Hot Chili Peppers",
+    "album": "The Getaway",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d7eaff95342162e1e346dc8407be5d6/500x500-000000-80-0-0.jpg",
+    "rank": 813284,
+    "year": 2016
   },
   {
     "id": 116348614,
@@ -2027,6 +2108,15 @@
     "year": 1977
   },
   {
+    "id": 89388945,
+    "title": "Dressed for Success",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 492383,
+    "year": 1988
+  },
+  {
     "id": 14876844,
     "title": "Drive",
     "artist": "Incubus",
@@ -2196,6 +2286,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4b833c9a27e8b9e6522037ce94db6658/500x500-000000-80-0-0.jpg",
     "rank": 587897,
     "year": 1978
+  },
+  {
+    "id": 505510302,
+    "title": "Estranged",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg",
+    "rank": 696892,
+    "year": 1991
   },
   {
     "id": 3474066131,
@@ -2522,6 +2621,15 @@
     "year": 2026
   },
   {
+    "id": 3106505,
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a1a3e7c5e46b5f763328d95431ac19a/500x500-000000-80-0-0.jpg",
+    "rank": 907858,
+    "year": 2005
+  },
+  {
     "id": 3558617401,
     "title": "F**K EVERYONE",
     "artist": "Lola Young",
@@ -2835,6 +2943,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/500x500-000000-80-0-0.jpg",
     "rank": 743006,
     "year": 1969
+  },
+  {
+    "id": 725837,
+    "title": "Give It Away",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg",
+    "rank": 790816,
+    "year": 1991
   },
   {
     "id": 7634975,
@@ -3159,6 +3276,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4a02dc7a24f69c0407ace18d486fc51b/500x500-000000-80-0-0.jpg",
     "rank": 649821,
     "year": 1979
+  },
+  {
+    "id": 70466227,
+    "title": "Heart-Shaped Box",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+    "rank": 792382,
+    "year": 1993
   },
   {
     "id": 552379902,
@@ -3746,6 +3872,15 @@
     "year": 1968
   },
   {
+    "id": 13791931,
+    "title": "In Bloom",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 772620,
+    "year": 1991
+  },
+  {
     "id": 3516066551,
     "title": "infinite source",
     "artist": "Deftones",
@@ -3753,6 +3888,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c4ba2ef789f09b0ac549867d97f4a229/500x500-000000-80-0-0.jpg",
     "rank": 604577,
     "year": 2025
+  },
+  {
+    "id": 3098838,
+    "title": "In My Place",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg",
+    "rank": 809984,
+    "year": 2002
   },
   {
     "id": 3907803,
@@ -4448,6 +4592,15 @@
     "year": 1972
   },
   {
+    "id": 13791934,
+    "title": "Lithium",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+    "rank": 832921,
+    "year": 1991
+  },
+  {
     "id": 664456,
     "title": "Little Lies",
     "artist": "Fleetwood Mac",
@@ -4455,6 +4608,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/500x500-000000-80-0-0.jpg",
     "rank": 704115,
     "year": 1987
+  },
+  {
+    "id": 1169676,
+    "title": "Live And Let Die",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg",
+    "rank": 710540,
+    "year": 1991
+  },
+  {
+    "id": 987064552,
+    "title": "Live Forever",
+    "artist": "Oasis",
+    "album": "Definitely Maybe (Deluxe Edition Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/500x500-000000-80-0-0.jpg",
+    "rank": 687886,
+    "year": 1994
   },
   {
     "id": 557641,
@@ -4653,6 +4824,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/208a900f6c47fd56f8aba1bf4d57b4d8/500x500-000000-80-0-0.jpg",
     "rank": 419457,
     "year": 2022
+  },
+  {
+    "id": 985985812,
+    "title": "Lyla",
+    "artist": "Oasis",
+    "album": "Stop The Clocks",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/500x500-000000-80-0-0.jpg",
+    "rank": 474404,
+    "year": 2005
   },
   {
     "id": 1721650727,
@@ -5168,6 +5348,15 @@
     "year": 2024
   },
   {
+    "id": 518458112,
+    "title": "Nightrain",
+    "artist": "Guns N' Roses",
+    "album": "Appetite For Destruction (Super Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg",
+    "rank": 605938,
+    "year": 1987
+  },
+  {
     "id": 366450991,
     "title": "Nights In White Satin",
     "artist": "The Moody Blues",
@@ -5256,6 +5445,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a4d41f829fac22196b44e97824ee9180/500x500-000000-80-0-0.jpg",
     "rank": 500842,
     "year": 2008
+  },
+  {
+    "id": 1169683,
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg",
+    "rank": 918299,
+    "year": 1991
   },
   {
     "id": 2522288451,
@@ -5535,6 +5733,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b3fe97d9d91e86f8a454bfa2bc275bc6/500x500-000000-80-0-0.jpg",
     "rank": 398475,
     "year": 2022
+  },
+  {
+    "id": 1091041532,
+    "title": "Patience",
+    "artist": "Guns N' Roses",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e4598a2fe01c6f65b0a2520aec20656e/500x500-000000-80-0-0.jpg",
+    "rank": 765119,
+    "year": 1988
   },
   {
     "id": 3614150,
@@ -5862,6 +6069,15 @@
     "year": 1993
   },
   {
+    "id": 1109956,
+    "title": "Read My Mind",
+    "artist": "The Killers",
+    "album": "Sam's Town",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/500x500-000000-80-0-0.jpg",
+    "rank": 638771,
+    "year": 2006
+  },
+  {
     "id": 994557,
     "title": "Ready to Go",
     "artist": "Republica",
@@ -6174,6 +6390,15 @@
     "album": "AM",
     "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg",
     "rank": 856906,
+    "year": 2012
+  },
+  {
+    "id": 60741563,
+    "title": "Runaways",
+    "artist": "The Killers",
+    "album": "Battle Born",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/30777e3d096f15fac51251b78d7a6dc5/500x500-000000-80-0-0.jpg",
+    "rank": 534335,
     "year": 2012
   },
   {
@@ -6627,6 +6852,15 @@
     "year": 1972
   },
   {
+    "id": 70322140,
+    "title": "Snap Out Of It",
+    "artist": "Arctic Monkeys",
+    "album": "AM",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg",
+    "rank": 763019,
+    "year": 2013
+  },
+  {
     "id": 680518,
     "title": "Snow (Hey Oh)",
     "artist": "Red Hot Chili Peppers",
@@ -6697,6 +6931,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/700f0375d5ac8570f16a2c7eb128303f/500x500-000000-80-0-0.jpg",
     "rank": 748891,
     "year": 2001
+  },
+  {
+    "id": 985745742,
+    "title": "Some Might Say",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 570701,
+    "year": 1995
   },
   {
     "id": 4225015812,
@@ -6771,6 +7014,15 @@
     "year": 2024
   },
   {
+    "id": 71955255,
+    "title": "Spaceman",
+    "artist": "The Killers",
+    "album": "Direct Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/500x500-000000-80-0-0.jpg",
+    "rank": 523456,
+    "year": 2008
+  },
+  {
     "id": 107465566,
     "title": "Space Oddity",
     "artist": "David Bowie",
@@ -6796,6 +7048,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc88f8dcfcdec049a854a65fbdd9f4fc/500x500-000000-80-0-0.jpg",
     "rank": 651304,
     "year": 2000
+  },
+  {
+    "id": 3106508,
+    "title": "Speed of Sound",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a1a3e7c5e46b5f763328d95431ac19a/500x500-000000-80-0-0.jpg",
+    "rank": 769077,
+    "year": 2005
   },
   {
     "id": 1090110432,
@@ -7500,6 +7761,15 @@
     "year": 2022
   },
   {
+    "id": 3092167,
+    "title": "The Look",
+    "artist": "Roxette",
+    "album": "The Pop Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/146abb75ffd7ad263c7356ef413a9f69/500x500-000000-80-0-0.jpg",
+    "rank": 778174,
+    "year": 1988
+  },
+  {
     "id": 407173132,
     "title": "The Man",
     "artist": "The Killers",
@@ -7732,6 +8002,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7468be4342899b7aa14d87b575185f49/500x500-000000-80-0-0.jpg",
     "rank": 584087,
     "year": 1969
+  },
+  {
+    "id": 725965,
+    "title": "The Zephyr Song",
+    "artist": "Red Hot Chili Peppers",
+    "album": "By the Way (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/49b073f55550d41055e02c493f9a7d39/500x500-000000-80-0-0.jpg",
+    "rank": 775631,
+    "year": 2001
   },
   {
     "id": 1332088752,
@@ -8014,6 +8293,15 @@
     "year": 1981
   },
   {
+    "id": 785176,
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3f1bee87b1d5d1313641762f375a3fb/500x500-000000-80-0-0.jpg",
+    "rank": 951375,
+    "year": 1991
+  },
+  {
     "id": 2285516697,
     "title": "Under You",
     "artist": "Foo Fighters",
@@ -8102,6 +8390,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/74985254012fb1794c487fe3f5aa3840/500x500-000000-80-0-0.jpg",
     "rank": 759782,
     "year": 2004
+  },
+  {
+    "id": 13444256,
+    "title": "Viva La Vida",
+    "artist": "Coldplay",
+    "album": "Viva La Vida or Death and All His Friends",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eede3cd0dc3a5a87c7a5b1085b022e2d/500x500-000000-80-0-0.jpg",
+    "rank": 721627,
+    "year": 2008
   },
   {
     "id": 2266803,
@@ -8447,6 +8744,15 @@
     "year": 1994
   },
   {
+    "id": 1109953,
+    "title": "When You Were Young",
+    "artist": "The Killers",
+    "album": "Sam's Town",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/500x500-000000-80-0-0.jpg",
+    "rank": 721391,
+    "year": 2006
+  },
+  {
     "id": 936899,
     "title": "Where Is My Mind?",
     "artist": "Pixies",
@@ -8652,6 +8958,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b255afa51b3c1af7872acb56da319c2d/500x500-000000-80-0-0.jpg",
     "rank": 972705,
     "year": 1987
+  },
+  {
+    "id": 985745702,
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 988464,
+    "year": 1995
   },
   {
     "id": 13268006,

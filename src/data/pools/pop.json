@@ -54,6 +54,15 @@
     "year": 2010
   },
   {
+    "id": 1550966362,
+    "title": "22",
+    "artist": "Taylor Swift",
+    "album": "Red (Taylor's Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a98df7a584f8a3f50d4bb312bdbc44ff/500x500-000000-80-0-0.jpg",
+    "rank": 633274,
+    "year": 2012
+  },
+  {
     "id": 136336110,
     "title": "24K Magic",
     "artist": "Bruno Mars",
@@ -61,6 +70,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/012b27906b430a37ec1d8f793d5c4fa6/500x500-000000-80-0-0.jpg",
     "rank": 897807,
     "year": 2016
+  },
+  {
+    "id": 3133740,
+    "title": "2 Become 1",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 819311,
+    "year": 1996
   },
   {
     "id": 794020,
@@ -106,6 +124,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/346c524c15ecccbc4a8a78e8972a352c/500x500-000000-80-0-0.jpg",
     "rank": 823628,
     "year": 2019
+  },
+  {
+    "id": 111482314,
+    "title": "Adventure of a Lifetime",
+    "artist": "Coldplay",
+    "album": "Adventure of a Lifetime",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c217fb56f7f7961c634d6e9bca9ddae/500x500-000000-80-0-0.jpg",
+    "rank": 876137,
+    "year": 2015
   },
   {
     "id": 1079668,
@@ -252,6 +279,15 @@
     "year": 2023
   },
   {
+    "id": 6493788,
+    "title": "All the Lovers",
+    "artist": "Kylie Minogue",
+    "album": "Aphrodite",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b5dd108c495b822fe17b44b07c7d700/500x500-000000-80-0-0.jpg",
+    "rank": 381367,
+    "year": 2009
+  },
+  {
     "id": 884756,
     "title": "All The Things She Said",
     "artist": "t.A.T.u.",
@@ -277,6 +313,25 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/500x500-000000-80-0-0.jpg",
     "rank": 952441,
     "year": 2009
+  },
+  {
+    "id": 1012940,
+    "title": "Always Be My Baby",
+    "artist": "Mariah Carey",
+    "album": "Daydream",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/500x500-000000-80-0-0.jpg",
+    "rank": 664275,
+    "year": 1995
+  },
+  {
+    "id": 3122976,
+    "title": "Always on My Mind",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 736009,
+    "year": 1987,
+    "gold": true
   },
   {
     "id": 561856792,
@@ -306,6 +361,15 @@
     "year": 2024
   },
   {
+    "id": 3138729,
+    "title": "Angels",
+    "artist": "Robbie Williams",
+    "album": "Angels",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5935312518318960f38f80409cf56d83/500x500-000000-80-0-0.jpg",
+    "rank": 845579,
+    "year": 1997
+  },
+  {
     "id": 4159582602,
     "title": "Animal",
     "artist": "KATSEYE",
@@ -333,6 +397,15 @@
     "year": 1989
   },
   {
+    "id": 1976903157,
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "album": "Midnights",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f571cb780b339ec087201b1cea53c3d9/500x500-000000-80-0-0.jpg",
+    "rank": 806376,
+    "year": 2022
+  },
+  {
     "id": 3262675101,
     "title": "Anxiety",
     "artist": "Doechii",
@@ -351,6 +424,15 @@
     "year": 2026
   },
   {
+    "id": 629561092,
+    "title": "Applause",
+    "artist": "Lady Gaga",
+    "album": "ARTPOP",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2355b9a023e34665e347afa8b53fd9e1/500x500-000000-80-0-0.jpg",
+    "rank": 833387,
+    "year": 2013
+  },
+  {
     "id": 3050380851,
     "title": "APT.",
     "artist": "ROSÉ",
@@ -367,6 +449,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b0e936124f59e669ddba02ebe5893f95/500x500-000000-80-0-0.jpg",
     "rank": 969095,
     "year": 2022
+  },
+  {
+    "id": 78129603,
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "album": "A Sky Full of Stars",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8caede4e53ed433a2566d9fec29d638/500x500-000000-80-0-0.jpg",
+    "rank": 845954,
+    "year": 2014
+  },
+  {
+    "id": 15608664,
+    "title": "As Long as You Love Me",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back (European Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f5bf0b5232ddc0f8453c3014c83a592/500x500-000000-80-0-0.jpg",
+    "rank": 717064,
+    "year": 1997
   },
   {
     "id": 16192831,
@@ -414,6 +514,15 @@
     "year": 2026
   },
   {
+    "id": 3130429,
+    "title": "A View to a Kill",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 713800,
+    "year": 1985
+  },
+  {
     "id": 387670601,
     "title": "Axel F",
     "artist": "Crazy Frog",
@@ -430,6 +539,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5cead25b9f21b10393427a0c463ae170/500x500-000000-80-0-0.jpg",
     "rank": 895322,
     "year": 2025
+  },
+  {
+    "id": 848872352,
+    "title": "Babe",
+    "artist": "Take That",
+    "album": "Everything Changes (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0068fc2123277ef700493d6fa6c0fc34/500x500-000000-80-0-0.jpg",
+    "rank": 350497,
+    "year": 1993
+  },
+  {
+    "id": 13138700,
+    "title": "Baby Boy (feat. Sean Paul)",
+    "artist": "Beyoncé",
+    "album": "Dangerously In Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b3415e1ea8c2e98a8bff153c6cfb4f7b/500x500-000000-80-0-0.jpg",
+    "rank": 472103,
+    "year": 2003
   },
   {
     "id": 564326662,
@@ -459,6 +586,15 @@
     "year": 1998
   },
   {
+    "id": 848836952,
+    "title": "Back for Good",
+    "artist": "Take That",
+    "album": "Nobody Else (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d6f6f1f78d0dea393db47a641402419/500x500-000000-80-0-0.jpg",
+    "rank": 710195,
+    "year": 1994
+  },
+  {
     "id": 4392165351,
     "title": "Back To Me",
     "artist": "Naïka",
@@ -477,6 +613,15 @@
     "year": 1987
   },
   {
+    "id": 89077559,
+    "title": "Bad Blood",
+    "artist": "Taylor Swift",
+    "album": "1989 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg",
+    "rank": 751963,
+    "year": 2014
+  },
+  {
     "id": 6685848,
     "title": "Bad Day",
     "artist": "Daniel Powter",
@@ -493,6 +638,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/500x500-000000-80-0-0.jpg",
     "rank": 896298,
     "year": 2019
+  },
+  {
+    "id": 1409072752,
+    "title": "Bad Habits",
+    "artist": "Ed Sheeran",
+    "album": "Bad Habits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63af28b4e046c59293eaf313be13f8f7/500x500-000000-80-0-0.jpg",
+    "rank": 856076,
+    "year": 2021
   },
   {
     "id": 4601933,
@@ -558,6 +712,15 @@
     "year": 1982
   },
   {
+    "id": 568003,
+    "title": "Beautiful Liar",
+    "artist": "Beyoncé",
+    "album": "Beautiful Liar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b329cc8e36d1245b264da86a97dfafed/500x500-000000-80-0-0.jpg",
+    "rank": 805903,
+    "year": 2007
+  },
+  {
     "id": 2610711672,
     "title": "Beautiful Things",
     "artist": "Benson Boone",
@@ -583,6 +746,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ce2a4077de90c1b5c9ce0f46321611a8/500x500-000000-80-0-0.jpg",
     "rank": 822617,
     "year": 2004
+  },
+  {
+    "id": 14552288,
+    "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+    "artist": "Céline Dion",
+    "album": "My Love Essential Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/500x500-000000-80-0-0.jpg",
+    "rank": 789920,
+    "year": 1996
   },
   {
     "id": 9849814,
@@ -639,6 +811,15 @@
     "year": 2011
   },
   {
+    "id": 119918290,
+    "title": "Be The One",
+    "artist": "Dua Lipa",
+    "album": "Be The One (EP)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e442f2d67ce556e4e61894b1cf7e6cc0/500x500-000000-80-0-0.jpg",
+    "rank": 479375,
+    "year": 2015
+  },
+  {
     "id": 3153065,
     "title": "Bette Davis Eyes",
     "artist": "Kim Carnes",
@@ -646,6 +827,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a49a8fa4ba167dcb8227edfdab793b91/500x500-000000-80-0-0.jpg",
     "rank": 897454,
     "year": 1981
+  },
+  {
+    "id": 3786418692,
+    "title": "Better the Devil You Know",
+    "artist": "Kylie Minogue",
+    "album": "Rhythm of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c9b75bff474592ea6b7037950c9b5bf4/500x500-000000-80-0-0.jpg",
+    "rank": 401724,
+    "year": 1990
   },
   {
     "id": 831313,
@@ -693,6 +883,15 @@
     "year": 1991
   },
   {
+    "id": 89077547,
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "album": "1989 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg",
+    "rank": 856483,
+    "year": 2014
+  },
+  {
     "id": 365137,
     "title": "Bleeding Love",
     "artist": "Leona Lewis",
@@ -729,6 +928,15 @@
     "year": 2012
   },
   {
+    "id": 11747931,
+    "title": "Born This Way",
+    "artist": "Lady Gaga",
+    "album": "Born This Way (International Special Edition Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f256c4bebac58a7c4122e0e639303a8/500x500-000000-80-0-0.jpg",
+    "rank": 732555,
+    "year": 2011
+  },
+  {
     "id": 3058173431,
     "title": "Born With a Broken Heart",
     "artist": "Damiano David",
@@ -754,6 +962,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8166b195eedd78391fd2f6d9c559cf2b/500x500-000000-80-0-0.jpg",
     "rank": 561209,
     "year": 2017
+  },
+  {
+    "id": 910173472,
+    "title": "Break My Heart",
+    "artist": "Dua Lipa",
+    "album": "Break My Heart",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a7f6f3d078352bbe4c19d2d67f984b3/500x500-000000-80-0-0.jpg",
+    "rank": 473997,
+    "year": 2020
   },
   {
     "id": 4386979171,
@@ -819,15 +1036,6 @@
     "year": 2002
   },
   {
-    "id": 4452299201,
-    "title": "Calico Christmas",
-    "artist": "Lana Del Rey",
-    "album": "Calico Christmas",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ba5dccd89bc694f1b5963d387618e0ab/500x500-000000-80-0-0.jpg",
-    "rank": 924982,
-    "year": 2026
-  },
-  {
     "id": 4359968971,
     "title": "call the doctor",
     "artist": "kobzx2z",
@@ -846,6 +1054,15 @@
     "year": 1973
   },
   {
+    "id": 621418512,
+    "title": "Candy",
+    "artist": "Robbie Williams",
+    "album": "Take The Crown (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eee7aa4c2cf8ddfc8ff16071ce9a5cca/500x500-000000-80-0-0.jpg",
+    "rank": 693351,
+    "year": 2012
+  },
+  {
     "id": 145429544,
     "title": "Candy Shop",
     "artist": "50 Cent",
@@ -853,6 +1070,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/58ec83e8f74b55096f2115523eb9e7df/500x500-000000-80-0-0.jpg",
     "rank": 782931,
     "year": 2005
+  },
+  {
+    "id": 106506516,
+    "title": "Can't Feel My Face",
+    "artist": "The Weeknd",
+    "album": "Beauty Behind The Madness",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/500x500-000000-80-0-0.jpg",
+    "rank": 848671,
+    "year": 2015
   },
   {
     "id": 3098100,
@@ -882,6 +1108,15 @@
     "year": 1994
   },
   {
+    "id": 142986200,
+    "title": "Castle on the Hill",
+    "artist": "Ed Sheeran",
+    "album": "÷ (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/500x500-000000-80-0-0.jpg",
+    "rank": 808605,
+    "year": 2017
+  },
+  {
     "id": 95873824,
     "title": "Celebration",
     "artist": "Kool & The Gang",
@@ -889,6 +1124,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9953aecd3b6bad65f5b0acf711316fdd/500x500-000000-80-0-0.jpg",
     "rank": 800301,
     "year": 1980
+  },
+  {
+    "id": 940332,
+    "title": "Chasing Pavements",
+    "artist": "Adele",
+    "album": "19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c396bb2d73c016d7a1ffdaca77b5c255/500x500-000000-80-0-0.jpg",
+    "rank": 793964,
+    "year": 2007
   },
   {
     "id": 104703726,
@@ -1026,6 +1270,24 @@
     "year": 2019
   },
   {
+    "id": 8011857,
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b59dc18e109515420f8237719bd2186/500x500-000000-80-0-0.jpg",
+    "rank": 811878,
+    "year": 2010
+  },
+  {
+    "id": 540176,
+    "title": "(You Drive Me) Crazy",
+    "artist": "Britney Spears",
+    "album": "...Baby One More Time (Digital Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f685d32254a59b6162be0d1082ff8805/500x500-000000-80-0-0.jpg",
+    "rank": 693544,
+    "year": 1999
+  },
+  {
     "id": 4343841062,
     "title": "Crazy For You",
     "artist": "Lana Del Rey",
@@ -1033,6 +1295,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg",
     "rank": 888838,
     "year": 2015
+  },
+  {
+    "id": 13138698,
+    "title": "Crazy In Love (feat. JAŸ-Z)",
+    "artist": "Beyoncé",
+    "album": "Dangerously In Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b3415e1ea8c2e98a8bff153c6cfb4f7b/500x500-000000-80-0-0.jpg",
+    "rank": 646630,
+    "year": 2003
   },
   {
     "id": 10287270,
@@ -1071,6 +1342,15 @@
     "year": 2025
   },
   {
+    "id": 6463613,
+    "title": "Crying in the Rain",
+    "artist": "a-ha",
+    "album": "East of the Sun, West of the Moon",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c79804ef54033e72fb62167f4598ef25/500x500-000000-80-0-0.jpg",
+    "rank": 751327,
+    "year": 1990
+  },
+  {
     "id": 96061216,
     "title": "Daddy Cool",
     "artist": "Boney M.",
@@ -1107,6 +1387,15 @@
     "year": 2026
   },
   {
+    "id": 2299840635,
+    "title": "Dance The Night (From Barbie The Album)",
+    "artist": "Dua Lipa",
+    "album": "Dance The Night (From Barbie The Album)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67bbf9fc8e49fc8d373c91963061572b/500x500-000000-80-0-0.jpg",
+    "rank": 854700,
+    "year": 2023
+  },
+  {
     "id": 2988053201,
     "title": "Dancing In The Flames",
     "artist": "The Weeknd",
@@ -1134,6 +1423,15 @@
     "year": 2020
   },
   {
+    "id": 89388947,
+    "title": "Dangerous",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 537253,
+    "year": 1988
+  },
+  {
     "id": 71645436,
     "title": "Dark Horse",
     "artist": "Katy Perry",
@@ -1141,6 +1439,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe781ecd9879a82beed80f6d3e80745b/500x500-000000-80-0-0.jpg",
     "rank": 944277,
     "year": 2013
+  },
+  {
+    "id": 2169145,
+    "title": "Deja Vu",
+    "artist": "Beyoncé",
+    "album": "B'Day",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/487cb6161966223c949f4d39c04c7b6f/500x500-000000-80-0-0.jpg",
+    "rank": 720366,
+    "year": 2006
   },
   {
     "id": 118190300,
@@ -1170,6 +1477,15 @@
     "year": 2012
   },
   {
+    "id": 136889432,
+    "title": "Die For You",
+    "artist": "The Weeknd",
+    "album": "Starboy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/500x500-000000-80-0-0.jpg",
+    "rank": 918224,
+    "year": 2016
+  },
+  {
     "id": 2947516331,
     "title": "Die With A Smile",
     "artist": "Lady Gaga",
@@ -1197,12 +1513,30 @@
     "year": 2010
   },
   {
+    "id": 3122978,
+    "title": "Domino Dancing",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 629279,
+    "year": 1988
+  },
+  {
     "id": 616963582,
     "title": "Don't Call Me Up",
     "artist": "Mabel",
     "album": "Ivy To Roses (Mixtape)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cd7b09177d233e7c11bd93bcaf466e5e/500x500-000000-80-0-0.jpg",
     "rank": 838914,
+    "year": 2019
+  },
+  {
+    "id": 788708262,
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "album": "Don't Start Now",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ed09baa6f27de521f9837d22545ee5b/500x500-000000-80-0-0.jpg",
+    "rank": 551426,
     "year": 2019
   },
   {
@@ -1258,6 +1592,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/433ce4072595090a6b2add706416d311/500x500-000000-80-0-0.jpg",
     "rank": 747237,
     "year": 2015
+  },
+  {
+    "id": 99408470,
+    "title": "Dreamlover",
+    "artist": "Mariah Carey",
+    "album": "#1 to Infinity",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/608dcac5f547cd39e1caa441e64f33e8/500x500-000000-80-0-0.jpg",
+    "rank": 480438,
+    "year": 1993
   },
   {
     "id": 17880924,
@@ -1350,6 +1693,15 @@
     "year": 2009
   },
   {
+    "id": 92826786,
+    "title": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+    "artist": "The Weeknd",
+    "album": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbfea307a9af808bf4395b9d78820870/500x500-000000-80-0-0.jpg",
+    "rank": 865300,
+    "year": 2014
+  },
+  {
     "id": 2732302771,
     "title": "Earrings",
     "artist": "Malcolm Todd",
@@ -1386,6 +1738,15 @@
     "year": 1984
   },
   {
+    "id": 1522223672,
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "album": "Easy On Me",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a87ee7c212c7b0f9ae687c378f260324/500x500-000000-80-0-0.jpg",
+    "rank": 920837,
+    "year": 2021
+  },
+  {
     "id": 5528232,
     "title": "Eenie Meenie",
     "artist": "Sean Kingston",
@@ -1393,6 +1754,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9027a5e1c6387f3168c439ce4894b100/500x500-000000-80-0-0.jpg",
     "rank": 754150,
     "year": 2010
+  },
+  {
+    "id": 1054624,
+    "title": "Emotions",
+    "artist": "Mariah Carey",
+    "album": "Emotions",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/13dcc11389c5e843c86dd85d9452e2a1/500x500-000000-80-0-0.jpg",
+    "rank": 576174,
+    "year": 1991
   },
   {
     "id": 3304567421,
@@ -1449,6 +1819,24 @@
     "year": 1985
   },
   {
+    "id": 803010392,
+    "title": "everything i wanted",
+    "artist": "Billie Eilish",
+    "album": "everything i wanted",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0da7f3792b522921eb9aa5a44f0a4ce7/500x500-000000-80-0-0.jpg",
+    "rank": 890681,
+    "year": 2019
+  },
+  {
+    "id": 2168030,
+    "title": "Everytime",
+    "artist": "Britney Spears",
+    "album": "Greatest Hits: My Prerogative",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34265ac018fe0d973eac131fe04038a2/500x500-000000-80-0-0.jpg",
+    "rank": 778911,
+    "year": 2003
+  },
+  {
     "id": 4348981142,
     "title": "expectations",
     "artist": "Olivia Rodrigo",
@@ -1467,6 +1855,15 @@
     "year": 2026
   },
   {
+    "id": 3098303,
+    "title": "Fading Like A Flower (Every Time You Leave)",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 622905,
+    "year": 1991
+  },
+  {
     "id": 8146779,
     "title": "Faith",
     "artist": "George Michael",
@@ -1474,6 +1871,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f24a4351040ae09175cbd775607aafe6/500x500-000000-80-0-0.jpg",
     "rank": 812885,
     "year": 1987
+  },
+  {
+    "id": 830336962,
+    "title": "Falling",
+    "artist": "Harry Styles",
+    "album": "Fine Line",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/346c524c15ecccbc4a8a78e8972a352c/500x500-000000-80-0-0.jpg",
+    "rank": 759908,
+    "year": 2019
   },
   {
     "id": 1161679,
@@ -1501,6 +1907,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg",
     "rank": 799388,
     "year": 2026
+  },
+  {
+    "id": 3098217,
+    "title": "Feel",
+    "artist": "Robbie Williams",
+    "album": "Escapology",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/147bdb75eec59a4cafe05bd2fb92e46d/500x500-000000-80-0-0.jpg",
+    "rank": 863011,
+    "year": 2002
   },
   {
     "id": 3129407,
@@ -1566,6 +1981,15 @@
     "year": 2009
   },
   {
+    "id": 3106505,
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a1a3e7c5e46b5f763328d95431ac19a/500x500-000000-80-0-0.jpg",
+    "rank": 907858,
+    "year": 2005
+  },
+  {
     "id": 62419007,
     "title": "Flashdance...What a Feeling",
     "artist": "Irene Cara",
@@ -1584,6 +2008,15 @@
     "year": 2026
   },
   {
+    "id": 669486732,
+    "title": "Formation",
+    "artist": "Beyoncé",
+    "album": "Lemonade",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb119e6869e38e386abf276eef6fe1c2/500x500-000000-80-0-0.jpg",
+    "rank": 622717,
+    "year": 2016
+  },
+  {
     "id": 4254224941,
     "title": "For Your Entertainment",
     "artist": "Ellie Goulding",
@@ -1591,6 +2024,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/40f50e78e7bf4860b7091e7995d95ea8/500x500-000000-80-0-0.jpg",
     "rank": 571373,
     "year": 2026
+  },
+  {
+    "id": 95965912,
+    "title": "FourFiveSeconds",
+    "artist": "Rihanna",
+    "album": "FourFiveSeconds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ebe39c7db49fedcc2c0e8b28daf6bf31/500x500-000000-80-0-0.jpg",
+    "rank": 837121,
+    "year": 2015
   },
   {
     "id": 4456741642,
@@ -1663,6 +2105,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1494eab6b5e209bbaeeab5bbdfc1a9fa/500x500-000000-80-0-0.jpg",
     "rank": 955863,
     "year": 2025
+  },
+  {
+    "id": 142986208,
+    "title": "Galway Girl",
+    "artist": "Ed Sheeran",
+    "album": "÷ (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/500x500-000000-80-0-0.jpg",
+    "rank": 840189,
+    "year": 2017
   },
   {
     "id": 60726278,
@@ -1746,6 +2197,15 @@
     "year": 2017
   },
   {
+    "id": 3362898,
+    "title": "Girls On Film",
+    "artist": "Duran Duran",
+    "album": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/adc12f3177ea7a2d6f969a28d8250235/500x500-000000-80-0-0.jpg",
+    "rank": 545205,
+    "year": 1981
+  },
+  {
     "id": 882293,
     "title": "Glamorous",
     "artist": "Fergie",
@@ -1762,6 +2222,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg",
     "rank": 976494,
     "year": 2026
+  },
+  {
+    "id": 830336912,
+    "title": "Golden",
+    "artist": "Harry Styles",
+    "album": "Fine Line",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/346c524c15ecccbc4a8a78e8972a352c/500x500-000000-80-0-0.jpg",
+    "rank": 701691,
+    "year": 2019
   },
   {
     "id": 4362320471,
@@ -1818,6 +2287,15 @@
     "year": 1966
   },
   {
+    "id": 7460106,
+    "title": "Go West",
+    "artist": "Pet Shop Boys",
+    "album": "Ultimate",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fd30a6de217305241a50ce904a87b07a/500x500-000000-80-0-0.jpg",
+    "rank": 726021,
+    "year": 1993
+  },
+  {
     "id": 953602,
     "title": "Grace Kelly",
     "artist": "MIKA",
@@ -1852,6 +2330,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0c424dbe627530cd06a6fd408baba3f3/500x500-000000-80-0-0.jpg",
     "rank": 674186,
     "year": 2017
+  },
+  {
+    "id": 8011849,
+    "title": "Grenade",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b59dc18e109515420f8237719bd2186/500x500-000000-80-0-0.jpg",
+    "rank": 913195,
+    "year": 2010
   },
   {
     "id": 4376925041,
@@ -1899,6 +2386,15 @@
     "year": 2018
   },
   {
+    "id": 1449740592,
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "album": "Happier Than Ever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/500x500-000000-80-0-0.jpg",
+    "rank": 862253,
+    "year": 2021
+  },
+  {
     "id": 701326562,
     "title": "Happy (From \"Despicable Me 2\")",
     "artist": "Pharrell Williams",
@@ -1933,6 +2429,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/824145a71e397185d8a1abe57842430c/500x500-000000-80-0-0.jpg",
     "rank": 916460,
     "year": 2017
+  },
+  {
+    "id": 424565892,
+    "title": "Head Over Heels",
+    "artist": "Tears for Fears",
+    "album": "Rule The World: The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daa2caead59575a02daaa6ba32da2b1f/500x500-000000-80-0-0.jpg",
+    "rank": 762418,
+    "year": 1985
   },
   {
     "id": 3104484,
@@ -1980,6 +2485,15 @@
     "year": 1965
   },
   {
+    "id": 561793,
+    "title": "Here Comes the Rain Again",
+    "artist": "Eurythmics",
+    "album": "Touch (Reissue - Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5059bd39dff8865d1eabd1bbdaca63b/500x500-000000-80-0-0.jpg",
+    "rank": 643850,
+    "year": 1983
+  },
+  {
     "id": 4374766031,
     "title": "Here You Come, There You Go",
     "artist": "Gracie Abrams",
@@ -1987,6 +2501,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ef07e4c1154f40f84a4b7c506660000a/500x500-000000-80-0-0.jpg",
     "rank": 733634,
     "year": 2026
+  },
+  {
+    "id": 596015,
+    "title": "Hero",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 784457,
+    "year": 1993
   },
   {
     "id": 116348632,
@@ -2050,6 +2573,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a2280ab9163b0304cff9a64b9b78232/500x500-000000-80-0-0.jpg",
     "rank": 701358,
     "year": 2004
+  },
+  {
+    "id": 1738831217,
+    "title": "Hold My Hand",
+    "artist": "Lady Gaga",
+    "album": "Hold My Hand (Music From The Motion Picture \"Top Gun: Maverick\")",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/05b20985eb4af8e9e83094ed5a772f9c/500x500-000000-80-0-0.jpg",
+    "rank": 822892,
+    "year": 2022
   },
   {
     "id": 917648312,
@@ -2142,6 +2674,15 @@
     "year": 1977
   },
   {
+    "id": 89388951,
+    "title": "How Do You Do!",
+    "artist": "Roxette",
+    "album": "The 30 Biggest Hits XXX",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5213b1ef0649cd23cf9fddffc6360953/500x500-000000-80-0-0.jpg",
+    "rank": 612409,
+    "year": 1992
+  },
+  {
     "id": 136864450,
     "title": "How Far I'll Go",
     "artist": "Alessia Cara",
@@ -2185,6 +2726,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8e499d7b0e9be5b77eb6c2697e179fe3/500x500-000000-80-0-0.jpg",
     "rank": 882651,
     "year": 2005
+  },
+  {
+    "id": 6592991,
+    "title": "Hunting High and Low",
+    "artist": "a-ha",
+    "album": "Hunting High and Low (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/500x500-000000-80-0-0.jpg",
+    "rank": 671675,
+    "year": 1985
+  },
+  {
+    "id": 828923622,
+    "title": "IDGAF",
+    "artist": "Dua Lipa",
+    "album": "Mood Booster",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b60a8aabba55033379f84f5ce41be9b0/500x500-000000-80-0-0.jpg",
+    "rank": 413551,
+    "year": 2017
   },
   {
     "id": 710164352,
@@ -2349,6 +2908,15 @@
     "year": 2009
   },
   {
+    "id": 540191,
+    "title": "I'm A Slave 4 U",
+    "artist": "Britney Spears",
+    "album": "Britney (Digital Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f2da1d30e3232ebcf663cb466be034e8/500x500-000000-80-0-0.jpg",
+    "rank": 741544,
+    "year": 2001
+  },
+  {
     "id": 111780380,
     "title": "I'm Not The Only One",
     "artist": "Sam Smith",
@@ -2457,6 +3025,24 @@
     "year": 1984
   },
   {
+    "id": 2169153,
+    "title": "Irreplaceable",
+    "artist": "Beyoncé",
+    "album": "B'Day",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/487cb6161966223c949f4d39c04c7b6f/500x500-000000-80-0-0.jpg",
+    "rank": 481536,
+    "year": 2006
+  },
+  {
+    "id": 3785971252,
+    "title": "I Should Be so Lucky",
+    "artist": "Kylie Minogue",
+    "album": "Kylie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/76cd0f217dab8d9857f964710d8181f5/500x500-000000-80-0-0.jpg",
+    "rank": 547075,
+    "year": 1987
+  },
+  {
     "id": 139874527,
     "title": "Issues",
     "artist": "Julia Michaels",
@@ -2484,6 +3070,15 @@
     "year": 2026
   },
   {
+    "id": 3098301,
+    "title": "It Must Have Been Love (From the Film \"Pretty Woman\")",
+    "artist": "Roxette",
+    "album": "The Ballad Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4574dd00d3bbad3e44beb0f9fee46772/500x500-000000-80-0-0.jpg",
+    "rank": 861281,
+    "year": 1990
+  },
+  {
     "id": 3092872451,
     "title": "I Took A Pill In Ibiza",
     "artist": "Mike Posner",
@@ -2491,6 +3086,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f24a8bd1c20896514b1690c88333715b/500x500-000000-80-0-0.jpg",
     "rank": 420649,
     "year": 2015
+  },
+  {
+    "id": 714269192,
+    "title": "It's All Coming Back to Me Now",
+    "artist": "Céline Dion",
+    "album": "Falling into You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/348692abbdb9950a998c8d58cbba78b7/500x500-000000-80-0-0.jpg",
+    "rank": 812890,
+    "year": 1996
+  },
+  {
+    "id": 3122973,
+    "title": "It's a Sin",
+    "artist": "Pet Shop Boys",
+    "album": "Discography - Complete Singles Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e528ddef83855d8b40d09340438b237/500x500-000000-80-0-0.jpg",
+    "rank": 786930,
+    "year": 1987
   },
   {
     "id": 2629694192,
@@ -2527,6 +3140,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3142ddb39a5d0585b62268a3c56a72dc/500x500-000000-80-0-0.jpg",
     "rank": 841880,
     "year": 1987
+  },
+  {
+    "id": 13141170,
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/500x500-000000-80-0-0.jpg",
+    "rank": 899965,
+    "year": 1999
   },
   {
     "id": 116348598,
@@ -2592,6 +3214,15 @@
     "year": 2010
   },
   {
+    "id": 1523248472,
+    "title": "Joyride",
+    "artist": "Roxette",
+    "album": "Joyride 30th Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1375eae126a3629004398d86a7519a00/500x500-000000-80-0-0.jpg",
+    "rank": 578015,
+    "year": 1991
+  },
+  {
     "id": 7562926,
     "title": "Just A Dream",
     "artist": "Nelly",
@@ -2599,6 +3230,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/94628c647146cd8fdf64f8921f73d305/500x500-000000-80-0-0.jpg",
     "rank": 799759,
     "year": 2010
+  },
+  {
+    "id": 4709947,
+    "title": "Just Dance",
+    "artist": "Lady Gaga",
+    "album": "The Fame Monster (International Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/62f368993ddb68c5364cd03221d07ac6/500x500-000000-80-0-0.jpg",
+    "rank": 810020,
+    "year": 2008
   },
   {
     "id": 8011850,
@@ -2727,6 +3367,15 @@
     "year": 1986
   },
   {
+    "id": 13141169,
+    "title": "Larger Than Life",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/500x500-000000-80-0-0.jpg",
+    "rank": 679102,
+    "year": 1999
+  },
+  {
     "id": 4245874761,
     "title": "Lasso The Moon",
     "artist": "Ashe",
@@ -2734,6 +3383,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/34a65d492f76603af196d32c98b115e7/500x500-000000-80-0-0.jpg",
     "rank": 771909,
     "year": 2026
+  },
+  {
+    "id": 1756569577,
+    "title": "Late Night Talking",
+    "artist": "Harry Styles",
+    "album": "Harry's House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ca460e8c5b01391f1bdb316aff7419f/500x500-000000-80-0-0.jpg",
+    "rank": 784400,
+    "year": 2022
   },
   {
     "id": 3376766301,
@@ -2781,6 +3439,15 @@
     "year": 2018
   },
   {
+    "id": 3087542,
+    "title": "Let Me Entertain You",
+    "artist": "Robbie Williams",
+    "album": "Life Thru A Lens",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bbbf3f78a76b07b834ed7c0271b30be/500x500-000000-80-0-0.jpg",
+    "rank": 592030,
+    "year": 1997
+  },
+  {
     "id": 4293650452,
     "title": "Let Me Heal You (Demo)",
     "artist": "AURORA",
@@ -2815,6 +3482,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/00118eb3dccc7678a7c5e66569a40eeb/500x500-000000-80-0-0.jpg",
     "rank": 682417,
     "year": 2026
+  },
+  {
+    "id": 1122003492,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/24bd258ef3f363d8fb2621f396a23ea1/500x500-000000-80-0-0.jpg",
+    "rank": 522518,
+    "year": 2020
   },
   {
     "id": 4348885352,
@@ -2871,6 +3547,24 @@
     "year": 2014
   },
   {
+    "id": 5429931,
+    "title": "Listen (From the Motion Picture \"Dreamgirls\")",
+    "artist": "Beyoncé",
+    "album": "Listen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e999629441015874a51b9d90421ee7f3/500x500-000000-80-0-0.jpg",
+    "rank": 665244,
+    "year": 2006
+  },
+  {
+    "id": 1663983562,
+    "title": "Listen To Your Heart",
+    "artist": "Roxette",
+    "album": "Look Sharp! 30th Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7e132a29b202daab5326d9f243ec914/500x500-000000-80-0-0.jpg",
+    "rank": 787885,
+    "year": 1988
+  },
+  {
     "id": 17615568,
     "title": "Little Talks",
     "artist": "Of Monsters And Men",
@@ -2887,6 +3581,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2ae8e9f1714cc6cc9393f7873008f45c/500x500-000000-80-0-0.jpg",
     "rank": 963294,
     "year": 2012
+  },
+  {
+    "id": 435491492,
+    "title": "Look What You Made Me Do",
+    "artist": "Taylor Swift",
+    "album": "reputation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e6f3afd8a5c3d8ea797f458694166e47/500x500-000000-80-0-0.jpg",
+    "rank": 788726,
+    "year": 2017
   },
   {
     "id": 3602329332,
@@ -2914,6 +3617,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ef07e4c1154f40f84a4b7c506660000a/500x500-000000-80-0-0.jpg",
     "rank": 785292,
     "year": 2026
+  },
+  {
+    "id": 3098099,
+    "title": "Love at First Sight",
+    "artist": "Kylie Minogue",
+    "album": "Fever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/786064c48201a628c6ac78028ab4d06f/500x500-000000-80-0-0.jpg",
+    "rank": 573444,
+    "year": 2002
+  },
+  {
+    "id": 15645537,
+    "title": "Love Is a Stranger",
+    "artist": "Eurythmics",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c13a733eacdd919ca7eb6269ab41158/500x500-000000-80-0-0.jpg",
+    "rank": 494406,
+    "year": 1982
   },
   {
     "id": 486928932,
@@ -2970,6 +3691,15 @@
     "year": 2007
   },
   {
+    "id": 2917264,
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "album": "Fearless (International Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3924fb721c024dfebc8e4b137440fde/500x500-000000-80-0-0.jpg",
+    "rank": 776570,
+    "year": 2008
+  },
+  {
     "id": 6461440,
     "title": "Love The Way You Lie",
     "artist": "Eminem",
@@ -2995,6 +3725,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/349a8664caf2437f1bc5f46880d43f5e/500x500-000000-80-0-0.jpg",
     "rank": 828040,
     "year": 2007
+  },
+  {
+    "id": 13142668,
+    "title": "Lucky",
+    "artist": "Britney Spears",
+    "album": "Oops!... I Did It Again",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ee378abaa92e28306850b4b0efe2f03/500x500-000000-80-0-0.jpg",
+    "rank": 666865,
+    "year": 2000
   },
   {
     "id": 2801558032,
@@ -3024,6 +3763,15 @@
     "year": 2026
   },
   {
+    "id": 1090633,
+    "title": "Mad World",
+    "artist": "Tears for Fears",
+    "album": "The Hurting",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67fd78716f6599d41bb28e629f460276/500x500-000000-80-0-0.jpg",
+    "rank": 819677,
+    "year": 1982
+  },
+  {
     "id": 4264103622,
     "title": "Make believe",
     "artist": "Rachel Chinouriri",
@@ -3031,6 +3779,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9c2eec43c454014cc90a524bf8f89ce7/500x500-000000-80-0-0.jpg",
     "rank": 547917,
     "year": 2026
+  },
+  {
+    "id": 940347,
+    "title": "Make You Feel My Love",
+    "artist": "Adele",
+    "album": "19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c396bb2d73c016d7a1ffdaca77b5c255/500x500-000000-80-0-0.jpg",
+    "rank": 739140,
+    "year": 2008
   },
   {
     "id": 884030,
@@ -3077,6 +3834,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg",
     "rank": 842795,
     "year": 1987
+  },
+  {
+    "id": 8011854,
+    "title": "Marry You",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b59dc18e109515420f8237719bd2186/500x500-000000-80-0-0.jpg",
+    "rank": 932513,
+    "year": 2010
   },
   {
     "id": 723861,
@@ -3140,6 +3906,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/19bf09a63824955c504abea3f958c584/500x500-000000-80-0-0.jpg",
     "rank": 897244,
     "year": 2025
+  },
+  {
+    "id": 3099002,
+    "title": "Millennium",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 609750,
+    "year": 1998
+  },
+  {
+    "id": 134525904,
+    "title": "Million Reasons",
+    "artist": "Lady Gaga",
+    "album": "Joanne (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/614af5cb69dd52e4de82dd2cd9e217c9/500x500-000000-80-0-0.jpg",
+    "rank": 801554,
+    "year": 2016
   },
   {
     "id": 7474190,
@@ -3259,6 +4043,15 @@
     "year": 2019
   },
   {
+    "id": 14552280,
+    "title": "My Heart Will Go On (Love Theme from \"Titanic\")",
+    "artist": "Céline Dion",
+    "album": "My Love Essential Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/500x500-000000-80-0-0.jpg",
+    "rank": 852618,
+    "year": 1997
+  },
+  {
     "id": 7375560,
     "title": "My Humps",
     "artist": "Black Eyed Peas",
@@ -3349,6 +4142,15 @@
     "year": 2017
   },
   {
+    "id": 12754187,
+    "title": "Never Forget",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 475652,
+    "year": 1995
+  },
+  {
     "id": 9836963,
     "title": "Never Say Never",
     "artist": "Justin Bieber",
@@ -3365,6 +4167,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/44fcf0e5b0e84a25c0dd7969ce63ecca/500x500-000000-80-0-0.jpg",
     "rank": 963993,
     "year": 2026
+  },
+  {
+    "id": 1065583332,
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "album": "Lieblings... Kinder Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3eded3f02447eae50b6e128b2b0842b3/500x500-000000-80-0-0.jpg",
+    "rank": 486828,
+    "year": 2017
   },
   {
     "id": 3254673641,
@@ -3484,6 +4295,24 @@
     "year": 2009
   },
   {
+    "id": 877873612,
+    "title": "No Time To Die",
+    "artist": "Billie Eilish",
+    "album": "No Time To Die",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5c8b9fe62c67cb0257ea76bcdf4ee06f/500x500-000000-80-0-0.jpg",
+    "rank": 857902,
+    "year": 2020
+  },
+  {
+    "id": 3130439,
+    "title": "Notorious",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 518115,
+    "year": 1986
+  },
+  {
     "id": 3171002981,
     "title": "NUEVAYoL",
     "artist": "Bad Bunny",
@@ -3601,6 +4430,15 @@
     "year": 2000
   },
   {
+    "id": 1013811,
+    "title": "One Sweet Day",
+    "artist": "Mariah Carey",
+    "album": "Daydream",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/500x500-000000-80-0-0.jpg",
+    "rank": 641608,
+    "year": 1995
+  },
+  {
     "id": 3650665212,
     "title": "ONE TRACK MIND",
     "artist": "Naïka",
@@ -3608,6 +4446,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/394843b3373ccccf7984d20aac64bcab/500x500-000000-80-0-0.jpg",
     "rank": 986911,
     "year": 2026
+  },
+  {
+    "id": 13529563,
+    "title": "Only Girl (In The World)",
+    "artist": "Rihanna",
+    "album": "Loud",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a12c64bb52a167944783878ffe41f02/500x500-000000-80-0-0.jpg",
+    "rank": 965751,
+    "year": 2010
   },
   {
     "id": 3867905131,
@@ -3637,6 +4484,24 @@
     "year": 2025
   },
   {
+    "id": 3130430,
+    "title": "Ordinary World",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 825395,
+    "year": 1993
+  },
+  {
+    "id": 3788156152,
+    "title": "Padam Padam",
+    "artist": "Kylie Minogue",
+    "album": "Padam Padam",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69381991ab002c0184150df1ab23cc29/500x500-000000-80-0-0.jpg",
+    "rank": 617245,
+    "year": 2023
+  },
+  {
     "id": 678363,
     "title": "Papa Don't Preach",
     "artist": "Madonna",
@@ -3662,6 +4527,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1edd23fc096c02c62e5dec278b3167c3/500x500-000000-80-0-0.jpg",
     "rank": 859702,
     "year": 2007
+  },
+  {
+    "id": 14299589,
+    "title": "Paradise",
+    "artist": "Coldplay",
+    "album": "Mylo Xyloto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0dd8263dfed37c50a868abbf65fd7da/500x500-000000-80-0-0.jpg",
+    "rank": 928383,
+    "year": 2011
   },
   {
     "id": 346434701,
@@ -3691,6 +4565,15 @@
     "year": 2010
   },
   {
+    "id": 1574788,
+    "title": "Patience",
+    "artist": "Take That",
+    "album": "Patience",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a70ec5d0fb3f22a6675266afbca2672d/500x500-000000-80-0-0.jpg",
+    "rank": 615867,
+    "year": 2006
+  },
+  {
     "id": 4304169612,
     "title": "Patient Zero",
     "artist": "Taylor Swift",
@@ -3707,6 +4590,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bcfcfc16b201e3dc5e4e3661361dc012/500x500-000000-80-0-0.jpg",
     "rank": 626074,
     "year": 2026
+  },
+  {
+    "id": 142986206,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "album": "÷ (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/500x500-000000-80-0-0.jpg",
+    "rank": 930170,
+    "year": 2017
   },
   {
     "id": 4293579412,
@@ -3745,6 +4637,33 @@
     "year": 2026
   },
   {
+    "id": 79875054,
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "album": "x (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg",
+    "rank": 884456,
+    "year": 2014
+  },
+  {
+    "id": 860771562,
+    "title": "Physical",
+    "artist": "Dua Lipa",
+    "album": "Physical",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/30236ed2faf55691eed8677fd5e8e39e/500x500-000000-80-0-0.jpg",
+    "rank": 445067,
+    "year": 2020
+  },
+  {
+    "id": 15589894,
+    "title": "Piece of Me",
+    "artist": "Britney Spears",
+    "album": "Blackout",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/76763b33422eb22b46ffa7c1d8bfe910/500x500-000000-80-0-0.jpg",
+    "rank": 735690,
+    "year": 2007
+  },
+  {
     "id": 118204446,
     "title": "PILLOWTALK",
     "artist": "ZAYN",
@@ -3781,6 +4700,15 @@
     "year": 2008
   },
   {
+    "id": 2603558,
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "album": "The Fame",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cc24d60a998e1a296f0c22efa8ddffd2/500x500-000000-80-0-0.jpg",
+    "rank": 919170,
+    "year": 2008
+  },
+  {
     "id": 2953166,
     "title": "Pon de Replay",
     "artist": "Rihanna",
@@ -3806,6 +4734,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3de7484240aaf23e129662c5914707df/500x500-000000-80-0-0.jpg",
     "rank": 700026,
     "year": 2012
+  },
+  {
+    "id": 12754190,
+    "title": "Pray",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 389526,
+    "year": 1993
   },
   {
     "id": 4375347661,
@@ -3925,6 +4862,15 @@
     "year": 2008
   },
   {
+    "id": 12754191,
+    "title": "Relight My Fire",
+    "artist": "Take That",
+    "album": "Never Forget: The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/652b113fc723e1531738c5a125f92d37/500x500-000000-80-0-0.jpg",
+    "rank": 437702,
+    "year": 1993
+  },
+  {
     "id": 99976954,
     "title": "Ride",
     "artist": "Twenty One Pilots",
@@ -3941,6 +4887,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/58dc9260c84688e74eaef07ed39ffec9/500x500-000000-80-0-0.jpg",
     "rank": 784921,
     "year": 2009
+  },
+  {
+    "id": 4127462,
+    "title": "Rio",
+    "artist": "Duran Duran",
+    "album": "Rio (Collector's Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef1ffaad88a51594e210a1075c2f1c/500x500-000000-80-0-0.jpg",
+    "rank": 694763,
+    "year": 1982
   },
   {
     "id": 502746922,
@@ -3986,6 +4941,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/875586f4a6630463b2c775aceea53579/500x500-000000-80-0-0.jpg",
     "rank": 451603,
     "year": 2018
+  },
+  {
+    "id": 3102419,
+    "title": "Rock DJ",
+    "artist": "Robbie Williams",
+    "album": "Sing When You're Winning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d260fa442f925e1eb1c95bb29941f636/500x500-000000-80-0-0.jpg",
+    "rank": 632715,
+    "year": 2000
   },
   {
     "id": 1144863,
@@ -4049,6 +5013,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/32e929a3cd4c2534e3f187ebd0969b40/500x500-000000-80-0-0.jpg",
     "rank": 639048,
     "year": 2009
+  },
+  {
+    "id": 1241180012,
+    "title": "Rule The World",
+    "artist": "Take That",
+    "album": "Love Songs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/742425279ec89615d6a1f802a02f7aa5/500x500-000000-80-0-0.jpg",
+    "rank": 368903,
+    "year": 2007
   },
   {
     "id": 8086127,
@@ -4141,6 +5114,15 @@
     "year": 2026
   },
   {
+    "id": 908604632,
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "album": "After Hours",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/500x500-000000-80-0-0.jpg",
+    "rank": 955918,
+    "year": 2020
+  },
+  {
     "id": 1131191,
     "title": "Saving All My Love for You",
     "artist": "Whitney Houston",
@@ -4204,6 +5186,15 @@
     "year": 2018
   },
   {
+    "id": 3133739,
+    "title": "Say You'll Be There",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 647029,
+    "year": 1996
+  },
+  {
     "id": 131742260,
     "title": "Say You Won't Let Go",
     "artist": "James Arthur",
@@ -4222,6 +5213,15 @@
     "year": 2015
   },
   {
+    "id": 138545997,
+    "title": "Send My Love (To Your New Lover)",
+    "artist": "Adele",
+    "album": "25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eaeadce7932a97533fe495881d2fcd7a/500x500-000000-80-0-0.jpg",
+    "rank": 768542,
+    "year": 2015
+  },
+  {
     "id": 698905582,
     "title": "Señorita",
     "artist": "Shawn Mendes",
@@ -4229,6 +5229,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4426e8a06d8d0cd96263094c6178bbf9/500x500-000000-80-0-0.jpg",
     "rank": 844854,
     "year": 2019
+  },
+  {
+    "id": 8086130,
+    "title": "Set Fire to the Rain",
+    "artist": "Adele",
+    "album": "21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg",
+    "rank": 972317,
+    "year": 2011
   },
   {
     "id": 673165762,
@@ -4249,6 +5258,15 @@
     "year": 2007
   },
   {
+    "id": 89077555,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "album": "1989 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg",
+    "rank": 892566,
+    "year": 2014
+  },
+  {
     "id": 561856742,
     "title": "Shallow",
     "artist": "Lady Gaga",
@@ -4256,6 +5274,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/88a8288e14f61ffa39c14ac2ef9210d8/500x500-000000-80-0-0.jpg",
     "rank": 968235,
     "year": 2018
+  },
+  {
+    "id": 71179778,
+    "title": "Shape of My Heart",
+    "artist": "Backstreet Boys",
+    "album": "Black & Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63a5523dbf5e1cdc67ad13cab3744f87/500x500-000000-80-0-0.jpg",
+    "rank": 677573,
+    "year": 2000
   },
   {
     "id": 139470659,
@@ -4294,6 +5321,15 @@
     "year": 2010
   },
   {
+    "id": 3099009,
+    "title": "She's The One",
+    "artist": "Robbie Williams",
+    "album": "I've Been Expecting You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d97332e17a89414a877cce274d86d95/500x500-000000-80-0-0.jpg",
+    "rank": 724951,
+    "year": 1998
+  },
+  {
     "id": 62847144,
     "title": "She Wolf (Falling to Pieces) [feat. Sia]",
     "artist": "David Guetta",
@@ -4303,6 +5339,24 @@
     "year": 2011
   },
   {
+    "id": 60725345,
+    "title": "Shine",
+    "artist": "Take That",
+    "album": "Beautiful World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e9be36c83dbbb8999a71473446fa5d5/500x500-000000-80-0-0.jpg",
+    "rank": 464764,
+    "year": 2006
+  },
+  {
+    "id": 1529509452,
+    "title": "Shivers",
+    "artist": "Ed Sheeran",
+    "album": "=",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/82f1bc61739e54407f05674256747ae4/500x500-000000-80-0-0.jpg",
+    "rank": 825114,
+    "year": 2021
+  },
+  {
     "id": 4231436,
     "title": "Shooting Stars",
     "artist": "Bag Raiders",
@@ -4310,6 +5364,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/166a6a4fb8de58a8405029acb4dba670/500x500-000000-80-0-0.jpg",
     "rank": 794071,
     "year": 2008
+  },
+  {
+    "id": 88845907,
+    "title": "Shout",
+    "artist": "Tears for Fears",
+    "album": "Songs From The Big Chair (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5413c924601f881a7209bab7b1909880/500x500-000000-80-0-0.jpg",
+    "rank": 824154,
+    "year": 1984
   },
   {
     "id": 77861338,
@@ -4330,6 +5393,15 @@
     "year": 2025
   },
   {
+    "id": 13141171,
+    "title": "Show Me the Meaning of Being Lonely",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/500x500-000000-80-0-0.jpg",
+    "rank": 684015,
+    "year": 1999
+  },
+  {
     "id": 2846442802,
     "title": "Si Antes Te Hubiera Conocido",
     "artist": "KAROL G",
@@ -4337,6 +5409,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d2d13e0170f7eccc31f6b1038a870d5/500x500-000000-80-0-0.jpg",
     "rank": 981639,
     "year": 2024
+  },
+  {
+    "id": 360301951,
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "album": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a41167cfcc7e840821fad5f5f5f91da2/500x500-000000-80-0-0.jpg",
+    "rank": 962970,
+    "year": 2017
   },
   {
     "id": 140857423,
@@ -4357,6 +5438,15 @@
     "year": 2012
   },
   {
+    "id": 79875048,
+    "title": "Sing",
+    "artist": "Ed Sheeran",
+    "album": "x (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg",
+    "rank": 761801,
+    "year": 2014
+  },
+  {
     "id": 2485118,
     "title": "Single Ladies (Put a Ring on It)",
     "artist": "Beyoncé",
@@ -4373,6 +5463,42 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4dc7dcd6df2eade73db2e0d825910e09/500x500-000000-80-0-0.jpg",
     "rank": 846576,
     "year": 2011
+  },
+  {
+    "id": 82715364,
+    "title": "Skyfall",
+    "artist": "Adele",
+    "album": "Skyfall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/81e6d7baa7f47b804704922412e7a014/500x500-000000-80-0-0.jpg",
+    "rank": 954166,
+    "year": 2012
+  },
+  {
+    "id": 3355885621,
+    "title": "Sleeping In My Car",
+    "artist": "Roxette",
+    "album": "Crash! Boom! Bang! 30th Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/161a7c1f45524bf001ce73a5ff3962c5/500x500-000000-80-0-0.jpg",
+    "rank": 452634,
+    "year": 1993
+  },
+  {
+    "id": 6588262,
+    "title": "Slow",
+    "artist": "Kylie Minogue",
+    "album": "Body Language",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b9de90639293a35f82aaf5e825f7c74/500x500-000000-80-0-0.jpg",
+    "rank": 429727,
+    "year": 2003
+  },
+  {
+    "id": 13529559,
+    "title": "S&M",
+    "artist": "Rihanna",
+    "album": "Loud",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a12c64bb52a167944783878ffe41f02/500x500-000000-80-0-0.jpg",
+    "rank": 949369,
+    "year": 2010
   },
   {
     "id": 1166402,
@@ -4483,6 +5609,15 @@
     "year": 2017
   },
   {
+    "id": 3099826,
+    "title": "Somethin' Stupid",
+    "artist": "Robbie Williams",
+    "album": "Swing When You're Winning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc3932ba0d53c0c62d1a0b499f24d941/500x500-000000-80-0-0.jpg",
+    "rank": 613986,
+    "year": 2001
+  },
+  {
     "id": 112662366,
     "title": "Sorry",
     "artist": "Justin Bieber",
@@ -4502,6 +5637,15 @@
     "gold": true
   },
   {
+    "id": 1574660,
+    "title": "SOS",
+    "artist": "Rihanna",
+    "album": "A Girl Like Me",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb37c39961b77543b0bbc96770f8e444/500x500-000000-80-0-0.jpg",
+    "rank": 851961,
+    "year": 2006
+  },
+  {
     "id": 4000406311,
     "title": "source of life",
     "artist": "Tove Lo",
@@ -4511,6 +5655,15 @@
     "year": 2026
   },
   {
+    "id": 424565872,
+    "title": "Sowing The Seeds Of Love",
+    "artist": "Tears for Fears",
+    "album": "Rule The World: The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daa2caead59575a02daaa6ba32da2b1f/500x500-000000-80-0-0.jpg",
+    "rank": 744812,
+    "year": 1989
+  },
+  {
     "id": 45594311,
     "title": "Spectrum (Say My Name)",
     "artist": "Florence + The Machine",
@@ -4518,6 +5671,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/62d6168fd810482d09252025d9f69b0a/500x500-000000-80-0-0.jpg",
     "rank": 675096,
     "year": 2011
+  },
+  {
+    "id": 3134155,
+    "title": "Spice Up Your Life",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 646559,
+    "year": 1997
+  },
+  {
+    "id": 3151534,
+    "title": "Spinning Around",
+    "artist": "Kylie Minogue",
+    "album": "Light Years",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9739769057203c37f03d6fc5a92a9909/500x500-000000-80-0-0.jpg",
+    "rank": 576929,
+    "year": 2000
+  },
+  {
+    "id": 136889400,
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "album": "Starboy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/500x500-000000-80-0-0.jpg",
+    "rank": 975897,
+    "year": 2016
   },
   {
     "id": 128948012,
@@ -4547,6 +5727,15 @@
     "year": 1977
   },
   {
+    "id": 4094802,
+    "title": "Stay on These Roads",
+    "artist": "a-ha",
+    "album": "Stay on These Roads",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/500x500-000000-80-0-0.jpg",
+    "rank": 703764,
+    "year": 1988
+  },
+  {
     "id": 14495564,
     "title": "Stereo Hearts (feat. Adam Levine)",
     "artist": "Gym Class Heroes",
@@ -4554,6 +5743,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/500x500-000000-80-0-0.jpg",
     "rank": 807801,
     "year": 2011
+  },
+  {
+    "id": 3134156,
+    "title": "Stop",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 586714,
+    "year": 1997
   },
   {
     "id": 4209416002,
@@ -4592,6 +5790,15 @@
     "year": 2017
   },
   {
+    "id": 13142618,
+    "title": "Stronger",
+    "artist": "Britney Spears",
+    "album": "Oops!... I Did It Again",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ee378abaa92e28306850b4b0efe2f03/500x500-000000-80-0-0.jpg",
+    "rank": 668232,
+    "year": 2000
+  },
+  {
     "id": 14241633,
     "title": "Stronger (What Doesn't Kill You)",
     "artist": "Kelly Clarkson",
@@ -4599,6 +5806,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/790f5653c73d01fe3bd55d2990ee3db6/500x500-000000-80-0-0.jpg",
     "rank": 829326,
     "year": 2011
+  },
+  {
+    "id": 973317052,
+    "title": "Stupid Love",
+    "artist": "Lady Gaga",
+    "album": "Chromatica",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/81572deeede9e5f691e4b1889b828197/500x500-000000-80-0-0.jpg",
+    "rank": 651030,
+    "year": 2020
+  },
+  {
+    "id": 89077549,
+    "title": "Style",
+    "artist": "Taylor Swift",
+    "album": "1989 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg",
+    "rank": 760784,
+    "year": 2014
   },
   {
     "id": 100052800,
@@ -4644,6 +5869,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
     "rank": 808726,
     "year": 1980
+  },
+  {
+    "id": 3102420,
+    "title": "Supreme",
+    "artist": "Robbie Williams",
+    "album": "Sing When You're Winning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d260fa442f925e1eb1c95bb29941f636/500x500-000000-80-0-0.jpg",
+    "rank": 712914,
+    "year": 2000
   },
   {
     "id": 4343647762,
@@ -4700,6 +5934,15 @@
     "year": 2012
   },
   {
+    "id": 925119,
+    "title": "Take A Bow",
+    "artist": "Rihanna",
+    "album": "Good Girl Gone Bad: Reloaded",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/500x500-000000-80-0-0.jpg",
+    "rank": 756194,
+    "year": 2008
+  },
+  {
     "id": 884028,
     "title": "Take A Chance On Me",
     "artist": "ABBA",
@@ -4718,15 +5961,6 @@
     "year": 2011
   },
   {
-    "id": 4389891511,
-    "title": "take me home (4 christmas)",
-    "artist": "Olivia Rodrigo",
-    "album": "take me home (4 christmas)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/3b4f7d0741014db241921ca018093b30/500x500-000000-80-0-0.jpg",
-    "rank": 938721,
-    "year": 2026
-  },
-  {
     "id": 4315684,
     "title": "Take Me Out",
     "artist": "Franz Ferdinand",
@@ -4734,6 +5968,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f274cdbda80d97a785e001848378dd29/500x500-000000-80-0-0.jpg",
     "rank": 921689,
     "year": 2004
+  },
+  {
+    "id": 1457107762,
+    "title": "Take My Breath",
+    "artist": "The Weeknd",
+    "album": "Take My Breath",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/198af52fb6801a5881180232cb649f61/500x500-000000-80-0-0.jpg",
+    "rank": 802396,
+    "year": 2021
   },
   {
     "id": 664107,
@@ -4835,6 +6078,15 @@
     "year": 1977
   },
   {
+    "id": 14552286,
+    "title": "That's the Way It Is",
+    "artist": "Céline Dion",
+    "album": "My Love Essential Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/500x500-000000-80-0-0.jpg",
+    "rank": 751951,
+    "year": 1999
+  },
+  {
     "id": 3501645,
     "title": "That's The Way Love Goes",
     "artist": "Janet Jackson",
@@ -4842,6 +6094,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4104f417dff07ee2b6c49b798f8b23ad/500x500-000000-80-0-0.jpg",
     "rank": 659246,
     "year": 1993
+  },
+  {
+    "id": 13651702,
+    "title": "The A Team",
+    "artist": "Ed Sheeran",
+    "album": "+",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b9dc81301e73f9fe31362858febcef03/500x500-000000-80-0-0.jpg",
+    "rank": 767238,
+    "year": 2011
   },
   {
     "id": 3142379,
@@ -4860,6 +6121,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fc4424eb510961154235c0d1d562beeb/500x500-000000-80-0-0.jpg",
     "rank": 873158,
     "year": 2025
+  },
+  {
+    "id": 11747946,
+    "title": "The Edge Of Glory",
+    "artist": "Lady Gaga",
+    "album": "Born This Way (International Special Edition Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f256c4bebac58a7c4122e0e639303a8/500x500-000000-80-0-0.jpg",
+    "rank": 701741,
+    "year": 2011
   },
   {
     "id": 4442368191,
@@ -4887,6 +6157,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/da44873bbb18e25f946863209fcbbbe0/500x500-000000-80-0-0.jpg",
     "rank": 792598,
     "year": 1986
+  },
+  {
+    "id": 8011853,
+    "title": "The Lazy Song",
+    "artist": "Bruno Mars",
+    "album": "Doo-Wops & Hooligans",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b59dc18e109515420f8237719bd2186/500x500-000000-80-0-0.jpg",
+    "rank": 891960,
+    "year": 2010
+  },
+  {
+    "id": 3785971272,
+    "title": "The Loco-Motion",
+    "artist": "Kylie Minogue",
+    "album": "Kylie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/76cd0f217dab8d9857f964710d8181f5/500x500-000000-80-0-0.jpg",
+    "rank": 585483,
+    "year": 1988
+  },
+  {
+    "id": 3092167,
+    "title": "The Look",
+    "artist": "Roxette",
+    "album": "The Pop Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/146abb75ffd7ad263c7356ef413a9f69/500x500-000000-80-0-0.jpg",
+    "rank": 778174,
+    "year": 1988
   },
   {
     "id": 3026450,
@@ -4934,6 +6231,42 @@
     "year": 2010
   },
   {
+    "id": 70627953,
+    "title": "The Power of Love",
+    "artist": "Céline Dion",
+    "album": "The Colour Of My Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ce8408b33a172ca9ccefed1b5f7dec9/500x500-000000-80-0-0.jpg",
+    "rank": 808526,
+    "year": 1993
+  },
+  {
+    "id": 3130428,
+    "title": "The Reflex",
+    "artist": "Duran Duran",
+    "album": "Greatest",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
+    "rank": 653579,
+    "year": 1983
+  },
+  {
+    "id": 1449740582,
+    "title": "Therefore I Am",
+    "artist": "Billie Eilish",
+    "album": "Happier Than Ever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/500x500-000000-80-0-0.jpg",
+    "rank": 697071,
+    "year": 2020
+  },
+  {
+    "id": 561785,
+    "title": "There Must Be an Angel (Playing with My Heart)",
+    "artist": "Eurythmics",
+    "album": "Be Yourself Tonight",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d68c40aa16097bb08b7537d1774db3fa/500x500-000000-80-0-0.jpg",
+    "rank": 644350,
+    "year": 1985
+  },
+  {
     "id": 351595631,
     "title": "There's Nothing Holdin' Me Back",
     "artist": "Shawn Mendes",
@@ -4943,6 +6276,15 @@
     "year": 2017
   },
   {
+    "id": 3098840,
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg",
+    "rank": 946673,
+    "year": 2002
+  },
+  {
     "id": 2468570,
     "title": "The Sound Of Silence",
     "artist": "Simon & Garfunkel",
@@ -4950,6 +6292,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/897fc19e6fb7a4ae7c22bc9fb462388f/500x500-000000-80-0-0.jpg",
     "rank": 844727,
     "year": 1965
+  },
+  {
+    "id": 5932514,
+    "title": "The Sun Always Shines on T.V.",
+    "artist": "a-ha",
+    "album": "The Singles: 1984-2004",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/500x500-000000-80-0-0.jpg",
+    "rank": 454882,
+    "year": 1985
   },
   {
     "id": 886428,
@@ -4995,6 +6346,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4472562e4f58ddffc2acafaa8514caf4/500x500-000000-80-0-0.jpg",
     "rank": 394873,
     "year": 2017
+  },
+  {
+    "id": 79875064,
+    "title": "Thinking out Loud",
+    "artist": "Ed Sheeran",
+    "album": "x (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg",
+    "rank": 878396,
+    "year": 2014
+  },
+  {
+    "id": 70627955,
+    "title": "Think Twice",
+    "artist": "Céline Dion",
+    "album": "The Colour Of My Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ce8408b33a172ca9ccefed1b5f7dec9/500x500-000000-80-0-0.jpg",
+    "rank": 619907,
+    "year": 1993
+  },
+  {
+    "id": 15645267,
+    "title": "Thorn In My Side",
+    "artist": "Eurythmics",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c13a733eacdd919ca7eb6269ab41158/500x500-000000-80-0-0.jpg",
+    "rank": 414359,
+    "year": 1986
   },
   {
     "id": 693393652,
@@ -5105,6 +6483,15 @@
     "year": 1983
   },
   {
+    "id": 1225539462,
+    "title": "Touch My Body",
+    "artist": "Mariah Carey",
+    "album": "E=MC2 (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b9c069cd235b20ca84b7bfabd02bc290/500x500-000000-80-0-0.jpg",
+    "rank": 719335,
+    "year": 2008
+  },
+  {
     "id": 15391618,
     "title": "Toxic",
     "artist": "Britney Spears",
@@ -5121,6 +6508,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
     "rank": 740148,
     "year": 1979
+  },
+  {
+    "id": 2661230532,
+    "title": "Training Season",
+    "artist": "Dua Lipa",
+    "album": "Training Season",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d36b3946f5ffecb5a2f864c81357cf22/500x500-000000-80-0-0.jpg",
+    "rank": 628736,
+    "year": 2024
+  },
+  {
+    "id": 62724017,
+    "title": "Treasure",
+    "artist": "Bruno Mars",
+    "album": "Unorthodox Jukebox",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ae8e9f1714cc6cc9393f7873008f45c/500x500-000000-80-0-0.jpg",
+    "rank": 889830,
+    "year": 2013
   },
   {
     "id": 351594981,
@@ -5187,6 +6592,15 @@
     "gold": true
   },
   {
+    "id": 3134163,
+    "title": "Viva Forever",
+    "artist": "Spice Girls",
+    "album": "Spiceworld",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6f00b7fbad1047dd4fddbf00bf173ee/500x500-000000-80-0-0.jpg",
+    "rank": 672039,
+    "year": 1997
+  },
+  {
     "id": 13444256,
     "title": "Viva La Vida",
     "artist": "Coldplay",
@@ -5221,6 +6635,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/500x500-000000-80-0-0.jpg",
     "rank": 845043,
     "year": 1984
+  },
+  {
+    "id": 3133738,
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "album": "Spice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
+    "rank": 920655,
+    "year": 1996
   },
   {
     "id": 4376662191,
@@ -5268,6 +6691,15 @@
     "year": 2011
   },
   {
+    "id": 2511970,
+    "title": "We Belong Together",
+    "artist": "Mariah Carey",
+    "album": "The Emancipation of Mimi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbd77fe2d938b191c990db84008edbff/500x500-000000-80-0-0.jpg",
+    "rank": 797477,
+    "year": 2005
+  },
+  {
     "id": 102271990,
     "title": "We Don't Need Another Hero (Thunderdome)",
     "artist": "Tina Turner",
@@ -5295,6 +6727,15 @@
     "year": 2017
   },
   {
+    "id": 14525574,
+    "title": "We Found Love",
+    "artist": "Rihanna",
+    "album": "Talk That Talk (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5199f89d5113a83b5086463d5d0c9415/500x500-000000-80-0-0.jpg",
+    "rank": 953437,
+    "year": 2011
+  },
+  {
     "id": 2955461951,
     "title": "WE PRAY",
     "artist": "Coldplay",
@@ -5302,6 +6743,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9f4b4acfa64e1873c31718385b01283c/500x500-000000-80-0-0.jpg",
     "rank": 709809,
     "year": 2024
+  },
+  {
+    "id": 462775272,
+    "title": "West End Girls",
+    "artist": "Pet Shop Boys",
+    "album": "Please: Further Listening 1984 - 1986 (2018 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2fe9c9aa95c17d4f8f773fc16f9e012d/500x500-000000-80-0-0.jpg",
+    "rank": 733863,
+    "year": 1985
   },
   {
     "id": 620279352,
@@ -5338,6 +6788,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cd032b913ab27874070b2fc0fef3bc93/500x500-000000-80-0-0.jpg",
     "rank": 818815,
     "year": 2007
+  },
+  {
+    "id": 13529560,
+    "title": "What's My Name?",
+    "artist": "Rihanna",
+    "album": "Loud",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a12c64bb52a167944783878ffe41f02/500x500-000000-80-0-0.jpg",
+    "rank": 847815,
+    "year": 2010
   },
   {
     "id": 2806039672,
@@ -5383,6 +6842,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/500x500-000000-80-0-0.jpg",
     "rank": 921476,
     "year": 2018
+  },
+  {
+    "id": 138546001,
+    "title": "When We Were Young",
+    "artist": "Adele",
+    "album": "25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eaeadce7932a97533fe495881d2fcd7a/500x500-000000-80-0-0.jpg",
+    "rank": 803243,
+    "year": 2015
   },
   {
     "id": 14525573,
@@ -5475,6 +6943,24 @@
     "year": 2026
   },
   {
+    "id": 89077561,
+    "title": "Wildest Dreams",
+    "artist": "Taylor Swift",
+    "album": "1989 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg",
+    "rank": 785047,
+    "year": 2014
+  },
+  {
+    "id": 2801558062,
+    "title": "WILDFLOWER",
+    "artist": "Billie Eilish",
+    "album": "HIT ME HARD AND SOFT",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg",
+    "rank": 932339,
+    "year": 2024
+  },
+  {
     "id": 15269141,
     "title": "Wild Ones (feat. Sia)",
     "artist": "Flo Rida",
@@ -5511,6 +6997,15 @@
     "year": 2026
   },
   {
+    "id": 595920,
+    "title": "Without You",
+    "artist": "Mariah Carey",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
+    "rank": 779684,
+    "year": 1993
+  },
+  {
     "id": 420355352,
     "title": "Wolves",
     "artist": "Selena Gomez",
@@ -5520,6 +7015,24 @@
     "year": 2017
   },
   {
+    "id": 424565902,
+    "title": "Woman In Chains",
+    "artist": "Tears for Fears",
+    "album": "Rule The World: The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daa2caead59575a02daaa6ba32da2b1f/500x500-000000-80-0-0.jpg",
+    "rank": 784319,
+    "year": 1989
+  },
+  {
+    "id": 82199332,
+    "title": "Womanizer",
+    "artist": "Britney Spears",
+    "album": "Circus (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/16d60157d51a9e21ffac61b50a7d02d0/500x500-000000-80-0-0.jpg",
+    "rank": 911917,
+    "year": 2008
+  },
+  {
     "id": 2881684452,
     "title": "WOMAN’S WORLD",
     "artist": "Katy Perry",
@@ -5527,6 +7040,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/18bebf6e8d1c0a13cadb1b2617997de2/500x500-000000-80-0-0.jpg",
     "rank": 705300,
     "year": 2024
+  },
+  {
+    "id": 985745702,
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "album": "(What's The Story) Morning Glory?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/500x500-000000-80-0-0.jpg",
+    "rank": 988464,
+    "year": 1995
   },
   {
     "id": 350027661,
@@ -5556,6 +7078,15 @@
     "year": 2006
   },
   {
+    "id": 15645261,
+    "title": "Would I Lie to You?",
+    "artist": "Eurythmics",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c13a733eacdd919ca7eb6269ab41158/500x500-000000-80-0-0.jpg",
+    "rank": 375097,
+    "year": 1985
+  },
+  {
     "id": 3091978,
     "title": "Wouldn't It Be Nice",
     "artist": "The Beach Boys",
@@ -5581,6 +7112,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b89c20012cccb051c8a4e04d98386f95/500x500-000000-80-0-0.jpg",
     "rank": 910078,
     "year": 2004
+  },
+  {
+    "id": 3128096,
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/970dce98eeea6729244c0ae71707a83d/500x500-000000-80-0-0.jpg",
+    "rank": 971942,
+    "year": 2000
   },
   {
     "id": 116348724,
@@ -5617,6 +7157,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
     "rank": 812446,
     "year": 1995
+  },
+  {
+    "id": 1332677012,
+    "title": "You Belong With Me",
+    "artist": "Taylor Swift",
+    "album": "Fearless (Taylor's Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cce4e99be496acc9dc2e4365c5b288fc/500x500-000000-80-0-0.jpg",
+    "rank": 736982,
+    "year": 2008
   },
   {
     "id": 134036220,
