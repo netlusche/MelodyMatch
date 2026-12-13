@@ -1,6 +1,6 @@
 # partyhits — 534 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 6 · sorted by Deezer popularity (Rank).
 
@@ -450,39 +450,39 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 440 | HBZ | Blockflötenunterricht | 2023 | 280k | musicbrainz |  |
 | 441 | Marina Marx | Weisst du noch | 2023 | 278k | musicbrainz |  |
 | 442 | Marie Reim | Weil das Mädels so machen | 2020 | 277k | musicbrainz |  |
-| 443 | DJ Robin | Eins Zwei Polizei | 2024 | 276k | deezer | ⚠️ |
-| 444 | Fantasy | Mona Lisa | 2019 | 276k | musicbrainz |  |
-| 445 | Ramon Roselly | Eine Nacht | 2020 | 276k | musicbrainz |  |
-| 446 | DJ Robin | Hotel | 2023 | 275k | musicbrainz |  |
-| 447 | Stefan Stürmer | Mallemoment | 2024 | 274k | musicbrainz |  |
-| 448 | Feuerherz | Verdammt guter Tag | 2015 | 274k | musicbrainz |  |
-| 449 | Die Tünnessee | STEILGEHEN | 2026 | 273k | deezer | ⚠️ |
-| 450 | Emanuel Bento | Wenn die Sonne scheint | 2024 | 273k | musicbrainz |  |
-| 451 | Feuerherz | Wer kann da denn schon nein sagen? | 2019 | 271k | musicbrainz |  |
-| 452 | Fantasy | Ich brenn durch mit dir | 2017 | 270k | musicbrainz |  |
-| 453 | Michelle | Anders ist gut | 2020 | 270k | musicbrainz |  |
-| 454 | Big Tim | Endlich wieder Sommer | 2007 | 267k | itunes | ⚠️ |
-| 455 | Marc Eggers | Das Alles ist Malle | 2025 | 266k | deezer | ⚠️ |
-| 456 | Andi schiebt anders | WEISS‘ DER GEIER? | 2024 | 265k | itunes |  |
-| 457 | Semino Rossi | Wir sind im Herzen jung | 2017 | 263k | musicbrainz |  |
-| 458 | Die Atzen | DADIDELDUMM | 2026 | 260k | itunes |  |
-| 459 | Wolkenfrei | Uns gehört die Welt Hazienda Mix | 2023 | 260k | musicbrainz |  |
-| 460 | Norman Langen | Pures Gold | 2011 | 259k | musicbrainz |  |
-| 461 | Julian Benz | Welcome 2 Mallorca | 2025 | 259k | musicbrainz |  |
-| 462 | Wolfgang Petry | Marmor, Stein und Eisen bricht | 2006 | 257k | musicbrainz |  |
-| 463 | Vincent Gross | Du Du Du | 2017 | 257k | musicbrainz |  |
-| 464 | Marianne Rosenberg | Marleen | 1976 | 256k | musicbrainz | ⚠️ |
-| 465 | Antonia aus Tirol | Tränen lügen nicht - 2010 | 2010 | 255k | musicbrainz |  |
-| 466 | Vincent Gross | Camping | 2025 | 254k | musicbrainz |  |
-| 467 | Mickie Krause | Cerveza ist besser | 2023 | 254k | deezer | ⚠️ |
-| 468 | Beatrice Egli | Balance | 2023 | 250k | musicbrainz |  |
-| 469 | Stereoact | So wie wir sind | 2021 | 249k | musicbrainz |  |
-| 470 | Kreisligalegende | Malle Lebt | 2025 | 249k | itunes |  |
-| 471 | Franziska Wiese | Märchen | 2017 | 248k | musicbrainz |  |
-| 472 | Francine Jordi | Ich gehe durch die Hölle für dich | 2018 | 248k | musicbrainz |  |
-| 473 | Tim Peters | Du allein ?? | 2026 | 243k | musicbrainz |  |
-| 474 | Carolina | Du trinkst noch nicht genug (Ex-Bier) | 2026 | 241k | deezer | ⚠️ |
-| 475 | Kreisligalegende | Malle ohne Grund | 2026 | 240k | deezer | ⚠️ |
+| 443 | Kreisligalegende | Malle ohne Grund | 2026 | 276k | deezer | ⚠️ |
+| 444 | DJ Robin | Eins Zwei Polizei | 2024 | 276k | deezer | ⚠️ |
+| 445 | Fantasy | Mona Lisa | 2019 | 276k | musicbrainz |  |
+| 446 | Ramon Roselly | Eine Nacht | 2020 | 276k | musicbrainz |  |
+| 447 | DJ Robin | Hotel | 2023 | 275k | musicbrainz |  |
+| 448 | Stefan Stürmer | Mallemoment | 2024 | 274k | musicbrainz |  |
+| 449 | Feuerherz | Verdammt guter Tag | 2015 | 274k | musicbrainz |  |
+| 450 | Die Tünnessee | STEILGEHEN | 2026 | 273k | deezer | ⚠️ |
+| 451 | Emanuel Bento | Wenn die Sonne scheint | 2024 | 273k | musicbrainz |  |
+| 452 | Feuerherz | Wer kann da denn schon nein sagen? | 2019 | 271k | musicbrainz |  |
+| 453 | Fantasy | Ich brenn durch mit dir | 2017 | 270k | musicbrainz |  |
+| 454 | Michelle | Anders ist gut | 2020 | 270k | musicbrainz |  |
+| 455 | Big Tim | Endlich wieder Sommer | 2007 | 267k | itunes | ⚠️ |
+| 456 | Marc Eggers | Das Alles ist Malle | 2025 | 266k | deezer | ⚠️ |
+| 457 | Andi schiebt anders | WEISS‘ DER GEIER? | 2024 | 265k | itunes |  |
+| 458 | Semino Rossi | Wir sind im Herzen jung | 2017 | 263k | musicbrainz |  |
+| 459 | Die Atzen | DADIDELDUMM | 2026 | 260k | itunes |  |
+| 460 | Wolkenfrei | Uns gehört die Welt Hazienda Mix | 2023 | 260k | musicbrainz |  |
+| 461 | Norman Langen | Pures Gold | 2011 | 259k | musicbrainz |  |
+| 462 | Julian Benz | Welcome 2 Mallorca | 2025 | 259k | musicbrainz |  |
+| 463 | Wolfgang Petry | Marmor, Stein und Eisen bricht | 2006 | 257k | musicbrainz |  |
+| 464 | Vincent Gross | Du Du Du | 2017 | 257k | musicbrainz |  |
+| 465 | Marianne Rosenberg | Marleen | 1976 | 256k | musicbrainz | ⚠️ |
+| 466 | Antonia aus Tirol | Tränen lügen nicht - 2010 | 2010 | 255k | musicbrainz |  |
+| 467 | Vincent Gross | Camping | 2025 | 254k | musicbrainz |  |
+| 468 | Mickie Krause | Cerveza ist besser | 2023 | 254k | deezer | ⚠️ |
+| 469 | Beatrice Egli | Balance | 2023 | 250k | musicbrainz |  |
+| 470 | Stereoact | So wie wir sind | 2021 | 249k | musicbrainz |  |
+| 471 | Kreisligalegende | Malle Lebt | 2025 | 249k | itunes |  |
+| 472 | Franziska Wiese | Märchen | 2017 | 248k | musicbrainz |  |
+| 473 | Francine Jordi | Ich gehe durch die Hölle für dich | 2018 | 248k | musicbrainz |  |
+| 474 | Tim Peters | Du allein ?? | 2026 | 243k | musicbrainz |  |
+| 475 | Carolina | Du trinkst noch nicht genug (Ex-Bier) | 2026 | 241k | deezer | ⚠️ |
 | 476 | Vincent Gross | Bier | 2025 | 240k | musicbrainz |  |
 | 477 | Schürze | Sommernächte | 2026 | 240k | deezer | ⚠️ |
 | 478 | Howard Carpendale | Unter einem Himmel | 2017 | 239k | musicbrainz |  |

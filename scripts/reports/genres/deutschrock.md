@@ -1,6 +1,6 @@
 # deutschrock — 292 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 3 · sorted by Deezer popularity (Rank).
 
@@ -113,26 +113,26 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 103 | Jennifer Rostock | Kopf oder Zahl | 2007 | 328k | musicbrainz |  |
 | 104 | In Extremo | Küss mich | 2003 | 323k | override | ✏️ |
 | 105 | Unantastbar | Gerader Weg | 2015 | 322k | musicbrainz |  |
-| 106 | Kneipenterroristen | Sie kam zu mir am Morgen | 2007 | 312k | musicbrainz | ⚠️ |
-| 107 | OOMPH! | Wer schön sein will muss leiden | 2008 | 311k | musicbrainz |  |
-| 108 | Focus. | Kein Limit | 2023 | 308k | musicbrainz |  |
-| 109 | Joachim Deutschland | Marie Radio Edit | 2003 | 307k | deezer | ⚠️ |
-| 110 | Eisbrecher | Miststück 2012 | 2012 | 306k | musicbrainz |  |
-| 111 | Silly | Bataillon D'Amour | 1986 | 305k | override | ✏️ |
-| 112 | Wilde Jungs | Böse Mädchen | 2011 | 303k | musicbrainz |  |
-| 113 | Silbermond | Verschwende deine Zeit | 2004 | 300k | musicbrainz |  |
-| 114 | Massendefekt | Der Hoffnung entgegen | 2011 | 299k | musicbrainz |  |
-| 115 | Puhdys | Wenn ein Mensch lebt | 1973 | 298k | override | ✏️ |
-| 116 | Karat | Albatros | 1979 | 295k | override | ✏️ |
-| 117 | EAV | Fata Morgana | 1986 | 295k | override | ✏️ |
-| 118 | Donots | Willkommen Zuhaus | 2019 | 294k | musicbrainz |  |
-| 119 | Antiheld | Berlin am Meer | 2017 | 293k | musicbrainz |  |
-| 120 | Frei.Wild | Du bist sie (Die Einzige für mich) | 2015 | 287k | musicbrainz |  |
-| 121 | 257ers | Bierbadewanne | 2024 | 287k | musicbrainz |  |
-| 122 | Pascow | Königreiche im Winter | 2023 | 285k | musicbrainz |  |
-| 123 | Goitzsche Front | Streichholz und Benzin | 2018 | 283k | musicbrainz |  |
-| 124 | Milliarden | Milliardär | 2016 | 283k | musicbrainz |  |
-| 125 | Focus. | Alkohol | 2025 | 281k | musicbrainz |  |
+| 106 | Focus. | Alkohol | 2025 | 313k | musicbrainz |  |
+| 107 | Kneipenterroristen | Sie kam zu mir am Morgen | 2007 | 312k | musicbrainz | ⚠️ |
+| 108 | OOMPH! | Wer schön sein will muss leiden | 2008 | 311k | musicbrainz |  |
+| 109 | Focus. | Kein Limit | 2023 | 308k | musicbrainz |  |
+| 110 | Joachim Deutschland | Marie Radio Edit | 2003 | 307k | deezer | ⚠️ |
+| 111 | Eisbrecher | Miststück 2012 | 2012 | 306k | musicbrainz |  |
+| 112 | Silly | Bataillon D'Amour | 1986 | 305k | override | ✏️ |
+| 113 | Wilde Jungs | Böse Mädchen | 2011 | 303k | musicbrainz |  |
+| 114 | Silbermond | Verschwende deine Zeit | 2004 | 300k | musicbrainz |  |
+| 115 | Massendefekt | Der Hoffnung entgegen | 2011 | 299k | musicbrainz |  |
+| 116 | Puhdys | Wenn ein Mensch lebt | 1973 | 298k | override | ✏️ |
+| 117 | Karat | Albatros | 1979 | 295k | override | ✏️ |
+| 118 | EAV | Fata Morgana | 1986 | 295k | override | ✏️ |
+| 119 | Donots | Willkommen Zuhaus | 2019 | 294k | musicbrainz |  |
+| 120 | Antiheld | Berlin am Meer | 2017 | 293k | musicbrainz |  |
+| 121 | Frei.Wild | Du bist sie (Die Einzige für mich) | 2015 | 287k | musicbrainz |  |
+| 122 | 257ers | Bierbadewanne | 2024 | 287k | musicbrainz |  |
+| 123 | Pascow | Königreiche im Winter | 2023 | 285k | musicbrainz |  |
+| 124 | Goitzsche Front | Streichholz und Benzin | 2018 | 283k | musicbrainz |  |
+| 125 | Milliarden | Milliardär | 2016 | 283k | musicbrainz |  |
 | 126 | Unantastbar | Ihr könnt mich alle mal | 2016 | 280k | musicbrainz |  |
 | 127 | Artefuckt | König der Welt | 2017 | 277k | musicbrainz |  |
 | 128 | Ost+Front | Heavy Metal | 2018 | 274k | musicbrainz |  |

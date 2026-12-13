@@ -144,6 +144,24 @@
     "year": 1999
   },
   {
+    "id": 7314707,
+    "title": "Alone",
+    "artist": "Bee Gees",
+    "album": "Still Waters",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/064f09afc6dc4f4b14c268bf0af29f7e/500x500-000000-80-0-0.jpg",
+    "rank": 599938,
+    "year": 1997
+  },
+  {
+    "id": 538586982,
+    "title": "Always",
+    "artist": "Bon Jovi",
+    "album": "Cross Road",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/500x500-000000-80-0-0.jpg",
+    "rank": 818575,
+    "year": 1994
+  },
+  {
     "id": 3963789,
     "title": "Analogue Bubblebath",
     "artist": "Aphex Twin",
@@ -187,6 +205,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8cdc05b609232d463417238a6dc09e89/500x500-000000-80-0-0.jpg",
     "rank": 690816,
     "year": 1993
+  },
+  {
+    "id": 4124706,
+    "title": "Anybody Seen My Baby?",
+    "artist": "The Rolling Stones",
+    "album": "Bridges To Babylon (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6fddd107e02cbd483f9ccd13d95c6ca/500x500-000000-80-0-0.jpg",
+    "rank": 667143,
+    "year": 1997
+  },
+  {
+    "id": 92720114,
+    "title": "Are You Ready",
+    "artist": "AC/DC",
+    "album": "The Razors Edge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/500x500-000000-80-0-0.jpg",
+    "rank": 589647,
+    "year": 1990
   },
   {
     "id": 3129775,
@@ -360,6 +396,15 @@
     "year": 1996
   },
   {
+    "id": 5510722,
+    "title": "Beautiful Stranger",
+    "artist": "Madonna",
+    "album": "Austin Powers: The Spy Who Shagged Me Sndtrk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fcf6f079e93b5c150c177dbc7f53da7e/500x500-000000-80-0-0.jpg",
+    "rank": 443312,
+    "year": 1999
+  },
+  {
     "id": 1016712,
     "title": "Beauty and the Beast (from the Soundtrack \"Beauty and the Beast\")",
     "artist": "Céline Dion",
@@ -376,6 +421,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/500x500-000000-80-0-0.jpg",
     "rank": 789920,
     "year": 1996
+  },
+  {
+    "id": 74628110,
+    "title": "Bed Of Roses",
+    "artist": "Bon Jovi",
+    "album": "Keep The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/500x500-000000-80-0-0.jpg",
+    "rank": 790927,
+    "year": 1992
   },
   {
     "id": 3667041,
@@ -414,6 +468,15 @@
     "year": 1998
   },
   {
+    "id": 1152855,
+    "title": "Believe",
+    "artist": "Elton John",
+    "album": "Made In England",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff107a10e45bf4d110c79e4ab7f12fb7/500x500-000000-80-0-0.jpg",
+    "rank": 506365,
+    "year": 1995
+  },
+  {
     "id": 4096754,
     "title": "Be My Lover",
     "artist": "La Bouche",
@@ -421,6 +484,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/02f880e927fe2d0ea5c5c234ef0bd050/500x500-000000-80-0-0.jpg",
     "rank": 808872,
     "year": 1994
+  },
+  {
+    "id": 552942352,
+    "title": "Better Days",
+    "artist": "Bruce Springsteen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/400cd2df4bc4d7019b3d6e0e24ef9087/500x500-000000-80-0-0.jpg",
+    "rank": 342215,
+    "year": 1992
+  },
+  {
+    "id": 92720338,
+    "title": "Big Gun",
+    "artist": "AC/DC",
+    "album": "Backtracks",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4c3536916df66f78a07d2e8bbfb3faa5/500x500-000000-80-0-0.jpg",
+    "rank": 601107,
+    "year": 1993
   },
   {
     "id": 2794596,
@@ -513,6 +594,15 @@
     "year": 1995
   },
   {
+    "id": 1104054,
+    "title": "Blaze Of Glory (From \"Young Guns II\" Soundtrack)",
+    "artist": "Jon Bon Jovi",
+    "album": "Blaze Of Glory",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f4a2d8eb0ed56a5c8512cbbde378cdf9/500x500-000000-80-0-0.jpg",
+    "rank": 660901,
+    "year": 1990
+  },
+  {
     "id": 3252242,
     "title": "Block Rockin' Beats",
     "artist": "The Chemical Brothers",
@@ -529,6 +619,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8269081aa127974e48ae5ab026593876/500x500-000000-80-0-0.jpg",
     "rank": 22172,
     "year": 1998
+  },
+  {
+    "id": 13144805,
+    "title": "Blood on the Dance Floor",
+    "artist": "Michael Jackson",
+    "album": "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6ea8c01673dae0ed0ec81168a288a56d/500x500-000000-80-0-0.jpg",
+    "rank": 680547,
+    "year": 1997
   },
   {
     "id": 3257130181,
@@ -583,6 +682,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/34265ac018fe0d973eac131fe04038a2/500x500-000000-80-0-0.jpg",
     "rank": 437531,
     "year": 1999
+  },
+  {
+    "id": 134036262,
+    "title": "Both Sides of the Story",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 373270,
+    "year": 1993
   },
   {
     "id": 2315711,
@@ -675,6 +783,15 @@
     "year": 1999
   },
   {
+    "id": 2514685,
+    "title": "Calling Elvis",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 598411,
+    "year": 1991
+  },
+  {
     "id": 7779488,
     "title": "Can I Kick It?",
     "artist": "A Tribe Called Quest",
@@ -720,12 +837,21 @@
     "year": 1993
   },
   {
+    "id": 3117869,
+    "title": "Can You Feel the Love Tonight",
+    "artist": "Elton John",
+    "album": "The Lion King: Special Edition Original Soundtrack (French Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/800bb546d0f86e60bccdb093b8664f6c/500x500-000000-80-0-0.jpg",
+    "rank": 720250,
+    "year": 1994
+  },
+  {
     "id": 61891432,
     "title": "Captain Jack",
     "artist": "Captain Jack",
     "album": "The Mission",
     "cover": "https://cdn-images.dzcdn.net/images/cover/02a2e908c337385c718cddd3541c8b47/500x500-000000-80-0-0.jpg",
-    "rank": 537235,
+    "rank": 572052,
     "year": 1995
   },
   {
@@ -783,6 +909,15 @@
     "year": 1993
   },
   {
+    "id": 81105456,
+    "title": "Circle of Life",
+    "artist": "Elton John",
+    "album": "Walt Disney Records The Legacy Collection: The Lion King",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec88571537fa93f94faed58875e729f7/500x500-000000-80-0-0.jpg",
+    "rank": 520040,
+    "year": 1994
+  },
+  {
     "id": 3843390961,
     "title": "Coco Jamboo",
     "artist": "Mr. President",
@@ -819,6 +954,15 @@
     "year": 1999
   },
   {
+    "id": 116914200,
+    "title": "Coming Back to Life",
+    "artist": "Pink Floyd",
+    "album": "The Division Bell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/360dd6e6c37f0afe43d9d8621aff99f6/500x500-000000-80-0-0.jpg",
+    "rank": 664692,
+    "year": 1994
+  },
+  {
     "id": 910074,
     "title": "Common People",
     "artist": "Pulp",
@@ -826,6 +970,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d9ad01bd9de95f5a8ed88ea31799c81c/500x500-000000-80-0-0.jpg",
     "rank": 675841,
     "year": 1995
+  },
+  {
+    "id": 14639836,
+    "title": "Congo",
+    "artist": "Genesis",
+    "album": "Calling All Stations (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f632d35ba0529bad24f8abf4e1d3f3e/500x500-000000-80-0-0.jpg",
+    "rank": 274866,
+    "year": 1997
   },
   {
     "id": 675582,
@@ -871,6 +1024,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/34265ac018fe0d973eac131fe04038a2/500x500-000000-80-0-0.jpg",
     "rank": 591661,
     "year": 1999
+  },
+  {
+    "id": 664142,
+    "title": "Cream",
+    "artist": "Prince",
+    "album": "Diamonds and Pearls",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69e3f69ae975e0e25b241d5a066c0ba2/500x500-000000-80-0-0.jpg",
+    "rank": 621771,
+    "year": 1991
   },
   {
     "id": 541322,
@@ -963,6 +1125,15 @@
     "year": 1995
   },
   {
+    "id": 134036268,
+    "title": "Dance into the Light",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 421800,
+    "year": 1996
+  },
+  {
     "id": 720295,
     "title": "Davidian",
     "artist": "Machine Head",
@@ -1006,6 +1177,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3e3c24075f974ebb3e6c8f6bdee9692/500x500-000000-80-0-0.jpg",
     "rank": 414165,
     "year": 1998
+  },
+  {
+    "id": 664140,
+    "title": "Diamonds and Pearls",
+    "artist": "Prince",
+    "album": "Diamonds and Pearls",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69e3f69ae975e0e25b241d5a066c0ba2/500x500-000000-80-0-0.jpg",
+    "rank": 522714,
+    "year": 1991
   },
   {
     "id": 4300806,
@@ -1069,6 +1249,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg",
     "rank": 886795,
     "year": 1991
+  },
+  {
+    "id": 2794568,
+    "title": "Don't Cry for Me Argentina",
+    "artist": "Madonna",
+    "album": "Music from the Motion Picture \"Evita\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/70270d98ad05ac7d321083f0ed81b609/500x500-000000-80-0-0.jpg",
+    "rank": 551504,
+    "year": 1996
   },
   {
     "id": 772257,
@@ -1143,6 +1332,15 @@
     "year": 1992
   },
   {
+    "id": 8164645,
+    "title": "Earth Song",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 820217,
+    "year": 1995
+  },
+  {
     "id": 813837,
     "title": "Easy",
     "artist": "Faith No More",
@@ -1168,6 +1366,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e73716d037ee24f1331a8c0332526590/500x500-000000-80-0-0.jpg",
     "rank": 963501,
     "year": 1990
+  },
+  {
+    "id": 677574,
+    "title": "Erotica",
+    "artist": "Madonna",
+    "album": "Erotica",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0209c35e7379d1533f6db3ce902de447/500x500-000000-80-0-0.jpg",
+    "rank": 479124,
+    "year": 1992
+  },
+  {
+    "id": 14343465,
+    "title": "Even Better Than The Real Thing",
+    "artist": "U2",
+    "album": "Achtung Baby",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27b6065c2842403f90a83d096805d4ce/500x500-000000-80-0-0.jpg",
+    "rank": 462406,
+    "year": 1991
   },
   {
     "id": 4762041,
@@ -1222,6 +1438,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/79ea9d5f45c41d82e511c59f0bd8fc5a/500x500-000000-80-0-0.jpg",
     "rank": 761717,
     "year": 1998
+  },
+  {
+    "id": 2795620,
+    "title": "Exhale",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 476978,
+    "year": 1995
   },
   {
     "id": 3360821,
@@ -1341,6 +1566,15 @@
     "year": 1999
   },
   {
+    "id": 139138797,
+    "title": "For Whom The Bell Tolls",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 626151,
+    "year": 1993
+  },
+  {
     "id": 134523750,
     "title": "Freak On a Leash",
     "artist": "KoЯn",
@@ -1413,6 +1647,15 @@
     "year": 1994
   },
   {
+    "id": 778758,
+    "title": "Frozen",
+    "artist": "Madonna",
+    "album": "Ray of Light",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b75d884b15db9c2b3376f93caa059a93/500x500-000000-80-0-0.jpg",
+    "rank": 739040,
+    "year": 1998
+  },
+  {
     "id": 3104092,
     "title": "Full Clip",
     "artist": "Gang Starr",
@@ -1467,6 +1710,15 @@
     "year": 1995
   },
   {
+    "id": 664148,
+    "title": "Gett Off",
+    "artist": "Prince",
+    "album": "Diamonds and Pearls",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69e3f69ae975e0e25b241d5a066c0ba2/500x500-000000-80-0-0.jpg",
+    "rank": 422142,
+    "year": 1991
+  },
+  {
     "id": 3102138,
     "title": "Girls & Boys",
     "artist": "Blur",
@@ -1474,6 +1726,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
     "rank": 817974,
     "year": 1994
+  },
+  {
+    "id": 15593568,
+    "title": "Give In to Me",
+    "artist": "Michael Jackson",
+    "album": "Dangerous",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/500x500-000000-80-0-0.jpg",
+    "rank": 735353,
+    "year": 1991
   },
   {
     "id": 7634975,
@@ -1510,6 +1771,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/09150c41390667202b0e0d9e7ca10105/500x500-000000-80-0-0.jpg",
     "rank": 586597,
     "year": 1998
+  },
+  {
+    "id": 3147390,
+    "title": "Goldeneye",
+    "artist": "Tina Turner",
+    "album": "Goldeneye",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42116761471d6cf128abc7abf4b7870d/500x500-000000-80-0-0.jpg",
+    "rank": 622188,
+    "year": 1995
   },
   {
     "id": 3103097,
@@ -1602,6 +1872,15 @@
     "year": 1994
   },
   {
+    "id": 110975244,
+    "title": "Hallo Spaceboy",
+    "artist": "David Bowie",
+    "album": "1. Outside (The Nathan Adler Diaries: A Hyper Cycle)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4afdbce4ce05a983abf1517e501e6ec4/500x500-000000-80-0-0.jpg",
+    "rank": 313112,
+    "year": 1995
+  },
+  {
     "id": 136331378,
     "title": "Halo",
     "artist": "Depeche Mode",
@@ -1618,6 +1897,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/599c31e92ab91c01f8fb889a96e54544/500x500-000000-80-0-0.jpg",
     "rank": 777276,
     "year": 1992
+  },
+  {
+    "id": 92720056,
+    "title": "Hard as a Rock",
+    "artist": "AC/DC",
+    "album": "Ballbreaker",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7faad31541237c0b9ffc4ae1113aeb0/500x500-000000-80-0-0.jpg",
+    "rank": 645660,
+    "year": 1995
   },
   {
     "id": 377242021,
@@ -1663,6 +1951,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
     "rank": 580031,
     "year": 1995
+  },
+  {
+    "id": 2599599,
+    "title": "Heavy Fuel",
+    "artist": "Dire Straits",
+    "album": "On Every Street",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/defd81a4cae726db4eddccad922f35f7/500x500-000000-80-0-0.jpg",
+    "rank": 538372,
+    "year": 1991
   },
   {
     "id": 2443318,
@@ -1719,6 +2016,33 @@
     "year": 1992
   },
   {
+    "id": 116914206,
+    "title": "High Hopes",
+    "artist": "Pink Floyd",
+    "album": "The Division Bell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/360dd6e6c37f0afe43d9d8621aff99f6/500x500-000000-80-0-0.jpg",
+    "rank": 774574,
+    "year": 1994
+  },
+  {
+    "id": 4667308,
+    "title": "Hold Me, Thrill Me, Kiss Me, Kill Me (From 'Batman Forever')",
+    "artist": "U2",
+    "album": "The Best Of 1990-2000",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8d9f274cb77eac4174343a23950cdfc/500x500-000000-80-0-0.jpg",
+    "rank": 464293,
+    "year": 1995
+  },
+  {
+    "id": 14638214,
+    "title": "Hold on My Heart",
+    "artist": "Genesis",
+    "album": "Platinum Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ce121328888d3d49fec4edd5e524f17/500x500-000000-80-0-0.jpg",
+    "rank": 679699,
+    "year": 1991
+  },
+  {
     "id": 662896,
     "title": "Hollow",
     "artist": "Pantera",
@@ -1744,6 +2068,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df991f526239ebcfd6f09b646100565e/500x500-000000-80-0-0.jpg",
     "rank": 608870,
     "year": 1997
+  },
+  {
+    "id": 15177493,
+    "title": "Human Touch",
+    "artist": "Bruce Springsteen",
+    "album": "Human Touch",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/59d6f2996afa474ec24d94202266383b/500x500-000000-80-0-0.jpg",
+    "rank": 493214,
+    "year": 1992
   },
   {
     "id": 72203568,
@@ -1800,6 +2133,15 @@
     "year": 1993
   },
   {
+    "id": 14637544,
+    "title": "I Can't Dance",
+    "artist": "Genesis",
+    "album": "I Can't Dance / On the Shoreline",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ade41e71897cafc574156046b9633c14/500x500-000000-80-0-0.jpg",
+    "rank": 821581,
+    "year": 1991
+  },
+  {
     "id": 3151933,
     "title": "I Can't Make You Love Me",
     "artist": "Bonnie Raitt",
@@ -1825,6 +2167,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9f70bb004fd94210e2a3be851f784e37/500x500-000000-80-0-0.jpg",
     "rank": 512514,
     "year": 1995
+  },
+  {
+    "id": 3120265,
+    "title": "I Don't Wanna Fight",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 534862,
+    "year": 1993
   },
   {
     "id": 624823,
@@ -1879,6 +2230,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/45fcaa2eddf6707663fa5a61732c04d5/500x500-000000-80-0-0.jpg",
     "rank": 795079,
     "year": 1995
+  },
+  {
+    "id": 7675404,
+    "title": "I Have Nothing",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 827825,
+    "year": 1992
   },
   {
     "id": 2794603,
@@ -1944,6 +2304,15 @@
     "year": 1997
   },
   {
+    "id": 2795617,
+    "title": "I'm Your Baby Tonight",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 488926,
+    "year": 1990
+  },
+  {
     "id": 1183529,
     "title": "In My Bed",
     "artist": "Dru Hill",
@@ -1996,6 +2365,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b02c78d7a20a5a8bf3a4c2233dad4d0d/500x500-000000-80-0-0.jpg",
     "rank": 611449,
     "year": 1995
+  },
+  {
+    "id": 74628109,
+    "title": "In These Arms",
+    "artist": "Bon Jovi",
+    "album": "Keep The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/500x500-000000-80-0-0.jpg",
+    "rank": 622142,
+    "year": 1992
   },
   {
     "id": 3659216,
@@ -2169,6 +2547,15 @@
     "year": 1996
   },
   {
+    "id": 7675403,
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 852352,
+    "year": 1992
+  },
+  {
     "id": 959372,
     "title": "I Will Survive",
     "artist": "CAKE",
@@ -2176,6 +2563,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/52ede4c8de05d744fde1676481756b1e/500x500-000000-80-0-0.jpg",
     "rank": 714611,
     "year": 1996
+  },
+  {
+    "id": 15593559,
+    "title": "Jam",
+    "artist": "Michael Jackson",
+    "album": "Dangerous",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/500x500-000000-80-0-0.jpg",
+    "rank": 637038,
+    "year": 1991
+  },
+  {
+    "id": 14639815,
+    "title": "Jesus He Knows Me",
+    "artist": "Genesis",
+    "album": "We Can't Dance (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8968f10c0e11ba7280a44958bda37820/500x500-000000-80-0-0.jpg",
+    "rank": 794052,
+    "year": 1991
   },
   {
     "id": 3092170,
@@ -2205,6 +2610,24 @@
     "year": 1992
   },
   {
+    "id": 3155620,
+    "title": "Jump They Say",
+    "artist": "David Bowie",
+    "album": "Best Of Bowie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/141c9639bd95e780ac26e4a0a527e768/500x500-000000-80-0-0.jpg",
+    "rank": 314789,
+    "year": 1993
+  },
+  {
+    "id": 723909,
+    "title": "Justify My Love",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 518430,
+    "year": 1990
+  },
+  {
     "id": 85756004,
     "title": "Just Kickin' It",
     "artist": "Xscape",
@@ -2221,6 +2644,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/70c5ff9a1cd73315cab8ef5b687133dc/500x500-000000-80-0-0.jpg",
     "rank": 412055,
     "year": 1991
+  },
+  {
+    "id": 116914202,
+    "title": "Keep Talking",
+    "artist": "Pink Floyd",
+    "album": "The Division Bell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/360dd6e6c37f0afe43d9d8621aff99f6/500x500-000000-80-0-0.jpg",
+    "rank": 557865,
+    "year": 1994
+  },
+  {
+    "id": 74628107,
+    "title": "Keep The Faith",
+    "artist": "Bon Jovi",
+    "album": "Keep The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/500x500-000000-80-0-0.jpg",
+    "rank": 652579,
+    "year": 1992
   },
   {
     "id": 3148106,
@@ -2520,6 +2961,15 @@
     "year": 1995
   },
   {
+    "id": 4123746,
+    "title": "Love Is Strong",
+    "artist": "The Rolling Stones",
+    "album": "Voodoo Lounge (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/35d233ebb91450f37e2f77fb72fb9aaf/500x500-000000-80-0-0.jpg",
+    "rank": 540566,
+    "year": 1994
+  },
+  {
     "id": 6917807,
     "title": "Love Like This",
     "artist": "Faith Evans",
@@ -2545,6 +2995,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a827921da4e6afde64294d7483cbf0e/500x500-000000-80-0-0.jpg",
     "rank": 744264,
     "year": 1993
+  },
+  {
+    "id": 1152856,
+    "title": "Made In England",
+    "artist": "Elton John",
+    "album": "Made In England",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff107a10e45bf4d110c79e4ab7f12fb7/500x500-000000-80-0-0.jpg",
+    "rank": 307100,
+    "year": 1995
   },
   {
     "id": 15175506,
@@ -2664,6 +3123,15 @@
     "year": 1997
   },
   {
+    "id": 92720106,
+    "title": "Moneytalks",
+    "artist": "AC/DC",
+    "album": "The Razors Edge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/500x500-000000-80-0-0.jpg",
+    "rank": 619074,
+    "year": 1990
+  },
+  {
     "id": 143154464,
     "title": "More And More",
     "artist": "Captain Hollywood Project",
@@ -2763,6 +3231,15 @@
     "year": 1995
   },
   {
+    "id": 962260,
+    "title": "My Love Is Your Love",
+    "artist": "Whitney Houston",
+    "album": "My Love Is Your Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5116544ed84bc468877d02fcfe4bf8f6/500x500-000000-80-0-0.jpg",
+    "rank": 766201,
+    "year": 1998
+  },
+  {
     "id": 595676902,
     "title": "My Lovin",
     "artist": "En Vogue",
@@ -2797,6 +3274,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b0edd62e4e62455aef58a3e60474e2bb/500x500-000000-80-0-0.jpg",
     "rank": 808434,
     "year": 1997
+  },
+  {
+    "id": 14343287,
+    "title": "Mysterious Ways",
+    "artist": "U2",
+    "album": "Achtung Baby (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64b797ea83d52f3869593a448c790a4d/500x500-000000-80-0-0.jpg",
+    "rank": 618387,
+    "year": 1991
   },
   {
     "id": 15177552,
@@ -2896,6 +3382,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6dd5f40e7688ba155a5ef557977e95d3/500x500-000000-80-0-0.jpg",
     "rank": 968382,
     "year": 1999
+  },
+  {
+    "id": 14639814,
+    "title": "No Son of Mine",
+    "artist": "Genesis",
+    "album": "We Can't Dance (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8968f10c0e11ba7280a44958bda37820/500x500-000000-80-0-0.jpg",
+    "rank": 635366,
+    "year": 1991
   },
   {
     "id": 138539989,
@@ -3042,6 +3537,15 @@
     "year": 1995
   },
   {
+    "id": 2599594,
+    "title": "On Every Street",
+    "artist": "Dire Straits",
+    "album": "On Every Street",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/defd81a4cae726db4eddccad922f35f7/500x500-000000-80-0-0.jpg",
+    "rank": 648749,
+    "year": 1991
+  },
+  {
     "id": 13805977,
     "title": "One Week",
     "artist": "Barenaked Ladies",
@@ -3076,6 +3580,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/98a24d07545ed7fa17805b4ca34be636/500x500-000000-80-0-0.jpg",
     "rank": 739915,
     "year": 1997
+  },
+  {
+    "id": 3120278,
+    "title": "On Silent Wings",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 391490,
+    "year": 1996
   },
   {
     "id": 3130430,
@@ -3222,6 +3735,15 @@
     "year": 1994
   },
   {
+    "id": 7675407,
+    "title": "Queen of the Night",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 532013,
+    "year": 1992
+  },
+  {
     "id": 4274199,
     "title": "Quit Playing Games (With My Heart)",
     "artist": "Backstreet Boys",
@@ -3231,6 +3753,15 @@
     "year": 1996
   },
   {
+    "id": 677605,
+    "title": "Rain",
+    "artist": "Madonna",
+    "album": "Erotica",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0209c35e7379d1533f6db3ce902de447/500x500-000000-80-0-0.jpg",
+    "rank": 450281,
+    "year": 1992
+  },
+  {
     "id": 70466228,
     "title": "Rape Me",
     "artist": "Nirvana",
@@ -3238,6 +3769,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
     "rank": 791029,
     "year": 1993
+  },
+  {
+    "id": 778704,
+    "title": "Ray of Light",
+    "artist": "Madonna",
+    "album": "Ray of Light",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b75d884b15db9c2b3376f93caa059a93/500x500-000000-80-0-0.jpg",
+    "rank": 580288,
+    "year": 1998
   },
   {
     "id": 15528003,
@@ -3411,6 +3951,15 @@
     "year": 1992
   },
   {
+    "id": 7675406,
+    "title": "Run to You",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 680510,
+    "year": 1992
+  },
+  {
     "id": 3119536,
     "title": "Sabotage",
     "artist": "Beastie Boys",
@@ -3474,6 +4023,15 @@
     "year": 1993
   },
   {
+    "id": 8164641,
+    "title": "Scream",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 667539,
+    "year": 1995
+  },
+  {
     "id": 571168102,
     "title": "Se Acabo",
     "artist": "The Beatnuts",
@@ -3481,6 +4039,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/adca875004e338eeafa3e1218cad7adf/500x500-000000-80-0-0.jpg",
     "rank": 550124,
     "year": 1999
+  },
+  {
+    "id": 775609,
+    "title": "Secret",
+    "artist": "Madonna",
+    "album": "Bedtime Stories",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbff9be13e1addf5d364932d4ef5c582/500x500-000000-80-0-0.jpg",
+    "rank": 563349,
+    "year": 1994
+  },
+  {
+    "id": 552942372,
+    "title": "Secret Garden",
+    "artist": "Bruce Springsteen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/400cd2df4bc4d7019b3d6e0e24ef9087/500x500-000000-80-0-0.jpg",
+    "rank": 691455,
+    "year": 1993
+  },
+  {
+    "id": 139138769,
+    "title": "Secret Love",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 485633,
+    "year": 1991
   },
   {
     "id": 378299601,
@@ -3645,12 +4230,30 @@
     "year": 1993
   },
   {
+    "id": 538586972,
+    "title": "Someday I'll Be Saturday Night",
+    "artist": "Bon Jovi",
+    "album": "Cross Road",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/500x500-000000-80-0-0.jpg",
+    "rank": 566517,
+    "year": 1994
+  },
+  {
+    "id": 1999271067,
+    "title": "Something About The Way You Look Tonight",
+    "artist": "Elton John",
+    "album": "Diamonds (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b153a543cd5f14e3264af3fe1c4404c/500x500-000000-80-0-0.jpg",
+    "rank": 505134,
+    "year": 1997
+  },
+  {
     "id": 540177,
     "title": "Sometimes",
     "artist": "Britney Spears",
     "album": "...Baby One More Time (Digital Deluxe Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f685d32254a59b6162be0d1082ff8805/500x500-000000-80-0-0.jpg",
-    "rank": 642022,
+    "rank": 676552,
     "year": 1999
   },
   {
@@ -3690,6 +4293,15 @@
     "year": 1997
   },
   {
+    "id": 2953327,
+    "title": "Staring At The Sun",
+    "artist": "U2",
+    "album": "Pop",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4385e76fe3b57cdc2307fee7eaf165b2/500x500-000000-80-0-0.jpg",
+    "rank": 522353,
+    "year": 1997
+  },
+  {
     "id": 75814707,
     "title": "Stars",
     "artist": "Simply Red",
@@ -3697,6 +4309,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6082ea7f45ec9a7093225b85bd6ebadd/500x500-000000-80-0-0.jpg",
     "rank": 478117,
     "year": 1991
+  },
+  {
+    "id": 2547848,
+    "title": "Stay (Faraway, So Close!)",
+    "artist": "U2",
+    "album": "Zooropa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69c4ded5f55e250d4ff22ca4e7d3ed2c/500x500-000000-80-0-0.jpg",
+    "rank": 640130,
+    "year": 1993
   },
   {
     "id": 3135127,
@@ -3732,6 +4353,15 @@
     "album": "Nola",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e90118319cd2ca4c7cdbae4cfe847d05/500x500-000000-80-0-0.jpg",
     "rank": 438954,
+    "year": 1995
+  },
+  {
+    "id": 8164643,
+    "title": "Stranger in Moscow",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 712442,
     "year": 1995
   },
   {
@@ -3786,6 +4416,15 @@
     "album": "Symbolic (Remastered Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d3d936848e43937c0e8fe3d436e422f/500x500-000000-80-0-0.jpg",
     "rank": 324069,
+    "year": 1994
+  },
+  {
+    "id": 776930,
+    "title": "Take a Bow",
+    "artist": "Madonna",
+    "album": "Something to Remember",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/458e44f0d8359889999aa353aada5e13/500x500-000000-80-0-0.jpg",
+    "rank": 588687,
     "year": 1994
   },
   {
@@ -3924,6 +4563,15 @@
     "year": 1992
   },
   {
+    "id": 14343470,
+    "title": "The Fly",
+    "artist": "U2",
+    "album": "Achtung Baby",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27b6065c2842403f90a83d096805d4ce/500x500-000000-80-0-0.jpg",
+    "rank": 482245,
+    "year": 1991
+  },
+  {
     "id": 137233986,
     "title": "The Kids Aren't Alright",
     "artist": "The Offspring",
@@ -3948,6 +4596,15 @@
     "album": "Awake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8b79542cf073a7ecc00870f928c41ff4/500x500-000000-80-0-0.jpg",
     "rank": 458740,
+    "year": 1994
+  },
+  {
+    "id": 536618412,
+    "title": "The Most Beautiful Girl In the World",
+    "artist": "Prince",
+    "album": "The Gold Experience",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b94aca81917de9254d54cb45ba820677/500x500-000000-80-0-0.jpg",
+    "rank": 551009,
     "year": 1994
   },
   {
@@ -3976,6 +4633,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1ae58b7b789c2f0dec6e879820147617/500x500-000000-80-0-0.jpg",
     "rank": 489362,
     "year": 1991
+  },
+  {
+    "id": 24983791,
+    "title": "These Days",
+    "artist": "Bon Jovi",
+    "album": "These Days",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/500x500-000000-80-0-0.jpg",
+    "rank": 664781,
+    "year": 1995
   },
   {
     "id": 1126795,
@@ -4012,6 +4678,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
     "rank": 676349,
     "year": 1995
+  },
+  {
+    "id": 24983781,
+    "title": "This Ain't A Love Song",
+    "artist": "Bon Jovi",
+    "album": "These Days",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/500x500-000000-80-0-0.jpg",
+    "rank": 617331,
+    "year": 1994
   },
   {
     "id": 2522953,
@@ -4194,6 +4869,15 @@
     "year": 1991
   },
   {
+    "id": 723903,
+    "title": "Vogue",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 797330,
+    "year": 1990
+  },
+  {
     "id": 10938100,
     "title": "Voice of the Soul",
     "artist": "Death",
@@ -4284,6 +4968,15 @@
     "year": 1994
   },
   {
+    "id": 3167311,
+    "title": "Way of the World",
+    "artist": "Tina Turner",
+    "album": "Simply the Best",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42024f50dc501575ae920ccf506fa4dd/500x500-000000-80-0-0.jpg",
+    "rank": 360391,
+    "year": 1991
+  },
+  {
     "id": 7272459,
     "title": "Weather With You",
     "artist": "Crowded House",
@@ -4309,6 +5002,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3bf97ad2101a50f28e4b1ca8f13fc5c9/500x500-000000-80-0-0.jpg",
     "rank": 659833,
     "year": 1998
+  },
+  {
+    "id": 3136316,
+    "title": "Whatever You Want",
+    "artist": "Tina Turner",
+    "album": "Wildest Dreams (Expanded Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/182331888b2935ce8f42754aea36305e/500x500-000000-80-0-0.jpg",
+    "rank": 321775,
+    "year": 1996
   },
   {
     "id": 2509581,
@@ -4383,6 +5085,15 @@
     "year": 1996
   },
   {
+    "id": 14343468,
+    "title": "Who's Gonna Ride Your Wild Horses",
+    "artist": "U2",
+    "album": "Achtung Baby",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27b6065c2842403f90a83d096805d4ce/500x500-000000-80-0-0.jpg",
+    "rank": 479818,
+    "year": 1991
+  },
+  {
     "id": 2889773,
     "title": "Why",
     "artist": "Annie Lennox",
@@ -4399,6 +5110,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7d8a61b8c4b118e642acfb3db0a45a1/500x500-000000-80-0-0.jpg",
     "rank": 831181,
     "year": 1998
+  },
+  {
+    "id": 14874845,
+    "title": "Will You Be There",
+    "artist": "Michael Jackson",
+    "album": "The Essential Michael Jackson",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/041e3b8fc5ed298264b6e374b825b24f/500x500-000000-80-0-0.jpg",
+    "rank": 677455,
+    "year": 1991
   },
   {
     "id": 927900,
@@ -4471,6 +5191,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/61597432632bf90678b7132db0451f45/500x500-000000-80-0-0.jpg",
     "rank": 619856,
     "year": 1992
+  },
+  {
+    "id": 8164649,
+    "title": "You Are Not Alone",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 812446,
+    "year": 1995
   },
   {
     "id": 1056760,

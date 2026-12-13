@@ -1,6 +1,6 @@
 # heavy metal — 652 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -13,11 +13,11 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 3 | System of a Down | Lonely Day | 2005 | 922k | override | ✏️ |
 | 4 | System of a Down | Aerials | 2001 | 905k | override | ✏️ |
 | 5 | Rage Against the Machine | Killing In The Name | 1992 | 904k | override | ✏️ |
-| 6 | Slipknot | Duality | 2004 | 870k | override | ✏️ |
-| 7 | Rammstein | Sonne | 2001 | 870k | override | ✏️ |
-| 8 | Linkin Park | One Step Closer | 2000 | 868k | override | ✏️ |
-| 9 | Linkin Park | Papercut | 2000 | 857k | override | ✏️ |
-| 10 | Evanescence | Going Under | 2003 | 850k | override | ✏️ |
+| 6 | Evanescence | Going Under | 2003 | 881k | override | ✏️ |
+| 7 | Slipknot | Duality | 2004 | 870k | override | ✏️ |
+| 8 | Rammstein | Sonne | 2001 | 870k | override | ✏️ |
+| 9 | Linkin Park | One Step Closer | 2000 | 868k | override | ✏️ |
+| 10 | Linkin Park | Papercut | 2000 | 857k | override | ✏️ |
 | 11 | Limp Bizkit | Rollin' (Air Raid Vehicle) | 2000 | 840k | override | ✏️ |
 | 12 | Slipknot | Psychosocial | 2008 | 837k | override | ✏️ |
 | 13 | Drowning Pool | Bodies | 2001 | 836k | override | ✏️ |
@@ -90,38 +90,38 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 80 | Slipknot | Left Behind | 2001 | 629k | override | ✏️ |
 | 81 | Metallica | St. Anger | 2003 | 627k | override | ✏️ |
 | 82 | Faith No More | Midlife Crisis | 1992 | 626k | override | ✏️ |
-| 83 | Motionless In White | Fight Like Hell | 2026 | 625k | override | ✏️ |
-| 84 | Gojira | Amazonia | 2021 | 622k | override | ✏️ |
-| 85 | Slayer | South Of Heaven | 1988 | 622k | override | ✏️ |
-| 86 | Bullet for My Valentine | I Don't Trust Tomorrow | 2026 | 619k | override | ✏️ |
-| 87 | Volbeat | The Devil's Bleeding Crown | 2016 | 617k | override | ✏️ |
-| 88 | Iron Maiden | The Trooper | 1983 | 616k | override | ✏️ |
-| 89 | Rob Zombie | Living Dead Girl | 1998 | 612k | override | ✏️ |
-| 90 | Deftones | Back to School (Mini Maggit) | 2000 | 612k | override | ✏️ |
-| 91 | Avenged Sevenfold | Unholy Confessions | 2003 | 612k | override | ✏️ |
-| 92 | Gojira | The art of dying | 2008 | 611k | override | ✏️ |
-| 93 | Sepultura | Territory | 1993 | 609k | override | ✏️ |
-| 94 | Architects | Whiplash | 2024 | 607k | override | ✏️ |
-| 95 | Iron Maiden | The Writing on the Wall | 2021 | 605k | musicbrainz |  |
-| 96 | Turnstile | BIRDS | 2025 | 604k | override | ✏️ |
-| 97 | Sabaton | Crossing the Rubicon | 2025 | 603k | musicbrainz |  |
-| 98 | Disturbed | Indestructible | 2008 | 602k | override | ✏️ |
-| 99 | DON BROCO | True Believers | 2026 | 602k | musicbrainz |  |
-| 100 | Shinedown | Simple Man | 2004 | 602k | override | ✏️ |
-| 101 | Silent Planet | Magnolia | 2026 | 601k | musicbrainz |  |
-| 102 | Ghost | Satanized | 2025 | 599k | musicbrainz |  |
-| 103 | Sevendust | Denial | 1999 | 599k | musicbrainz |  |
-| 104 | Sleep Theory | Static | 2025 | 595k | musicbrainz |  |
-| 105 | Electric Callboy | Elevator Operator | 2025 | 594k | musicbrainz |  |
-| 106 | I Prevail | Violent Nature | 2025 | 593k | musicbrainz |  |
-| 107 | Soulfly | Jumpdafuckup | 2000 | 592k | musicbrainz |  |
-| 108 | Metallica | The Four Horsemen | 1983 | 592k | musicbrainz |  |
-| 109 | Ghost | Call Me Little Sunshine | 2022 | 591k | musicbrainz |  |
-| 110 | Five Finger Death Punch | Under and Over It | 2011 | 590k | musicbrainz |  |
-| 111 | Black Sabbath | God Is Dead? | 2013 | 585k | musicbrainz |  |
-| 112 | Sepultura | Refuse / Resist | 1993 | 583k | override | ✏️ |
-| 113 | Trivium | The Terror | 2026 | 583k | musicbrainz |  |
-| 114 | Bring Me the Horizon | Kool-Aid | 2024 | 580k | musicbrainz |  |
+| 83 | Gojira | Amazonia | 2021 | 622k | override | ✏️ |
+| 84 | Slayer | South Of Heaven | 1988 | 622k | override | ✏️ |
+| 85 | Bullet for My Valentine | I Don't Trust Tomorrow | 2026 | 619k | override | ✏️ |
+| 86 | Volbeat | The Devil's Bleeding Crown | 2016 | 617k | override | ✏️ |
+| 87 | Iron Maiden | The Trooper | 1983 | 616k | override | ✏️ |
+| 88 | Rob Zombie | Living Dead Girl | 1998 | 612k | override | ✏️ |
+| 89 | Deftones | Back to School (Mini Maggit) | 2000 | 612k | override | ✏️ |
+| 90 | Avenged Sevenfold | Unholy Confessions | 2003 | 612k | override | ✏️ |
+| 91 | Gojira | The art of dying | 2008 | 611k | override | ✏️ |
+| 92 | Sepultura | Territory | 1993 | 609k | override | ✏️ |
+| 93 | Architects | Whiplash | 2024 | 607k | override | ✏️ |
+| 94 | Iron Maiden | The Writing on the Wall | 2021 | 605k | musicbrainz |  |
+| 95 | Turnstile | BIRDS | 2025 | 604k | override | ✏️ |
+| 96 | Sabaton | Crossing the Rubicon | 2025 | 603k | musicbrainz |  |
+| 97 | Disturbed | Indestructible | 2008 | 602k | override | ✏️ |
+| 98 | DON BROCO | True Believers | 2026 | 602k | musicbrainz |  |
+| 99 | Shinedown | Simple Man | 2004 | 602k | override | ✏️ |
+| 100 | Silent Planet | Magnolia | 2026 | 601k | musicbrainz |  |
+| 101 | Ghost | Satanized | 2025 | 599k | musicbrainz |  |
+| 102 | Sevendust | Denial | 1999 | 599k | musicbrainz |  |
+| 103 | Sleep Theory | Static | 2025 | 595k | musicbrainz |  |
+| 104 | Electric Callboy | Elevator Operator | 2025 | 594k | musicbrainz |  |
+| 105 | I Prevail | Violent Nature | 2025 | 593k | musicbrainz |  |
+| 106 | Soulfly | Jumpdafuckup | 2000 | 592k | musicbrainz |  |
+| 107 | Metallica | The Four Horsemen | 1983 | 592k | musicbrainz |  |
+| 108 | Ghost | Call Me Little Sunshine | 2022 | 591k | musicbrainz |  |
+| 109 | Five Finger Death Punch | Under and Over It | 2011 | 590k | musicbrainz |  |
+| 110 | Black Sabbath | God Is Dead? | 2013 | 585k | musicbrainz |  |
+| 111 | Sepultura | Refuse / Resist | 1993 | 583k | override | ✏️ |
+| 112 | Trivium | The Terror | 2026 | 583k | musicbrainz |  |
+| 113 | Bring Me the Horizon | Kool-Aid | 2024 | 580k | musicbrainz |  |
+| 114 | Motionless In White | Fight Like Hell | 2026 | 580k | override | ✏️ |
 | 115 | Rise Of The Northstar | Nerv(e) | 2026 | 580k | musicbrainz |  |
 | 116 | Electric Callboy | Heartclub | 2026 | 579k | musicbrainz |  |
 | 117 | Ghost | Year Zero | 2013 | 579k | musicbrainz |  |
@@ -188,42 +188,42 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 178 | Death | Voice of the Soul | 1998 | 503k | musicbrainz |  |
 | 179 | Primus | My Name Is Mud | 1993 | 503k | musicbrainz |  |
 | 180 | Alice in Chains | Would? | 1992 | 503k | override | ✏️ |
-| 181 | Currents | Lost | 2003 | 502k | musicbrainz |  |
-| 182 | BABYMETAL | My Queen | 2025 | 501k | musicbrainz |  |
-| 183 | KoЯn | Forgotten | 2022 | 501k | itunes |  |
-| 184 | Judas Priest | Beyond the Realms of Death | 1978 | 501k | musicbrainz |  |
-| 185 | Helmet | Unsung | 1991 | 496k | musicbrainz |  |
-| 186 | Novelists | Say My Name | 2025 | 495k | musicbrainz |  |
-| 187 | thrown | don't be fooled | 2026 | 494k | musicbrainz |  |
-| 188 | Cypress Hill | Carry Me Away | 2010 | 494k | musicbrainz |  |
-| 189 | Dry Kill Logic | Rot | 2001 | 493k | musicbrainz |  |
-| 190 | Lorna Shore | Sun//Eater | 2022 | 490k | musicbrainz |  |
-| 191 | Imminence | Shed Your Skin | 2026 | 490k | musicbrainz |  |
-| 192 | Hatebreed | I Will Be Heard | 2000 | 490k | musicbrainz |  |
-| 193 | Rage Against the Machine | Know Your Enemy | 1992 | 489k | override | ✏️ |
-| 194 | Within Temptation | We Go To War | 2023 | 488k | musicbrainz |  |
-| 195 | Body Count | Civil War (feat. Dave Mustaine) | 2017 | 488k | deezer | ⚠️ |
-| 196 | Arch Enemy | War Eternal | 2014 | 488k | musicbrainz |  |
-| 197 | In This Moment | The In-Between | 2020 | 487k | musicbrainz |  |
-| 198 | Machine Head | From This Day | 1999 | 487k | musicbrainz |  |
-| 199 | Avatar | Don't Go In The Forest | 2025 | 486k | musicbrainz |  |
-| 200 | Chevelle | The Fad | 2007 | 482k | musicbrainz |  |
-| 201 | From Ashes To New | After Death | 2026 | 481k | musicbrainz |  |
-| 202 | Pantera | Revolution Is My Name | 2000 | 481k | musicbrainz |  |
-| 203 | Slipknot | The Negative One | 2014 | 480k | musicbrainz |  |
-| 204 | FEVER 333 | $WING | 2023 | 479k | musicbrainz |  |
-| 205 | Megadeth | Dystopia | 2016 | 478k | musicbrainz |  |
-| 206 | Nightwish | Perfume Of The Timeless | 2024 | 474k | musicbrainz |  |
-| 207 | Avatar | Dance Devil Dance | 2022 | 472k | musicbrainz |  |
-| 208 | Trivium | Pull Harder on the Strings of Your Martyr | 2005 | 472k | musicbrainz |  |
-| 209 | Resolve | Mind Awake, Body Asleep | 2026 | 471k | musicbrainz |  |
-| 210 | Powerwolf | 1589 | 2024 | 471k | musicbrainz |  |
-| 211 | Bullet for My Valentine | Fever | 2010 | 470k | musicbrainz |  |
-| 212 | Fear Factory | Replica | 1995 | 468k | musicbrainz |  |
-| 213 | Motörhead | Love Me Forever | 1991 | 467k | musicbrainz |  |
-| 214 | Soulfly | No Hope = No Fear | 1998 | 465k | musicbrainz |  |
-| 215 | Rob Zombie | Punks And Demons | 2025 | 460k | musicbrainz |  |
-| 216 | Dream Theater | The Mirror | 1994 | 459k | musicbrainz |  |
+| 181 | BABYMETAL | My Queen | 2025 | 501k | musicbrainz |  |
+| 182 | KoЯn | Forgotten | 2022 | 501k | itunes |  |
+| 183 | Judas Priest | Beyond the Realms of Death | 1978 | 501k | musicbrainz |  |
+| 184 | Helmet | Unsung | 1991 | 496k | musicbrainz |  |
+| 185 | Novelists | Say My Name | 2025 | 495k | musicbrainz |  |
+| 186 | thrown | don't be fooled | 2026 | 494k | musicbrainz |  |
+| 187 | Cypress Hill | Carry Me Away | 2010 | 494k | musicbrainz |  |
+| 188 | Dry Kill Logic | Rot | 2001 | 493k | musicbrainz |  |
+| 189 | Lorna Shore | Sun//Eater | 2022 | 490k | musicbrainz |  |
+| 190 | Imminence | Shed Your Skin | 2026 | 490k | musicbrainz |  |
+| 191 | Hatebreed | I Will Be Heard | 2000 | 490k | musicbrainz |  |
+| 192 | Rage Against the Machine | Know Your Enemy | 1992 | 489k | override | ✏️ |
+| 193 | Within Temptation | We Go To War | 2023 | 488k | musicbrainz |  |
+| 194 | Body Count | Civil War (feat. Dave Mustaine) | 2017 | 488k | deezer | ⚠️ |
+| 195 | Arch Enemy | War Eternal | 2014 | 488k | musicbrainz |  |
+| 196 | In This Moment | The In-Between | 2020 | 487k | musicbrainz |  |
+| 197 | Machine Head | From This Day | 1999 | 487k | musicbrainz |  |
+| 198 | Avatar | Don't Go In The Forest | 2025 | 486k | musicbrainz |  |
+| 199 | Chevelle | The Fad | 2007 | 482k | musicbrainz |  |
+| 200 | From Ashes To New | After Death | 2026 | 481k | musicbrainz |  |
+| 201 | Pantera | Revolution Is My Name | 2000 | 481k | musicbrainz |  |
+| 202 | Slipknot | The Negative One | 2014 | 480k | musicbrainz |  |
+| 203 | FEVER 333 | $WING | 2023 | 479k | musicbrainz |  |
+| 204 | Megadeth | Dystopia | 2016 | 478k | musicbrainz |  |
+| 205 | Nightwish | Perfume Of The Timeless | 2024 | 474k | musicbrainz |  |
+| 206 | Avatar | Dance Devil Dance | 2022 | 472k | musicbrainz |  |
+| 207 | Trivium | Pull Harder on the Strings of Your Martyr | 2005 | 472k | musicbrainz |  |
+| 208 | Resolve | Mind Awake, Body Asleep | 2026 | 471k | musicbrainz |  |
+| 209 | Powerwolf | 1589 | 2024 | 471k | musicbrainz |  |
+| 210 | Bullet for My Valentine | Fever | 2010 | 470k | musicbrainz |  |
+| 211 | Fear Factory | Replica | 1995 | 468k | musicbrainz |  |
+| 212 | Motörhead | Love Me Forever | 1991 | 467k | musicbrainz |  |
+| 213 | Soulfly | No Hope = No Fear | 1998 | 465k | musicbrainz |  |
+| 214 | Rob Zombie | Punks And Demons | 2025 | 460k | musicbrainz |  |
+| 215 | Dream Theater | The Mirror | 1994 | 459k | musicbrainz |  |
+| 216 | Currents | Lost | 2003 | 458k | musicbrainz |  |
 | 217 | Vana | Pray | 2025 | 458k | musicbrainz |  |
 | 218 | Suicide Silence | You Only Live Once | 2011 | 457k | musicbrainz |  |
 | 219 | Metallica | Spit Out The Bone | 2016 | 457k | musicbrainz |  |
@@ -530,49 +530,49 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 520 | The Oklahoma Kid | BURNOUT | 2026 | 255k | musicbrainz |  |
 | 521 | Reliqa | Serum | 2026 | 255k | musicbrainz |  |
 | 522 | Ministry | New Religion | 2024 | 255k | musicbrainz |  |
-| 523 | Four Stroke Baron | Sundowner | 2021 | 254k | musicbrainz |  |
-| 524 | Smash Into Pieces | Hurricane | 2024 | 254k | musicbrainz |  |
-| 525 | The Ocean | Bathyalpelagic II: The Wish in Dreams | 2013 | 254k | musicbrainz |  |
-| 526 | Alea Jacta Est | Stay Back | 2026 | 253k | musicbrainz |  |
-| 527 | Defects | Critic | 2026 | 249k | musicbrainz |  |
-| 528 | Chat Pile | Camcorder | 2024 | 249k | musicbrainz |  |
-| 529 | Jeris Johnson | RAINING BLOOD (feat. ZillaKami) | 2022 | 248k | itunes |  |
-| 530 | Dragged Under | Razor's Edge Collapse | 2026 | 247k | musicbrainz |  |
-| 531 | Poison the Well | Weeping Tones | 2026 | 247k | musicbrainz |  |
-| 532 | Mirrors | Home | 2012 | 247k | musicbrainz |  |
-| 533 | Hangman's Chair | Kowloon Lights | 2024 | 246k | musicbrainz |  |
-| 534 | Paledusk | PALEHELL | 2024 | 245k | musicbrainz |  |
-| 535 | Killswitch Engage | Blood Upon The Ashes | 2025 | 244k | musicbrainz |  |
-| 536 | UnityTX | HEINOUS | 2025 | 243k | musicbrainz |  |
-| 537 | In Gloom | Root Canal | 2026 | 242k | musicbrainz |  |
-| 538 | Scene Queen | METALICIOUS (feat. Left to Suffer) | 2026 | 241k | deezer | ⚠️ |
-| 539 | Body Count | Point the Finger (feat. Riley Gale) | 2020 | 240k | deezer | ⚠️ |
-| 540 | Satan | Kiss of Death | 1981 | 237k | musicbrainz | ⚠️ |
-| 541 | Maelføy | Forced To Stay | 2026 | 236k | musicbrainz |  |
-| 542 | The Home Team | Turn You Off | 2024 | 236k | musicbrainz |  |
-| 543 | Any Given Sin | Everything Hurts | 2026 | 236k | musicbrainz |  |
-| 544 | Turnstile | Pressure to Succeed | 2011 | 234k | musicbrainz |  |
-| 545 | UnityTX | LUCID | 2026 | 230k | musicbrainz |  |
-| 546 | Doomcrusher | Intoxicated | 2026 | 230k | musicbrainz |  |
-| 547 | TSS | Would you be my therapy? (Redux) | 2025 | 229k | musicbrainz |  |
-| 548 | Dark Tranquillity | Unforgivable | 2024 | 229k | musicbrainz |  |
-| 549 | Converge | Hum of Hurt | 2026 | 229k | musicbrainz |  |
-| 550 | Devin Townsend | PowerNerd | 2024 | 228k | musicbrainz |  |
-| 551 | Bleed | Climbing Down | 2025 | 225k | musicbrainz |  |
-| 552 | Morgoth | Lies of Distrust | 1989 | 224k | musicbrainz |  |
-| 553 | Darkthrone | Cromlech (Studio) | 2005 | 222k | deezer | ⚠️ |
-| 554 | Health | VIBE COP | 2025 | 221k | musicbrainz |  |
-| 555 | At the Gates | At War with Reality | 2014 | 218k | musicbrainz |  |
-| 556 | Avenged Sevenfold | We Love You | 2023 | 216k | musicbrainz |  |
-| 557 | Sepultura | Mask | 2004 | 216k | musicbrainz | ⚠️ |
-| 558 | Watch Out Stampede | Division | 2026 | 215k | itunes |  |
-| 559 | Banks Arcade | MIRROR | 2026 | 215k | musicbrainz |  |
-| 560 | Tora Tora | Wild America | 1992 | 215k | musicbrainz |  |
-| 561 | Split Chain | I Don't Wanna Be Me | 2024 | 215k | musicbrainz |  |
-| 562 | Spectral Wound | Twelve Moons in Hell | 2024 | 214k | musicbrainz |  |
-| 563 | Dirty Looks | Wastin' My Time | 1988 | 214k | musicbrainz |  |
-| 564 | Fear Factory | Martyr | 1992 | 214k | musicbrainz |  |
-| 565 | Jeris Johnson | Eat, Drink, War, Repeat! | 2024 | 212k | musicbrainz |  |
+| 523 | Smash Into Pieces | Hurricane | 2024 | 254k | musicbrainz |  |
+| 524 | The Ocean | Bathyalpelagic II: The Wish in Dreams | 2013 | 254k | musicbrainz |  |
+| 525 | Alea Jacta Est | Stay Back | 2026 | 253k | musicbrainz |  |
+| 526 | Defects | Critic | 2026 | 249k | musicbrainz |  |
+| 527 | Chat Pile | Camcorder | 2024 | 249k | musicbrainz |  |
+| 528 | Jeris Johnson | RAINING BLOOD (feat. ZillaKami) | 2022 | 248k | itunes |  |
+| 529 | Dragged Under | Razor's Edge Collapse | 2026 | 247k | musicbrainz |  |
+| 530 | Poison the Well | Weeping Tones | 2026 | 247k | musicbrainz |  |
+| 531 | Mirrors | Home | 2012 | 247k | musicbrainz |  |
+| 532 | Hangman's Chair | Kowloon Lights | 2024 | 246k | musicbrainz |  |
+| 533 | Paledusk | PALEHELL | 2024 | 245k | musicbrainz |  |
+| 534 | Killswitch Engage | Blood Upon The Ashes | 2025 | 244k | musicbrainz |  |
+| 535 | UnityTX | HEINOUS | 2025 | 243k | musicbrainz |  |
+| 536 | In Gloom | Root Canal | 2026 | 242k | musicbrainz |  |
+| 537 | Scene Queen | METALICIOUS (feat. Left to Suffer) | 2026 | 241k | deezer | ⚠️ |
+| 538 | Body Count | Point the Finger (feat. Riley Gale) | 2020 | 240k | deezer | ⚠️ |
+| 539 | Satan | Kiss of Death | 1981 | 237k | musicbrainz | ⚠️ |
+| 540 | Maelføy | Forced To Stay | 2026 | 236k | musicbrainz |  |
+| 541 | The Home Team | Turn You Off | 2024 | 236k | musicbrainz |  |
+| 542 | Any Given Sin | Everything Hurts | 2026 | 236k | musicbrainz |  |
+| 543 | Turnstile | Pressure to Succeed | 2011 | 234k | musicbrainz |  |
+| 544 | UnityTX | LUCID | 2026 | 230k | musicbrainz |  |
+| 545 | Doomcrusher | Intoxicated | 2026 | 230k | musicbrainz |  |
+| 546 | TSS | Would you be my therapy? (Redux) | 2025 | 229k | musicbrainz |  |
+| 547 | Dark Tranquillity | Unforgivable | 2024 | 229k | musicbrainz |  |
+| 548 | Converge | Hum of Hurt | 2026 | 229k | musicbrainz |  |
+| 549 | Devin Townsend | PowerNerd | 2024 | 228k | musicbrainz |  |
+| 550 | Bleed | Climbing Down | 2025 | 225k | musicbrainz |  |
+| 551 | Morgoth | Lies of Distrust | 1989 | 224k | musicbrainz |  |
+| 552 | Darkthrone | Cromlech (Studio) | 2005 | 222k | deezer | ⚠️ |
+| 553 | Health | VIBE COP | 2025 | 221k | musicbrainz |  |
+| 554 | At the Gates | At War with Reality | 2014 | 218k | musicbrainz |  |
+| 555 | Avenged Sevenfold | We Love You | 2023 | 216k | musicbrainz |  |
+| 556 | Sepultura | Mask | 2004 | 216k | musicbrainz | ⚠️ |
+| 557 | Watch Out Stampede | Division | 2026 | 215k | itunes |  |
+| 558 | Banks Arcade | MIRROR | 2026 | 215k | musicbrainz |  |
+| 559 | Tora Tora | Wild America | 1992 | 215k | musicbrainz |  |
+| 560 | Split Chain | I Don't Wanna Be Me | 2024 | 215k | musicbrainz |  |
+| 561 | Spectral Wound | Twelve Moons in Hell | 2024 | 214k | musicbrainz |  |
+| 562 | Dirty Looks | Wastin' My Time | 1988 | 214k | musicbrainz |  |
+| 563 | Fear Factory | Martyr | 1992 | 214k | musicbrainz |  |
+| 564 | Jeris Johnson | Eat, Drink, War, Repeat! | 2024 | 212k | musicbrainz |  |
+| 565 | Four Stroke Baron | Sundowner | 2021 | 208k | musicbrainz |  |
 | 566 | Repentance | Among The Wolves | 2026 | 208k | musicbrainz |  |
 | 567 | High On Fire | Lambsbread | 2024 | 207k | musicbrainz |  |
 | 568 | In Flames | Become the Sky | 2014 | 206k | musicbrainz |  |

@@ -1,6 +1,6 @@
 # Removed songs (permanent log)
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).
 

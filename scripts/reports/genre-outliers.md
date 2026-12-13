@@ -1,6 +1,6 @@
 # Genre outliers
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs whose artist mostly appears in other genres — e.g. a Deutschrock band in Schlager. A playlist put them there; check whether they really belong. Most popular first.
 
@@ -8,7 +8,7 @@ Rule: artist has ≥ 3 songs across the style genres, at most 25 % of them in th
 
 Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where it is → nothing to do.
 
-**380** songs.
+**389** songs.
 
 | Genre | Artist | Title | Year | Rank | Artist here | Artist elsewhere |
 |---|---|---|---|---|---|---|
@@ -30,8 +30,6 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | Alphaville | Forever Young | 1984 | 961k | 1 of 4 | new wave 3 |
 | pop | Destiny's Child | Say My Name | 1999 | 961k | 1 of 6 | r&b 5 |
 | classic rock | Imagine Dragons | Demons | 2012 | 959k | 1 of 6 | rock 3, alternative 2 |
-| pop | Elton John | I'm Still Standing | 1983 | 942k | 2 of 8 | classic rock 4, rock 2 |
-| classic rock | Bon Jovi | Livin' On A Prayer | 1986 | 937k | 1 of 5 | rock 4 |
 | alternative | The Killers | Mr. Brightside | 2003 | 936k | 2 of 9 | rock 5, indie 2 |
 | indie | The Killers | Mr. Brightside | 2003 | 936k | 2 of 9 | rock 5, alternative 2 |
 | pop | Daft Punk | One More Time | 2000 | 934k | 2 of 10 | electronic 7, indie 1 |
@@ -42,7 +40,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | Olivia Rodrigo | honeybee | 2026 | 927k | 1 of 6 | pop 4, rock 1 |
 | alternative | Muse | Starlight | 2006 | 926k | 2 of 9 | rock 7 |
 | pop | 50 Cent | In Da Club | 2002 | 925k | 2 of 8 | hip-hop 5, r&b 1 |
-| rock | Led Zeppelin | Stairway to Heaven | 1971 | 923k | 5 of 23 | classic rock 18 |
+| rock | Led Zeppelin | Stairway to Heaven | 1971 | 923k | 7 of 29 | classic rock 22 |
 | pop | Mary J. Blige | Family Affair | 2001 | 922k | 1 of 7 | r&b 5, hip-hop 1 |
 | hip-hop | Mary J. Blige | Family Affair | 2001 | 922k | 1 of 7 | r&b 5, pop 1 |
 | rock | Coldplay | Clocks | 2002 | 922k | 1 of 7 | pop 5, alternative 1 |
@@ -62,8 +60,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | r&b | Kendrick Lamar | All The Stars (From "Black Panther: The Album") | 2018 | 897k | 2 of 9 | hip-hop 7 |
 | alternative | Billie Eilish | bad guy | 2019 | 896k | 2 of 8 | pop 6 |
 | alternative | Muse | Supermassive Black Hole | 2006 | 895k | 2 of 9 | rock 7 |
-| rock | The Beatles | Let It Be | 1970 | 893k | 5 of 82 | classic rock 77 |
-| rock | The Beatles | Here Comes The Sun | 1969 | 887k | 5 of 82 | classic rock 77 |
+| rock | The Beatles | Let It Be | 1970 | 893k | 8 of 93 | classic rock 79, pop 6 |
+| pop | The Beatles | Let It Be | 1970 | 893k | 6 of 93 | classic rock 79, rock 8 |
+| rock | The Beatles | Here Comes The Sun | 1969 | 887k | 8 of 93 | classic rock 79, pop 6 |
 | alternative | Portishead | Glory Box | 1994 | 884k | 2 of 9 | electronic 7 |
 | classic rock | Green Day | Basket Case | 1994 | 883k | 1 of 10 | rock 7, alternative 2 |
 | rock | Gorillaz | Clint Eastwood | 2001 | 880k | 2 of 8 | alternative 4, pop 1, indie 1 |
@@ -75,7 +74,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | The Stranglers | Golden Brown | 1981 | 870k | 1 of 4 | new wave 2, alternative 1 |
 | heavy metal | Rammstein | Sonne | 2001 | 870k | 2 of 12 | deutschrock 10 |
 | pop | Bob Sinclar | World Hold On | 2006 | 868k | 1 of 4 | electronic 3 |
-| rock | Elton John | Rocket Man (I Think It's Going To Be A Long, Long Time) | 1972 | 862k | 2 of 8 | classic rock 4, pop 2 |
+| rock | Elton John | Rocket Man (I Think It's Going To Be A Long, Long Time) | 1972 | 862k | 2 of 14 | pop 8, classic rock 4 |
+| rock | The Beatles | Hey Jude | 1968 | 859k | 8 of 93 | classic rock 79, pop 6 |
+| pop | The Beatles | Hey Jude | 1968 | 859k | 6 of 93 | classic rock 79, rock 8 |
 | indie | The Killers | Somebody Told Me | 2004 | 857k | 2 of 9 | rock 5, alternative 2 |
 | classic rock | Foo Fighters | Everlong | 1997 | 853k | 1 of 16 | rock 11, alternative 4 |
 | rock | INXS | Need You Tonight | 1987 | 850k | 1 of 4 | new wave 3 |
@@ -84,18 +85,18 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | hip-hop | Post Malone | rockstar | 2017 | 845k | 2 of 8 | pop 5, r&b 1 |
 | alternative | Depeche Mode | Just Can't Get Enough | 1981 | 843k | 2 of 22 | new wave 13, rock 3, classic rock 2, electronic 1, goth 1 |
 | alternative | Weezer | Island In The Sun | 2001 | 842k | 1 of 8 | rock 5, indie 1, classic rock 1 |
-| rock | The Beatles | Come Together | 1969 | 842k | 5 of 82 | classic rock 77 |
+| rock | The Beatles | Come Together | 1969 | 842k | 8 of 93 | classic rock 79, pop 6 |
 | new wave | The Cars | Drive | 1984 | 833k | 2 of 13 | classic rock 9, rock 2 |
 | alternative | Bring Me the Horizon | Can You Feel My Heart | 2013 | 832k | 1 of 10 | heavy metal 6, rock 3 |
 | alternative | Frank Ocean | Nights | 2016 | 830k | 1 of 4 | r&b 3 |
-| rock | Led Zeppelin | Whole Lotta Love | 1969 | 829k | 5 of 23 | classic rock 18 |
+| rock | Led Zeppelin | Whole Lotta Love | 1969 | 829k | 7 of 29 | classic rock 22 |
 | alternative | Green Day | American Idiot | 2004 | 828k | 2 of 10 | rock 7, classic rock 1 |
 | hip-hop | Flo Rida | Low (feat. T-Pain) | 2007 | 828k | 1 of 6 | pop 5 |
 | rock | Limp Bizkit | Take A Look Around | 2000 | 827k | 2 of 8 | heavy metal 5, alternative 1 |
 | alternative | Limp Bizkit | Take A Look Around | 2000 | 827k | 1 of 8 | heavy metal 5, rock 2 |
-| rock | The Who | Baba O'Riley | 1971 | 823k | 2 of 8 | classic rock 6 |
 | electronic | Bronski Beat | Smalltown Boy | 1984 | 822k | 1 of 4 | new wave 2, alternative 1 |
 | pop | Sum 41 | In Too Deep | 2001 | 821k | 1 of 6 | alternative 3, rock 2 |
+| pop | The Beatles | Yesterday | 1965 | 815k | 6 of 93 | classic rock 79, rock 8 |
 | electronic | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, alternative 1, indie 1 |
 | alternative | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, electronic 1, indie 1 |
 | indie | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, electronic 1, alternative 1 |
@@ -103,6 +104,8 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | pop | Daft Punk | Harder, Better, Faster, Stronger | 2001 | 810k | 2 of 10 | electronic 7, indie 1 |
 | alternative | The Chemical Brothers | Go | 2015 | 806k | 1 of 4 | electronic 3 |
 | rock | The Moody Blues | Nights In White Satin | 1967 | 806k | 1 of 4 | classic rock 3 |
+| rock | The Beatles | Help! | 1965 | 802k | 8 of 93 | classic rock 79, pop 6 |
+| pop | The Beatles | Help! | 1965 | 802k | 6 of 93 | classic rock 79, rock 8 |
 | heavy metal | Creed | One Last Breath | 2001 | 802k | 1 of 6 | classic rock 3, rock 1, alternative 1 |
 | hip-hop | Black Eyed Peas | My Humps | 2005 | 801k | 1 of 8 | pop 7 |
 | rock | Olivia Rodrigo | my way | 2026 | 801k | 1 of 6 | pop 4, alternative 1 |
@@ -114,7 +117,8 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | pop | Europe | The Final Countdown | 1986 | 793k | 1 of 4 | rock 2, classic rock 1 |
 | classic rock | Europe | The Final Countdown | 1986 | 793k | 1 of 4 | rock 2, pop 1 |
 | classic rock | Pearl Jam | Even Flow | 1991 | 792k | 2 of 12 | alternative 6, rock 4 |
-| rock | Led Zeppelin | Immigrant Song | 1970 | 788k | 5 of 23 | classic rock 18 |
+| rock | The Beatles | Twist And Shout | 1963 | 789k | 8 of 93 | classic rock 79, pop 6 |
+| rock | Led Zeppelin | Immigrant Song | 1970 | 788k | 7 of 29 | classic rock 22 |
 | hip-hop | Blu Cantrell | Breathe | 2003 | 787k | 1 of 4 | pop 2, r&b 1 |
 | pop | 50 Cent | Candy Shop | 2005 | 783k | 2 of 8 | hip-hop 5, r&b 1 |
 | classic rock | Pearl Jam | Alive | 1991 | 782k | 2 of 12 | alternative 6, rock 4 |
@@ -128,20 +132,22 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Joy Division | Love Will Tear Us Apart | 1980 | 775k | 1 of 24 | goth 14, new wave 7, alternative 1, indie 1 |
 | rock | Creed | My Sacrifice | 2001 | 775k | 1 of 6 | classic rock 3, alternative 1, heavy metal 1 |
 | alternative | Creed | My Sacrifice | 2001 | 775k | 1 of 6 | classic rock 3, rock 1, heavy metal 1 |
-| rock | The Beatles | Day Tripper | 1965 | 773k | 5 of 82 | classic rock 77 |
+| rock | The Beatles | Day Tripper | 1965 | 773k | 8 of 93 | classic rock 79, pop 6 |
 | rock | Avenged Sevenfold | Hail to the King | 2013 | 771k | 2 of 9 | heavy metal 5, alternative 2 |
 | alternative | Avenged Sevenfold | Hail to the King | 2013 | 771k | 2 of 9 | heavy metal 5, rock 2 |
+| r&b | Tina Turner | What's Love Got to Do with It | 1984 | 770k | 1 of 7 | pop 4, rock 2 |
 | rock | Bob Dylan | Like a Rolling Stone | 1965 | 770k | 1 of 4 | classic rock 3 |
-| rock | The Beatles | Now And Then | 2023 | 769k | 5 of 82 | classic rock 77 |
+| rock | The Beatles | Now And Then | 2023 | 769k | 8 of 93 | classic rock 79, pop 6 |
+| rock | Led Zeppelin | Kashmir | 1975 | 768k | 7 of 29 | classic rock 22 |
 | classic rock | Depeche Mode | People Are People | 1984 | 767k | 2 of 22 | new wave 13, rock 3, alternative 2, electronic 1, goth 1 |
 | classic rock | Cage The Elephant | Come A Little Closer | 2013 | 766k | 1 of 6 | indie 3, rock 1, alternative 1 |
 | rock | Peter Gabriel | Solsbury Hill | 1977 | 766k | 1 of 4 | classic rock 3 |
-| rock | The Who | Behind Blue Eyes | 1971 | 765k | 2 of 8 | classic rock 6 |
 | classic rock | Queens of the Stone Age | No One Knows | 2002 | 764k | 1 of 11 | rock 6, alternative 4 |
 | pop | Usher | OMG (feat. will.i.am) | 2010 | 762k | 3 of 13 | r&b 9, hip-hop 1 |
 | pop | Ciara | 1, 2 Step (feat. Missy Elliott) (Main) | 2005 | 762k | 1 of 6 | r&b 5 |
 | alternative | Deftones | Change (In the House of Flies) | 2000 | 756k | 2 of 14 | heavy metal 7, rock 5 |
-| rock | Elton John | Crocodile Rock | 1972 | 756k | 2 of 8 | classic rock 4, pop 2 |
+| rock | Elton John | Crocodile Rock | 1972 | 756k | 2 of 14 | pop 8, classic rock 4 |
+| classic rock | Elvis Presley | Jailhouse Rock | 1957 | 754k | 1 of 8 | pop 4, rock 3 |
 | hip-hop | Post Malone | Congratulations | 2016 | 752k | 2 of 8 | pop 5, r&b 1 |
 | rock | Slipknot | Vermilion, Pt. 2 | 2004 | 750k | 1 of 9 | heavy metal 7, alternative 1 |
 | alternative | Slipknot | Vermilion, Pt. 2 | 2004 | 750k | 1 of 9 | heavy metal 7, rock 1 |
@@ -149,7 +155,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Alice in Chains | Would? | 1992 | 746k | 1 of 5 | alternative 3, heavy metal 1 |
 | rock | Falling In Reverse | Watch The World Burn | 2023 | 744k | 1 of 4 | heavy metal 2, alternative 1 |
 | alternative | Falling In Reverse | Watch The World Burn | 2023 | 744k | 1 of 4 | heavy metal 2, rock 1 |
-| rock | Led Zeppelin | Black Dog | 1971 | 741k | 5 of 23 | classic rock 18 |
+| rock | Led Zeppelin | Black Dog | 1971 | 741k | 7 of 29 | classic rock 22 |
 | rock | P.O.D | Youth of the Nation | 2001 | 740k | 1 of 6 | heavy metal 4, alternative 1 |
 | alternative | P.O.D | Youth of the Nation | 2001 | 740k | 1 of 6 | heavy metal 4, rock 1 |
 | pop | Outkast | Ms. Jackson | 2000 | 736k | 1 of 6 | hip-hop 5 |
@@ -171,6 +177,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | Depeche Mode | Never Let Me Down Again | 1987 | 693k | 3 of 22 | new wave 13, alternative 2, classic rock 2, electronic 1, goth 1 |
 | deutschpop | Die Ärzte | Junge | 2007 | 693k | 1 of 9 | deutschrock 5, rock 3 |
 | rock | Stone Temple Pilots | Interstate Love Song | 1994 | 691k | 1 of 5 | alternative 3, classic rock 1 |
+| pop | The Beatles | Yellow Submarine | 1966 | 687k | 6 of 93 | classic rock 79, rock 8 |
 | alternative | The Kills | Future Starts Slow | 2011 | 685k | 1 of 5 | rock 3, indie 1 |
 | indie | The Kills | Future Starts Slow | 2011 | 685k | 1 of 5 | rock 3, alternative 1 |
 | pop | Ne-Yo | Let Me Love You (Until You Learn To Love Yourself) | 2012 | 683k | 1 of 4 | r&b 3 |
@@ -184,6 +191,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | heavy metal | Rammstein | Links 2 3 4 | 2001 | 670k | 2 of 12 | deutschrock 10 |
 | r&b | Kendrick Lamar | LOYALTY. | 2017 | 668k | 2 of 9 | hip-hop 7 |
 | classic rock | The Darkness | I Believe In A Thing Called Love | 2003 | 666k | 1 of 4 | rock 2, alternative 1 |
+| pop | The Beatles | I Want To Hold Your Hand | 1963 | 666k | 6 of 93 | classic rock 79, rock 8 |
 | alternative | Bush | Glycerine | 1994 | 663k | 1 of 4 | classic rock 2, rock 1 |
 | pop | JISOO | CLICK | 2026 | 661k | 1 of 4 | k-pop 3 |
 | new wave | The Cars | Heartbeat City | 1984 | 657k | 2 of 13 | classic rock 9, rock 2 |
@@ -193,9 +201,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | Peter Schilling | Major Tom | 1982 | 653k | 1 of 5 | ndw 3, new wave 1 |
 | rock | Judas Priest | Breaking the Law | 1980 | 653k | 1 of 5 | heavy metal 4 |
 | indie | The Black Keys | Tighten Up | 2010 | 652k | 2 of 10 | rock 5, alternative 3 |
+| rock | Led Zeppelin | Rock and Roll | 1971 | 652k | 7 of 29 | classic rock 22 |
 | rock | Beck | Ride Lonesome | 2026 | 648k | 1 of 5 | indie 3, alternative 1 |
 | classic rock | Soft Cell | Tainted Love | 1981 | 648k | 1 of 4 | new wave 2, alternative 1 |
-| pop | Elton John | Sacrifice | 1989 | 643k | 2 of 8 | classic rock 4, rock 2 |
 | rock | Paul Simon | Graceland | 1986 | 643k | 1 of 6 | classic rock 5 |
 | classic rock | The Smashing Pumpkins | 1979 | 1995 | 643k | 1 of 6 | alternative 3, rock 2 |
 | rock | Paul McCartney | Band On The Run | 1973 | 643k | 1 of 4 | classic rock 3 |
@@ -217,7 +225,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | YUNGBLUD | Tissues | 2022 | 624k | 2 of 12 | alternative 10 |
 | heavy metal | Volbeat | The Devil's Bleeding Crown | 2016 | 617k | 3 of 12 | alternative 7, rock 2 |
 | rock | Iron Maiden | The Trooper | 1983 | 616k | 2 of 10 | heavy metal 8 |
-| alternative | The Rolling Stones | Where There's A Will | 2026 | 615k | 1 of 18 | classic rock 9, rock 8 |
+| alternative | The Rolling Stones | Where There's A Will | 2026 | 615k | 1 of 26 | classic rock 13, rock 12 |
 | rock | Warren Zevon | Werewolves of London | 1978 | 615k | 1 of 4 | classic rock 3 |
 | pop | BTS | Dynamite | 2020 | 615k | 1 of 10 | k-pop 9 |
 | deutschpop | Marteria | Lila Wolken | 2012 | 615k | 1 of 7 | deutscher rap 6 |
@@ -250,6 +258,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Die Toten Hosen | Hier kommt Alex | 1988 | 561k | 2 of 13 | deutschrock 7, rock 3, deutschpop 1 |
 | new wave | Grauzone | Eisbär | 1981 | 559k | 1 of 5 | ndw 3, goth 1 |
 | goth | Grauzone | Eisbär | 1981 | 559k | 1 of 5 | ndw 3, new wave 1 |
+| rock | Phil Collins | In the Air Tonight | 1981 | 559k | 1 of 6 | pop 5 |
 | alternative | Boy Harsher | Faulty | 2026 | 557k | 1 of 6 | goth 3, new wave 2 |
 | rock | The Cars | Just What I Needed | 1978 | 556k | 2 of 13 | classic rock 9, new wave 2 |
 | alternative | Massive Attack | Unfinished Sympathy | 1991 | 555k | 1 of 10 | electronic 9 |
@@ -293,7 +302,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | new wave | Peter Schilling | Major Tom (Coming Home) (Director's Cut) | 1982 | 498k | 1 of 5 | ndw 3, alternative 1 |
 | indie | Lambrini Girls | The Basement | 2027 | 497k | 1 of 6 | alternative 3, rock 2 |
 | rock | The Jesus and Mary Chain | Head On | 1989 | 496k | 1 of 7 | new wave 4, alternative 1, indie 1 |
-| rock | Led Zeppelin | The Rover | 1975 | 494k | 5 of 23 | classic rock 18 |
+| rock | Led Zeppelin | The Rover | 1975 | 494k | 7 of 29 | classic rock 22 |
 | goth | New Order | Dreams Never End | 1981 | 493k | 2 of 17 | new wave 12, electronic 1, alternative 1, indie 1 |
 | alternative | Zach Bryan | Dog Days | 2026 | 493k | 1 of 4 | rock 2, pop 1 |
 | indie | Suki Waterhouse | Notting Hill | 2026 | 491k | 1 of 5 | alternative 4 |

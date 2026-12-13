@@ -1,6 +1,6 @@
 # schlager — 364 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -9,12 +9,12 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | # | Artist | Title | Year | Rank | Year source | Notes |
 |---|---|---|---|---|---|---|
 | 1 | Münchener Freiheit | Ohne Dich (schlaf' ich heut Nacht nicht ein) | 1985 | 600k | musicbrainz |  |
-| 2 | Mia Julia | Der Zug hat keine Bremse | 2022 | 584k | musicbrainz |  |
-| 3 | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | musicbrainz |  |
-| 4 | Roland Kaiser | Warum hast Du nicht nein gesagt | 2014 | 564k | musicbrainz |  |
-| 5 | Julian Sommer | WENN ICH NÜCHTERN WÄR | 2026 | 559k | musicbrainz |  |
-| 6 | DJ Robin | Layla | 2022 | 558k | musicbrainz |  |
-| 7 | Udo Jürgens | Griechischer Wein | 1974 | 557k | musicbrainz |  |
+| 2 | Udo Jürgens | Griechischer Wein | 1974 | 591k | musicbrainz |  |
+| 3 | Mia Julia | Der Zug hat keine Bremse | 2022 | 584k | musicbrainz |  |
+| 4 | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | musicbrainz |  |
+| 5 | Roland Kaiser | Warum hast Du nicht nein gesagt | 2014 | 564k | musicbrainz |  |
+| 6 | Julian Sommer | WENN ICH NÜCHTERN WÄR | 2026 | 559k | musicbrainz |  |
+| 7 | DJ Robin | Layla | 2022 | 558k | musicbrainz |  |
 | 8 | Andreas Gabalier | Hulapalu | 2015 | 550k | musicbrainz |  |
 | 9 | Helene Fischer | Achterbahn | 2017 | 549k | musicbrainz |  |
 | 10 | Nana Mouskouri | Guten Morgen Sonnenschein | 1977 | 544k | musicbrainz |  |
@@ -141,94 +141,94 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 131 | Johanna Von Koczian | Das bisschen Haushalt... sagt mein Mann | 2005 | 336k | musicbrainz |  |
 | 132 | Ben Zucker | Was ich will, bist du (Ohne dich) | 2022 | 334k | musicbrainz |  |
 | 133 | SONIA LIEBING | Nein, Baby! | 2024 | 334k | musicbrainz |  |
-| 134 | Maite Kelly | Die Liebe siegt sowieso | 2018 | 333k | musicbrainz |  |
-| 135 | Christin Stark | Spinnst du | 2020 | 332k | musicbrainz |  |
-| 136 | Mia Julia | Schlechte Manieren | 2023 | 331k | musicbrainz |  |
-| 137 | Dieter Thomas Kuhn & Band | Über den Wolken | 1996 | 331k | itunes | ⚠️ |
-| 138 | Jawoll | Rendezvous - Ich hab' Dich seit langem nicht gesehen | 1997 | 326k | musicbrainz |  |
-| 139 | Münchener Freiheit | Es gibt kein nächstes Mal | 1986 | 325k | musicbrainz |  |
-| 140 | Nik P. | Mit den Füßen im Meer | 2023 | 325k | musicbrainz |  |
-| 141 | Wolkenfrei | Uns gehört die Welt | 2023 | 324k | musicbrainz |  |
-| 142 | Roland Kaiser | Du, deine Freundin und ich | 2022 | 324k | musicbrainz |  |
-| 143 | Nancy Franck | Ufo | 2025 | 324k | musicbrainz |  |
-| 144 | Christin Stark | Barcelona | 2025 | 322k | musicbrainz |  |
-| 145 | DJ Ötzi | Für immer jung | 2017 | 319k | musicbrainz |  |
-| 146 | Helene Fischer | Wenn alles durchdreht | 2021 | 318k | musicbrainz |  |
-| 147 | Malaria! | Kaltes Klares Wasser | 1982 | 318k | musicbrainz |  |
-| 148 | Howard Carpendale | Du bist das Letzte... | 2003 | 318k | musicbrainz | ⚠️ |
-| 149 | Christin Stark | Sag wann | 2024 | 316k | musicbrainz |  |
-| 150 | KLUBBB3 | Du schaffst das schon | 2016 | 315k | musicbrainz |  |
-| 151 | DJ Herzbeat | Immer wieder wenn die Sonne scheint | 2021 | 313k | musicbrainz |  |
-| 152 | Vanessa Mai | Venedig (Love Is in the Air) | 2019 | 313k | musicbrainz |  |
-| 153 | Lichtblick | Leuchten | 2018 | 313k | musicbrainz |  |
-| 154 | Melissa Naschenweng | Kompliment | 2022 | 311k | musicbrainz |  |
-| 155 | Marina Marx | Fahr zur Hölle | 2020 | 309k | musicbrainz |  |
-| 156 | Jürgen Drews | Das ist der Moment | 2015 | 309k | musicbrainz |  |
-| 157 | Bernhard Brink | Du hast mich einmal zu oft angesehen | 2019 | 309k | musicbrainz |  |
-| 158 | Roland Kaiser | Stark | 1981 | 308k | musicbrainz | ⚠️ |
-| 159 | Tim Peters | Shuffeln | 2024 | 307k | musicbrainz |  |
-| 160 | Frl. Menke | Tretboot in Seenot | 1983 | 307k | musicbrainz | ⚠️ |
-| 161 | Oliver Frank | Italienische Sehnsucht | 1996 | 305k | musicbrainz | ⚠️ |
-| 162 | Sarah Engels | Starke Mädchen | 2024 | 305k | musicbrainz |  |
-| 163 | DJ Ötzi | Der Moment | 2021 | 305k | musicbrainz |  |
-| 164 | Ben Zucker | Guten Morgen Welt | 2021 | 301k | musicbrainz |  |
-| 165 | Andrea Berg | Du hast mich tausendmal belogen #2022 | 2022 | 301k | musicbrainz |  |
-| 166 | Fantasy | Bonnie & Clyde | 2016 | 300k | itunes | ⚠️ |
-| 167 | Bernhard Brink | 100 Millionen Volt | 2017 | 299k | musicbrainz |  |
-| 168 | Beatrice Egli | Wir leben laut | 2014 | 299k | musicbrainz |  |
-| 169 | Stereoact | Hello Again | 2022 | 299k | musicbrainz |  |
-| 170 | Kerstin Ott | Ich muss Dir was sagen | 2019 | 299k | musicbrainz |  |
-| 171 | DJ Ötzi | Bella Ciao (Silverjam RMX) | 2018 | 299k | musicbrainz |  |
-| 172 | Claudia Jung | Komm und tanz ein letztes Mal mit mir | 1994 | 299k | musicbrainz | ⚠️ |
-| 173 | Wolfgang Petry | Geboren für den Augenblick | 2021 | 298k | musicbrainz |  |
-| 174 | Roland Kaiser | Kein Problem | 2016 | 298k | musicbrainz |  |
-| 175 | DJ Herzbeat | 3 Tage in Prag | 2019 | 298k | musicbrainz |  |
-| 176 | Jasmin Wagner | Gold | 2021 | 298k | musicbrainz |  |
-| 177 | Die Draufgänger | Komet | 2023 | 297k | musicbrainz |  |
-| 178 | Karsten Walter | Komm näher (Rhythm Of The Night) | 2021 | 297k | musicbrainz |  |
-| 179 | Vanessa Mai | Ich sterb für dich | 2016 | 297k | musicbrainz |  |
-| 180 | Mia Julia | RESPEKTLOS | 2024 | 296k | musicbrainz |  |
-| 181 | Anna-Carina Woitschack | Dieses Gefühl | 2026 | 296k | itunes |  |
-| 182 | Michelle | Paris | 2011 | 294k | musicbrainz |  |
-| 183 | Peter Wackel | Ich verkaufe meinen Körper | 2017 | 294k | musicbrainz |  |
-| 184 | DJ Ötzi | Ein Stern | 2007 | 294k | musicbrainz |  |
-| 185 | Alpenlydia | Heidi | 2022 | 294k | itunes |  |
-| 186 | Mickie Krause | Finger weg von Sachen ohne Alkohol | 2016 | 293k | musicbrainz |  |
-| 187 | DJ Herzbeat | Himbeereis zum Frühstück (feat. Hoffmann & Hoffmann) | 2022 | 293k | itunes |  |
-| 188 | Ella Endlich | Spuren auf dem Mond | 2016 | 293k | musicbrainz |  |
-| 189 | Malle Anja | DANZE | 2026 | 292k | deezer | ⚠️ |
-| 190 | Michelle | In 80 Küssen um die Welt | 2018 | 292k | musicbrainz |  |
-| 191 | Mary Roos | Aufrecht geh'n | 1984 | 292k | musicbrainz |  |
-| 192 | Vanessa Mai | Traumfabrik | 2025 | 291k | musicbrainz |  |
-| 193 | Rio Reiser | Alles Lüge | 1986 | 291k | musicbrainz |  |
-| 194 | Wolfgang Ziegler | Verdammt Remix '97 | 1997 | 290k | musicbrainz |  |
-| 195 | UKW | Sommersprossen | 1982 | 290k | musicbrainz |  |
-| 196 | Francine Jordi | Mon Chéri | 2020 | 290k | musicbrainz |  |
-| 197 | Nik P. | Madre Mia | 2024 | 290k | musicbrainz |  |
-| 198 | Andrea Berg | Jung, verliebt und frei Jojo Fox Mix | 2020 | 289k | musicbrainz |  |
-| 199 | Anna-Maria Zimmermann | 100.000 leuchtende Sterne | 2011 | 289k | musicbrainz |  |
-| 200 | Big Tim | Steh auf, mach laut! | 2014 | 288k | itunes | ⚠️ |
-| 201 | DJ Ötzi | Verdammt | 2026 | 288k | musicbrainz |  |
-| 202 | Ireen Sheer | Heut' Abend hab' ich Kopfweh | 1991 | 288k | musicbrainz | ⚠️ |
-| 203 | Beatrice Egli | Bunt | 2020 | 288k | musicbrainz |  |
-| 204 | Vanessa Mai | Regenbogen | 2016 | 288k | musicbrainz |  |
-| 205 | Sabrina Berger | Mamma Maria | 2024 | 287k | musicbrainz |  |
-| 206 | Ireen Sheer | Xanadu | 1980 | 287k | musicbrainz | ⚠️ |
-| 207 | Jasmin Wagner | Hauptsache Du | 2021 | 286k | musicbrainz |  |
-| 208 | Beatrice Egli | So oder so (SOS) | 2025 | 286k | musicbrainz |  |
-| 209 | Nik P. | Das Meer, der Wind und du | 2021 | 286k | musicbrainz |  |
-| 210 | Wolfgang Petry | Kämpfer | 2021 | 285k | musicbrainz |  |
-| 211 | Sotiria | Herz | 2021 | 283k | musicbrainz |  |
-| 212 | Kerstin Ott | Scheissmelodie | 2016 | 282k | musicbrainz |  |
-| 213 | Isi Glück | Das Leben ist ne Party | 2018 | 281k | musicbrainz |  |
-| 214 | Udo Jürgens | Die Sonne und du | 1983 | 281k | musicbrainz |  |
-| 215 | Die Atzen | BALLERN | 2019 | 280k | musicbrainz |  |
-| 216 | Michelle | Wer Liebe lebt | 1997 | 278k | musicbrainz | ⚠️ |
-| 217 | Marina Marx | Weisst du noch | 2023 | 278k | musicbrainz |  |
-| 218 | Marie Reim | Weil das Mädels so machen | 2020 | 277k | musicbrainz |  |
-| 219 | Fantasy | Mona Lisa | 2019 | 276k | musicbrainz |  |
-| 220 | Ramon Roselly | Eine Nacht | 2020 | 276k | musicbrainz |  |
-| 221 | Maite Kelly | Es war noch nie so schön | 2016 | 276k | musicbrainz |  |
+| 134 | Maite Kelly | Es war noch nie so schön | 2016 | 333k | musicbrainz |  |
+| 135 | Maite Kelly | Die Liebe siegt sowieso | 2018 | 333k | musicbrainz |  |
+| 136 | Christin Stark | Spinnst du | 2020 | 332k | musicbrainz |  |
+| 137 | Mia Julia | Schlechte Manieren | 2023 | 331k | musicbrainz |  |
+| 138 | Dieter Thomas Kuhn & Band | Über den Wolken | 1996 | 331k | itunes | ⚠️ |
+| 139 | Jawoll | Rendezvous - Ich hab' Dich seit langem nicht gesehen | 1997 | 326k | musicbrainz |  |
+| 140 | Münchener Freiheit | Es gibt kein nächstes Mal | 1986 | 325k | musicbrainz |  |
+| 141 | Nik P. | Mit den Füßen im Meer | 2023 | 325k | musicbrainz |  |
+| 142 | Wolkenfrei | Uns gehört die Welt | 2023 | 324k | musicbrainz |  |
+| 143 | Roland Kaiser | Du, deine Freundin und ich | 2022 | 324k | musicbrainz |  |
+| 144 | Nancy Franck | Ufo | 2025 | 324k | musicbrainz |  |
+| 145 | Christin Stark | Barcelona | 2025 | 322k | musicbrainz |  |
+| 146 | DJ Ötzi | Für immer jung | 2017 | 319k | musicbrainz |  |
+| 147 | Helene Fischer | Wenn alles durchdreht | 2021 | 318k | musicbrainz |  |
+| 148 | Malaria! | Kaltes Klares Wasser | 1982 | 318k | musicbrainz |  |
+| 149 | Howard Carpendale | Du bist das Letzte... | 2003 | 318k | musicbrainz | ⚠️ |
+| 150 | Christin Stark | Sag wann | 2024 | 316k | musicbrainz |  |
+| 151 | KLUBBB3 | Du schaffst das schon | 2016 | 315k | musicbrainz |  |
+| 152 | DJ Herzbeat | Immer wieder wenn die Sonne scheint | 2021 | 313k | musicbrainz |  |
+| 153 | Vanessa Mai | Venedig (Love Is in the Air) | 2019 | 313k | musicbrainz |  |
+| 154 | Lichtblick | Leuchten | 2018 | 313k | musicbrainz |  |
+| 155 | Melissa Naschenweng | Kompliment | 2022 | 311k | musicbrainz |  |
+| 156 | Marina Marx | Fahr zur Hölle | 2020 | 309k | musicbrainz |  |
+| 157 | Jürgen Drews | Das ist der Moment | 2015 | 309k | musicbrainz |  |
+| 158 | Bernhard Brink | Du hast mich einmal zu oft angesehen | 2019 | 309k | musicbrainz |  |
+| 159 | Roland Kaiser | Stark | 1981 | 308k | musicbrainz | ⚠️ |
+| 160 | Tim Peters | Shuffeln | 2024 | 307k | musicbrainz |  |
+| 161 | Frl. Menke | Tretboot in Seenot | 1983 | 307k | musicbrainz | ⚠️ |
+| 162 | Oliver Frank | Italienische Sehnsucht | 1996 | 305k | musicbrainz | ⚠️ |
+| 163 | Sarah Engels | Starke Mädchen | 2024 | 305k | musicbrainz |  |
+| 164 | DJ Ötzi | Der Moment | 2021 | 305k | musicbrainz |  |
+| 165 | Ben Zucker | Guten Morgen Welt | 2021 | 301k | musicbrainz |  |
+| 166 | Andrea Berg | Du hast mich tausendmal belogen #2022 | 2022 | 301k | musicbrainz |  |
+| 167 | Fantasy | Bonnie & Clyde | 2016 | 300k | itunes | ⚠️ |
+| 168 | Bernhard Brink | 100 Millionen Volt | 2017 | 299k | musicbrainz |  |
+| 169 | Beatrice Egli | Wir leben laut | 2014 | 299k | musicbrainz |  |
+| 170 | Stereoact | Hello Again | 2022 | 299k | musicbrainz |  |
+| 171 | Kerstin Ott | Ich muss Dir was sagen | 2019 | 299k | musicbrainz |  |
+| 172 | DJ Ötzi | Bella Ciao (Silverjam RMX) | 2018 | 299k | musicbrainz |  |
+| 173 | Claudia Jung | Komm und tanz ein letztes Mal mit mir | 1994 | 299k | musicbrainz | ⚠️ |
+| 174 | Wolfgang Petry | Geboren für den Augenblick | 2021 | 298k | musicbrainz |  |
+| 175 | Roland Kaiser | Kein Problem | 2016 | 298k | musicbrainz |  |
+| 176 | DJ Herzbeat | 3 Tage in Prag | 2019 | 298k | musicbrainz |  |
+| 177 | Jasmin Wagner | Gold | 2021 | 298k | musicbrainz |  |
+| 178 | Die Draufgänger | Komet | 2023 | 297k | musicbrainz |  |
+| 179 | Karsten Walter | Komm näher (Rhythm Of The Night) | 2021 | 297k | musicbrainz |  |
+| 180 | Vanessa Mai | Ich sterb für dich | 2016 | 297k | musicbrainz |  |
+| 181 | Mia Julia | RESPEKTLOS | 2024 | 296k | musicbrainz |  |
+| 182 | Anna-Carina Woitschack | Dieses Gefühl | 2026 | 296k | itunes |  |
+| 183 | Michelle | Paris | 2011 | 294k | musicbrainz |  |
+| 184 | Peter Wackel | Ich verkaufe meinen Körper | 2017 | 294k | musicbrainz |  |
+| 185 | DJ Ötzi | Ein Stern | 2007 | 294k | musicbrainz |  |
+| 186 | Alpenlydia | Heidi | 2022 | 294k | itunes |  |
+| 187 | Mickie Krause | Finger weg von Sachen ohne Alkohol | 2016 | 293k | musicbrainz |  |
+| 188 | DJ Herzbeat | Himbeereis zum Frühstück (feat. Hoffmann & Hoffmann) | 2022 | 293k | itunes |  |
+| 189 | Ella Endlich | Spuren auf dem Mond | 2016 | 293k | musicbrainz |  |
+| 190 | Malle Anja | DANZE | 2026 | 292k | deezer | ⚠️ |
+| 191 | Michelle | In 80 Küssen um die Welt | 2018 | 292k | musicbrainz |  |
+| 192 | Mary Roos | Aufrecht geh'n | 1984 | 292k | musicbrainz |  |
+| 193 | Vanessa Mai | Traumfabrik | 2025 | 291k | musicbrainz |  |
+| 194 | Rio Reiser | Alles Lüge | 1986 | 291k | musicbrainz |  |
+| 195 | Wolfgang Ziegler | Verdammt Remix '97 | 1997 | 290k | musicbrainz |  |
+| 196 | UKW | Sommersprossen | 1982 | 290k | musicbrainz |  |
+| 197 | Francine Jordi | Mon Chéri | 2020 | 290k | musicbrainz |  |
+| 198 | Nik P. | Madre Mia | 2024 | 290k | musicbrainz |  |
+| 199 | Andrea Berg | Jung, verliebt und frei Jojo Fox Mix | 2020 | 289k | musicbrainz |  |
+| 200 | Anna-Maria Zimmermann | 100.000 leuchtende Sterne | 2011 | 289k | musicbrainz |  |
+| 201 | Big Tim | Steh auf, mach laut! | 2014 | 288k | itunes | ⚠️ |
+| 202 | DJ Ötzi | Verdammt | 2026 | 288k | musicbrainz |  |
+| 203 | Ireen Sheer | Heut' Abend hab' ich Kopfweh | 1991 | 288k | musicbrainz | ⚠️ |
+| 204 | Beatrice Egli | Bunt | 2020 | 288k | musicbrainz |  |
+| 205 | Vanessa Mai | Regenbogen | 2016 | 288k | musicbrainz |  |
+| 206 | Sabrina Berger | Mamma Maria | 2024 | 287k | musicbrainz |  |
+| 207 | Ireen Sheer | Xanadu | 1980 | 287k | musicbrainz | ⚠️ |
+| 208 | Jasmin Wagner | Hauptsache Du | 2021 | 286k | musicbrainz |  |
+| 209 | Beatrice Egli | So oder so (SOS) | 2025 | 286k | musicbrainz |  |
+| 210 | Nik P. | Das Meer, der Wind und du | 2021 | 286k | musicbrainz |  |
+| 211 | Wolfgang Petry | Kämpfer | 2021 | 285k | musicbrainz |  |
+| 212 | Sotiria | Herz | 2021 | 283k | musicbrainz |  |
+| 213 | Kerstin Ott | Scheissmelodie | 2016 | 282k | musicbrainz |  |
+| 214 | Isi Glück | Das Leben ist ne Party | 2018 | 281k | musicbrainz |  |
+| 215 | Udo Jürgens | Die Sonne und du | 1983 | 281k | musicbrainz |  |
+| 216 | Die Atzen | BALLERN | 2019 | 280k | musicbrainz |  |
+| 217 | Michelle | Wer Liebe lebt | 1997 | 278k | musicbrainz | ⚠️ |
+| 218 | Marina Marx | Weisst du noch | 2023 | 278k | musicbrainz |  |
+| 219 | Marie Reim | Weil das Mädels so machen | 2020 | 277k | musicbrainz |  |
+| 220 | Fantasy | Mona Lisa | 2019 | 276k | musicbrainz |  |
+| 221 | Ramon Roselly | Eine Nacht | 2020 | 276k | musicbrainz |  |
 | 222 | Mountain Crew | Fliegerlied | 2022 | 275k | itunes |  |
 | 223 | Feuerherz | Verdammt guter Tag | 2015 | 274k | musicbrainz |  |
 | 224 | Emanuel Bento | Wenn die Sonne scheint | 2024 | 273k | musicbrainz |  |
@@ -293,39 +293,39 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 283 | Andrea Berg | Kilimandscharo Neuaufnahme | 2017 | 212k | musicbrainz |  |
 | 284 | Matthias Reim | Reise um die Welt II | 2022 | 212k | itunes |  |
 | 285 | Andrea Berg | Viel zu schön um wahr zu sein Jojo Fox Mix | 2022 | 210k | musicbrainz |  |
-| 286 | Francine Jordi | In allen Farben | 2022 | 207k | musicbrainz |  |
-| 287 | Vicky Leandros | Theo, wir fahr'n nach Lodz | 1974 | 206k | musicbrainz | ⚠️ |
-| 288 | Pia-Sophie | Wenn sie da nicht wäre | 2024 | 205k | itunes |  |
-| 289 | Kerstin Ott | Für immer für dich | 2024 | 205k | musicbrainz |  |
-| 290 | Wolkenfrei | Hotel Tropicana | 2023 | 203k | musicbrainz |  |
-| 291 | Michelle | Männer | 2001 | 202k | musicbrainz | ⚠️ |
-| 292 | Saskia Leppin | Liebeslieder | 2019 | 202k | deezer | ⚠️ |
-| 293 | Ingrid Peters | Komm doch mal rüber | 1976 | 200k | musicbrainz | ⚠️ |
-| 294 | Gitte Haenning | Lampenfieber | 1983 | 199k | musicbrainz |  |
-| 295 | Matthias Reim | Das Lied | 2016 | 196k | musicbrainz |  |
-| 296 | Bernhard Brink | Wenn der Vorhang fällt | 2016 | 194k | musicbrainz |  |
-| 297 | Combo Colossale | Puppen weinen nicht | 1982 | 194k | musicbrainz | ⚠️ |
-| 298 | Bernhard Brink | Blondes Wunder | 1990 | 193k | musicbrainz | ⚠️ |
-| 299 | Malle Anja | Rodeo & Julia | 2025 | 193k | itunes |  |
-| 300 | Lorenz Büffel | Vodka Lemon | 2024 | 192k | musicbrainz |  |
-| 301 | Helene Fischer | Flieger | 2017 | 192k | musicbrainz |  |
-| 302 | Mario Steffen | Tanz Lambada | 2023 | 190k | itunes | ⚠️ |
-| 303 | Rosa Weiss | Sonnenwärme | 2023 | 188k | itunes |  |
-| 304 | Patrizio Buanne | Ti amo ancora | 2023 | 188k | itunes |  |
-| 305 | Trude Herr | Morgens bin ich immer müde | 1960 | 184k | musicbrainz | ⚠️ |
-| 306 | Allessa | Frei sein | 2017 | 183k | musicbrainz |  |
-| 307 | Fantasy | Blinder Passagier | 2016 | 183k | musicbrainz |  |
-| 308 | Stereoact | Hallöchen | 2021 | 182k | musicbrainz |  |
-| 309 | Florian Silbereisen | Sommernachtsgefühle | 2024 | 182k | musicbrainz |  |
-| 310 | Kristina Bach | Erst ein Cappuccino Version 2008 | 2008 | 181k | musicbrainz |  |
-| 311 | Michael Wendler | Wie beim ersten Mal | 2016 | 180k | musicbrainz |  |
-| 312 | Lorenz Büffel | 1,2,3 Feuerwehr | 2024 | 178k | deezer | ⚠️ |
-| 313 | Rabaue | Nur noch einen Aperol | 2024 | 178k | itunes |  |
-| 314 | Ramon Roselly | Eine Sommernacht mit dir | 2020 | 178k | musicbrainz |  |
-| 315 | Luca Hänni | Salsa ganze Nacht | 2023 | 177k | musicbrainz |  |
-| 316 | Marianne Rosenberg | Er gehört zu mir Remix '90 | 1990 | 174k | musicbrainz |  |
-| 317 | Laura Wilde | Summerfeeling | 2025 | 173k | musicbrainz |  |
-| 318 | Jürgen Drews | Ich bau dir ein Schloss | 2009 | 173k | musicbrainz |  |
+| 286 | Jürgen Drews | Ich bau dir ein Schloss | 2009 | 208k | musicbrainz |  |
+| 287 | Francine Jordi | In allen Farben | 2022 | 207k | musicbrainz |  |
+| 288 | Vicky Leandros | Theo, wir fahr'n nach Lodz | 1974 | 206k | musicbrainz | ⚠️ |
+| 289 | Pia-Sophie | Wenn sie da nicht wäre | 2024 | 205k | itunes |  |
+| 290 | Kerstin Ott | Für immer für dich | 2024 | 205k | musicbrainz |  |
+| 291 | Wolkenfrei | Hotel Tropicana | 2023 | 203k | musicbrainz |  |
+| 292 | Michelle | Männer | 2001 | 202k | musicbrainz | ⚠️ |
+| 293 | Saskia Leppin | Liebeslieder | 2019 | 202k | deezer | ⚠️ |
+| 294 | Ingrid Peters | Komm doch mal rüber | 1976 | 200k | musicbrainz | ⚠️ |
+| 295 | Gitte Haenning | Lampenfieber | 1983 | 199k | musicbrainz |  |
+| 296 | Matthias Reim | Das Lied | 2016 | 196k | musicbrainz |  |
+| 297 | Bernhard Brink | Wenn der Vorhang fällt | 2016 | 194k | musicbrainz |  |
+| 298 | Combo Colossale | Puppen weinen nicht | 1982 | 194k | musicbrainz | ⚠️ |
+| 299 | Bernhard Brink | Blondes Wunder | 1990 | 193k | musicbrainz | ⚠️ |
+| 300 | Malle Anja | Rodeo & Julia | 2025 | 193k | itunes |  |
+| 301 | Lorenz Büffel | Vodka Lemon | 2024 | 192k | musicbrainz |  |
+| 302 | Helene Fischer | Flieger | 2017 | 192k | musicbrainz |  |
+| 303 | Mario Steffen | Tanz Lambada | 2023 | 190k | itunes | ⚠️ |
+| 304 | Rosa Weiss | Sonnenwärme | 2023 | 188k | itunes |  |
+| 305 | Patrizio Buanne | Ti amo ancora | 2023 | 188k | itunes |  |
+| 306 | Trude Herr | Morgens bin ich immer müde | 1960 | 184k | musicbrainz | ⚠️ |
+| 307 | Allessa | Frei sein | 2017 | 183k | musicbrainz |  |
+| 308 | Fantasy | Blinder Passagier | 2016 | 183k | musicbrainz |  |
+| 309 | Stereoact | Hallöchen | 2021 | 182k | musicbrainz |  |
+| 310 | Florian Silbereisen | Sommernachtsgefühle | 2024 | 182k | musicbrainz |  |
+| 311 | Kristina Bach | Erst ein Cappuccino Version 2008 | 2008 | 181k | musicbrainz |  |
+| 312 | Michael Wendler | Wie beim ersten Mal | 2016 | 180k | musicbrainz |  |
+| 313 | Lorenz Büffel | 1,2,3 Feuerwehr | 2024 | 178k | deezer | ⚠️ |
+| 314 | Rabaue | Nur noch einen Aperol | 2024 | 178k | itunes |  |
+| 315 | Ramon Roselly | Eine Sommernacht mit dir | 2020 | 178k | musicbrainz |  |
+| 316 | Luca Hänni | Salsa ganze Nacht | 2023 | 177k | musicbrainz |  |
+| 317 | Marianne Rosenberg | Er gehört zu mir Remix '90 | 1990 | 174k | musicbrainz |  |
+| 318 | Laura Wilde | Summerfeeling | 2025 | 173k | musicbrainz |  |
 | 319 | Sarah Schiffer | Weil ich dich liebe | 2020 | 173k | itunes |  |
 | 320 | Niko | Am weißen Strand von Helgoland | 1983 | 171k | musicbrainz |  |
 | 321 | Christin Stark | Miss Perfekt | 2025 | 171k | musicbrainz |  |
@@ -350,25 +350,25 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 340 | Susan Ebrahimi | Parlez vous français | 2019 | 138k | itunes | ⚠️ |
 | 341 | Nik P. | Wir rocken diesen Sommer | 2012 | 138k | musicbrainz |  |
 | 342 | Pascal Krieger | Die geilste Zeit | 2017 | 138k | musicbrainz |  |
-| 343 | Sarah Zucker | Côte d'Azur | 2023 | 133k | musicbrainz |  |
-| 344 | Charlien | Millionen Optionen | 2023 | 132k | itunes |  |
-| 345 | Beatrice Egli | Sommer | 2014 | 130k | musicbrainz |  |
-| 346 | Nino De Angelo | Dann bist Du frei | 2025 | 128k | musicbrainz |  |
-| 347 | Christian Lais | Ganz nah dran | 2018 | 128k | musicbrainz |  |
-| 348 | Madlen Rausch | Sommerregen | 2025 | 117k | deezer | ⚠️ |
-| 349 | Vincent Gross | Supersommer | 2018 | 117k | musicbrainz |  |
-| 350 | Vincent Gross | MALLEdiven | 2024 | 116k | musicbrainz |  |
-| 351 | Lorenz Büffel | Heute Tanken Wir | 2023 | 115k | musicbrainz |  |
-| 352 | Wencke Myhre | Wenn Gott eine Frau wär' | 1993 | 111k | musicbrainz |  |
-| 353 | Anna-Carina Woitschack | Ich will diesen Sommer | 2013 | 106k | musicbrainz |  |
-| 354 | Marie Reim | Sonne | 2020 | 106k | musicbrainz |  |
-| 355 | DJ Robin | Weißt du noch Malle | 2024 | 105k | deezer | ⚠️ |
-| 356 | Alexander Klaws | Dieser Sommer | 2015 | 99k | musicbrainz |  |
-| 357 | Daliah Lavi | Nichts haut mich um - aber du | 1993 | 98k | musicbrainz |  |
-| 358 | Laura Wilde | Endloser Sommer | 2015 | 96k | musicbrainz |  |
-| 359 | Kai Becker | Im roten Cabriolet | 2024 | 96k | deezer | ⚠️ |
-| 360 | Linda Hesse | Randale und Liebe | 2022 | 93k | itunes |  |
-| 361 | Vincent Gross | Sommerliebe | 2023 | 93k | itunes |  |
-| 362 | Allessa | La Bambola | 2026 | 74k | itunes |  |
+| 343 | Allessa | La Bambola | 2026 | 137k | itunes |  |
+| 344 | Sarah Zucker | Côte d'Azur | 2023 | 133k | musicbrainz |  |
+| 345 | Charlien | Millionen Optionen | 2023 | 132k | itunes |  |
+| 346 | Beatrice Egli | Sommer | 2014 | 130k | musicbrainz |  |
+| 347 | Nino De Angelo | Dann bist Du frei | 2025 | 128k | musicbrainz |  |
+| 348 | Christian Lais | Ganz nah dran | 2018 | 128k | musicbrainz |  |
+| 349 | Madlen Rausch | Sommerregen | 2025 | 117k | deezer | ⚠️ |
+| 350 | Vincent Gross | Supersommer | 2018 | 117k | musicbrainz |  |
+| 351 | Vincent Gross | MALLEdiven | 2024 | 116k | musicbrainz |  |
+| 352 | Lorenz Büffel | Heute Tanken Wir | 2023 | 115k | musicbrainz |  |
+| 353 | Wencke Myhre | Wenn Gott eine Frau wär' | 1993 | 111k | musicbrainz |  |
+| 354 | Anna-Carina Woitschack | Ich will diesen Sommer | 2013 | 106k | musicbrainz |  |
+| 355 | Marie Reim | Sonne | 2020 | 106k | musicbrainz |  |
+| 356 | DJ Robin | Weißt du noch Malle | 2024 | 105k | deezer | ⚠️ |
+| 357 | Alexander Klaws | Dieser Sommer | 2015 | 99k | musicbrainz |  |
+| 358 | Daliah Lavi | Nichts haut mich um - aber du | 1993 | 98k | musicbrainz |  |
+| 359 | Laura Wilde | Endloser Sommer | 2015 | 96k | musicbrainz |  |
+| 360 | Kai Becker | Im roten Cabriolet | 2024 | 96k | deezer | ⚠️ |
+| 361 | Linda Hesse | Randale und Liebe | 2022 | 93k | itunes |  |
+| 362 | Vincent Gross | Sommerliebe | 2023 | 93k | itunes |  |
 | 363 | Anita & Alexandra Hofmann | Ich knips den Sommer wieder an | 2015 | 70k | itunes |  |
 | 364 | KLAUS BEYER | OLE OLA | 2024 | 69k | itunes |  |

@@ -1,6 +1,6 @@
 # hip-hop — 396 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -209,38 +209,38 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 199 | Belly Gang Kushington | WTF GOIN (feat. 21 Savage) | 2026 | 564k | itunes |  |
 | 200 | Flo Milli | Throw That Money | 2026 | 561k | musicbrainz |  |
 | 201 | Migos | Straightenin | 2021 | 559k | musicbrainz |  |
-| 202 | BigXthaPlug | CRACCED | 2026 | 559k | musicbrainz |  |
-| 203 | Busta Rhymes | Put Your Hands Where My Eyes Could See (feat. Jamal) | 2007 | 558k | deezer | ⚠️ |
-| 204 | Obie Trice | Shit Hits The Fan | 2003 | 554k | override | ✏️ |
-| 205 | The Game | Westside Story | 2005 | 551k | musicbrainz |  |
-| 206 | The Beatnuts | Se Acabo | 1999 | 550k | musicbrainz |  |
-| 207 | Mos Def | Ms. Fat Booty | 1999 | 549k | override | ✏️ |
-| 208 | Yung Miami | Spend Dat | 2026 | 547k | musicbrainz |  |
-| 209 | Mark Ronson | Ooh Wee (feat. Ghostface Killah, Nate Dogg, Trife & Saigon) | 2003 | 546k | override | ✏️ |
-| 210 | Eazy-E | No More ?'s | 1988 | 546k | override | ✏️ |
-| 211 | Mase | Feel so Good | 1997 | 546k | musicbrainz |  |
-| 212 | Pooh Shiesty | I'm Back | 2026 | 545k | musicbrainz |  |
-| 213 | Black Rob | Whoa! | 1999 | 543k | musicbrainz |  |
-| 214 | Raekwon | Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna) | 1994 | 543k | deezer | ⚠️ 👻 |
-| 215 | WC | The Streets | 2002 | 542k | musicbrainz |  |
-| 216 | jayy v vondon | Don in my city pt. 2 | 2026 | 538k | musicbrainz |  |
-| 217 | Juicy J | Bandz A Make Her Dance (feat. Lil' Wayne & 2 Chainz) | 2012 | 536k | itunes | ⚠️ |
-| 218 | Bad Boys 2 The Original Motion Picture Soundtrack featuring P.Diddy, Nelly and Murphy Lee | Shake Ya Tailfeather | 2003 | 535k | itunes | ⚠️ |
-| 219 | Outkast | Player's Ball | 1993 | 533k | musicbrainz |  |
-| 220 | Quavo | Backwards | 2026 | 533k | musicbrainz |  |
-| 221 | Rakim | When I B On Tha Mic | 1999 | 533k | override | ✏️ |
-| 222 | Big L | Put It On | 1994 | 533k | override | ✏️ |
-| 223 | JAY Z | La-La-La (Excuse Me Again) | 2003 | 532k | musicbrainz |  |
-| 224 | Das EFX | Real Hip-Hop | 1995 | 532k | override | ✏️ |
-| 225 | Yung Miami | Just Might Go | 2026 | 531k | musicbrainz |  |
-| 226 | Offset | Something I Need | 2026 | 530k | musicbrainz |  |
-| 227 | Yeat | Lil Krazy | 2026 | 529k | musicbrainz |  |
-| 228 | E-40 | U and Dat (feat. T. Pain & Kandi Girl) | 2006 | 529k | itunes |  |
-| 229 | Mase | What You Want (feat. Total) | 1997 | 528k | itunes | ⚠️ |
-| 230 | Yeat | MISS MY DAWG | 2026 | 526k | musicbrainz |  |
-| 231 | Nipsey Hussle | Double Up (feat. Belly and Dom Kennedy) | 2018 | 525k | itunes |  |
-| 232 | Bone Thugs-N-Harmony | 1st of Tha Month | 1995 | 524k | override | ✏️ |
-| 233 | E-40 | Captain Save A Hoe | 1993 | 523k | override | ✏️ |
+| 202 | Busta Rhymes | Put Your Hands Where My Eyes Could See (feat. Jamal) | 2007 | 558k | deezer | ⚠️ |
+| 203 | Obie Trice | Shit Hits The Fan | 2003 | 554k | override | ✏️ |
+| 204 | The Game | Westside Story | 2005 | 551k | musicbrainz |  |
+| 205 | The Beatnuts | Se Acabo | 1999 | 550k | musicbrainz |  |
+| 206 | Mos Def | Ms. Fat Booty | 1999 | 549k | override | ✏️ |
+| 207 | Yung Miami | Spend Dat | 2026 | 547k | musicbrainz |  |
+| 208 | Mark Ronson | Ooh Wee (feat. Ghostface Killah, Nate Dogg, Trife & Saigon) | 2003 | 546k | override | ✏️ |
+| 209 | Eazy-E | No More ?'s | 1988 | 546k | override | ✏️ |
+| 210 | Mase | Feel so Good | 1997 | 546k | musicbrainz |  |
+| 211 | Pooh Shiesty | I'm Back | 2026 | 545k | musicbrainz |  |
+| 212 | Black Rob | Whoa! | 1999 | 543k | musicbrainz |  |
+| 213 | Raekwon | Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna) | 1994 | 543k | deezer | ⚠️ 👻 |
+| 214 | WC | The Streets | 2002 | 542k | musicbrainz |  |
+| 215 | jayy v vondon | Don in my city pt. 2 | 2026 | 538k | musicbrainz |  |
+| 216 | Juicy J | Bandz A Make Her Dance (feat. Lil' Wayne & 2 Chainz) | 2012 | 536k | itunes | ⚠️ |
+| 217 | Bad Boys 2 The Original Motion Picture Soundtrack featuring P.Diddy, Nelly and Murphy Lee | Shake Ya Tailfeather | 2003 | 535k | itunes | ⚠️ |
+| 218 | Outkast | Player's Ball | 1993 | 533k | musicbrainz |  |
+| 219 | Quavo | Backwards | 2026 | 533k | musicbrainz |  |
+| 220 | Rakim | When I B On Tha Mic | 1999 | 533k | override | ✏️ |
+| 221 | Big L | Put It On | 1994 | 533k | override | ✏️ |
+| 222 | JAY Z | La-La-La (Excuse Me Again) | 2003 | 532k | musicbrainz |  |
+| 223 | Das EFX | Real Hip-Hop | 1995 | 532k | override | ✏️ |
+| 224 | Yung Miami | Just Might Go | 2026 | 531k | musicbrainz |  |
+| 225 | Offset | Something I Need | 2026 | 530k | musicbrainz |  |
+| 226 | Yeat | Lil Krazy | 2026 | 529k | musicbrainz |  |
+| 227 | E-40 | U and Dat (feat. T. Pain & Kandi Girl) | 2006 | 529k | itunes |  |
+| 228 | Mase | What You Want (feat. Total) | 1997 | 528k | itunes | ⚠️ |
+| 229 | Yeat | MISS MY DAWG | 2026 | 526k | musicbrainz |  |
+| 230 | Nipsey Hussle | Double Up (feat. Belly and Dom Kennedy) | 2018 | 525k | itunes |  |
+| 231 | Bone Thugs-N-Harmony | 1st of Tha Month | 1995 | 524k | override | ✏️ |
+| 232 | E-40 | Captain Save A Hoe | 1993 | 523k | override | ✏️ |
+| 233 | BigXthaPlug | CRACCED | 2026 | 523k | musicbrainz |  |
 | 234 | J. Cole | p r i d e . i s . t h e . d e v i l | 2021 | 522k | musicbrainz |  |
 | 235 | N.W.A | Gangsta Gangsta | 1988 | 521k | override | ✏️ |
 | 236 | NAV | WOAH | 2026 | 520k | musicbrainz |  |
@@ -378,10 +378,10 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 368 | Havoc & Prodeje | That's the Way it'z Goin' Down | 2010 | 254k | deezer | ⚠️ |
 | 369 | Ice-T | 6 'N the Mornin' | 1987 | 253k | musicbrainz |  |
 | 370 | Big K.R.I.T. | Cool 2 Be Southern | 2012 | 248k | musicbrainz |  |
-| 371 | The Egyptian Lover | Girls | 1984 | 244k | musicbrainz |  |
-| 372 | Mantronix | Fresh Is the Word | 1985 | 234k | musicbrainz |  |
-| 373 | Special Ed | I Got It Made | 1989 | 232k | musicbrainz |  |
-| 374 | Ultramagnetic Mcs | Ego Trippin' | 1986 | 230k | itunes | ⚠️ |
+| 371 | Mantronix | Fresh Is the Word | 1985 | 234k | musicbrainz |  |
+| 372 | Special Ed | I Got It Made | 1989 | 232k | musicbrainz |  |
+| 373 | Ultramagnetic Mcs | Ego Trippin' | 1986 | 230k | itunes | ⚠️ |
+| 374 | JAY Z | Trouble | 2006 | 229k | musicbrainz |  |
 | 375 | EPMD | So Wat Cha Sayin' | 1989 | 228k | musicbrainz |  |
 | 376 | Xzibit | Eyes May Shine | 1996 | 227k | musicbrainz |  |
 | 377 | Eric B. & Rakim | In The Ghetto | 1969 | 225k | itunes | ⚠️ |
@@ -390,17 +390,17 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 380 | Kodak Black | Super Gremlin | 2021 | 217k | musicbrainz |  |
 | 381 | Schoolboy Q | Soccer Dad | 2022 | 217k | musicbrainz |  |
 | 382 | Roxanne Shante | Roxanne's Revenge | 1984 | 210k | musicbrainz |  |
-| 383 | Audio Two | Top Billin (Acapella) | 1987 | 209k | itunes | ⚠️ |
-| 384 | Mc Shan | The Bridge | 1986 | 204k | musicbrainz |  |
-| 385 | Utfo | Roxanne, Roxanne | 1984 | 201k | musicbrainz |  |
-| 386 | Big Daddy Kane | Long Live the Kane | 1988 | 193k | musicbrainz |  |
-| 387 | Schoolly D | P.S.K. 'What Does It Mean'? | 1985 | 186k | musicbrainz |  |
-| 388 | Ras Kass | Anything Goes | 1996 | 185k | musicbrainz |  |
-| 389 | Big Daddy Kane | Smooth Operator | 1989 | 179k | musicbrainz |  |
-| 390 | NLE Choppa | 100 Shots | 2020 | 176k | musicbrainz |  |
-| 391 | Rammellzee | Beat Bop | 1983 | 166k | musicbrainz |  |
-| 392 | BROCKHAMPTON | BOY BYE | 2019 | 156k | musicbrainz |  |
-| 393 | Doug E. Fresh & The Get Fresh Crew | The Get Fresh Crew | 2015 | 154k | deezer | ⚠️ |
-| 394 | Smokepurpp | Geek A Lot | 2018 | 154k | musicbrainz |  |
-| 395 | Just-Ice | Latoya | 1986 | 150k | musicbrainz |  |
-| 396 | JAY Z | Trouble | 2006 | 22k | musicbrainz |  |
+| 383 | The Egyptian Lover | Girls | 1984 | 210k | musicbrainz |  |
+| 384 | Audio Two | Top Billin (Acapella) | 1987 | 209k | itunes | ⚠️ |
+| 385 | Mc Shan | The Bridge | 1986 | 204k | musicbrainz |  |
+| 386 | Utfo | Roxanne, Roxanne | 1984 | 201k | musicbrainz |  |
+| 387 | Big Daddy Kane | Long Live the Kane | 1988 | 193k | musicbrainz |  |
+| 388 | Schoolly D | P.S.K. 'What Does It Mean'? | 1985 | 186k | musicbrainz |  |
+| 389 | Ras Kass | Anything Goes | 1996 | 185k | musicbrainz |  |
+| 390 | Big Daddy Kane | Smooth Operator | 1989 | 179k | musicbrainz |  |
+| 391 | NLE Choppa | 100 Shots | 2020 | 176k | musicbrainz |  |
+| 392 | Rammellzee | Beat Bop | 1983 | 166k | musicbrainz |  |
+| 393 | BROCKHAMPTON | BOY BYE | 2019 | 156k | musicbrainz |  |
+| 394 | Doug E. Fresh & The Get Fresh Crew | The Get Fresh Crew | 2015 | 154k | deezer | ⚠️ |
+| 395 | Smokepurpp | Geek A Lot | 2018 | 154k | musicbrainz |  |
+| 396 | Just-Ice | Latoya | 1986 | 150k | musicbrainz |  |

@@ -1,6 +1,6 @@
-# classic rock — 842 songs
+# classic rock — 894 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -17,836 +17,888 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 7 | Linkin Park | Numb | 2003 | 975k | override | ✏️ |
 | 8 | R.E.M. | Losing My Religion | 1991 | 973k | override | ✏️ |
 | 9 | 4 Non Blondes | What's Up? | 1992 | 969k | override | ✏️ |
-| 10 | AC/DC | Back In Black | 1980 | 966k | override | ✏️ |
-| 11 | Toto | Africa | 1982 | 964k | override | ✏️ |
-| 12 | Depeche Mode | Enjoy the Silence | 1990 | 964k | override | ✏️ |
-| 13 | Queen | Bohemian Rhapsody | 1975 | 959k | itunes | ⚠️ |
-| 14 | Imagine Dragons | Demons | 2012 | 959k | override | ✏️ |
-| 15 | Dire Straits | Sultans Of Swing | 1978 | 958k | override | ✏️ |
-| 16 | Red Hot Chili Peppers | Californication | 1999 | 958k | override | ✏️ |
-| 17 | Nirvana | Come As You Are | 1991 | 956k | override | ✏️ |
-| 18 | Queen | Under Pressure (feat. David Bowie) | 1981 | 952k | itunes | ⚠️ |
-| 19 | Red Hot Chili Peppers | Under the Bridge | 1991 | 951k | override | ✏️ |
-| 20 | AC/DC | Thunderstruck | 1990 | 951k | override | ✏️ |
-| 21 | Guns N' Roses | Knockin' On Heaven's Door | 1990 | 945k | override | ✏️ |
-| 22 | The Goo Goo Dolls | Iris | 1998 | 945k | override | ✏️ |
-| 23 | Queen | Don't Stop Me Now | 1978 | 942k | musicbrainz |  |
-| 24 | Bon Jovi | Livin' On A Prayer | 1986 | 937k | override | ✏️ |
-| 25 | Pixies | Where Is My Mind? | 1988 | 936k | override | ✏️ |
-| 26 | Guns N' Roses | Sweet Child O' Mine | 1987 | 934k | override | ✏️ |
-| 27 | The Animals | House of the Rising Sun | 1964 | 930k | override | ✏️ |
-| 28 | Metallica | Enter Sandman | 1991 | 930k | override | ✏️ |
-| 29 | Fleetwood Mac | The Chain | 1977 | 928k | override | ✏️ |
-| 30 | Red Hot Chili Peppers | Otherside | 1999 | 923k | override | ✏️ |
-| 31 | Led Zeppelin | Stairway to Heaven | 1971 | 923k | override | ✏️ |
-| 32 | Queen | Another One Bites The Dust | 1980 | 918k | itunes |  |
-| 33 | The Clash | Should I Stay or Should I Go | 1982 | 917k | override | ✏️ |
-| 34 | Scorpions | Wind Of Change | 1990 | 917k | override | ✏️ |
-| 35 | Tears for Fears | Everybody Wants To Rule The World | 1985 | 910k | override | ✏️ |
-| 36 | Journey | Don't Stop Believin' | 1981 | 910k | override | ✏️ |
-| 37 | David Bowie | Starman | 1972 | 909k | override | ✏️ |
-| 38 | Aerosmith | I Don't Want To Miss A Thing | 1998 | 905k | override | ✏️ |
-| 39 | Rage Against the Machine | Killing In The Name | 1992 | 904k | override | ✏️ |
-| 40 | Creedence Clearwater Revival | Fortunate Son | 1969 | 902k | override | ✏️ |
-| 41 | Toto | Hold the Line | 1978 | 902k | override | ✏️ |
-| 42 | Lynyrd Skynyrd | Sweet Home Alabama | 1974 | 902k | override | ✏️ |
-| 43 | Dire Straits | Walk Of Life | 1985 | 901k | override | ✏️ |
-| 44 | Bill Withers | Ain't No Sunshine | 1971 | 898k | override | ✏️ |
-| 45 | Blur | Song 2 | 1997 | 897k | override | ✏️ |
-| 46 | Nirvana | The Man Who Sold The World | 1994 | 897k | override | ✏️ |
-| 47 | U2 | Sunday Bloody Sunday | 1983 | 895k | override | ✏️ |
-| 48 | The Beatles | Let It Be | 1970 | 893k | override | ✏️ |
-| 49 | The Police | Roxanne | 1978 | 891k | override | ✏️ |
-| 50 | Sixpence None the Richer | Kiss Me | 1997 | 891k | override | ✏️ |
-| 51 | Guns N' Roses | Welcome To The Jungle | 1987 | 888k | override | ✏️ |
-| 52 | Supertramp | The Logical Song | 1979 | 886k | override | ⭐ ✏️ |
-| 53 | The Rolling Stones | Paint It, Black | 1966 | 884k | override | ✏️ |
-| 54 | Green Day | Basket Case | 1994 | 883k | override | ✏️ |
-| 55 | Queen | Radio Ga Ga | 1984 | 874k | itunes | ⚠️ |
-| 56 | AC/DC | Hells Bells | 1980 | 872k | override | ✏️ |
-| 57 | Creedence Clearwater Revival | Have You Ever Seen The Rain | 1970 | 870k | override | ✏️ |
-| 58 | Soundgarden | Black Hole Sun | 1994 | 870k | override | ✏️ |
-| 59 | Queen | The Show Must Go On | 1991 | 867k | musicbrainz |  |
-| 60 | Lynyrd Skynyrd | Simple Man | 1973 | 863k | override | ✏️ |
-| 61 | Arctic Monkeys | R U Mine? | 2012 | 857k | override | ✏️ |
-| 62 | David Bowie | "Heroes" | 1977 | 856k | override | ✏️ |
-| 63 | America | A Horse with No Name | 1971 | 856k | override | ✏️ |
-| 64 | Blondie | Call Me | 1980 | 855k | override | ✏️ |
-| 65 | Foo Fighters | Everlong | 1997 | 853k | override | ✏️ |
-| 66 | Lenny Kravitz | Are You Gonna Go My Way | 1993 | 852k | override | ✏️ |
-| 67 | Neil Young | Heart of Gold | 1972 | 852k | override | ✏️ |
-| 68 | Queen | We Will Rock You | 1977 | 852k | itunes |  |
-| 69 | AC/DC | T.N.T. | 1975 | 850k | override | ⭐ ✏️ |
-| 70 | The Offspring | Come Out and Play | 1994 | 850k | override | ✏️ |
-| 71 | The Calling | Wherever You Will Go | 2001 | 846k | override | ✏️ |
-| 72 | Van Halen | Jump | 1983 | 837k | override | ✏️ |
-| 73 | Deep Purple | Smoke On The Water | 1972 | 836k | override | ✏️ |
-| 74 | Bruce Springsteen | Dancing In the Dark | 1984 | 835k | override | ✏️ |
-| 75 | Berlin | Take My Breath Away (Love Theme from "Top Gun") | 1986 | 833k | override | ✏️ |
-| 76 | Sia | Breathe Me | 2004 | 830k | override | ✏️ |
-| 77 | Led Zeppelin | Whole Lotta Love | 1969 | 829k | override | ✏️ |
-| 78 | The Police | Every Breath You Take | 1983 | 829k | override | ✏️ |
-| 79 | U2 | New Year's Day | 1983 | 826k | override | ✏️ |
-| 80 | UB40 | Red Red Wine | 1983 | 825k | override | ✏️ |
-| 81 | Lynyrd Skynyrd | Free Bird | 1973 | 823k | override | ✏️ |
-| 82 | The Who | Baba O'Riley | 1971 | 823k | override | ✏️ |
-| 83 | Pink Floyd | The Great Gig in the Sky | 1973 | 819k | override | ✏️ |
-| 84 | Queen | I Want to Break Free | 1984 | 816k | musicbrainz |  |
-| 85 | The Doors | Riders on the Storm | 1971 | 811k | override | ✏️ |
-| 86 | 3 Doors Down | Here Without You | 2002 | 809k | override | ✏️ |
-| 87 | Aerosmith | Cryin' | 1993 | 809k | override | ✏️ |
-| 88 | Pink Floyd | Hey You | 1979 | 803k | override | ✏️ |
-| 89 | Creed | One Last Breath | 2001 | 802k | override | ✏️ |
-| 90 | Huey Lewis & The News | The Power Of Love | 1984 | 799k | override | ✏️ |
-| 91 | Supertramp | Give A Little Bit | 1977 | 797k | override | ✏️ |
-| 92 | Tom Petty | Love Is A Long Road | 1989 | 793k | override | ✏️ |
-| 93 | Europe | The Final Countdown | 1986 | 793k | override | ✏️ |
-| 94 | Pearl Jam | Even Flow | 1991 | 792k | override | ✏️ |
-| 95 | Soul Asylum | Runaway Train | 1992 | 792k | override | ✏️ |
-| 96 | Bob Dylan | Hurricane | 1975 | 791k | override | ✏️ |
-| 97 | The Clash | London Calling | 1979 | 789k | override | ✏️ |
-| 98 | The Beatles | Twist And Shout | 1963 | 789k | override | ✏️ |
-| 99 | Frankie Goes to Hollywood | Relax | 1983 | 788k | override | ✏️ |
-| 100 | Queen | We Are the Champions | 1977 | 788k | override | ✏️ |
-| 101 | Patti Smith | Because the Night | 1978 | 787k | override | ✏️ |
-| 102 | Pearl Jam | Alive | 1991 | 782k | override | ✏️ |
-| 103 | Roxette | The Look | 1988 | 778k | override | ✏️ |
-| 104 | George Harrison | Got My Mind Set on You | 1987 | 778k | override | ✏️ |
-| 105 | Joy Division | Love Will Tear Us Apart | 1980 | 775k | override | ⭐ ✏️ |
-| 106 | Creed | My Sacrifice | 2001 | 775k | override | ✏️ |
-| 107 | The Beatles | Day Tripper | 1965 | 773k | override | ✏️ |
-| 108 | Lou Reed | Walk On the Wild Side | 1972 | 773k | override | ✏️ |
-| 109 | Neil Young | Harvest Moon | 1992 | 771k | override | ✏️ |
-| 110 | T. Rex | Get It On | 1971 | 770k | override | ✏️ |
-| 111 | Cliff Richard | Devil Woman | 1976 | 769k | override | ✏️ |
-| 112 | Katrina & The Waves | Walking On Sunshine | 1985 | 769k | override | ✏️ |
-| 113 | The Beatles | Now And Then | 2023 | 769k | override | ✏️ |
-| 114 | George Michael | Father Figure | 1987 | 768k | override | ✏️ |
-| 115 | Depeche Mode | People Are People | 1984 | 767k | override | ✏️ |
-| 116 | New Radicals | You Get What You Give | 1998 | 767k | override | ✏️ |
-| 117 | Cage The Elephant | Come A Little Closer | 2013 | 766k | override | ✏️ |
-| 118 | The Rolling Stones | Miss You | 1978 | 766k | override | ✏️ |
-| 119 | Queens of the Stone Age | No One Knows | 2002 | 764k | override | ✏️ |
-| 120 | Survivor | Burning Heart (From "Rocky IV" Soundtrack) | 1985 | 760k | override | ✏️ |
-| 121 | Toto | Rosanna | 1982 | 757k | override | ✏️ |
-| 122 | Elton John | Crocodile Rock | 1972 | 756k | override | ✏️ |
-| 123 | Elvis Presley | Jailhouse Rock | 1957 | 754k | override | ✏️ |
-| 124 | Fleetwood Mac | Landslide | 1975 | 753k | override | ✏️ |
-| 125 | Dire Straits | Lady Writer | 1979 | 752k | override | ✏️ |
-| 126 | Bananarama | Cruel Summer | 1983 | 750k | override | ✏️ |
-| 127 | The Doors | Break on Through (To the Other Side) | 1967 | 748k | override | ✏️ |
-| 128 | Bruce Springsteen | The River | 1980 | 748k | override | ✏️ |
-| 129 | The Who | Won't Get Fooled Again | 1971 | 746k | override | ✏️ |
-| 130 | Alice in Chains | Would? | 1992 | 746k | override | ✏️ |
-| 131 | Derek & The Dominos | Layla | 1970 | 744k | override | ✏️ |
-| 132 | Queen | Who Wants To Live Forever | 1986 | 744k | musicbrainz |  |
-| 133 | The Breeders | Cannonball | 1993 | 744k | override | ✏️ |
-| 134 | The Rolling Stones | Gimme Shelter | 1969 | 743k | override | ✏️ |
-| 135 | Don McLean | Vincent | 1971 | 742k | override | ✏️ |
-| 136 | Staind | It's Been Awhile | 2001 | 740k | override | ✏️ |
-| 137 | Daryl Hall & John Oates | You Make My Dreams (Come True) | 1980 | 739k | override | ✏️ |
-| 138 | The Beatles | And I Love Her | 1964 | 737k | override | ✏️ |
-| 139 | Supertramp | It's Raining Again | 1982 | 735k | override | ✏️ |
-| 140 | Neil Young | Old Man | 1972 | 734k | override | ✏️ |
-| 141 | Gerry Rafferty | Baker Street | 1978 | 733k | override | ✏️ |
-| 142 | Peter Gabriel | Sledgehammer | 1986 | 733k | override | ✏️ |
-| 143 | Chuck Berry | Johnny Be Goode | 1958 | 728k | override | ✏️ |
-| 144 | Meredith Brooks | Bitch | 1997 | 726k | override | ✏️ |
-| 145 | The Rolling Stones | Beast Of Burden | 1978 | 725k | override | ✏️ |
-| 146 | Ramones | Blitzkrieg Bop | 1976 | 723k | override | ✏️ |
-| 147 | Creed | Higher | 1999 | 722k | override | ✏️ |
-| 148 | The Beatles | Michelle | 1965 | 722k | override | ✏️ |
-| 149 | Evanescence | Everybody's Fool | 2003 | 718k | override | ✏️ |
-| 150 | Pink Floyd | Have a Cigar | 1975 | 715k | override | ✏️ |
-| 151 | Al Stewart | Year of the Cat | 1976 | 714k | override | ✏️ |
-| 152 | Billy Idol | White Wedding (Pt. 1) | 1982 | 713k | override | ✏️ |
-| 153 | The Rolling Stones | Brown Sugar | 1971 | 711k | override | ✏️ |
-| 154 | Boston | More Than a Feeling | 1976 | 709k | override | ✏️ |
-| 155 | The Beatles | I Want You | 1969 | 709k | override | ✏️ |
-| 156 | Free | All Right Now | 1970 | 705k | override | ✏️ |
-| 157 | Stone Temple Pilots | Plush | 1992 | 703k | override | ✏️ |
-| 158 | Nine Inch Nails | Closer | 1994 | 701k | override | ✏️ |
-| 159 | America | Lonely People | 1974 | 700k | override | ✏️ |
-| 160 | Shocking Blue | Venus | 1969 | 698k | override | ✏️ |
-| 161 | The Beatles | Golden Slumbers | 1969 | 697k | override | ✏️ |
-| 162 | Pink Floyd | Wish You Were Here (Take 1) | 1975 | 697k | override | ✏️ |
-| 163 | Roy Orbison | You Got It | 1988 | 695k | override | ✏️ |
-| 164 | The Rolling Stones | Angie | 1973 | 693k | override | ✏️ |
-| 165 | Duran Duran | Come Undone | 1993 | 691k | override | ✏️ |
-| 166 | The Beatles | Here, There And Everywhere | 1966 | 690k | override | ✏️ |
-| 167 | Pink Floyd | Learning to Fly | 1987 | 690k | override | ✏️ |
-| 168 | America | Ventura Highway | 1972 | 690k | override | ✏️ |
-| 169 | The Who | Pinball Wizard | 1969 | 688k | override | ✏️ |
-| 170 | The Romantics | Talking In Your Sleep | 1983 | 688k | override | ✏️ |
-| 171 | Dire Straits | Once Upon A Time In The West | 1979 | 684k | override | ✏️ |
-| 172 | Led Zeppelin | Since I've Been Loving You | 1970 | 684k | override | ✏️ |
-| 173 | AC/DC | Dirty Deeds Done Dirt Cheap | 1976 | 683k | override | ✏️ |
-| 174 | Alice Cooper | School's Out | 1972 | 683k | override | ✏️ |
-| 175 | Hole | Celebrity Skin | 1998 | 677k | override | ✏️ |
-| 176 | Counting Crows | Accidentally In Love (From "Shrek 2" Soundtrack) | 2004 | 676k | override | ✏️ |
-| 177 | Michael McDonald | I Keep Forgettin' (Every Time You're Near) | 1982 | 676k | override | ✏️ |
-| 178 | Van Halen | Ain't Talkin' 'Bout Love | 1978 | 675k | override | ✏️ |
-| 179 | The Beatles | Strawberry Fields Forever | 1967 | 675k | override | ✏️ |
-| 180 | Joe Cocker | You Can Leave Your Hat On | 1986 | 675k | override | ✏️ |
-| 181 | Thin Lizzy | The Boys Are Back In Town | 1976 | 673k | override | ✏️ |
-| 182 | Neil Young | Rockin' in the Free World | 1989 | 671k | override | ✏️ |
-| 183 | Giorgio Moroder | Chase | 1978 | 670k | override | ✏️ |
-| 184 | The Wallflowers | One Headlight | 1996 | 670k | override | ✏️ |
-| 185 | Double | The Captain of Her Heart | 1985 | 667k | override | ✏️ |
-| 186 | The Darkness | I Believe In A Thing Called Love | 2003 | 666k | override | ✏️ |
-| 187 | Bob Seger & The Silver Bullet Band | Old Time Rock & Roll | 1978 | 666k | override | ✏️ |
-| 188 | The Beatles | All You Need Is Love | 1967 | 663k | override | ✏️ |
-| 189 | Bush | Glycerine | 1994 | 663k | override | ✏️ |
-| 190 | Creedence Clearwater Revival | Long As I Can See The Light | 1970 | 662k | override | ✏️ |
-| 191 | The Bangles | Manic Monday | 1986 | 660k | override | ✏️ |
-| 192 | Pink Floyd | Marooned | 1994 | 659k | override | ✏️ |
-| 193 | Pink Floyd | Shine On You Crazy Diamond (Pts. 6-9) | 1975 | 659k | override | ✏️ |
-| 194 | Elton John | I Guess That's Why They Call It The Blues | 1983 | 658k | override | ✏️ |
-| 195 | Joe Cocker | Unchain My Heart | 1987 | 657k | override | ✏️ |
-| 196 | Wheatus | Teenage Dirtbag | 2000 | 654k | override | ✏️ |
-| 197 | Duran Duran | The Reflex | 1983 | 654k | override | ✏️ |
-| 198 | The Beatles | Yesterday | 1965 | 651k | override | ✏️ |
-| 199 | The Beatles | Lucy In The Sky With Diamonds | 1967 | 651k | override | ✏️ |
-| 200 | Soft Cell | Tainted Love | 1981 | 648k | override | ✏️ |
-| 201 | David Bowie | The Jean Genie | 1972 | 647k | override | ✏️ |
-| 202 | Alanis Morissette | Uninvited | 1998 | 646k | override | ✏️ |
-| 203 | Rod Stewart | Young Turks | 1981 | 645k | override | ✏️ |
-| 204 | The Doors | Soul Kitchen | 1967 | 644k | override | ✏️ |
-| 205 | Oasis | Don't Look Back In Anger | 1995 | 644k | override | ✏️ |
-| 206 | The Smashing Pumpkins | 1979 | 1995 | 643k | override | ✏️ |
-| 207 | Paul McCartney | Band On The Run | 1973 | 643k | override | ✏️ |
-| 208 | Smash Mouth | Walkin' On The Sun | 1997 | 643k | override | ✏️ |
-| 209 | Bob Seger & The Silver Bullet Band | Night Moves | 1976 | 642k | override | ✏️ |
-| 210 | The Rolling Stones | Can't You Hear Me Knocking | 1971 | 640k | override | ✏️ |
-| 211 | Led Zeppelin | The Ocean | 1973 | 638k | override | ✏️ |
-| 212 | The Beatles | Girl | 1965 | 634k | override | ✏️ |
-| 213 | The Hollies | The Air That I Breathe | 1974 | 633k | override | ✏️ |
-| 214 | Bruce Springsteen | Glory Days | 1984 | 632k | override | ✏️ |
-| 215 | Dire Straits | Wild West End | 1978 | 629k | musicbrainz |  |
-| 216 | The Beatles | Across The Universe | 1969 | 629k | override | ✏️ |
-| 217 | George Michael | I Want Your Sex | 1987 | 629k | musicbrainz |  |
-| 218 | Pink Floyd | Goodbye Blue Sky | 1979 | 628k | override | ✏️ |
-| 219 | Finger Eleven | Paralyzer | 2007 | 620k | override | ✏️ |
-| 220 | Pink Floyd | Sheep | 1977 | 616k | override | ✏️ |
-| 221 | The Beatles | Octopus's Garden | 1969 | 615k | override | ✏️ |
-| 222 | The Beatles | Get Back | 1969 | 613k | override | ✏️ |
-| 223 | Lindsey Buckingham | Trouble | 1981 | 613k | override | ✏️ |
-| 224 | Aerosmith | Angel | 1987 | 612k | override | ✏️ |
-| 225 | Spacehog | In the Meantime | 1995 | 611k | override | ✏️ |
-| 226 | Live | Selling The Drama | 1994 | 611k | override | ✏️ |
-| 227 | The Beatles | Norwegian Wood | 1965 | 610k | override | ✏️ |
-| 228 | Fuel | Hemorrhage (In My Hands) | 2000 | 610k | override | ✏️ |
-| 229 | Sex Pistols | God Save The Queen | 1977 | 610k | override | ✏️ |
-| 230 | 3 Doors Down | When I'm Gone | 2002 | 609k | override | ✏️ |
-| 231 | U2 | Desire | 1988 | 608k | override | ✏️ |
-| 232 | Paul McCartney | Let Me Roll It | 1973 | 604k | override | ✏️ |
-| 233 | The Beatles | Back In The U.S.S.R. | 1968 | 604k | override | ✏️ |
-| 234 | Roxy Music | Love Is The Drug | 1975 | 603k | override | ✏️ |
-| 235 | Weezer | Hash Pipe | 2001 | 603k | override | ✏️ |
-| 236 | Die Toten Hosen | Tage wie diese | 2012 | 603k | override | ✏️ |
-| 237 | Toto | Stop Loving You | 1988 | 601k | override | ✏️ |
-| 238 | Alice Cooper | No More Mr. Nice Guy | 1973 | 600k | override | ✏️ |
-| 239 | OMC | How Bizarre | 1995 | 594k | musicbrainz |  |
-| 240 | Pink Floyd | Take It Back | 1994 | 593k | musicbrainz |  |
-| 241 | Tom Petty and the Heartbreakers | Refugee | 1978 | 593k | musicbrainz |  |
-| 242 | Divinyls | I Touch Myself | 1990 | 592k | musicbrainz |  |
-| 243 | The Who | Eminence Front | 1982 | 592k | musicbrainz |  |
-| 244 | Billy Swan | I Can Help | 1974 | 591k | musicbrainz |  |
-| 245 | Creedence Clearwater Revival | Bad Moon Rising | 1969 | 591k | override | ✏️ |
-| 246 | Jethro Tull | Aqualung | 1971 | 591k | musicbrainz |  |
-| 247 | The Doors | The Crystal Ship | 1967 | 587k | musicbrainz |  |
-| 248 | The Beatles | Carry That Weight | 1969 | 586k | musicbrainz |  |
-| 249 | Jimi Hendrix | Hey Joe | 1966 | 583k | override | ✏️ |
-| 250 | Michelle Branch | Everywhere | 2001 | 583k | musicbrainz |  |
-| 251 | John Lennon | Working Class Hero | 1970 | 579k | override | ✏️ |
-| 252 | The Black Crowes | Hard To Handle | 1990 | 579k | musicbrainz |  |
-| 253 | The Beatles | Nowhere Man | 1965 | 578k | musicbrainz |  |
-| 254 | The Beatles | She's Leaving Home | 1967 | 577k | musicbrainz |  |
-| 255 | U2 | Where The Streets Have No Name | 1987 | 577k | musicbrainz |  |
-| 256 | Herbert Grönemeyer | Männer | 1984 | 577k | override | ✏️ |
-| 257 | CAKE | Never There | 1998 | 576k | musicbrainz |  |
-| 258 | Santana | The Game of Love | 2002 | 574k | musicbrainz |  |
-| 259 | 10cc | The Things We Do For Love | 1976 | 569k | musicbrainz |  |
-| 260 | Counting Crows | Hanginaround | 1999 | 569k | musicbrainz |  |
-| 261 | Cheap Trick | The Flame | 1988 | 567k | musicbrainz |  |
-| 262 | Supertramp | Rudy | 1974 | 567k | musicbrainz |  |
-| 263 | The Offspring | Original Prankster | 2000 | 567k | override | ✏️ |
-| 264 | The Beatles | The Fool On The Hill | 1967 | 566k | musicbrainz |  |
-| 265 | AC/DC | The Jack | 1975 | 566k | itunes | ⚠️ |
-| 266 | Fleetwood Mac | Everywhere | 1987 | 563k | override | ✏️ |
-| 267 | Fleetwood Mac | Hypnotized | 1973 | 563k | musicbrainz |  |
-| 268 | Gordon Lightfoot | Sundown | 1974 | 562k | musicbrainz |  |
-| 269 | The Beatles | Your Mother Should Know | 1967 | 561k | musicbrainz |  |
-| 270 | Die Toten Hosen | Hier kommt Alex | 1988 | 561k | override | ✏️ |
-| 271 | AC/DC | Walk All Over You | 1979 | 560k | musicbrainz |  |
-| 272 | Led Zeppelin | The Battle of Evermore | 1971 | 557k | musicbrainz |  |
-| 273 | AC/DC | Shot Down in Flames | 1979 | 556k | musicbrainz |  |
-| 274 | The Beatles | I Am The Walrus | 1967 | 553k | musicbrainz |  |
-| 275 | Lifehouse | Hanging By A Moment | 2000 | 552k | musicbrainz |  |
-| 276 | The Beatles | Dear Prudence | 1968 | 552k | musicbrainz |  |
-| 277 | The Beatles | She Came In Through The Bathroom Window | 1969 | 552k | musicbrainz |  |
-| 278 | The Beatles | You Never Give Me Your Money | 1969 | 550k | musicbrainz |  |
-| 279 | Butthole Surfers | Pepper | 1996 | 550k | musicbrainz |  |
-| 280 | Savage Garden | I Want You | 1994 | 549k | musicbrainz |  |
-| 281 | Nine Days | Absolutely | 2000 | 549k | override | ✏️ |
-| 282 | Loverboy | Working For The Weekend | 1981 | 547k | musicbrainz |  |
-| 283 | Van Halen | Why Can't This Be Love | 1986 | 546k | musicbrainz |  |
-| 284 | Benjamin Orr | Stay the Night | 1986 | 545k | musicbrainz |  |
-| 285 | The Beatles | Two Of Us | 1969 | 543k | musicbrainz |  |
-| 286 | The Smiths | Hand in Glove | 1983 | 542k | musicbrainz |  |
-| 287 | Live | I Alone | 1994 | 541k | musicbrainz |  |
-| 288 | James Brown | Living in America (From "Rocky IV" Soundtrack) | 2006 | 541k | musicbrainz |  |
-| 289 | Iggy & the Stooges | Search and Destroy | 1973 | 537k | itunes |  |
-| 290 | The Beatles | You Won't See Me | 1965 | 537k | musicbrainz |  |
-| 291 | Blondie | Rapture | 1980 | 535k | override | ✏️ |
-| 292 | New York Dolls | Personality Crisis | 1973 | 534k | musicbrainz |  |
-| 293 | Bob Dylan | Tangled up in Blue | 1975 | 534k | itunes | ⚠️ |
-| 294 | 311 | Amber | 2001 | 533k | musicbrainz |  |
-| 295 | blink-182 | What's My Age Again? | 1999 | 530k | override | ✏️ |
-| 296 | Galt MacDermot | Aquarius | 1988 | 529k | musicbrainz |  |
-| 297 | Eagles | Tequila Sunrise | 1973 | 529k | musicbrainz |  |
-| 298 | The Beatles | Sun King | 1969 | 529k | musicbrainz |  |
-| 299 | Pink Floyd | The Final Cut | 1983 | 529k | musicbrainz |  |
-| 300 | The Beatles | Hello, Goodbye | 1967 | 528k | musicbrainz |  |
-| 301 | Kid Rock | Bawitdaba | 1998 | 527k | musicbrainz |  |
-| 302 | Saving Abel | Addicted | 2008 | 526k | musicbrainz |  |
-| 303 | Styx | Renegade | 1978 | 525k | musicbrainz |  |
-| 304 | Pet Shop Boys | West End Girls | 1985 | 525k | override | ✏️ |
-| 305 | Prince | Little Red Corvette | 1982 | 523k | musicbrainz |  |
-| 306 | Blue Öyster Cult | Godzilla | 1977 | 523k | musicbrainz |  |
-| 307 | Foreigner | Juke Box Hero | 1981 | 520k | override | ✏️ |
-| 308 | Puddle of Mudd | Control | 2001 | 517k | musicbrainz |  |
-| 309 | The Beatles | Martha My Dear | 1968 | 517k | musicbrainz |  |
-| 310 | Bob Dylan | Shelter from the Storm | 1975 | 516k | musicbrainz |  |
-| 311 | Redbone | Come and Get Your Love | 1973 | 516k | override | ✏️ |
-| 312 | Heart | All I Wanna Do Is Make Love To You | 1990 | 514k | musicbrainz |  |
-| 313 | Paul Young | Oh Girl | 1983 | 514k | musicbrainz |  |
-| 314 | Eagles | Try and Love Again | 1976 | 514k | musicbrainz |  |
-| 315 | Crosby, Stills, Nash & Young | Teach Your Children | 1970 | 514k | itunes | ⚠️ |
-| 316 | The Beatles | Rocky Raccoon | 1968 | 514k | musicbrainz |  |
-| 317 | Bruce Springsteen | Point Blank | 1979 | 513k | musicbrainz |  |
-| 318 | Blood, Sweat & Tears | I Love You More Than You'll Ever Know | 1968 | 512k | itunes | ⚠️ |
-| 319 | Lita Ford | Close My Eyes Forever | 1988 | 508k | musicbrainz |  |
-| 320 | The Beatles | Getting Better | 1967 | 507k | musicbrainz |  |
-| 321 | The Beatles | Mean Mr Mustard | 1969 | 507k | musicbrainz |  |
-| 322 | The Romantics | What I Like About You | 1980 | 506k | override | ✏️ |
-| 323 | The Beatles | You've Got To Hide Your Love Away | 1965 | 505k | musicbrainz |  |
-| 324 | SR-71 | Right Now | 2000 | 504k | itunes |  |
-| 325 | Bush | Comedown | 1994 | 500k | musicbrainz |  |
-| 326 | Tonic | If You Could Only See | 1996 | 500k | musicbrainz |  |
-| 327 | The Beatles | While My Guitar Gently Weeps | 1968 | 500k | musicbrainz |  |
-| 328 | Pink Floyd | One Slip | 1987 | 499k | musicbrainz |  |
-| 329 | James Taylor | How Sweet It Is (To Be Loved by You) | 1975 | 497k | musicbrainz |  |
-| 330 | Led Zeppelin | The Rover | 1975 | 494k | musicbrainz |  |
-| 331 | Bobbie Gentry | Ode To Billie Joe | 1967 | 494k | musicbrainz |  |
-| 332 | Boston | Smokin' | 1976 | 494k | musicbrainz |  |
-| 333 | Lynyrd Skynyrd | Call Me The Breeze | 1974 | 493k | musicbrainz |  |
-| 334 | Van Halen | Love Walks In | 1986 | 493k | musicbrainz |  |
-| 335 | Genesis | Throwing It All Away | 1986 | 492k | musicbrainz |  |
-| 336 | The Beatles | Polythene Pam | 1969 | 492k | musicbrainz |  |
-| 337 | Toto | 99 | 1979 | 491k | musicbrainz |  |
-| 338 | Giorgio Moroder | (Theme From) Midnight Express | 1978 | 490k | musicbrainz |  |
-| 339 | The Beatles | I've Got A Feeling | 1969 | 488k | musicbrainz |  |
-| 340 | Randy VanWarmer | Just When I Needed You Most | 1979 | 488k | musicbrainz |  |
-| 341 | Gordon Lightfoot | The Wreck of the Edmund Fitzgerald | 1976 | 487k | musicbrainz |  |
-| 342 | The Bangles | Hazy Shade of Winter | 1987 | 485k | musicbrainz |  |
-| 343 | Iggy & the Stooges | Gimme Danger | 1973 | 484k | itunes |  |
-| 344 | George Harrison | All Things Must Pass | 1970 | 483k | musicbrainz |  |
-| 345 | The Beatles | Free As A Bird | 1995 | 483k | musicbrainz |  |
-| 346 | Taco | Puttin' on the Ritz | 1982 | 483k | musicbrainz |  |
-| 347 | Supertramp | School | 1974 | 482k | override | ✏️ |
-| 348 | The Beatles | I'll Follow The Sun | 1964 | 480k | musicbrainz |  |
-| 349 | Grand Funk Railroad | We're An American Band | 1973 | 480k | musicbrainz |  |
-| 350 | Eagles | New Kid in Town | 1976 | 479k | musicbrainz |  |
-| 351 | Gary Glitter | Rock and Roll, Pt. 2 | 1972 | 479k | itunes | ⚠️ |
-| 352 | Cheap Trick | Everything Works If You Let It | 1980 | 479k | musicbrainz |  |
-| 353 | Counting Crows | Big Yellow Taxi | 2002 | 478k | musicbrainz |  |
-| 354 | Led Zeppelin | Tangerine | 1970 | 477k | musicbrainz |  |
-| 355 | Vertical Horizon | Everything You Want | 1999 | 477k | musicbrainz |  |
-| 356 | The Beatles | Anna | 1963 | 476k | override | ✏️ |
-| 357 | Sheryl Crow | Everyday Is A Winding Road | 1996 | 475k | musicbrainz |  |
-| 358 | The Beatles | A Hard Day's Night | 1964 | 475k | override | ✏️ |
-| 359 | The Beatles | Rock And Roll Music | 1964 | 474k | musicbrainz |  |
-| 360 | The Beatles | I'm Looking Through You | 1965 | 474k | musicbrainz |  |
-| 361 | The Beatles | Being For The Benefit Of Mr. Kite! | 1967 | 474k | musicbrainz |  |
-| 362 | Styx | Mr. Roboto | 1983 | 473k | musicbrainz |  |
-| 363 | Citizen King | Better Days (And the Bottom Drops Out) | 1999 | 472k | musicbrainz |  |
-| 364 | The Beatles | I Me Mine | 1969 | 467k | musicbrainz |  |
-| 365 | Toto | Make Believe | 1982 | 466k | musicbrainz |  |
-| 366 | Eagles | Peaceful Easy Feeling | 1972 | 465k | musicbrainz |  |
-| 367 | Huey Lewis & The News | Heart And Soul | 1961 | 464k | itunes | ⚠️ |
-| 368 | Everclear | Santa Monica | 1995 | 462k | musicbrainz |  |
-| 369 | The Beatles | Glass Onion | 1968 | 462k | musicbrainz |  |
-| 370 | Huey Lewis & The News | Hip To Be Square | 1986 | 461k | itunes |  |
-| 371 | The Beatles | Fixing A Hole | 1967 | 461k | musicbrainz |  |
-| 372 | Beastie Boys | Girls | 1986 | 461k | musicbrainz |  |
-| 373 | The Go-Go's | Our Lips Are Sealed | 1981 | 461k | override | ✏️ |
-| 374 | The Band | The Weight | 1969 | 459k | musicbrainz |  |
-| 375 | 311 | Down | 1995 | 459k | override | ✏️ |
-| 376 | Joe Jackson | It's Different For Girls | 1979 | 458k | musicbrainz |  |
-| 377 | Five for Fighting | 100 Years | 2002 | 457k | musicbrainz |  |
-| 378 | Live | All Over You | 1994 | 457k | musicbrainz |  |
-| 379 | Elton John | Love Song | 1970 | 457k | musicbrainz |  |
-| 380 | Eagles | Wasted Time | 1976 | 457k | musicbrainz |  |
-| 381 | Paul McCartney | Mrs. Vandebilt | 1973 | 455k | musicbrainz |  |
-| 382 | Eve 6 | Inside Out | 1998 | 455k | musicbrainz |  |
-| 383 | The Beatles | Piggies | 1968 | 455k | musicbrainz |  |
-| 384 | The Tourists | I Only Want to Be with You | 1979 | 452k | musicbrainz |  |
-| 385 | Jane's Addiction | Jane Says | 1987 | 451k | musicbrainz |  |
-| 386 | Led Zeppelin | Moby Dick | 1969 | 450k | musicbrainz |  |
-| 387 | Huey Lewis & The News | Stuck With You | 1986 | 449k | itunes |  |
-| 388 | Cheap Trick | I Want You to Want Me | 1977 | 448k | musicbrainz |  |
-| 389 | The Beatles | Ticket To Ride | 1965 | 447k | musicbrainz |  |
-| 390 | The Beatles | Sexy Sadie | 1968 | 447k | musicbrainz |  |
-| 391 | Billy Joel | Zanzibar | 1978 | 446k | musicbrainz |  |
-| 392 | The Beatles | I'm Happy Just To Dance With You | 1964 | 446k | musicbrainz |  |
-| 393 | Seven Mary Three | Cumbersome | 1994 | 445k | musicbrainz |  |
-| 394 | Bachman-Turner Overdrive | You Ain't Seen Nothing Yet | 1974 | 444k | musicbrainz |  |
-| 395 | Westernhagen | Sexy | 1989 | 444k | musicbrainz |  |
-| 396 | Paul Simon | Still Crazy After All These Years | 1975 | 441k | musicbrainz |  |
-| 397 | Led Zeppelin | When the Levee Breaks | 1971 | 440k | override | ✏️ |
-| 398 | Toto | St. George and the Dragon | 1979 | 439k | musicbrainz |  |
-| 399 | Elton John | Rocket Man | 1972 | 439k | override | ✏️ |
-| 400 | Derek & The Dominos | Bell Bottom Blues | 1970 | 438k | itunes | ⚠️ |
-| 401 | The Beatles | Don't Pass Me By | 1968 | 437k | musicbrainz |  |
-| 402 | Sugar Ray | When It's Over | 2001 | 437k | musicbrainz |  |
-| 403 | Matchbox Twenty | 3AM | 2000 | 437k | musicbrainz |  |
-| 404 | Cracker | Low | 1993 | 436k | musicbrainz |  |
-| 405 | Paul Simon | Me and Julio Down by the Schoolyard | 1972 | 436k | musicbrainz |  |
-| 406 | The Beatles | Lovely Rita | 1967 | 435k | musicbrainz |  |
-| 407 | Bruce Springsteen | Jersey Girl | 1981 | 434k | musicbrainz |  |
-| 408 | Scorpions | Leave Me | 1972 | 433k | musicbrainz |  |
-| 409 | Paul Simon | Mother and Child Reunion | 1972 | 430k | musicbrainz |  |
-| 410 | Don Henley | New York Minute | 1989 | 427k | musicbrainz |  |
-| 411 | Chris de Burgh | Don't Pay The Ferryman | 1982 | 427k | musicbrainz |  |
-| 412 | Steve Perry | Foolish Heart | 1984 | 427k | musicbrainz |  |
-| 413 | Kid Rock | Cowboy | 1998 | 426k | musicbrainz |  |
-| 414 | Love and Rockets | So Alive | 1989 | 425k | musicbrainz |  |
-| 415 | The Beatles | Dig A Pony | 1969 | 422k | musicbrainz |  |
-| 416 | The Who | Bargain | 1971 | 422k | musicbrainz |  |
-| 417 | Jefferson Starship | Jane | 1979 | 422k | musicbrainz |  |
-| 418 | Stevie Nicks | Stop Draggin' My Heart Around | 1981 | 421k | musicbrainz |  |
-| 419 | The Beatles | I'm A Loser | 1964 | 420k | musicbrainz |  |
-| 420 | The Beatles | Why Don't We Do It In The Road? | 1968 | 420k | musicbrainz |  |
-| 421 | The Righteous Brothers | Unchained Melody | 1965 | 419k | override | ✏️ |
-| 422 | Ides Of March | Vehicle | 1970 | 418k | musicbrainz |  |
-| 423 | Pink Floyd | Obscured by Clouds | 1972 | 418k | musicbrainz |  |
-| 424 | John Lennon | Love | 1971 | 417k | musicbrainz |  |
-| 425 | Daryl Hall & John Oates | Out of Touch | 1984 | 417k | musicbrainz |  |
-| 426 | Fuel | Shimmer | 1996 | 416k | musicbrainz |  |
-| 427 | Mr. Big | Take Cover | 1996 | 415k | musicbrainz |  |
-| 428 | Fleetwood Mac | Never Going Back Again | 1977 | 414k | musicbrainz |  |
-| 429 | The Beatles | Sgt. Pepper's Lonely Hearts Club Band | 1967 | 414k | musicbrainz |  |
-| 430 | Donovan | Changes | 1970 | 412k | musicbrainz |  |
-| 431 | Santana | Winning | 1981 | 411k | musicbrainz |  |
-| 432 | Aerosmith | Dude (Looks Like A Lady) | 1987 | 410k | musicbrainz |  |
-| 433 | The Beatles | I'll Be Back | 1964 | 410k | musicbrainz |  |
-| 434 | U2 | I Still Haven't Found What I'm Looking For | 1987 | 409k | override | ✏️ |
-| 435 | Red Rider | Lunatic Fringe | 1981 | 407k | musicbrainz |  |
-| 436 | Iggy & the Stooges | Raw Power | 1966 | 407k | itunes | ⚠️ |
-| 437 | The Beatles | Tell Me Why | 1964 | 407k | musicbrainz |  |
-| 438 | Corey Hart | Never Surrender | 1985 | 406k | musicbrainz |  |
-| 439 | Led Zeppelin | Trampled Under Foot | 1975 | 403k | musicbrainz |  |
-| 440 | Fleetwood Mac | Over My Head | 1975 | 403k | musicbrainz |  |
-| 441 | The Beatles | Baby, You're A Rich Man | 1967 | 402k | musicbrainz |  |
-| 442 | Smash Mouth | Then The Morning Comes | 1999 | 401k | musicbrainz |  |
-| 443 | Yes | Leave It | 1983 | 399k | musicbrainz |  |
-| 444 | The Beatles | Things We Said Today | 1964 | 398k | musicbrainz |  |
-| 445 | Styx | Too Much Time On My Hands | 1980 | 397k | musicbrainz |  |
-| 446 | Yes | Love Will Find a Way | 1987 | 397k | musicbrainz |  |
-| 447 | Graham Nash | Better Days | 1971 | 397k | musicbrainz |  |
-| 448 | The Beatles | Misery | 1963 | 396k | musicbrainz |  |
-| 449 | Peter Gabriel | Solsbury Hill | 1977 | 395k | override | ✏️ |
-| 450 | The Smiths | How Soon Is Now? | 1984 | 395k | override | ⭐ ✏️ |
-| 451 | The Beatles | Any Time At All | 1964 | 393k | musicbrainz |  |
-| 452 | The Soup Dragons | I'm Free | 1990 | 389k | override | ✏️ |
-| 453 | Led Zeppelin | Black Mountain Side | 1969 | 389k | musicbrainz |  |
-| 454 | Grand Funk Railroad | Country Road | 1971 | 387k | musicbrainz |  |
-| 455 | Kraftwerk | Trans-Europe Express | 1977 | 386k | musicbrainz |  |
-| 456 | Karat | Über sieben Brücken musst du gehn | 1978 | 385k | override | ✏️ |
-| 457 | George Thorogood & The Destroyers | Move It On Over | 1978 | 385k | itunes | ⚠️ |
-| 458 | Ringo Starr | Photograph | 1973 | 385k | musicbrainz |  |
-| 459 | Led Zeppelin | The Crunge | 1973 | 383k | musicbrainz |  |
-| 460 | The Power Station | Some Like It Hot | 1985 | 382k | musicbrainz |  |
-| 461 | Fleetwood Mac | You Make Loving Fun | 1977 | 381k | musicbrainz |  |
-| 462 | George Harrison | Give Me Love (Give Me Peace on Earth) | 1973 | 381k | musicbrainz |  |
-| 463 | Matchbox Twenty | Bent | 2000 | 381k | musicbrainz |  |
-| 464 | The Beatles | This Boy | 1963 | 381k | musicbrainz |  |
-| 465 | Crosby, Stills, Nash & Young | Find the Cost of Freedom | 1970 | 380k | itunes | ⚠️ |
-| 466 | Donald Fagen | The Nightfly | 1982 | 380k | musicbrainz |  |
-| 467 | Santana | Europa (Earth's Cry Heaven's Smile) | 1967 | 380k | itunes | ⚠️ |
-| 468 | Matchbox Twenty | Bright Lights | 2002 | 380k | musicbrainz |  |
-| 469 | The Beatles | You Can't Do That | 1964 | 379k | musicbrainz |  |
-| 470 | Lou Gramm | Midnight Blue | 1987 | 376k | musicbrainz |  |
-| 471 | Sugar Ray | Someday | 1999 | 376k | musicbrainz |  |
-| 472 | Toto | Good for You | 1982 | 374k | musicbrainz |  |
-| 473 | Peter Gabriel | In Your Eyes | 1986 | 373k | override | ✏️ |
-| 474 | Glenn Frey | The Heat Is On (From "Beverly Hills Cop" Soundtrack) | 2018 | 370k | deezer | ⚠️ |
-| 475 | The Go-Go's | Vacation | 1981 | 369k | itunes | ⚠️ |
-| 476 | Styx | The Best Of Times | 1980 | 365k | musicbrainz |  |
-| 477 | Smash Mouth | Can't Get Enough Of You Baby | 1997 | 364k | musicbrainz |  |
-| 478 | Humble Pie | 30 Days In The Hole | 1972 | 363k | musicbrainz |  |
-| 479 | Ton Steine Scherben | Der Traum ist aus | 1972 | 362k | musicbrainz |  |
-| 480 | Matchbox Twenty | Unwell | 2002 | 362k | musicbrainz |  |
-| 481 | Pink Floyd | When You're In | 1972 | 362k | musicbrainz |  |
-| 482 | Gerry Rafferty | Get It Right Next Time | 1979 | 361k | musicbrainz |  |
-| 483 | Train | Meet Virginia | 1996 | 360k | musicbrainz |  |
-| 484 | Todd Rundgren | Can We Still Be Friends? | 1978 | 356k | musicbrainz |  |
-| 485 | Led Zeppelin | Houses of the Holy | 1975 | 355k | musicbrainz |  |
-| 486 | Toto | Manuela Run | 1978 | 355k | musicbrainz |  |
-| 487 | The Beatles | Chains | 1963 | 354k | musicbrainz |  |
-| 488 | Booker T. & the M.G.'s | Time Is Tight | 1969 | 353k | itunes | ⚠️ |
-| 489 | REO Speedwagon | Roll with the Changes | 1978 | 351k | musicbrainz |  |
-| 490 | Haircut 100 | Love Plus One | 1982 | 351k | itunes | ⚠️ |
-| 491 | Seals and Crofts | Summer Breeze | 1972 | 350k | musicbrainz |  |
-| 492 | Third Eye Blind | How's It Going to Be | 1995 | 349k | musicbrainz |  |
-| 493 | The Moody Blues | The Voice | 1981 | 346k | musicbrainz |  |
-| 494 | The Beatles | I'll Cry Instead | 1964 | 345k | musicbrainz |  |
-| 495 | Santana | Hold On | 1982 | 345k | musicbrainz |  |
-| 496 | Billy Joel | The Stranger | 1977 | 345k | musicbrainz |  |
-| 497 | The Beatles | When I Get Home | 1964 | 341k | musicbrainz |  |
-| 498 | The Police | Wrapped Around Your Finger | 1983 | 341k | musicbrainz |  |
-| 499 | The Moody Blues | Your Wildest Dreams | 1986 | 340k | musicbrainz |  |
-| 500 | Led Zeppelin | Misty Mountain Hop | 1971 | 340k | musicbrainz |  |
-| 501 | Everclear | Wonderful | 2000 | 340k | musicbrainz |  |
-| 502 | 311 | All Mixed Up | 1995 | 337k | musicbrainz |  |
-| 503 | Tom Petty and the Heartbreakers | The Waiting | 1981 | 336k | musicbrainz |  |
-| 504 | The Flys | Got You (Where I Want You) | 1998 | 335k | musicbrainz |  |
-| 505 | Chicago | Stay the Night | 1984 | 335k | musicbrainz |  |
-| 506 | Steve Miller Band | Winter Time | 1977 | 332k | musicbrainz |  |
-| 507 | Fleetwood Mac | Monday Morning | 1975 | 332k | musicbrainz |  |
-| 508 | The Beatles | Rain | 1966 | 331k | musicbrainz |  |
-| 509 | Huey Lewis & The News | If This Is It | 1983 | 331k | itunes | ⚠️ |
-| 510 | Boston | Hitch a Ride | 1976 | 330k | musicbrainz |  |
-| 511 | Boston | A Man I'll Never Be | 1978 | 329k | musicbrainz |  |
-| 512 | John Lennon | Nobody Told Me | 1984 | 328k | musicbrainz |  |
-| 513 | Styx | Show Me The Way | 1990 | 328k | musicbrainz |  |
-| 514 | EMF | Unbelievable | 1990 | 327k | override | ✏️ |
-| 515 | The Human League | Human | 1986 | 327k | override | ✏️ |
-| 516 | The Motels | Only The Lonely | 1982 | 327k | musicbrainz |  |
-| 517 | Fleetwood Mac | I Don't Want to Know | 1977 | 326k | musicbrainz |  |
-| 518 | Eddie Money | Baby Hold On | 1977 | 326k | musicbrainz |  |
-| 519 | Barenaked Ladies | One Week | 1998 | 325k | musicbrainz |  |
-| 520 | Santana | She's Not There | 1977 | 324k | musicbrainz |  |
-| 521 | Los Lonely Boys | Heaven | 2003 | 324k | musicbrainz |  |
-| 522 | Linda Ronstadt | Tumbling Dice | 1977 | 324k | musicbrainz |  |
-| 523 | The Turtles | She'd Rather Be With Me | 1967 | 323k | musicbrainz |  |
-| 524 | Grateful Dead | Box of Rain | 1970 | 323k | musicbrainz |  |
-| 525 | Lita Ford | Kiss Me Deadly | 1988 | 322k | musicbrainz |  |
-| 526 | Ringo Starr | It Don't Come Easy | 1970 | 321k | musicbrainz | ⚠️ |
-| 527 | Styx | Man In The Wilderness | 1977 | 320k | musicbrainz |  |
-| 528 | Rush | Closer To The Heart | 1979 | 320k | musicbrainz |  |
-| 529 | Cheap Trick | Dream Police | 1978 | 320k | musicbrainz |  |
-| 530 | Foreigner | Double Vision | 1978 | 319k | musicbrainz |  |
-| 531 | John Mellencamp | R.O.C.K. In The U.S.A. (A Salute To 60's Rock) | 1986 | 318k | musicbrainz |  |
-| 532 | Melissa Etheridge | Come To My Window | 1993 | 317k | musicbrainz |  |
-| 533 | Don Henley | All She Wants To Do Is Dance | 1984 | 316k | musicbrainz |  |
-| 534 | Christine McVie | Got a Hold on Me | 1984 | 316k | musicbrainz |  |
-| 535 | Five for Fighting | Superman | 2000 | 311k | musicbrainz |  |
-| 536 | Men at Work | Be Good Johnny | 1981 | 310k | musicbrainz |  |
-| 537 | Paula Cole | Where Have All the Cowboys Gone? | 1996 | 309k | musicbrainz |  |
-| 538 | Crowded House | Something So Strong | 1986 | 309k | musicbrainz |  |
-| 539 | The Moody Blues | The Story In Your Eyes | 1971 | 307k | musicbrainz |  |
-| 540 | The Rolling Stones | Shattered | 1980 | 307k | musicbrainz |  |
-| 541 | The Beatles | She Loves You | 1963 | 305k | musicbrainz |  |
-| 542 | Glen Hansard | Her Mercy | 2015 | 304k | musicbrainz |  |
-| 543 | Chicago | Hard Habit to Break | 1984 | 303k | musicbrainz |  |
-| 544 | Grateful Dead | Franklin's Tower | 1975 | 301k | musicbrainz |  |
-| 545 | Genesis | Paperlate | 1981 | 300k | musicbrainz |  |
-| 546 | George Harrison | When We Was Fab | 1987 | 299k | musicbrainz |  |
-| 547 | 10,000 Maniacs | These Are Days | 1992 | 299k | musicbrainz |  |
-| 548 | Fleetwood Mac | World Turning | 1975 | 299k | musicbrainz |  |
-| 549 | Daryl Hall & John Oates | Kiss on My List | 1900 | 298k | itunes | ⚠️ |
-| 550 | Chicago | Feelin' Stronger Every Day | 1973 | 298k | musicbrainz |  |
-| 551 | Graham Nash | Simple Man | 1971 | 297k | musicbrainz |  |
-| 552 | Sting | If You Love Somebody Set Them Free | 1985 | 297k | musicbrainz |  |
-| 553 | Johnny Rivers | Summer Rain | 1968 | 296k | musicbrainz |  |
-| 554 | The J. Geils Band | Whammer Jammer | 1971 | 296k | musicbrainz |  |
-| 555 | The Power Station | Get It On | 1985 | 292k | musicbrainz |  |
-| 556 | Supertramp | Oh Darling | 1979 | 291k | musicbrainz |  |
-| 557 | Steely Dan | Deacon Blues | 1977 | 290k | musicbrainz |  |
-| 558 | The Beatles | Old Brown Shoe | 1969 | 289k | musicbrainz |  |
-| 559 | Night Ranger | Don't Tell Me You Love Me | 1982 | 289k | musicbrainz |  |
-| 560 | Switchfoot | Meant to Live | 2003 | 289k | musicbrainz |  |
-| 561 | Elvis Costello & The Attractions | (What's So Funny 'Bout) Peace, Love And Understanding | 1979 | 289k | itunes | ⚠️ |
-| 562 | Toto | Goodbye Elenore | 1981 | 288k | musicbrainz |  |
-| 563 | The Rolling Stones | Just My Imagination | 1978 | 286k | musicbrainz | ⚠️ |
-| 564 | Huey Lewis & The News | The Heart Of Rock And Roll | 1983 | 286k | itunes | ⚠️ |
-| 565 | Santana | Well All Right | 1978 | 282k | musicbrainz |  |
-| 566 | Shawn Mullins | Lullaby | 1998 | 282k | musicbrainz |  |
-| 567 | Herbie Hancock | Rockit | 1983 | 282k | musicbrainz |  |
-| 568 | The Beatles | Paperback Writer | 1966 | 281k | musicbrainz |  |
-| 569 | Starbuck | Moonlight Feels Right | 1975 | 280k | musicbrainz |  |
-| 570 | Led Zeppelin | Custard Pie | 1975 | 280k | musicbrainz |  |
-| 571 | Eddie Rabbitt | Drivin' My Life Away | 1979 | 278k | musicbrainz |  |
-| 572 | Steely Dan | Bad Sneakers | 1975 | 277k | musicbrainz |  |
-| 573 | Led Zeppelin | In the Light | 1975 | 276k | musicbrainz |  |
-| 574 | The Fixx | Saved By Zero | 1983 | 276k | musicbrainz |  |
-| 575 | Fleetwood Mac | Sara | 1979 | 275k | override | ✏️ |
-| 576 | R.E.M. | Superman | 1986 | 271k | musicbrainz |  |
-| 577 | Styx | Crystal Ball | 1976 | 269k | musicbrainz |  |
-| 578 | LEN | Steal My Sunshine | 1999 | 269k | musicbrainz |  |
-| 579 | Arlo Guthrie | Alice's Restaurant Massacree | 1967 | 269k | musicbrainz |  |
-| 580 | Paul Simon | Kodachrome | 1973 | 269k | musicbrainz |  |
-| 581 | Gin Blossoms | Follow You Down | 1996 | 269k | musicbrainz |  |
-| 582 | Crosby, Stills & Nash | Love the One You're With | 1970 | 268k | musicbrainz |  |
-| 583 | Grand Funk Railroad | Bad Time | 1974 | 268k | musicbrainz |  |
-| 584 | Dave Mason | We Just Disagree | 1977 | 263k | musicbrainz |  |
-| 585 | Santana | Open Invitation | 1978 | 262k | musicbrainz |  |
-| 586 | Mark Knopfler | So Far Away | 1998 | 259k | musicbrainz |  |
-| 587 | Tom Petty and the Heartbreakers | Swingin' | 1999 | 258k | musicbrainz |  |
-| 588 | Kansas | Icarus - Borne on Wings of Steel | 1975 | 257k | musicbrainz |  |
-| 589 | Timbuk 3 | The Future's So Bright, I Gotta Wear Shades | 1986 | 257k | musicbrainz |  |
-| 590 | Jesus Jones | Right Here Right Now | 1990 | 256k | musicbrainz |  |
-| 591 | The Allman Brothers Band | Ain't Wastin' Time No More | 1972 | 255k | musicbrainz |  |
-| 592 | Atlas Genius | If So | 2012 | 254k | musicbrainz |  |
-| 593 | Poco | Heart Of The Night | 1978 | 254k | musicbrainz |  |
-| 594 | Robert Plant | Ship of Fools | 1988 | 254k | musicbrainz |  |
-| 595 | Daryl Hall & John Oates | I Can't Go for That (No Can Do) | 1981 | 251k | override | ✏️ |
-| 596 | Graham Nash | Military Madness | 1971 | 250k | musicbrainz |  |
-| 597 | David Essex | Rock On | 1973 | 249k | musicbrainz |  |
-| 598 | The Outlaws | There Goes Another Love Song | 1999 | 249k | musicbrainz |  |
-| 599 | Stevie Nicks | Leather and Lace (with Don Henley) | 1991 | 247k | deezer | ⚠️ |
-| 600 | The Human League | (Keep Feeling) Fascination (Remastered) | 2005 | 247k | deezer | ⚠️ |
-| 601 | Chicago | Make Me Smile / Now More Than Ever | 2002 | 247k | deezer | ⚠️ |
-| 602 | Grateful Dead | Ripple | 1970 | 245k | musicbrainz |  |
-| 603 | The Tubes | White Punks On Dope | 1975 | 245k | musicbrainz |  |
-| 604 | ABC | Be Near Me | 1985 | 245k | musicbrainz |  |
-| 605 | Pete Townshend | Rough Boys | 1980 | 244k | musicbrainz |  |
-| 606 | The Beatles | You Know My Name | 1970 | 244k | musicbrainz | ⚠️ |
-| 607 | Leon Russell | Tight Rope | 1972 | 242k | musicbrainz |  |
-| 608 | Daryl Hall & John Oates | Maneater | 1982 | 242k | override | ✏️ |
-| 609 | Kansas | Portrait (He Knew) | 1977 | 242k | musicbrainz |  |
-| 610 | Dave Matthews Band | Too Much | 1995 | 241k | musicbrainz |  |
-| 611 | Clarence Clemons | You're a Friend of Mine | 1985 | 241k | musicbrainz |  |
-| 612 | Santana | Black Magic Woman | 1970 | 240k | override | ✏️ |
-| 613 | Styx | Miss America | 1977 | 240k | musicbrainz |  |
-| 614 | The Police | Driven To Tears | 1980 | 240k | musicbrainz |  |
-| 615 | Daryl Hall & John Oates | Say It Isn't So | 1973 | 239k | itunes | ⚠️ |
-| 616 | Van Halen | And the Cradle Will Rock... | 1980 | 239k | musicbrainz |  |
-| 617 | Bow Wow Wow | I Want Candy | 1982 | 237k | musicbrainz |  |
-| 618 | Daryl Hall & John Oates | I'm Just a Kid (Don't Make Me Feel Like a Man) | 1973 | 236k | itunes |  |
-| 619 | Firefall | You Are the Woman | 1976 | 236k | musicbrainz |  |
-| 620 | Boston | Cool The Engines | 1986 | 235k | musicbrainz |  |
-| 621 | Dog's Eye View | Everything Falls Apart | 1995 | 234k | musicbrainz |  |
-| 622 | The Beatles | Thank You Girl | 1963 | 232k | musicbrainz |  |
-| 623 | Joe Jackson | Breaking Us In Two | 1982 | 231k | musicbrainz |  |
-| 624 | Eurythmics | Would I Lie to You? | 1985 | 230k | musicbrainz |  |
-| 625 | The Police | Invisible Sun | 1981 | 229k | musicbrainz |  |
-| 626 | Led Zeppelin | Black Country Woman | 1975 | 229k | musicbrainz |  |
-| 627 | Santana | Changes | 1972 | 229k | musicbrainz | ⚠️ |
-| 628 | Classics IV | Spooky | 1968 | 229k | musicbrainz |  |
-| 629 | Paul Simon | St. Judy's Comet | 1973 | 227k | musicbrainz |  |
-| 630 | Robert Plant | Tall Cool One | 1988 | 225k | musicbrainz |  |
-| 631 | John Waite | Change | 1982 | 225k | musicbrainz |  |
-| 632 | Chicago | I'm a Man | 1969 | 224k | musicbrainz |  |
-| 633 | The Cars | Double Life | 1979 | 224k | musicbrainz |  |
-| 634 | Duran Duran | White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five] | 1995 | 223k | itunes |  |
-| 635 | Huey Lewis & The News | Do You Believe In Love | 1982 | 223k | itunes |  |
-| 636 | Shawn Colvin | Sunny Came Home | 1996 | 222k | musicbrainz |  |
-| 637 | Meat Loaf | California Dreamin' | 2011 | 222k | musicbrainz |  |
-| 638 | Sammy Hagar | Your Love Is Driving Me Crazy | 1982 | 221k | musicbrainz |  |
-| 639 | Crosby, Stills & Nash | Wooden Ships | 1970 | 221k | musicbrainz |  |
-| 640 | Stevie Wonder | He's Misstra Know-It-All | 1973 | 221k | musicbrainz |  |
-| 641 | Barenaked Ladies | It's All Been Done | 1998 | 220k | musicbrainz |  |
-| 642 | Led Zeppelin | I'm Gonna Crawl | 1979 | 219k | musicbrainz |  |
-| 643 | The Turtles | It Ain't Me Babe | 1965 | 219k | musicbrainz |  |
-| 644 | Stray Cats | (She's) Sexy + 17 (Single Edit/24 Bit Remastered 99/Digital Remaster/1999) | 1999 | 218k | deezer | ⚠️ |
-| 645 | Steve Miller Band | Wild Mountain Honey | 1976 | 218k | musicbrainz |  |
-| 646 | Electric Light Orchestra | Do Ya | 1976 | 218k | musicbrainz |  |
-| 647 | Fleetwood Mac | Say You Love Me | 1975 | 217k | musicbrainz |  |
-| 648 | Electric Light Orchestra | Livin' Thing | 1976 | 217k | musicbrainz |  |
-| 649 | Steve Miller Band | Dance, Dance, Dance | 1976 | 213k | musicbrainz |  |
-| 650 | The Chairmen Of The Board | Give Me Just A Little More Time | 1970 | 212k | itunes | ⚠️ |
-| 651 | Gin Blossoms | Til I Hear It From You | 1995 | 212k | musicbrainz |  |
-| 652 | Richard Marx | Don't Mean Nothing | 1987 | 210k | musicbrainz |  |
-| 653 | The Byrds | Turn! Turn! Turn! | 1965 | 209k | musicbrainz |  |
-| 654 | Jeff Beck | Led Boots | 1976 | 206k | musicbrainz |  |
-| 655 | Kenny Loggins | This Is It | 1979 | 205k | musicbrainz |  |
-| 656 | Crazy Elephant | Gimme Gimme Good Lovin' | 1969 | 205k | musicbrainz |  |
-| 657 | The Doobie Brothers | Takin' It to the Streets | 1976 | 205k | musicbrainz |  |
-| 658 | Uncle Kracker | Keep It Comin' | 2002 | 204k | musicbrainz |  |
-| 659 | Seals and Crofts | We May Never Pass This Way (Again) | 1973 | 200k | musicbrainz |  |
-| 660 | Everything | Hooch | 1998 | 200k | musicbrainz |  |
-| 661 | Linda Ronstadt | Hurt so Bad | 1980 | 199k | musicbrainz |  |
-| 662 | Rod Stewart | Some Guys Have All the Luck | 1984 | 197k | override | ✏️ |
-| 663 | Styx | Castle Walls | 1977 | 197k | musicbrainz |  |
-| 664 | Daryl Hall & John Oates | Private Eyes | 1981 | 197k | itunes |  |
-| 665 | The Cars | Don't Cha Stop | 1978 | 197k | musicbrainz |  |
-| 666 | Alice Cooper | I Love the Dead | 1973 | 195k | musicbrainz |  |
-| 667 | The Cars | I'm in Touch with Your World | 1978 | 195k | musicbrainz |  |
-| 668 | The Human League | Mirror Man | 1982 | 195k | musicbrainz |  |
-| 669 | Three Dog Night | An Old Fashioned Love Song | 1971 | 193k | musicbrainz |  |
-| 670 | Udo Lindenberg | Boogie Woogie - Mädchen | 1973 | 191k | musicbrainz |  |
-| 671 | Gin Blossoms | Hey Jealousy | 1992 | 190k | override | ✏️ |
-| 672 | Toto | Carmen | 1984 | 190k | musicbrainz |  |
-| 673 | Seals & Crofts | Diamond Girl | 1972 | 188k | itunes | ⚠️ |
-| 674 | The Cars | Dangerous Type | 1979 | 188k | musicbrainz |  |
-| 675 | Traffic | Rock 'N' Roll Stew | 1971 | 188k | musicbrainz |  |
-| 676 | The Who | Getting In Tune | 1971 | 185k | musicbrainz |  |
-| 677 | Meat Loaf | Bat Out of Hell | 1977 | 184k | musicbrainz | ⭐ |
-| 678 | Fleetwood Mac | Tusk | 1979 | 182k | musicbrainz |  |
-| 679 | Foreigner | Rev on the Red Line | 1979 | 181k | musicbrainz |  |
-| 680 | Styx | Lights | 1975 | 181k | musicbrainz | ⚠️ |
-| 681 | Loggins & Messina | Watching the River Run | 1973 | 181k | itunes | ⚠️ |
-| 682 | Eric Clapton | Knockin' On Heaven's Door | 1975 | 180k | musicbrainz |  |
-| 683 | Sarah McLachlan | Building a Mystery | 1997 | 179k | musicbrainz |  |
-| 684 | Styx | Rockin' The Paradise | 1981 | 179k | musicbrainz |  |
-| 685 | Linda Ronstadt | Tracks of My Tears | 1975 | 177k | musicbrainz |  |
-| 686 | Cliff Richard | Dreamin' | 1980 | 177k | musicbrainz |  |
-| 687 | Pretenders | Middle of the Road | 1983 | 176k | musicbrainz |  |
-| 688 | Grateful Dead | Casey Jones | 1970 | 176k | musicbrainz |  |
-| 689 | Warren Zevon | Werewolves of London | 1978 | 175k | override | ✏️ |
-| 690 | The Doobie Brothers | Another Park, Another Sunday | 1974 | 174k | musicbrainz |  |
-| 691 | Steve Miller Band | You Send Me | 1976 | 173k | musicbrainz |  |
-| 692 | Todd Rundgren | Izzat Love? | 1974 | 171k | musicbrainz |  |
-| 693 | Grateful Dead | Eyes of the World | 1973 | 170k | musicbrainz |  |
-| 694 | Styx | Half Penny Two Penny | 1981 | 169k | musicbrainz |  |
-| 695 | Steve Winwood | Holding On | 1988 | 168k | musicbrainz |  |
-| 696 | Pretenders | Talk of the Town | 1980 | 167k | musicbrainz |  |
-| 697 | Styx | I'm O.K. | 1978 | 166k | musicbrainz |  |
-| 698 | The J. Geils Band | Just Can't Wait | 1980 | 165k | musicbrainz |  |
-| 699 | Dave Mason | Will You Still Love Me Tomorrow? | 1978 | 165k | musicbrainz |  |
-| 700 | Bad Company | Good Lovin' Gone Bad | 1974 | 165k | musicbrainz |  |
-| 701 | The Vaughan Brothers | Tick Tock | 1990 | 162k | musicbrainz |  |
-| 702 | Bonham | Wait for You | 1989 | 162k | musicbrainz |  |
-| 703 | Robert Palmer | Sailing Shoes | 1974 | 162k | musicbrainz |  |
-| 704 | Styx | I Am The Walrus | 2004 | 161k | musicbrainz |  |
-| 705 | Huey Lewis & The News | Doing It All For My Baby | 1986 | 159k | itunes |  |
-| 706 | The Cars | Shoo Be Doo | 1979 | 157k | musicbrainz |  |
-| 707 | Steely Dan | Green Earrings | 1976 | 156k | musicbrainz |  |
-| 708 | War | Summer | 1976 | 155k | musicbrainz |  |
-| 709 | Chicago | Beginnings | 1969 | 155k | musicbrainz |  |
-| 710 | The Knack | Good Girls Don't | 1979 | 155k | musicbrainz |  |
-| 711 | Stevie Nicks | If Anyone Falls | 1983 | 154k | musicbrainz |  |
-| 712 | Cliff Richard | We Don't Talk Anymore | 1979 | 154k | musicbrainz |  |
-| 713 | Styx | Superstars | 1977 | 154k | musicbrainz |  |
-| 714 | Soul Asylum | Promises Broken | 1995 | 154k | musicbrainz |  |
-| 715 | Dan Fogelberg | Heart Hotels | 1979 | 153k | musicbrainz |  |
-| 716 | Jethro Tull | Living in the Past | 1969 | 152k | musicbrainz |  |
-| 717 | Linda Ronstadt | Just One Look | 1978 | 151k | musicbrainz |  |
-| 718 | Lucky Boys Confusion | Anything, Anything (I'll Give You) | 2006 | 151k | musicbrainz |  |
-| 719 | Billy Joel | This Is the Time | 1986 | 150k | musicbrainz |  |
-| 720 | Chicago | Saturday in the Park | 1972 | 150k | musicbrainz |  |
-| 721 | Huey Lewis & The News | I Want A New Drug | 1983 | 149k | itunes | ⚠️ |
-| 722 | The Cars | Night Spots | 1979 | 149k | musicbrainz |  |
-| 723 | Blue Öyster Cult | R.U. Ready 2 Rock | 1977 | 148k | override | ✏️ |
-| 724 | Henry Lee Summer | I Wish I Had a Girl | 1986 | 147k | musicbrainz |  |
-| 725 | Chicago | Colour My World | 1970 | 147k | musicbrainz |  |
-| 726 | Huey Lewis & The News | Workin For A Livin | 1982 | 147k | itunes |  |
-| 727 | Grateful Dead | Hell in a Bucket | 1983 | 146k | musicbrainz | ⚠️ |
-| 728 | Styx | First Time | 1979 | 145k | musicbrainz |  |
-| 729 | Heart | Even It Up | 1980 | 144k | musicbrainz |  |
-| 730 | Sly & The Family Stone | Sing A Simple Song | 1968 | 144k | itunes | ⚠️ |
-| 731 | Jethro Tull | Skating Away on the Thin Ice of the New Day | 1974 | 143k | musicbrainz |  |
-| 732 | Lee Michaels | Do You Know What I Mean | 1971 | 138k | musicbrainz |  |
-| 733 | Rick Derringer | Rock And Roll, Hoochie Koo | 1973 | 138k | musicbrainz |  |
-| 734 | Styx | Why Me | 1979 | 137k | musicbrainz |  |
-| 735 | Jimmy Buffett | Why Don't We Get Drunk | 1973 | 134k | musicbrainz |  |
-| 736 | Styx | Great White Hope | 1978 | 133k | musicbrainz |  |
-| 737 | The Young Rascals | I've Been Lonely Too Long | 1967 | 132k | musicbrainz |  |
-| 738 | Styx | Pieces Of Eight | 1978 | 131k | musicbrainz |  |
-| 739 | Jackson Browne | For a Rocker | 1983 | 131k | musicbrainz |  |
-| 740 | Gin Blossoms | Allison Road | 1991 | 130k | musicbrainz |  |
-| 741 | Loggins & Messina | Angry Eyes | 1972 | 130k | itunes | ⚠️ |
-| 742 | Styx | Haven't We Been Here Before? | 1983 | 128k | musicbrainz |  |
-| 743 | Loggins & Messina | Sailin' the Wind | 1972 | 127k | deezer | ⚠️ |
-| 744 | The J. Geils Band | I Do | 1977 | 126k | musicbrainz |  |
-| 745 | Tom Petty and the Heartbreakers | Free Girl Now | 1999 | 125k | musicbrainz |  |
-| 746 | Tom Petty and the Heartbreakers | All You Can Carry | 2014 | 124k | musicbrainz |  |
-| 747 | Marc Martel | Take on Me | 2018 | 124k | musicbrainz |  |
-| 748 | The Cars | Since I Held You | 1979 | 124k | musicbrainz |  |
-| 749 | Ricochet | Seven Bridges Road | 2000 | 124k | musicbrainz |  |
-| 750 | Grateful Dead | Estimated Prophet | 1980 | 123k | musicbrainz |  |
-| 751 | Chicago | Make Me Smile | 1970 | 123k | musicbrainz |  |
-| 752 | Traffic | Freedom Rider | 1970 | 122k | musicbrainz |  |
-| 753 | Loggins & Messina | Pathway to Glory | 1972 | 122k | deezer | ⚠️ |
-| 754 | Cheap Trick | If You Want My Love | 1982 | 121k | musicbrainz |  |
-| 755 | Foreigner | Back Where You Belong | 1978 | 120k | musicbrainz |  |
-| 756 | Utopia | The Very Last Time | 1979 | 119k | itunes | ⚠️ |
-| 757 | Toto | Waiting for Your Love | 1982 | 119k | musicbrainz |  |
-| 758 | The Critters | Mr. Dieingly Sad | 1966 | 119k | musicbrainz |  |
-| 759 | Robert Plant | Worse Than Detroit | 1982 | 118k | musicbrainz |  |
-| 760 | Styx | Heavy Metal Poisoning | 1983 | 117k | musicbrainz |  |
-| 761 | Pretenders | Stop Your Sobbing | 1979 | 116k | musicbrainz |  |
-| 762 | The Righteous Brothers | (You're My) Soul And Inspiration | 1966 | 115k | musicbrainz |  |
-| 763 | Alice Cooper | Hello Hooray | 1973 | 115k | musicbrainz |  |
-| 764 | Kenny Loggins | Forever | 1985 | 113k | musicbrainz |  |
-| 765 | Jessie Lee & The Alchemists | You're the one that I want | 2025 | 111k | itunes |  |
-| 766 | Edgar Winter | Let's Get It On | 1971 | 108k | musicbrainz |  |
-| 767 | The Smithereens | Only A Memory | 1988 | 108k | musicbrainz |  |
-| 768 | Billy Joel | Prelude/Angry Young Man | 1976 | 108k | musicbrainz |  |
-| 769 | Thunderclap Newman | Something in the Air | 1969 | 105k | musicbrainz |  |
-| 770 | Grateful Dead | Touch of Grey | 1982 | 104k | musicbrainz | ⚠️ |
-| 771 | Lynyrd Skynyrd | Double Trouble | 1976 | 104k | musicbrainz |  |
-| 772 | Chicago | Questions 67 and 68 | 1969 | 103k | musicbrainz |  |
-| 773 | The J. Geils Band | Must of Got Lost | 1974 | 102k | musicbrainz |  |
-| 774 | Elvis Costello | Veronica | 1989 | 101k | musicbrainz |  |
-| 775 | Kenny Loggins | I Believe In Love | 1977 | 101k | musicbrainz |  |
-| 776 | Matthew Sweet | Evangeline | 1990 | 99k | deezer | ⚠️ |
-| 777 | Boz Scaggs | Breakdown Dead Ahead | 1980 | 98k | musicbrainz |  |
-| 778 | Quarterflash | Find Another Fool | 1981 | 98k | musicbrainz |  |
-| 779 | The Psychedelic Furs | The Ghost In You | 1984 | 96k | musicbrainz |  |
-| 780 | Starcastle | Fountains | 1977 | 95k | musicbrainz |  |
-| 781 | Styx | Lonely Child | 1975 | 95k | musicbrainz |  |
-| 782 | Jackson Browne | Boulevard | 1980 | 91k | musicbrainz |  |
-| 783 | Blue Öyster Cult | We Gotta Get out of This Place | 1978 | 91k | musicbrainz |  |
-| 784 | Traffic | Glad | 1968 | 90k | musicbrainz |  |
-| 785 | Billy Joel | Miami 2017 (I've Seen The Lights Go Out On Broadway) | 2006 | 86k | musicbrainz |  |
-| 786 | Tabitha's Secret / Rob Thomas , Jay Stanley, John Goff, Paul Doucette, Brian Yale | 10 3am (acoustic) (3:45) | 2015 | 83k | deezer | ⚠️ |
-| 787 | Styx | Don't Let It End | 1983 | 82k | musicbrainz |  |
-| 788 | Marc Martel | Don't Stop Me Now | 2018 | 80k | musicbrainz |  |
-| 789 | Delbert McClinton | Giving It Up For Your Love | 1980 | 80k | musicbrainz |  |
-| 790 | The Cars | You Can't Hold on Too Long | 1979 | 79k | musicbrainz |  |
-| 791 | Warren Zevon | Lawyers, Guns and Money | 1978 | 79k | musicbrainz |  |
-| 792 | Orleans | Still the One | 1976 | 77k | musicbrainz |  |
-| 793 | Edgar Winter | Where Would I Be | 1971 | 77k | musicbrainz |  |
-| 794 | Daryl Hall & John Oates | You've Lost That Lovin' Feeling | 1980 | 76k | itunes | ⚠️ |
-| 795 | Martin Briley | Salt In My Tears | 1983 | 75k | musicbrainz | ⚠️ |
-| 796 | The Cars | It's All I Can Do | 1979 | 75k | musicbrainz |  |
-| 797 | Todd Rundgren | Just One Victory | 1973 | 75k | musicbrainz |  |
-| 798 | Loggins & Messina | You Need A Man/ Coming To You | 1972 | 75k | deezer | ⚠️ |
-| 799 | Loggins & Messina | Travelin' Blues | 1973 | 73k | itunes | ⚠️ |
-| 800 | Tom Petty and the Heartbreakers | Insider | 1981 | 70k | musicbrainz | ⚠️ |
-| 801 | Utopia | Jealousy | 1977 | 67k | musicbrainz |  |
-| 802 | Dave Mason | So High (Rock Me Baby and Roll Me Away) | 1977 | 66k | musicbrainz |  |
-| 803 | Gary U.S. Bonds | Out Of Work | 1982 | 64k | itunes | ⚠️ |
-| 804 | Marshall Crenshaw | Mary Anne | 1982 | 59k | musicbrainz |  |
-| 805 | Kenny Loggins | If You Be Wise | 1977 | 56k | musicbrainz |  |
-| 806 | Yes | Rhythm of Love | 1987 | 55k | musicbrainz |  |
-| 807 | Styx | Midnight Ride | 1975 | 53k | musicbrainz |  |
-| 808 | Utopia | The Road to Utopia | 1979 | 53k | itunes | ⚠️ |
-| 809 | Marc Martel | My Way | 2018 | 52k | musicbrainz |  |
-| 810 | Edgar Winter | Good Morning Music | 1971 | 52k | musicbrainz |  |
-| 811 | Gary Wright | Made to Love You | 1975 | 52k | musicbrainz |  |
-| 812 | Soul Survivors | Expressway to Your Heart | 1967 | 52k | musicbrainz |  |
-| 813 | Corey Hart | A Little Love | 1990 | 52k | musicbrainz |  |
-| 814 | Yes | Close to the Edge (I. The Solid Time of Change, II. Total Mass Retain, III. I Get up I Get Down, IV. Seasons of Man) | 1972 | 52k | itunes | ⚠️ |
-| 815 | Chicago | Old Days | 1975 | 51k | musicbrainz |  |
-| 816 | Crosby, Stills & Nash | Marrakesh Express | 1971 | 47k | musicbrainz |  |
-| 817 | Warren Zevon | Johnny Strikes up the Band | 1978 | 41k | musicbrainz |  |
-| 818 | Phish | 2001 | 1993 | 40k | musicbrainz | ⚠️ |
-| 819 | Grateful Dead | Loose Lucy | 1973 | 39k | musicbrainz |  |
-| 820 | Todd Rundgren | The Verb "To Love" | 1976 | 38k | musicbrainz |  |
-| 821 | Billy Joel | Stiletto | 1978 | 37k | musicbrainz |  |
-| 822 | Gary Wright | Feel for Me | 1975 | 37k | musicbrainz |  |
-| 823 | Styx | Build And Destroy | 2025 | 37k | musicbrainz |  |
-| 824 | The Guess Who | Bus Rider | 1970 | 36k | musicbrainz |  |
-| 825 | Harpers Bizarre | 59th Street Bridge Song | 1967 | 34k | musicbrainz |  |
-| 826 | Utopia | Singring and the Glass Guitar (An Electrified) | 1977 | 33k | musicbrainz |  |
-| 827 | Heatwave | Boogie Nights | 1976 | 32k | musicbrainz |  |
-| 828 | Grateful Dead | Throwing Stones | 1988 | 32k | musicbrainz |  |
-| 829 | The Gregg Allman Band | I'm No Angel | 1987 | 31k | musicbrainz |  |
-| 830 | Gunhill Road | Back When My Hair Was Short | 1972 | 31k | musicbrainz |  |
-| 831 | Stephen Kellogg And The Sixers | Start The Day Early | 2005 | 30k | musicbrainz |  |
-| 832 | Utopia | Just One Victory | 1975 | 28k | musicbrainz |  |
-| 833 | Marc Martel | Let Me Entertain You (feat. Warren Huart, Jamie Humphries, Tony Franklin, Steve Maggiora & Pete Riley) | 2021 | 26k | itunes |  |
-| 834 | Styx | Queen Of Spades | 1978 | 26k | musicbrainz |  |
-| 835 | Wendy Waldman | Long Hot Summer Nights | 1978 | 25k | musicbrainz |  |
-| 836 | ZZ Top | Cheap Sunglasses | 1979 | 25k | musicbrainz |  |
-| 837 | Grateful Dead | When Push Comes to Shove | 1987 | 25k | musicbrainz |  |
-| 838 | The Byrds | You Showed Me | 1969 | 25k | musicbrainz |  |
-| 839 | Marc Martel | God Only Knows | 2018 | 23k | musicbrainz |  |
-| 840 | Phish | While My Guitar Gently Weeps | 1994 | 18k | musicbrainz |  |
-| 841 | Jamie and the Guarded Heart | The Breakup Song | 2023 | 15k | itunes |  |
-| 842 | Grateful Dead | Don't Ease Me In | 1966 | 13k | musicbrainz | ⚠️ |
+| 10 | Dire Straits | Money For Nothing | 1985 | 968k | override | ✏️ |
+| 11 | AC/DC | Back In Black | 1980 | 966k | override | ✏️ |
+| 12 | Toto | Africa | 1982 | 964k | override | ✏️ |
+| 13 | Depeche Mode | Enjoy the Silence | 1990 | 964k | override | ✏️ |
+| 14 | Queen | Bohemian Rhapsody | 1975 | 959k | itunes | ⚠️ |
+| 15 | Imagine Dragons | Demons | 2012 | 959k | override | ✏️ |
+| 16 | Dire Straits | Sultans Of Swing | 1978 | 958k | override | ✏️ |
+| 17 | Red Hot Chili Peppers | Californication | 1999 | 958k | override | ✏️ |
+| 18 | Nirvana | Come As You Are | 1991 | 956k | override | ✏️ |
+| 19 | Queen | Under Pressure (feat. David Bowie) | 1981 | 952k | itunes | ⚠️ |
+| 20 | Red Hot Chili Peppers | Under the Bridge | 1991 | 951k | override | ✏️ |
+| 21 | AC/DC | Thunderstruck | 1990 | 951k | override | ✏️ |
+| 22 | Guns N' Roses | Knockin' On Heaven's Door | 1990 | 945k | override | ✏️ |
+| 23 | The Goo Goo Dolls | Iris | 1998 | 945k | override | ✏️ |
+| 24 | Queen | Don't Stop Me Now | 1978 | 942k | musicbrainz |  |
+| 25 | Bon Jovi | Livin' On A Prayer | 1986 | 937k | override | ✏️ |
+| 26 | Pixies | Where Is My Mind? | 1988 | 936k | override | ✏️ |
+| 27 | Guns N' Roses | Sweet Child O' Mine | 1987 | 934k | override | ✏️ |
+| 28 | The Animals | House of the Rising Sun | 1964 | 930k | override | ✏️ |
+| 29 | Metallica | Enter Sandman | 1991 | 930k | override | ✏️ |
+| 30 | Fleetwood Mac | The Chain | 1977 | 928k | override | ✏️ |
+| 31 | Red Hot Chili Peppers | Otherside | 1999 | 923k | override | ✏️ |
+| 32 | Led Zeppelin | Stairway to Heaven | 1971 | 923k | override | ✏️ |
+| 33 | Pink Floyd | Time | 1973 | 919k | override | ✏️ |
+| 34 | Queen | Another One Bites The Dust | 1980 | 918k | itunes |  |
+| 35 | The Clash | Should I Stay or Should I Go | 1982 | 917k | override | ✏️ |
+| 36 | Scorpions | Wind Of Change | 1990 | 917k | override | ✏️ |
+| 37 | Tears for Fears | Everybody Wants To Rule The World | 1985 | 910k | override | ✏️ |
+| 38 | Journey | Don't Stop Believin' | 1981 | 910k | override | ✏️ |
+| 39 | David Bowie | Starman | 1972 | 909k | override | ✏️ |
+| 40 | Fleetwood Mac | Dreams | 1977 | 908k | override | ✏️ |
+| 41 | Aerosmith | I Don't Want To Miss A Thing | 1998 | 905k | override | ✏️ |
+| 42 | Rage Against the Machine | Killing In The Name | 1992 | 904k | override | ✏️ |
+| 43 | Creedence Clearwater Revival | Fortunate Son | 1969 | 902k | override | ✏️ |
+| 44 | Toto | Hold the Line | 1978 | 902k | override | ✏️ |
+| 45 | Lynyrd Skynyrd | Sweet Home Alabama | 1974 | 902k | override | ✏️ |
+| 46 | Dire Straits | Walk Of Life | 1985 | 901k | override | ✏️ |
+| 47 | Bill Withers | Ain't No Sunshine | 1971 | 898k | override | ✏️ |
+| 48 | Blur | Song 2 | 1997 | 897k | override | ✏️ |
+| 49 | Nirvana | The Man Who Sold The World | 1994 | 897k | override | ✏️ |
+| 50 | U2 | Sunday Bloody Sunday | 1983 | 895k | override | ✏️ |
+| 51 | The Beatles | Let It Be | 1970 | 893k | override | ✏️ |
+| 52 | The Police | Roxanne | 1978 | 891k | override | ✏️ |
+| 53 | Sixpence None the Richer | Kiss Me | 1997 | 891k | override | ✏️ |
+| 54 | Pink Floyd | Another Brick in the Wall, Pt. 2 | 1979 | 888k | override | ✏️ |
+| 55 | Guns N' Roses | Welcome To The Jungle | 1987 | 888k | override | ✏️ |
+| 56 | Supertramp | The Logical Song | 1979 | 886k | override | ⭐ ✏️ |
+| 57 | The Rolling Stones | Paint It, Black | 1966 | 884k | override | ✏️ |
+| 58 | Green Day | Basket Case | 1994 | 883k | override | ✏️ |
+| 59 | Queen | Radio Ga Ga | 1984 | 874k | itunes | ⚠️ |
+| 60 | The Rolling Stones | Start Me Up | 1981 | 872k | override | ✏️ |
+| 61 | AC/DC | Hells Bells | 1980 | 872k | override | ✏️ |
+| 62 | Supertramp | Breakfast In America | 1979 | 872k | override | ✏️ |
+| 63 | Creedence Clearwater Revival | Have You Ever Seen The Rain | 1970 | 870k | override | ✏️ |
+| 64 | Soundgarden | Black Hole Sun | 1994 | 870k | override | ✏️ |
+| 65 | Queen | The Show Must Go On | 1991 | 867k | musicbrainz |  |
+| 66 | Lynyrd Skynyrd | Simple Man | 1973 | 863k | override | ✏️ |
+| 67 | The Beatles | Hey Jude | 1968 | 859k | override | ✏️ |
+| 68 | Arctic Monkeys | R U Mine? | 2012 | 857k | override | ✏️ |
+| 69 | David Bowie | "Heroes" | 1977 | 856k | override | ✏️ |
+| 70 | America | A Horse with No Name | 1971 | 856k | override | ✏️ |
+| 71 | Blondie | Call Me | 1980 | 855k | override | ✏️ |
+| 72 | Bon Jovi | You Give Love A Bad Name | 1986 | 853k | override | ✏️ |
+| 73 | Foo Fighters | Everlong | 1997 | 853k | override | ✏️ |
+| 74 | Lenny Kravitz | Are You Gonna Go My Way | 1993 | 852k | override | ✏️ |
+| 75 | Neil Young | Heart of Gold | 1972 | 852k | override | ✏️ |
+| 76 | Queen | We Will Rock You | 1977 | 852k | itunes |  |
+| 77 | AC/DC | T.N.T. | 1975 | 850k | override | ⭐ ✏️ |
+| 78 | The Offspring | Come Out and Play | 1994 | 850k | override | ✏️ |
+| 79 | The Calling | Wherever You Will Go | 2001 | 846k | override | ✏️ |
+| 80 | Dire Straits | Brothers In Arms | 1985 | 846k | override | ✏️ |
+| 81 | David Bowie | Space Oddity | 1969 | 844k | override | ✏️ |
+| 82 | Pink Floyd | Money | 1973 | 843k | override | ✏️ |
+| 83 | AC/DC | You Shook Me All Night Long | 1980 | 838k | override | ✏️ |
+| 84 | Van Halen | Jump | 1983 | 837k | override | ✏️ |
+| 85 | Deep Purple | Smoke On The Water | 1972 | 836k | override | ✏️ |
+| 86 | Bruce Springsteen | Dancing In the Dark | 1984 | 835k | override | ✏️ |
+| 87 | Berlin | Take My Breath Away (Love Theme from "Top Gun") | 1986 | 833k | override | ✏️ |
+| 88 | Sia | Breathe Me | 2004 | 830k | override | ✏️ |
+| 89 | Fleetwood Mac | Go Your Own Way | 1976 | 830k | override | ✏️ |
+| 90 | Led Zeppelin | Whole Lotta Love | 1969 | 829k | override | ✏️ |
+| 91 | The Police | Every Breath You Take | 1983 | 829k | override | ✏️ |
+| 92 | U2 | New Year's Day | 1983 | 826k | override | ✏️ |
+| 93 | UB40 | Red Red Wine | 1983 | 825k | override | ✏️ |
+| 94 | Lynyrd Skynyrd | Free Bird | 1973 | 823k | override | ✏️ |
+| 95 | The Who | Baba O'Riley | 1971 | 823k | override | ✏️ |
+| 96 | Bruce Springsteen | Born in the U.S.A. | 1984 | 821k | override | ✏️ |
+| 97 | Pink Floyd | The Great Gig in the Sky | 1973 | 819k | override | ✏️ |
+| 98 | Pink Floyd | Comfortably Numb | 1979 | 819k | override | ✏️ |
+| 99 | Queen | I Want to Break Free | 1984 | 816k | musicbrainz |  |
+| 100 | The Doors | Riders on the Storm | 1971 | 811k | override | ✏️ |
+| 101 | Supertramp | Goodbye Stranger | 1979 | 811k | override | ✏️ |
+| 102 | 3 Doors Down | Here Without You | 2002 | 809k | override | ✏️ |
+| 103 | Aerosmith | Cryin' | 1993 | 809k | override | ✏️ |
+| 104 | Pink Floyd | Hey You | 1979 | 803k | override | ✏️ |
+| 105 | The Beatles | Help! | 1965 | 802k | override | ✏️ |
+| 106 | Creed | One Last Breath | 2001 | 802k | override | ✏️ |
+| 107 | Huey Lewis & The News | The Power Of Love | 1984 | 799k | override | ✏️ |
+| 108 | Simon & Garfunkel | Mrs. Robinson | 1968 | 798k | override | ✏️ |
+| 109 | Supertramp | Give A Little Bit | 1977 | 797k | override | ✏️ |
+| 110 | Tom Petty | Love Is A Long Road | 1989 | 793k | override | ✏️ |
+| 111 | Europe | The Final Countdown | 1986 | 793k | override | ✏️ |
+| 112 | Pearl Jam | Even Flow | 1991 | 792k | override | ✏️ |
+| 113 | Soul Asylum | Runaway Train | 1992 | 792k | override | ✏️ |
+| 114 | Bob Dylan | Hurricane | 1975 | 791k | override | ✏️ |
+| 115 | The Clash | London Calling | 1979 | 789k | override | ✏️ |
+| 116 | The Beatles | Twist And Shout | 1963 | 789k | override | ✏️ |
+| 117 | The Rolling Stones | (I Can't Get No) Satisfaction (Mono) | 1965 | 788k | override | ✏️ |
+| 118 | Frankie Goes to Hollywood | Relax | 1983 | 788k | override | ✏️ |
+| 119 | Queen | We Are the Champions | 1977 | 788k | override | ✏️ |
+| 120 | Patti Smith | Because the Night | 1978 | 787k | override | ✏️ |
+| 121 | Pearl Jam | Alive | 1991 | 782k | override | ✏️ |
+| 122 | Roxette | The Look | 1988 | 778k | override | ✏️ |
+| 123 | George Harrison | Got My Mind Set on You | 1987 | 778k | override | ✏️ |
+| 124 | Joy Division | Love Will Tear Us Apart | 1980 | 775k | override | ⭐ ✏️ |
+| 125 | Creed | My Sacrifice | 2001 | 775k | override | ✏️ |
+| 126 | The Beatles | Day Tripper | 1965 | 773k | override | ✏️ |
+| 127 | Lou Reed | Walk On the Wild Side | 1972 | 773k | override | ✏️ |
+| 128 | Neil Young | Harvest Moon | 1992 | 771k | override | ✏️ |
+| 129 | T. Rex | Get It On | 1971 | 770k | override | ✏️ |
+| 130 | Cliff Richard | Devil Woman | 1976 | 769k | override | ✏️ |
+| 131 | Katrina & The Waves | Walking On Sunshine | 1985 | 769k | override | ✏️ |
+| 132 | The Beatles | Now And Then | 2023 | 769k | override | ✏️ |
+| 133 | George Michael | Father Figure | 1987 | 768k | override | ✏️ |
+| 134 | Led Zeppelin | Kashmir | 1975 | 768k | override | ✏️ |
+| 135 | Depeche Mode | People Are People | 1984 | 767k | override | ✏️ |
+| 136 | New Radicals | You Get What You Give | 1998 | 767k | override | ✏️ |
+| 137 | Cage The Elephant | Come A Little Closer | 2013 | 766k | override | ✏️ |
+| 138 | The Rolling Stones | Miss You | 1978 | 766k | override | ✏️ |
+| 139 | The Who | Behind Blue Eyes | 1971 | 765k | override | ✏️ |
+| 140 | Queens of the Stone Age | No One Knows | 2002 | 764k | override | ✏️ |
+| 141 | Survivor | Burning Heart (From "Rocky IV" Soundtrack) | 1985 | 760k | override | ✏️ |
+| 142 | Toto | Rosanna | 1982 | 757k | override | ✏️ |
+| 143 | Elton John | Crocodile Rock | 1972 | 756k | override | ✏️ |
+| 144 | The Doors | Roadhouse Blues | 1970 | 755k | override | ✏️ |
+| 145 | Elvis Presley | Jailhouse Rock | 1957 | 754k | override | ✏️ |
+| 146 | Fleetwood Mac | Landslide | 1975 | 753k | override | ✏️ |
+| 147 | Dire Straits | Lady Writer | 1979 | 752k | override | ✏️ |
+| 148 | Bananarama | Cruel Summer | 1983 | 750k | override | ✏️ |
+| 149 | The Doors | Break on Through (To the Other Side) | 1967 | 748k | override | ✏️ |
+| 150 | Bruce Springsteen | The River | 1980 | 748k | override | ✏️ |
+| 151 | The Who | Won't Get Fooled Again | 1971 | 746k | override | ✏️ |
+| 152 | Alice in Chains | Would? | 1992 | 746k | override | ✏️ |
+| 153 | Simon & Garfunkel | The Boxer | 1969 | 745k | override | ✏️ |
+| 154 | Derek & The Dominos | Layla | 1970 | 744k | override | ✏️ |
+| 155 | Queen | Who Wants To Live Forever | 1986 | 744k | musicbrainz |  |
+| 156 | The Breeders | Cannonball | 1993 | 744k | override | ✏️ |
+| 157 | The Rolling Stones | Gimme Shelter | 1969 | 743k | override | ✏️ |
+| 158 | Don McLean | Vincent | 1971 | 742k | override | ✏️ |
+| 159 | Led Zeppelin | Black Dog | 1971 | 741k | override | ✏️ |
+| 160 | Staind | It's Been Awhile | 2001 | 740k | override | ✏️ |
+| 161 | Supertramp | Take The Long Way Home | 1979 | 740k | override | ✏️ |
+| 162 | Daryl Hall & John Oates | You Make My Dreams (Come True) | 1980 | 739k | override | ✏️ |
+| 163 | Bon Jovi | Wanted Dead Or Alive | 1986 | 739k | override | ⭐ ✏️ |
+| 164 | The Beatles | And I Love Her | 1964 | 737k | override | ✏️ |
+| 165 | David Bowie | Rebel Rebel | 1974 | 735k | override | ✏️ |
+| 166 | Supertramp | It's Raining Again | 1982 | 735k | override | ✏️ |
+| 167 | Neil Young | Old Man | 1972 | 734k | override | ✏️ |
+| 168 | Gerry Rafferty | Baker Street | 1978 | 733k | override | ✏️ |
+| 169 | Peter Gabriel | Sledgehammer | 1986 | 733k | override | ✏️ |
+| 170 | Chuck Berry | Johnny Be Goode | 1958 | 728k | override | ✏️ |
+| 171 | Genesis | Invisible Touch | 1986 | 726k | override | ✏️ |
+| 172 | Meredith Brooks | Bitch | 1997 | 726k | override | ✏️ |
+| 173 | The Rolling Stones | Beast Of Burden | 1978 | 725k | override | ✏️ |
+| 174 | Ramones | Blitzkrieg Bop | 1976 | 723k | override | ✏️ |
+| 175 | Creed | Higher | 1999 | 722k | override | ✏️ |
+| 176 | The Beatles | Michelle | 1965 | 722k | override | ✏️ |
+| 177 | Dire Straits | Private Investigations | 1982 | 721k | override | ✏️ |
+| 178 | Evanescence | Everybody's Fool | 2003 | 718k | override | ✏️ |
+| 179 | Pink Floyd | Have a Cigar | 1975 | 715k | override | ✏️ |
+| 180 | Al Stewart | Year of the Cat | 1976 | 714k | override | ✏️ |
+| 181 | Billy Idol | White Wedding (Pt. 1) | 1982 | 713k | override | ✏️ |
+| 182 | The Rolling Stones | Brown Sugar | 1971 | 711k | override | ✏️ |
+| 183 | The Doors | Light My Fire | 1967 | 710k | override | ✏️ |
+| 184 | Boston | More Than a Feeling | 1976 | 709k | override | ✏️ |
+| 185 | The Beatles | I Want You | 1969 | 709k | override | ✏️ |
+| 186 | Creedence Clearwater Revival | Proud Mary | 1969 | 709k | override | ✏️ |
+| 187 | Free | All Right Now | 1970 | 705k | override | ✏️ |
+| 188 | Stone Temple Pilots | Plush | 1992 | 703k | override | ✏️ |
+| 189 | Simon & Garfunkel | Bridge Over Troubled Water | 1970 | 702k | override | ✏️ |
+| 190 | Nine Inch Nails | Closer | 1994 | 701k | override | ✏️ |
+| 191 | America | Lonely People | 1974 | 700k | override | ✏️ |
+| 192 | Shocking Blue | Venus | 1969 | 698k | override | ✏️ |
+| 193 | The Beatles | Golden Slumbers | 1969 | 697k | override | ✏️ |
+| 194 | Pink Floyd | Wish You Were Here (Take 1) | 1975 | 697k | override | ✏️ |
+| 195 | Roy Orbison | You Got It | 1988 | 695k | override | ✏️ |
+| 196 | The Rolling Stones | Angie | 1973 | 693k | override | ✏️ |
+| 197 | Duran Duran | Come Undone | 1993 | 691k | override | ✏️ |
+| 198 | The Beatles | Here, There And Everywhere | 1966 | 690k | override | ✏️ |
+| 199 | Pink Floyd | Learning to Fly | 1987 | 690k | override | ✏️ |
+| 200 | America | Ventura Highway | 1972 | 690k | override | ✏️ |
+| 201 | The Who | Pinball Wizard | 1969 | 688k | override | ✏️ |
+| 202 | The Romantics | Talking In Your Sleep | 1983 | 688k | override | ✏️ |
+| 203 | Dire Straits | Once Upon A Time In The West | 1979 | 684k | override | ✏️ |
+| 204 | Led Zeppelin | Since I've Been Loving You | 1970 | 684k | override | ✏️ |
+| 205 | AC/DC | Dirty Deeds Done Dirt Cheap | 1976 | 683k | override | ✏️ |
+| 206 | Alice Cooper | School's Out | 1972 | 683k | override | ✏️ |
+| 207 | Supertramp | Dreamer | 1974 | 682k | override | ✏️ |
+| 208 | David Bowie | Ziggy Stardust | 1972 | 682k | override | ✏️ |
+| 209 | Eagles | Take It Easy | 1972 | 681k | override | ✏️ |
+| 210 | Hole | Celebrity Skin | 1998 | 677k | override | ✏️ |
+| 211 | Counting Crows | Accidentally In Love (From "Shrek 2" Soundtrack) | 2004 | 676k | override | ✏️ |
+| 212 | Michael McDonald | I Keep Forgettin' (Every Time You're Near) | 1982 | 676k | override | ✏️ |
+| 213 | David Bowie | Changes | 1971 | 675k | override | ✏️ |
+| 214 | Van Halen | Ain't Talkin' 'Bout Love | 1978 | 675k | override | ✏️ |
+| 215 | The Beatles | Strawberry Fields Forever | 1967 | 675k | override | ✏️ |
+| 216 | Joe Cocker | You Can Leave Your Hat On | 1986 | 675k | override | ✏️ |
+| 217 | Thin Lizzy | The Boys Are Back In Town | 1976 | 673k | override | ✏️ |
+| 218 | Neil Young | Rockin' in the Free World | 1989 | 671k | override | ✏️ |
+| 219 | Giorgio Moroder | Chase | 1978 | 670k | override | ✏️ |
+| 220 | The Wallflowers | One Headlight | 1996 | 670k | override | ✏️ |
+| 221 | The Rolling Stones | Jumpin' Jack Flash | 1968 | 669k | override | ✏️ |
+| 222 | Double | The Captain of Her Heart | 1985 | 667k | override | ✏️ |
+| 223 | The Darkness | I Believe In A Thing Called Love | 2003 | 666k | override | ✏️ |
+| 224 | Bob Seger & The Silver Bullet Band | Old Time Rock & Roll | 1978 | 666k | override | ✏️ |
+| 225 | The Beatles | All You Need Is Love | 1967 | 663k | override | ✏️ |
+| 226 | Bush | Glycerine | 1994 | 663k | override | ✏️ |
+| 227 | Creedence Clearwater Revival | Long As I Can See The Light | 1970 | 662k | override | ✏️ |
+| 228 | The Bangles | Manic Monday | 1986 | 660k | override | ✏️ |
+| 229 | Eagles | Life in the Fast Lane | 1976 | 659k | override | ✏️ |
+| 230 | Pink Floyd | Marooned | 1994 | 659k | override | ✏️ |
+| 231 | Pink Floyd | Shine On You Crazy Diamond (Pts. 6-9) | 1975 | 659k | override | ✏️ |
+| 232 | Elton John | I Guess That's Why They Call It The Blues | 1983 | 658k | override | ✏️ |
+| 233 | Joe Cocker | Unchain My Heart | 1987 | 657k | override | ✏️ |
+| 234 | The Doors | L.A. Woman | 1971 | 656k | override | ✏️ |
+| 235 | Wheatus | Teenage Dirtbag | 2000 | 654k | override | ✏️ |
+| 236 | Duran Duran | The Reflex | 1983 | 654k | override | ✏️ |
+| 237 | Led Zeppelin | Rock and Roll | 1971 | 652k | override | ✏️ |
+| 238 | The Beatles | Yesterday | 1965 | 651k | override | ✏️ |
+| 239 | The Beatles | Lucy In The Sky With Diamonds | 1967 | 651k | override | ✏️ |
+| 240 | Soft Cell | Tainted Love | 1981 | 648k | override | ✏️ |
+| 241 | David Bowie | The Jean Genie | 1972 | 647k | override | ✏️ |
+| 242 | The Who | My Generation | 1965 | 647k | override | ✏️ |
+| 243 | Alanis Morissette | Uninvited | 1998 | 646k | override | ✏️ |
+| 244 | Rod Stewart | Young Turks | 1981 | 645k | override | ✏️ |
+| 245 | The Doors | Soul Kitchen | 1967 | 644k | override | ✏️ |
+| 246 | Oasis | Don't Look Back In Anger | 1995 | 644k | override | ✏️ |
+| 247 | The Smashing Pumpkins | 1979 | 1995 | 643k | override | ✏️ |
+| 248 | Paul McCartney | Band On The Run | 1973 | 643k | override | ✏️ |
+| 249 | Smash Mouth | Walkin' On The Sun | 1997 | 643k | override | ✏️ |
+| 250 | Bob Seger & The Silver Bullet Band | Night Moves | 1976 | 642k | override | ✏️ |
+| 251 | The Rolling Stones | Can't You Hear Me Knocking | 1971 | 640k | override | ✏️ |
+| 252 | Led Zeppelin | The Ocean | 1973 | 638k | override | ✏️ |
+| 253 | The Beatles | Girl | 1965 | 634k | override | ✏️ |
+| 254 | The Hollies | The Air That I Breathe | 1974 | 633k | override | ✏️ |
+| 255 | Bruce Springsteen | Glory Days | 1984 | 632k | override | ✏️ |
+| 256 | Dire Straits | Wild West End | 1978 | 629k | musicbrainz |  |
+| 257 | The Beatles | Across The Universe | 1969 | 629k | override | ✏️ |
+| 258 | George Michael | I Want Your Sex | 1987 | 629k | musicbrainz |  |
+| 259 | Pink Floyd | Goodbye Blue Sky | 1979 | 628k | override | ✏️ |
+| 260 | Genesis | Land of Confusion | 1986 | 626k | override | ✏️ |
+| 261 | Finger Eleven | Paralyzer | 2007 | 620k | override | ✏️ |
+| 262 | Pink Floyd | Sheep | 1977 | 616k | override | ✏️ |
+| 263 | The Who | Who Are You | 1978 | 615k | override | ✏️ |
+| 264 | The Beatles | Octopus's Garden | 1969 | 615k | override | ✏️ |
+| 265 | The Beatles | Get Back | 1969 | 613k | override | ✏️ |
+| 266 | Lindsey Buckingham | Trouble | 1981 | 613k | override | ✏️ |
+| 267 | Aerosmith | Angel | 1987 | 612k | override | ✏️ |
+| 268 | Spacehog | In the Meantime | 1995 | 611k | override | ✏️ |
+| 269 | Live | Selling The Drama | 1994 | 611k | override | ✏️ |
+| 270 | The Beatles | Norwegian Wood | 1965 | 610k | override | ✏️ |
+| 271 | Fuel | Hemorrhage (In My Hands) | 2000 | 610k | override | ✏️ |
+| 272 | Sex Pistols | God Save The Queen | 1977 | 610k | override | ✏️ |
+| 273 | 3 Doors Down | When I'm Gone | 2002 | 609k | override | ✏️ |
+| 274 | U2 | Desire | 1988 | 608k | override | ✏️ |
+| 275 | Genesis | Follow You Follow Me | 1978 | 606k | override | ✏️ |
+| 276 | Paul McCartney | Let Me Roll It | 1973 | 604k | override | ✏️ |
+| 277 | The Beatles | Back In The U.S.S.R. | 1968 | 604k | override | ✏️ |
+| 278 | Roxy Music | Love Is The Drug | 1975 | 603k | override | ✏️ |
+| 279 | Weezer | Hash Pipe | 2001 | 603k | override | ✏️ |
+| 280 | Die Toten Hosen | Tage wie diese | 2012 | 603k | override | ✏️ |
+| 281 | Toto | Stop Loving You | 1988 | 601k | override | ✏️ |
+| 282 | Alice Cooper | No More Mr. Nice Guy | 1973 | 600k | override | ✏️ |
+| 283 | The Kinks | Lola | 1970 | 598k | override | ✏️ |
+| 284 | OMC | How Bizarre | 1995 | 594k | musicbrainz |  |
+| 285 | Pink Floyd | Take It Back | 1994 | 593k | musicbrainz |  |
+| 286 | Tom Petty and the Heartbreakers | Refugee | 1978 | 593k | musicbrainz |  |
+| 287 | The Rolling Stones | Honky Tonk Women | 1969 | 593k | override | ✏️ |
+| 288 | Divinyls | I Touch Myself | 1990 | 592k | musicbrainz |  |
+| 289 | The Who | Eminence Front | 1982 | 592k | override | ✏️ |
+| 290 | Billy Swan | I Can Help | 1974 | 591k | musicbrainz |  |
+| 291 | Creedence Clearwater Revival | Bad Moon Rising | 1969 | 591k | override | ✏️ |
+| 292 | Jethro Tull | Aqualung | 1971 | 591k | musicbrainz |  |
+| 293 | Bruce Springsteen | Born to Run | 1975 | 589k | override | ✏️ |
+| 294 | Creedence Clearwater Revival | Down On The Corner | 1969 | 589k | override | ✏️ |
+| 295 | The Doors | The Crystal Ship | 1967 | 587k | override | ✏️ |
+| 296 | The Beatles | Carry That Weight | 1969 | 586k | musicbrainz |  |
+| 297 | Jimi Hendrix | Hey Joe | 1966 | 583k | override | ✏️ |
+| 298 | Michelle Branch | Everywhere | 2001 | 583k | musicbrainz |  |
+| 299 | John Lennon | Working Class Hero | 1970 | 579k | override | ✏️ |
+| 300 | The Black Crowes | Hard To Handle | 1990 | 579k | musicbrainz |  |
+| 301 | The Beatles | Nowhere Man | 1965 | 578k | override | ✏️ |
+| 302 | The Beatles | She's Leaving Home | 1967 | 577k | musicbrainz |  |
+| 303 | U2 | Where The Streets Have No Name | 1987 | 577k | override | ✏️ |
+| 304 | Herbert Grönemeyer | Männer | 1984 | 577k | override | ✏️ |
+| 305 | CAKE | Never There | 1998 | 576k | musicbrainz |  |
+| 306 | Santana | The Game of Love | 2002 | 574k | musicbrainz |  |
+| 307 | 10cc | The Things We Do For Love | 1976 | 569k | musicbrainz |  |
+| 308 | Counting Crows | Hanginaround | 1999 | 569k | musicbrainz |  |
+| 309 | Cheap Trick | The Flame | 1988 | 567k | musicbrainz |  |
+| 310 | Supertramp | Rudy | 1974 | 567k | musicbrainz |  |
+| 311 | The Offspring | Original Prankster | 2000 | 567k | override | ✏️ |
+| 312 | The Beatles | The Fool On The Hill | 1967 | 566k | musicbrainz |  |
+| 313 | AC/DC | The Jack | 1975 | 566k | itunes | ⚠️ |
+| 314 | Fleetwood Mac | Everywhere | 1987 | 563k | override | ✏️ |
+| 315 | Fleetwood Mac | Hypnotized | 1973 | 563k | musicbrainz |  |
+| 316 | Gordon Lightfoot | Sundown | 1974 | 562k | musicbrainz |  |
+| 317 | The Beatles | Your Mother Should Know | 1967 | 561k | musicbrainz |  |
+| 318 | Die Toten Hosen | Hier kommt Alex | 1988 | 561k | override | ✏️ |
+| 319 | AC/DC | Walk All Over You | 1979 | 560k | musicbrainz |  |
+| 320 | Led Zeppelin | The Battle of Evermore | 1971 | 557k | musicbrainz |  |
+| 321 | AC/DC | Shot Down in Flames | 1979 | 556k | musicbrainz |  |
+| 322 | Led Zeppelin | Heartbreaker | 1969 | 553k | override | ✏️ |
+| 323 | The Beatles | I Am The Walrus | 1967 | 553k | musicbrainz |  |
+| 324 | Lifehouse | Hanging By A Moment | 2000 | 552k | musicbrainz |  |
+| 325 | The Beatles | Dear Prudence | 1968 | 552k | musicbrainz |  |
+| 326 | The Beatles | She Came In Through The Bathroom Window | 1969 | 552k | musicbrainz |  |
+| 327 | The Beatles | You Never Give Me Your Money | 1969 | 550k | musicbrainz |  |
+| 328 | Butthole Surfers | Pepper | 1996 | 550k | musicbrainz |  |
+| 329 | Savage Garden | I Want You | 1994 | 549k | musicbrainz |  |
+| 330 | Nine Days | Absolutely | 2000 | 549k | override | ✏️ |
+| 331 | Loverboy | Working For The Weekend | 1981 | 547k | musicbrainz |  |
+| 332 | Van Halen | Why Can't This Be Love | 1986 | 546k | musicbrainz |  |
+| 333 | Benjamin Orr | Stay the Night | 1986 | 545k | musicbrainz |  |
+| 334 | The Beatles | Two Of Us | 1969 | 543k | musicbrainz |  |
+| 335 | The Smiths | Hand in Glove | 1983 | 542k | musicbrainz |  |
+| 336 | Live | I Alone | 1994 | 541k | musicbrainz |  |
+| 337 | James Brown | Living in America (From "Rocky IV" Soundtrack) | 2006 | 541k | musicbrainz |  |
+| 338 | Iggy & the Stooges | Search and Destroy | 1973 | 537k | itunes |  |
+| 339 | The Beatles | You Won't See Me | 1965 | 537k | musicbrainz |  |
+| 340 | Blondie | Rapture | 1980 | 535k | override | ✏️ |
+| 341 | Eagles | Desperado | 1973 | 535k | override | ✏️ |
+| 342 | New York Dolls | Personality Crisis | 1973 | 534k | musicbrainz |  |
+| 343 | Bob Dylan | Tangled up in Blue | 1975 | 534k | itunes | ⚠️ |
+| 344 | 311 | Amber | 2001 | 533k | musicbrainz |  |
+| 345 | The Kinks | Waterloo Sunset | 1967 | 532k | override | ✏️ |
+| 346 | blink-182 | What's My Age Again? | 1999 | 530k | override | ✏️ |
+| 347 | Galt MacDermot | Aquarius | 1988 | 529k | musicbrainz |  |
+| 348 | Eagles | Tequila Sunrise | 1973 | 529k | musicbrainz |  |
+| 349 | The Beatles | Sun King | 1969 | 529k | musicbrainz |  |
+| 350 | Pink Floyd | The Final Cut | 1983 | 529k | musicbrainz |  |
+| 351 | The Beatles | Hello, Goodbye | 1967 | 528k | override | ✏️ |
+| 352 | Kid Rock | Bawitdaba | 1998 | 527k | musicbrainz |  |
+| 353 | Saving Abel | Addicted | 2008 | 526k | musicbrainz |  |
+| 354 | Styx | Renegade | 1978 | 525k | musicbrainz |  |
+| 355 | Pet Shop Boys | West End Girls | 1985 | 525k | override | ✏️ |
+| 356 | Prince | Little Red Corvette | 1982 | 523k | override | ✏️ |
+| 357 | Blue Öyster Cult | Godzilla | 1977 | 523k | musicbrainz |  |
+| 358 | Foreigner | Juke Box Hero | 1981 | 520k | override | ✏️ |
+| 359 | Puddle of Mudd | Control | 2001 | 517k | musicbrainz |  |
+| 360 | The Beatles | Martha My Dear | 1968 | 517k | musicbrainz |  |
+| 361 | Bob Dylan | Shelter from the Storm | 1975 | 516k | musicbrainz |  |
+| 362 | Redbone | Come and Get Your Love | 1973 | 516k | override | ✏️ |
+| 363 | Heart | All I Wanna Do Is Make Love To You | 1990 | 514k | musicbrainz |  |
+| 364 | Paul Young | Oh Girl | 1983 | 514k | musicbrainz |  |
+| 365 | Eagles | Try and Love Again | 1976 | 514k | musicbrainz |  |
+| 366 | Crosby, Stills, Nash & Young | Teach Your Children | 1970 | 514k | itunes | ⚠️ |
+| 367 | The Beatles | Rocky Raccoon | 1968 | 514k | musicbrainz |  |
+| 368 | Bruce Springsteen | Point Blank | 1979 | 513k | musicbrainz |  |
+| 369 | Blood, Sweat & Tears | I Love You More Than You'll Ever Know | 1968 | 512k | itunes | ⚠️ |
+| 370 | Lita Ford | Close My Eyes Forever | 1988 | 508k | musicbrainz |  |
+| 371 | The Beatles | Getting Better | 1967 | 507k | musicbrainz |  |
+| 372 | The Beatles | Mean Mr Mustard | 1969 | 507k | musicbrainz |  |
+| 373 | The Romantics | What I Like About You | 1980 | 506k | override | ✏️ |
+| 374 | The Beatles | You've Got To Hide Your Love Away | 1965 | 505k | musicbrainz |  |
+| 375 | SR-71 | Right Now | 2000 | 504k | itunes |  |
+| 376 | Bush | Comedown | 1994 | 500k | musicbrainz |  |
+| 377 | Tonic | If You Could Only See | 1996 | 500k | musicbrainz |  |
+| 378 | The Beatles | While My Guitar Gently Weeps | 1968 | 500k | musicbrainz |  |
+| 379 | Pink Floyd | One Slip | 1987 | 499k | musicbrainz |  |
+| 380 | James Taylor | How Sweet It Is (To Be Loved by You) | 1975 | 497k | musicbrainz |  |
+| 381 | Led Zeppelin | The Rover | 1975 | 494k | musicbrainz |  |
+| 382 | Bobbie Gentry | Ode To Billie Joe | 1967 | 494k | musicbrainz |  |
+| 383 | Boston | Smokin' | 1976 | 494k | musicbrainz |  |
+| 384 | Lynyrd Skynyrd | Call Me The Breeze | 1974 | 493k | musicbrainz |  |
+| 385 | Van Halen | Love Walks In | 1986 | 493k | musicbrainz |  |
+| 386 | Genesis | Throwing It All Away | 1986 | 492k | musicbrainz |  |
+| 387 | The Beatles | Polythene Pam | 1969 | 492k | musicbrainz |  |
+| 388 | Toto | 99 | 1979 | 491k | musicbrainz |  |
+| 389 | Giorgio Moroder | (Theme From) Midnight Express | 1978 | 490k | musicbrainz |  |
+| 390 | The Beatles | I've Got A Feeling | 1969 | 488k | musicbrainz |  |
+| 391 | The Kinks | You Really Got Me | 1964 | 488k | override | ✏️ |
+| 392 | Randy VanWarmer | Just When I Needed You Most | 1979 | 488k | musicbrainz |  |
+| 393 | Gordon Lightfoot | The Wreck of the Edmund Fitzgerald | 1976 | 487k | musicbrainz |  |
+| 394 | The Bangles | Hazy Shade of Winter | 1987 | 485k | musicbrainz |  |
+| 395 | Iggy & the Stooges | Gimme Danger | 1973 | 484k | itunes |  |
+| 396 | George Harrison | All Things Must Pass | 1970 | 483k | musicbrainz |  |
+| 397 | The Beatles | Free As A Bird | 1995 | 483k | musicbrainz |  |
+| 398 | Taco | Puttin' on the Ritz | 1982 | 483k | musicbrainz |  |
+| 399 | Supertramp | School | 1974 | 482k | override | ✏️ |
+| 400 | The Beatles | I'll Follow The Sun | 1964 | 480k | musicbrainz |  |
+| 401 | Grand Funk Railroad | We're An American Band | 1973 | 480k | musicbrainz |  |
+| 402 | Eagles | New Kid in Town | 1976 | 479k | musicbrainz |  |
+| 403 | Gary Glitter | Rock and Roll, Pt. 2 | 1972 | 479k | itunes | ⚠️ |
+| 404 | Cheap Trick | Everything Works If You Let It | 1980 | 479k | musicbrainz |  |
+| 405 | Counting Crows | Big Yellow Taxi | 2002 | 478k | musicbrainz |  |
+| 406 | Led Zeppelin | Tangerine | 1970 | 477k | musicbrainz |  |
+| 407 | Vertical Horizon | Everything You Want | 1999 | 477k | musicbrainz |  |
+| 408 | The Beatles | Anna | 1963 | 476k | override | ✏️ |
+| 409 | Sheryl Crow | Everyday Is A Winding Road | 1996 | 475k | musicbrainz |  |
+| 410 | The Beatles | A Hard Day's Night | 1964 | 475k | override | ✏️ |
+| 411 | The Beatles | Rock And Roll Music | 1964 | 474k | musicbrainz |  |
+| 412 | The Beatles | I'm Looking Through You | 1965 | 474k | musicbrainz |  |
+| 413 | The Beatles | Being For The Benefit Of Mr. Kite! | 1967 | 474k | musicbrainz |  |
+| 414 | Styx | Mr. Roboto | 1983 | 473k | musicbrainz |  |
+| 415 | Citizen King | Better Days (And the Bottom Drops Out) | 1999 | 472k | musicbrainz |  |
+| 416 | The Beatles | I Me Mine | 1969 | 467k | musicbrainz |  |
+| 417 | Toto | Make Believe | 1982 | 466k | musicbrainz |  |
+| 418 | Eagles | Peaceful Easy Feeling | 1972 | 465k | musicbrainz |  |
+| 419 | Huey Lewis & The News | Heart And Soul | 1961 | 464k | itunes | ⚠️ |
+| 420 | Everclear | Santa Monica | 1995 | 462k | musicbrainz |  |
+| 421 | The Beatles | Glass Onion | 1968 | 462k | musicbrainz |  |
+| 422 | Huey Lewis & The News | Hip To Be Square | 1986 | 461k | itunes |  |
+| 423 | The Beatles | Fixing A Hole | 1967 | 461k | musicbrainz |  |
+| 424 | Beastie Boys | Girls | 1986 | 461k | musicbrainz |  |
+| 425 | The Go-Go's | Our Lips Are Sealed | 1981 | 461k | override | ✏️ |
+| 426 | The Band | The Weight | 1969 | 459k | musicbrainz |  |
+| 427 | 311 | Down | 1995 | 459k | override | ✏️ |
+| 428 | Joe Jackson | It's Different For Girls | 1979 | 458k | musicbrainz |  |
+| 429 | Five for Fighting | 100 Years | 2002 | 457k | musicbrainz |  |
+| 430 | Live | All Over You | 1994 | 457k | musicbrainz |  |
+| 431 | Elton John | Love Song | 1970 | 457k | musicbrainz |  |
+| 432 | Eagles | Wasted Time | 1976 | 457k | musicbrainz |  |
+| 433 | Paul McCartney | Mrs. Vandebilt | 1973 | 455k | musicbrainz |  |
+| 434 | Eve 6 | Inside Out | 1998 | 455k | musicbrainz |  |
+| 435 | The Beatles | Piggies | 1968 | 455k | musicbrainz |  |
+| 436 | The Tourists | I Only Want to Be with You | 1979 | 452k | musicbrainz |  |
+| 437 | Jane's Addiction | Jane Says | 1987 | 451k | musicbrainz |  |
+| 438 | Led Zeppelin | Moby Dick | 1969 | 450k | musicbrainz |  |
+| 439 | Huey Lewis & The News | Stuck With You | 1986 | 449k | itunes |  |
+| 440 | Cheap Trick | I Want You to Want Me | 1977 | 448k | musicbrainz |  |
+| 441 | The Beatles | Ticket To Ride | 1965 | 447k | musicbrainz |  |
+| 442 | The Beatles | Sexy Sadie | 1968 | 447k | musicbrainz |  |
+| 443 | Billy Joel | Zanzibar | 1978 | 446k | musicbrainz |  |
+| 444 | The Beatles | I'm Happy Just To Dance With You | 1964 | 446k | musicbrainz |  |
+| 445 | Seven Mary Three | Cumbersome | 1994 | 445k | musicbrainz |  |
+| 446 | Bachman-Turner Overdrive | You Ain't Seen Nothing Yet | 1974 | 444k | musicbrainz |  |
+| 447 | Westernhagen | Sexy | 1989 | 444k | musicbrainz |  |
+| 448 | Paul Simon | Still Crazy After All These Years | 1975 | 441k | musicbrainz |  |
+| 449 | Led Zeppelin | When the Levee Breaks | 1971 | 440k | override | ✏️ |
+| 450 | Toto | St. George and the Dragon | 1979 | 439k | musicbrainz |  |
+| 451 | Elton John | Rocket Man | 1972 | 439k | override | ✏️ |
+| 452 | Derek & The Dominos | Bell Bottom Blues | 1970 | 438k | itunes | ⚠️ |
+| 453 | The Beatles | Don't Pass Me By | 1968 | 437k | musicbrainz |  |
+| 454 | Sugar Ray | When It's Over | 2001 | 437k | musicbrainz |  |
+| 455 | Matchbox Twenty | 3AM | 2000 | 437k | musicbrainz |  |
+| 456 | Cracker | Low | 1993 | 436k | musicbrainz |  |
+| 457 | Paul Simon | Me and Julio Down by the Schoolyard | 1972 | 436k | musicbrainz |  |
+| 458 | The Beatles | Lovely Rita | 1967 | 435k | musicbrainz |  |
+| 459 | Bruce Springsteen | Jersey Girl | 1981 | 434k | musicbrainz |  |
+| 460 | Scorpions | Leave Me | 1972 | 433k | musicbrainz |  |
+| 461 | Paul Simon | Mother and Child Reunion | 1972 | 430k | musicbrainz |  |
+| 462 | Don Henley | New York Minute | 1989 | 427k | musicbrainz |  |
+| 463 | Chris de Burgh | Don't Pay The Ferryman | 1982 | 427k | musicbrainz |  |
+| 464 | Steve Perry | Foolish Heart | 1984 | 427k | musicbrainz |  |
+| 465 | Kid Rock | Cowboy | 1998 | 426k | musicbrainz |  |
+| 466 | Love and Rockets | So Alive | 1989 | 425k | musicbrainz |  |
+| 467 | The Beatles | Dig A Pony | 1969 | 422k | musicbrainz |  |
+| 468 | The Who | Bargain | 1971 | 422k | musicbrainz |  |
+| 469 | Jefferson Starship | Jane | 1979 | 422k | musicbrainz |  |
+| 470 | Stevie Nicks | Stop Draggin' My Heart Around | 1981 | 421k | musicbrainz |  |
+| 471 | The Beatles | I'm A Loser | 1964 | 420k | musicbrainz |  |
+| 472 | The Beatles | Why Don't We Do It In The Road? | 1968 | 420k | musicbrainz |  |
+| 473 | The Righteous Brothers | Unchained Melody | 1965 | 419k | override | ✏️ |
+| 474 | Ides Of March | Vehicle | 1970 | 418k | musicbrainz |  |
+| 475 | Pink Floyd | Obscured by Clouds | 1972 | 418k | musicbrainz |  |
+| 476 | John Lennon | Love | 1971 | 417k | musicbrainz |  |
+| 477 | Daryl Hall & John Oates | Out of Touch | 1984 | 417k | musicbrainz |  |
+| 478 | Fuel | Shimmer | 1996 | 416k | musicbrainz |  |
+| 479 | Mr. Big | Take Cover | 1996 | 415k | musicbrainz |  |
+| 480 | Fleetwood Mac | Never Going Back Again | 1977 | 414k | musicbrainz |  |
+| 481 | The Beatles | Sgt. Pepper's Lonely Hearts Club Band | 1967 | 414k | musicbrainz |  |
+| 482 | Donovan | Changes | 1970 | 412k | musicbrainz |  |
+| 483 | Santana | Winning | 1981 | 411k | musicbrainz |  |
+| 484 | Aerosmith | Dude (Looks Like A Lady) | 1987 | 410k | musicbrainz |  |
+| 485 | The Beatles | I'll Be Back | 1964 | 410k | musicbrainz |  |
+| 486 | U2 | I Still Haven't Found What I'm Looking For | 1987 | 409k | override | ✏️ |
+| 487 | Red Rider | Lunatic Fringe | 1981 | 407k | musicbrainz |  |
+| 488 | Iggy & the Stooges | Raw Power | 1966 | 407k | itunes | ⚠️ |
+| 489 | The Beatles | Tell Me Why | 1964 | 407k | musicbrainz |  |
+| 490 | Corey Hart | Never Surrender | 1985 | 406k | musicbrainz |  |
+| 491 | Led Zeppelin | Trampled Under Foot | 1975 | 403k | musicbrainz |  |
+| 492 | Fleetwood Mac | Over My Head | 1975 | 403k | musicbrainz |  |
+| 493 | The Beatles | Baby, You're A Rich Man | 1967 | 402k | musicbrainz |  |
+| 494 | Smash Mouth | Then The Morning Comes | 1999 | 401k | musicbrainz |  |
+| 495 | Yes | Leave It | 1983 | 399k | musicbrainz |  |
+| 496 | The Beatles | Things We Said Today | 1964 | 398k | musicbrainz |  |
+| 497 | Styx | Too Much Time On My Hands | 1980 | 397k | musicbrainz |  |
+| 498 | Yes | Love Will Find a Way | 1987 | 397k | musicbrainz |  |
+| 499 | Graham Nash | Better Days | 1971 | 397k | musicbrainz |  |
+| 500 | The Beatles | Misery | 1963 | 396k | musicbrainz |  |
+| 501 | Peter Gabriel | Solsbury Hill | 1977 | 395k | override | ✏️ |
+| 502 | The Smiths | How Soon Is Now? | 1984 | 395k | override | ⭐ ✏️ |
+| 503 | The Beatles | Any Time At All | 1964 | 393k | musicbrainz |  |
+| 504 | The Soup Dragons | I'm Free | 1990 | 389k | override | ✏️ |
+| 505 | Led Zeppelin | Black Mountain Side | 1969 | 389k | musicbrainz |  |
+| 506 | Grand Funk Railroad | Country Road | 1971 | 387k | musicbrainz |  |
+| 507 | Kraftwerk | Trans-Europe Express | 1977 | 386k | musicbrainz |  |
+| 508 | Karat | Über sieben Brücken musst du gehn | 1978 | 385k | override | ✏️ |
+| 509 | George Thorogood & The Destroyers | Move It On Over | 1978 | 385k | itunes | ⚠️ |
+| 510 | Ringo Starr | Photograph | 1973 | 385k | musicbrainz |  |
+| 511 | Led Zeppelin | The Crunge | 1973 | 383k | musicbrainz |  |
+| 512 | The Power Station | Some Like It Hot | 1985 | 382k | musicbrainz |  |
+| 513 | Fleetwood Mac | You Make Loving Fun | 1977 | 381k | musicbrainz |  |
+| 514 | George Harrison | Give Me Love (Give Me Peace on Earth) | 1973 | 381k | musicbrainz |  |
+| 515 | Matchbox Twenty | Bent | 2000 | 381k | musicbrainz |  |
+| 516 | The Beatles | This Boy | 1963 | 381k | musicbrainz |  |
+| 517 | Crosby, Stills, Nash & Young | Find the Cost of Freedom | 1970 | 380k | itunes | ⚠️ |
+| 518 | Donald Fagen | The Nightfly | 1982 | 380k | musicbrainz |  |
+| 519 | Santana | Europa (Earth's Cry Heaven's Smile) | 1967 | 380k | itunes | ⚠️ |
+| 520 | Matchbox Twenty | Bright Lights | 2002 | 380k | musicbrainz |  |
+| 521 | The Beatles | You Can't Do That | 1964 | 379k | musicbrainz |  |
+| 522 | Lou Gramm | Midnight Blue | 1987 | 376k | musicbrainz |  |
+| 523 | Sugar Ray | Someday | 1999 | 376k | musicbrainz |  |
+| 524 | Toto | Good for You | 1982 | 374k | musicbrainz |  |
+| 525 | Peter Gabriel | In Your Eyes | 1986 | 373k | override | ✏️ |
+| 526 | Glenn Frey | The Heat Is On (From "Beverly Hills Cop" Soundtrack) | 2018 | 370k | deezer | ⚠️ |
+| 527 | The Go-Go's | Vacation | 1981 | 369k | itunes | ⚠️ |
+| 528 | Styx | The Best Of Times | 1980 | 365k | musicbrainz |  |
+| 529 | Smash Mouth | Can't Get Enough Of You Baby | 1997 | 364k | musicbrainz |  |
+| 530 | Humble Pie | 30 Days In The Hole | 1972 | 363k | musicbrainz |  |
+| 531 | Ton Steine Scherben | Der Traum ist aus | 1972 | 362k | musicbrainz |  |
+| 532 | Matchbox Twenty | Unwell | 2002 | 362k | musicbrainz |  |
+| 533 | Pink Floyd | When You're In | 1972 | 362k | musicbrainz |  |
+| 534 | Gerry Rafferty | Get It Right Next Time | 1979 | 361k | musicbrainz |  |
+| 535 | Train | Meet Virginia | 1996 | 360k | musicbrainz |  |
+| 536 | Todd Rundgren | Can We Still Be Friends? | 1978 | 356k | musicbrainz |  |
+| 537 | Led Zeppelin | Houses of the Holy | 1975 | 355k | musicbrainz |  |
+| 538 | Toto | Manuela Run | 1978 | 355k | musicbrainz |  |
+| 539 | The Beatles | Chains | 1963 | 354k | musicbrainz |  |
+| 540 | Booker T. & the M.G.'s | Time Is Tight | 1969 | 353k | itunes | ⚠️ |
+| 541 | REO Speedwagon | Roll with the Changes | 1978 | 351k | musicbrainz |  |
+| 542 | Haircut 100 | Love Plus One | 1982 | 351k | itunes | ⚠️ |
+| 543 | Seals and Crofts | Summer Breeze | 1972 | 350k | musicbrainz |  |
+| 544 | Third Eye Blind | How's It Going to Be | 1995 | 349k | musicbrainz |  |
+| 545 | The Moody Blues | The Voice | 1981 | 346k | musicbrainz |  |
+| 546 | The Beatles | I'll Cry Instead | 1964 | 345k | musicbrainz |  |
+| 547 | Santana | Hold On | 1982 | 345k | musicbrainz |  |
+| 548 | Billy Joel | The Stranger | 1977 | 345k | musicbrainz |  |
+| 549 | The Beatles | When I Get Home | 1964 | 341k | musicbrainz |  |
+| 550 | The Police | Wrapped Around Your Finger | 1983 | 341k | musicbrainz |  |
+| 551 | The Moody Blues | Your Wildest Dreams | 1986 | 340k | musicbrainz |  |
+| 552 | Led Zeppelin | Misty Mountain Hop | 1971 | 340k | musicbrainz |  |
+| 553 | Everclear | Wonderful | 2000 | 340k | musicbrainz |  |
+| 554 | 311 | All Mixed Up | 1995 | 337k | musicbrainz |  |
+| 555 | Tom Petty and the Heartbreakers | The Waiting | 1981 | 336k | musicbrainz |  |
+| 556 | The Flys | Got You (Where I Want You) | 1998 | 335k | musicbrainz |  |
+| 557 | Chicago | Stay the Night | 1984 | 335k | musicbrainz |  |
+| 558 | Steve Miller Band | Winter Time | 1977 | 332k | musicbrainz |  |
+| 559 | Fleetwood Mac | Monday Morning | 1975 | 332k | musicbrainz |  |
+| 560 | The Beatles | Rain | 1966 | 331k | musicbrainz |  |
+| 561 | Huey Lewis & The News | If This Is It | 1983 | 331k | itunes | ⚠️ |
+| 562 | Boston | Hitch a Ride | 1976 | 330k | musicbrainz |  |
+| 563 | Boston | A Man I'll Never Be | 1978 | 329k | musicbrainz |  |
+| 564 | John Lennon | Nobody Told Me | 1984 | 328k | musicbrainz |  |
+| 565 | Styx | Show Me The Way | 1990 | 328k | musicbrainz |  |
+| 566 | EMF | Unbelievable | 1990 | 327k | override | ✏️ |
+| 567 | The Human League | Human | 1986 | 327k | override | ✏️ |
+| 568 | The Motels | Only The Lonely | 1982 | 327k | musicbrainz |  |
+| 569 | Fleetwood Mac | I Don't Want to Know | 1977 | 326k | musicbrainz |  |
+| 570 | Eddie Money | Baby Hold On | 1977 | 326k | musicbrainz |  |
+| 571 | Barenaked Ladies | One Week | 1998 | 325k | musicbrainz |  |
+| 572 | Santana | She's Not There | 1977 | 324k | musicbrainz |  |
+| 573 | Los Lonely Boys | Heaven | 2003 | 324k | musicbrainz |  |
+| 574 | Linda Ronstadt | Tumbling Dice | 1977 | 324k | musicbrainz |  |
+| 575 | The Turtles | She'd Rather Be With Me | 1967 | 323k | musicbrainz |  |
+| 576 | Grateful Dead | Box of Rain | 1970 | 323k | musicbrainz |  |
+| 577 | Lita Ford | Kiss Me Deadly | 1988 | 322k | musicbrainz |  |
+| 578 | Ringo Starr | It Don't Come Easy | 1970 | 321k | musicbrainz | ⚠️ |
+| 579 | Paul Simon | Kodachrome | 1973 | 321k | musicbrainz |  |
+| 580 | Styx | Man In The Wilderness | 1977 | 320k | musicbrainz |  |
+| 581 | Rush | Closer To The Heart | 1979 | 320k | musicbrainz |  |
+| 582 | Cheap Trick | Dream Police | 1978 | 320k | musicbrainz |  |
+| 583 | Foreigner | Double Vision | 1978 | 319k | musicbrainz |  |
+| 584 | John Mellencamp | R.O.C.K. In The U.S.A. (A Salute To 60's Rock) | 1986 | 318k | musicbrainz |  |
+| 585 | Melissa Etheridge | Come To My Window | 1993 | 317k | musicbrainz |  |
+| 586 | Don Henley | All She Wants To Do Is Dance | 1984 | 316k | musicbrainz |  |
+| 587 | Christine McVie | Got a Hold on Me | 1984 | 316k | musicbrainz |  |
+| 588 | Five for Fighting | Superman | 2000 | 311k | musicbrainz |  |
+| 589 | Men at Work | Be Good Johnny | 1981 | 310k | musicbrainz |  |
+| 590 | Paula Cole | Where Have All the Cowboys Gone? | 1996 | 309k | musicbrainz |  |
+| 591 | Crowded House | Something So Strong | 1986 | 309k | musicbrainz |  |
+| 592 | The Moody Blues | The Story In Your Eyes | 1971 | 307k | musicbrainz |  |
+| 593 | The Rolling Stones | Shattered | 1980 | 307k | musicbrainz |  |
+| 594 | Santana | Changes | 1972 | 305k | musicbrainz | ⚠️ |
+| 595 | The Beatles | She Loves You | 1963 | 305k | override | ✏️ |
+| 596 | Glen Hansard | Her Mercy | 2015 | 304k | musicbrainz |  |
+| 597 | Chicago | Hard Habit to Break | 1984 | 303k | musicbrainz |  |
+| 598 | Grateful Dead | Franklin's Tower | 1975 | 301k | musicbrainz |  |
+| 599 | Genesis | Paperlate | 1981 | 300k | musicbrainz |  |
+| 600 | George Harrison | When We Was Fab | 1987 | 299k | musicbrainz |  |
+| 601 | 10,000 Maniacs | These Are Days | 1992 | 299k | musicbrainz |  |
+| 602 | Fleetwood Mac | World Turning | 1975 | 299k | musicbrainz |  |
+| 603 | Daryl Hall & John Oates | Kiss on My List | 1900 | 298k | itunes | ⚠️ |
+| 604 | Chicago | Feelin' Stronger Every Day | 1973 | 298k | musicbrainz |  |
+| 605 | Graham Nash | Simple Man | 1971 | 297k | musicbrainz |  |
+| 606 | Sting | If You Love Somebody Set Them Free | 1985 | 297k | musicbrainz |  |
+| 607 | Johnny Rivers | Summer Rain | 1968 | 296k | musicbrainz |  |
+| 608 | The J. Geils Band | Whammer Jammer | 1971 | 296k | musicbrainz |  |
+| 609 | The Power Station | Get It On | 1985 | 292k | musicbrainz |  |
+| 610 | Supertramp | Oh Darling | 1979 | 291k | musicbrainz |  |
+| 611 | Steely Dan | Deacon Blues | 1977 | 290k | musicbrainz |  |
+| 612 | The Beatles | Old Brown Shoe | 1969 | 289k | musicbrainz |  |
+| 613 | Night Ranger | Don't Tell Me You Love Me | 1982 | 289k | musicbrainz |  |
+| 614 | Switchfoot | Meant to Live | 2003 | 289k | musicbrainz |  |
+| 615 | Elvis Costello & The Attractions | (What's So Funny 'Bout) Peace, Love And Understanding | 1979 | 289k | itunes | ⚠️ |
+| 616 | Toto | Goodbye Elenore | 1981 | 288k | musicbrainz |  |
+| 617 | The Rolling Stones | Just My Imagination | 1978 | 286k | musicbrainz | ⚠️ |
+| 618 | Huey Lewis & The News | The Heart Of Rock And Roll | 1983 | 286k | itunes | ⚠️ |
+| 619 | Santana | Well All Right | 1978 | 282k | musicbrainz |  |
+| 620 | Shawn Mullins | Lullaby | 1998 | 282k | musicbrainz |  |
+| 621 | Herbie Hancock | Rockit | 1983 | 282k | musicbrainz |  |
+| 622 | The Beatles | Paperback Writer | 1966 | 281k | override | ✏️ |
+| 623 | Starbuck | Moonlight Feels Right | 1975 | 280k | musicbrainz |  |
+| 624 | Led Zeppelin | Custard Pie | 1975 | 280k | musicbrainz |  |
+| 625 | Eddie Rabbitt | Drivin' My Life Away | 1979 | 278k | musicbrainz |  |
+| 626 | Steely Dan | Bad Sneakers | 1975 | 277k | musicbrainz |  |
+| 627 | Led Zeppelin | In the Light | 1975 | 276k | musicbrainz |  |
+| 628 | The Fixx | Saved By Zero | 1983 | 276k | musicbrainz |  |
+| 629 | Fleetwood Mac | Sara | 1979 | 275k | override | ✏️ |
+| 630 | R.E.M. | Superman | 1986 | 271k | musicbrainz |  |
+| 631 | Styx | Crystal Ball | 1976 | 269k | musicbrainz |  |
+| 632 | LEN | Steal My Sunshine | 1999 | 269k | musicbrainz |  |
+| 633 | Arlo Guthrie | Alice's Restaurant Massacree | 1967 | 269k | musicbrainz |  |
+| 634 | Gin Blossoms | Follow You Down | 1996 | 269k | musicbrainz |  |
+| 635 | Crosby, Stills & Nash | Love the One You're With | 1970 | 268k | musicbrainz |  |
+| 636 | Grand Funk Railroad | Bad Time | 1974 | 268k | musicbrainz |  |
+| 637 | Dave Mason | We Just Disagree | 1977 | 263k | musicbrainz |  |
+| 638 | Santana | Open Invitation | 1978 | 262k | musicbrainz |  |
+| 639 | Mark Knopfler | So Far Away | 1998 | 259k | musicbrainz |  |
+| 640 | Tom Petty and the Heartbreakers | Swingin' | 1999 | 258k | musicbrainz |  |
+| 641 | Kansas | Icarus - Borne on Wings of Steel | 1975 | 257k | musicbrainz |  |
+| 642 | Timbuk 3 | The Future's So Bright, I Gotta Wear Shades | 1986 | 257k | musicbrainz |  |
+| 643 | Jesus Jones | Right Here Right Now | 1990 | 256k | musicbrainz |  |
+| 644 | The Allman Brothers Band | Ain't Wastin' Time No More | 1972 | 255k | musicbrainz |  |
+| 645 | Atlas Genius | If So | 2012 | 254k | musicbrainz |  |
+| 646 | Poco | Heart Of The Night | 1978 | 254k | musicbrainz |  |
+| 647 | Robert Plant | Ship of Fools | 1988 | 254k | musicbrainz |  |
+| 648 | Daryl Hall & John Oates | I Can't Go for That (No Can Do) | 1981 | 251k | override | ✏️ |
+| 649 | Graham Nash | Military Madness | 1971 | 250k | musicbrainz |  |
+| 650 | David Essex | Rock On | 1973 | 249k | musicbrainz |  |
+| 651 | The Outlaws | There Goes Another Love Song | 1999 | 249k | musicbrainz |  |
+| 652 | Stevie Nicks | Leather and Lace (with Don Henley) | 1991 | 247k | deezer | ⚠️ |
+| 653 | The Human League | (Keep Feeling) Fascination (Remastered) | 2005 | 247k | deezer | ⚠️ |
+| 654 | Chicago | Make Me Smile / Now More Than Ever | 2002 | 247k | deezer | ⚠️ |
+| 655 | Grateful Dead | Ripple | 1970 | 245k | musicbrainz |  |
+| 656 | The Tubes | White Punks On Dope | 1975 | 245k | musicbrainz |  |
+| 657 | ABC | Be Near Me | 1985 | 245k | musicbrainz |  |
+| 658 | Pete Townshend | Rough Boys | 1980 | 244k | musicbrainz |  |
+| 659 | The Beatles | You Know My Name | 1970 | 244k | musicbrainz | ⚠️ |
+| 660 | Leon Russell | Tight Rope | 1972 | 242k | musicbrainz |  |
+| 661 | Daryl Hall & John Oates | Maneater | 1982 | 242k | override | ✏️ |
+| 662 | Kansas | Portrait (He Knew) | 1977 | 242k | musicbrainz |  |
+| 663 | Dave Matthews Band | Too Much | 1995 | 241k | musicbrainz |  |
+| 664 | Clarence Clemons | You're a Friend of Mine | 1985 | 241k | musicbrainz |  |
+| 665 | Santana | Black Magic Woman | 1970 | 240k | override | ✏️ |
+| 666 | Styx | Miss America | 1977 | 240k | musicbrainz |  |
+| 667 | The Police | Driven To Tears | 1980 | 240k | musicbrainz |  |
+| 668 | Daryl Hall & John Oates | Say It Isn't So | 1973 | 239k | itunes | ⚠️ |
+| 669 | Van Halen | And the Cradle Will Rock... | 1980 | 239k | musicbrainz |  |
+| 670 | Bow Wow Wow | I Want Candy | 1982 | 237k | musicbrainz |  |
+| 671 | Daryl Hall & John Oates | I'm Just a Kid (Don't Make Me Feel Like a Man) | 1973 | 236k | itunes |  |
+| 672 | Firefall | You Are the Woman | 1976 | 236k | musicbrainz |  |
+| 673 | Boston | Cool The Engines | 1986 | 235k | musicbrainz |  |
+| 674 | Dog's Eye View | Everything Falls Apart | 1995 | 234k | musicbrainz |  |
+| 675 | The Beatles | Thank You Girl | 1963 | 232k | musicbrainz |  |
+| 676 | Joe Jackson | Breaking Us In Two | 1982 | 231k | musicbrainz |  |
+| 677 | Eurythmics | Would I Lie to You? | 1985 | 230k | musicbrainz |  |
+| 678 | The Police | Invisible Sun | 1981 | 229k | musicbrainz |  |
+| 679 | Led Zeppelin | Black Country Woman | 1975 | 229k | musicbrainz |  |
+| 680 | Classics IV | Spooky | 1968 | 229k | musicbrainz |  |
+| 681 | Paul Simon | St. Judy's Comet | 1973 | 227k | musicbrainz |  |
+| 682 | Robert Plant | Tall Cool One | 1988 | 225k | musicbrainz |  |
+| 683 | John Waite | Change | 1982 | 225k | musicbrainz |  |
+| 684 | Chicago | I'm a Man | 1969 | 224k | musicbrainz |  |
+| 685 | Duran Duran | White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five] | 1995 | 223k | itunes |  |
+| 686 | Huey Lewis & The News | Do You Believe In Love | 1982 | 223k | itunes |  |
+| 687 | Shawn Colvin | Sunny Came Home | 1996 | 222k | musicbrainz |  |
+| 688 | Meat Loaf | California Dreamin' | 2011 | 222k | musicbrainz |  |
+| 689 | Sammy Hagar | Your Love Is Driving Me Crazy | 1982 | 221k | musicbrainz |  |
+| 690 | Crosby, Stills & Nash | Wooden Ships | 1970 | 221k | musicbrainz |  |
+| 691 | Stevie Wonder | He's Misstra Know-It-All | 1973 | 221k | musicbrainz |  |
+| 692 | Barenaked Ladies | It's All Been Done | 1998 | 220k | musicbrainz |  |
+| 693 | Led Zeppelin | I'm Gonna Crawl | 1979 | 219k | musicbrainz |  |
+| 694 | The Turtles | It Ain't Me Babe | 1965 | 219k | musicbrainz |  |
+| 695 | Stray Cats | (She's) Sexy + 17 (Single Edit/24 Bit Remastered 99/Digital Remaster/1999) | 1999 | 218k | deezer | ⚠️ |
+| 696 | Steve Miller Band | Wild Mountain Honey | 1976 | 218k | musicbrainz |  |
+| 697 | Electric Light Orchestra | Do Ya | 1976 | 218k | musicbrainz |  |
+| 698 | Fleetwood Mac | Say You Love Me | 1975 | 217k | musicbrainz |  |
+| 699 | Electric Light Orchestra | Livin' Thing | 1976 | 217k | musicbrainz |  |
+| 700 | Steve Miller Band | Dance, Dance, Dance | 1976 | 213k | musicbrainz |  |
+| 701 | The Chairmen Of The Board | Give Me Just A Little More Time | 1970 | 212k | itunes | ⚠️ |
+| 702 | Gin Blossoms | Til I Hear It From You | 1995 | 212k | musicbrainz |  |
+| 703 | Richard Marx | Don't Mean Nothing | 1987 | 210k | musicbrainz |  |
+| 704 | The Byrds | Turn! Turn! Turn! | 1965 | 209k | musicbrainz |  |
+| 705 | Jeff Beck | Led Boots | 1976 | 206k | musicbrainz |  |
+| 706 | Kenny Loggins | This Is It | 1979 | 205k | musicbrainz |  |
+| 707 | Crazy Elephant | Gimme Gimme Good Lovin' | 1969 | 205k | musicbrainz |  |
+| 708 | The Doobie Brothers | Takin' It to the Streets | 1976 | 205k | musicbrainz |  |
+| 709 | Loggins & Messina | Watching the River Run | 1973 | 204k | itunes | ⚠️ |
+| 710 | Uncle Kracker | Keep It Comin' | 2002 | 204k | musicbrainz |  |
+| 711 | Seals and Crofts | We May Never Pass This Way (Again) | 1973 | 200k | musicbrainz |  |
+| 712 | Everything | Hooch | 1998 | 200k | musicbrainz |  |
+| 713 | Linda Ronstadt | Hurt so Bad | 1980 | 199k | musicbrainz |  |
+| 714 | Rod Stewart | Some Guys Have All the Luck | 1984 | 197k | override | ✏️ |
+| 715 | Styx | Castle Walls | 1977 | 197k | musicbrainz |  |
+| 716 | Daryl Hall & John Oates | Private Eyes | 1981 | 197k | itunes |  |
+| 717 | The Cars | Don't Cha Stop | 1978 | 197k | musicbrainz |  |
+| 718 | Alice Cooper | I Love the Dead | 1973 | 195k | musicbrainz |  |
+| 719 | The Cars | I'm in Touch with Your World | 1978 | 195k | musicbrainz |  |
+| 720 | The Human League | Mirror Man | 1982 | 195k | musicbrainz |  |
+| 721 | Three Dog Night | An Old Fashioned Love Song | 1971 | 193k | musicbrainz |  |
+| 722 | Udo Lindenberg | Boogie Woogie - Mädchen | 1973 | 191k | musicbrainz |  |
+| 723 | Gin Blossoms | Hey Jealousy | 1992 | 190k | override | ✏️ |
+| 724 | Toto | Carmen | 1984 | 190k | musicbrainz |  |
+| 725 | Seals & Crofts | Diamond Girl | 1972 | 188k | itunes | ⚠️ |
+| 726 | The Cars | Dangerous Type | 1979 | 188k | musicbrainz |  |
+| 727 | Traffic | Rock 'N' Roll Stew | 1971 | 188k | musicbrainz |  |
+| 728 | The Who | Getting In Tune | 1971 | 185k | musicbrainz |  |
+| 729 | Meat Loaf | Bat Out of Hell | 1977 | 184k | musicbrainz | ⭐ |
+| 730 | The Cars | Double Life | 1979 | 183k | musicbrainz |  |
+| 731 | Fleetwood Mac | Tusk | 1979 | 182k | musicbrainz |  |
+| 732 | Foreigner | Rev on the Red Line | 1979 | 181k | musicbrainz |  |
+| 733 | Styx | Lights | 1975 | 181k | musicbrainz | ⚠️ |
+| 734 | Eric Clapton | Knockin' On Heaven's Door | 1975 | 180k | musicbrainz |  |
+| 735 | Sarah McLachlan | Building a Mystery | 1997 | 179k | musicbrainz |  |
+| 736 | Styx | Rockin' The Paradise | 1981 | 179k | musicbrainz |  |
+| 737 | Linda Ronstadt | Tracks of My Tears | 1975 | 177k | musicbrainz |  |
+| 738 | Cliff Richard | Dreamin' | 1980 | 177k | musicbrainz |  |
+| 739 | Pretenders | Middle of the Road | 1983 | 176k | musicbrainz |  |
+| 740 | Grateful Dead | Casey Jones | 1970 | 176k | musicbrainz |  |
+| 741 | Warren Zevon | Werewolves of London | 1978 | 175k | override | ✏️ |
+| 742 | The Doobie Brothers | Another Park, Another Sunday | 1974 | 174k | musicbrainz |  |
+| 743 | Steve Miller Band | You Send Me | 1976 | 173k | musicbrainz |  |
+| 744 | Todd Rundgren | Izzat Love? | 1974 | 171k | musicbrainz |  |
+| 745 | Grateful Dead | Eyes of the World | 1973 | 170k | musicbrainz |  |
+| 746 | Styx | Half Penny Two Penny | 1981 | 169k | musicbrainz |  |
+| 747 | Steve Winwood | Holding On | 1988 | 168k | musicbrainz |  |
+| 748 | Pretenders | Talk of the Town | 1980 | 167k | musicbrainz |  |
+| 749 | Styx | I'm O.K. | 1978 | 166k | musicbrainz |  |
+| 750 | The J. Geils Band | Just Can't Wait | 1980 | 165k | musicbrainz |  |
+| 751 | Dave Mason | Will You Still Love Me Tomorrow? | 1978 | 165k | musicbrainz |  |
+| 752 | Bad Company | Good Lovin' Gone Bad | 1974 | 165k | musicbrainz |  |
+| 753 | The Vaughan Brothers | Tick Tock | 1990 | 162k | musicbrainz |  |
+| 754 | Bonham | Wait for You | 1989 | 162k | musicbrainz |  |
+| 755 | Robert Palmer | Sailing Shoes | 1974 | 162k | musicbrainz |  |
+| 756 | Styx | I Am The Walrus | 2004 | 161k | musicbrainz |  |
+| 757 | Huey Lewis & The News | Doing It All For My Baby | 1986 | 159k | itunes |  |
+| 758 | The Cars | Shoo Be Doo | 1979 | 157k | musicbrainz |  |
+| 759 | Steely Dan | Green Earrings | 1976 | 156k | musicbrainz |  |
+| 760 | War | Summer | 1976 | 155k | musicbrainz |  |
+| 761 | Chicago | Beginnings | 1969 | 155k | musicbrainz |  |
+| 762 | The Knack | Good Girls Don't | 1979 | 155k | musicbrainz |  |
+| 763 | Stevie Nicks | If Anyone Falls | 1983 | 154k | musicbrainz |  |
+| 764 | Cliff Richard | We Don't Talk Anymore | 1979 | 154k | musicbrainz |  |
+| 765 | Styx | Superstars | 1977 | 154k | musicbrainz |  |
+| 766 | Soul Asylum | Promises Broken | 1995 | 154k | musicbrainz |  |
+| 767 | Dan Fogelberg | Heart Hotels | 1979 | 153k | musicbrainz |  |
+| 768 | Jethro Tull | Living in the Past | 1969 | 152k | musicbrainz |  |
+| 769 | Linda Ronstadt | Just One Look | 1978 | 151k | musicbrainz |  |
+| 770 | Lucky Boys Confusion | Anything, Anything (I'll Give You) | 2006 | 151k | musicbrainz |  |
+| 771 | Billy Joel | This Is the Time | 1986 | 150k | musicbrainz |  |
+| 772 | Chicago | Saturday in the Park | 1972 | 150k | musicbrainz |  |
+| 773 | Huey Lewis & The News | I Want A New Drug | 1983 | 149k | itunes | ⚠️ |
+| 774 | The Cars | Night Spots | 1979 | 149k | musicbrainz |  |
+| 775 | Blue Öyster Cult | R.U. Ready 2 Rock | 1977 | 148k | override | ✏️ |
+| 776 | Henry Lee Summer | I Wish I Had a Girl | 1986 | 147k | musicbrainz |  |
+| 777 | Chicago | Colour My World | 1970 | 147k | musicbrainz |  |
+| 778 | Huey Lewis & The News | Workin For A Livin | 1982 | 147k | itunes |  |
+| 779 | Grateful Dead | Hell in a Bucket | 1983 | 146k | musicbrainz | ⚠️ |
+| 780 | Styx | First Time | 1979 | 145k | musicbrainz |  |
+| 781 | Heart | Even It Up | 1980 | 144k | musicbrainz |  |
+| 782 | Sly & The Family Stone | Sing A Simple Song | 1968 | 144k | itunes | ⚠️ |
+| 783 | Jethro Tull | Skating Away on the Thin Ice of the New Day | 1974 | 143k | musicbrainz |  |
+| 784 | Lee Michaels | Do You Know What I Mean | 1971 | 138k | musicbrainz |  |
+| 785 | Rick Derringer | Rock And Roll, Hoochie Koo | 1973 | 138k | musicbrainz |  |
+| 786 | Styx | Why Me | 1979 | 137k | musicbrainz |  |
+| 787 | Jimmy Buffett | Why Don't We Get Drunk | 1973 | 134k | musicbrainz |  |
+| 788 | Styx | Great White Hope | 1978 | 133k | musicbrainz |  |
+| 789 | The Young Rascals | I've Been Lonely Too Long | 1967 | 132k | musicbrainz |  |
+| 790 | Styx | Pieces Of Eight | 1978 | 131k | musicbrainz |  |
+| 791 | Jackson Browne | For a Rocker | 1983 | 131k | musicbrainz |  |
+| 792 | Gin Blossoms | Allison Road | 1991 | 130k | musicbrainz |  |
+| 793 | Loggins & Messina | Angry Eyes | 1972 | 130k | itunes | ⚠️ |
+| 794 | Styx | Haven't We Been Here Before? | 1983 | 128k | musicbrainz |  |
+| 795 | Loggins & Messina | Sailin' the Wind | 1972 | 127k | deezer | ⚠️ |
+| 796 | The J. Geils Band | I Do | 1977 | 126k | musicbrainz |  |
+| 797 | Tom Petty and the Heartbreakers | Free Girl Now | 1999 | 125k | musicbrainz |  |
+| 798 | Tom Petty and the Heartbreakers | All You Can Carry | 2014 | 124k | musicbrainz |  |
+| 799 | Marc Martel | Take on Me | 2018 | 124k | musicbrainz |  |
+| 800 | The Cars | Since I Held You | 1979 | 124k | musicbrainz |  |
+| 801 | Ricochet | Seven Bridges Road | 2000 | 124k | musicbrainz |  |
+| 802 | Grateful Dead | Estimated Prophet | 1980 | 123k | musicbrainz |  |
+| 803 | Chicago | Make Me Smile | 1970 | 123k | musicbrainz |  |
+| 804 | Traffic | Freedom Rider | 1970 | 122k | musicbrainz |  |
+| 805 | Loggins & Messina | Pathway to Glory | 1972 | 122k | deezer | ⚠️ |
+| 806 | Cheap Trick | If You Want My Love | 1982 | 121k | musicbrainz |  |
+| 807 | Foreigner | Back Where You Belong | 1978 | 120k | musicbrainz |  |
+| 808 | Utopia | The Very Last Time | 1979 | 119k | itunes | ⚠️ |
+| 809 | Toto | Waiting for Your Love | 1982 | 119k | musicbrainz |  |
+| 810 | The Critters | Mr. Dieingly Sad | 1966 | 119k | musicbrainz |  |
+| 811 | Robert Plant | Worse Than Detroit | 1982 | 118k | musicbrainz |  |
+| 812 | Styx | Heavy Metal Poisoning | 1983 | 117k | musicbrainz |  |
+| 813 | Pretenders | Stop Your Sobbing | 1979 | 116k | musicbrainz |  |
+| 814 | The Righteous Brothers | (You're My) Soul And Inspiration | 1966 | 115k | musicbrainz |  |
+| 815 | Alice Cooper | Hello Hooray | 1973 | 115k | musicbrainz |  |
+| 816 | Kenny Loggins | Forever | 1985 | 113k | musicbrainz |  |
+| 817 | Jessie Lee & The Alchemists | You're the one that I want | 2025 | 111k | itunes |  |
+| 818 | Edgar Winter | Let's Get It On | 1971 | 108k | musicbrainz |  |
+| 819 | The Smithereens | Only A Memory | 1988 | 108k | musicbrainz |  |
+| 820 | Billy Joel | Prelude/Angry Young Man | 1976 | 108k | musicbrainz |  |
+| 821 | Thunderclap Newman | Something in the Air | 1969 | 105k | musicbrainz |  |
+| 822 | Grateful Dead | Touch of Grey | 1982 | 104k | musicbrainz | ⚠️ |
+| 823 | Lynyrd Skynyrd | Double Trouble | 1976 | 104k | musicbrainz |  |
+| 824 | Chicago | Questions 67 and 68 | 1969 | 103k | musicbrainz |  |
+| 825 | The J. Geils Band | Must of Got Lost | 1974 | 102k | musicbrainz |  |
+| 826 | Elvis Costello | Veronica | 1989 | 101k | musicbrainz |  |
+| 827 | Kenny Loggins | I Believe In Love | 1977 | 101k | musicbrainz |  |
+| 828 | Matthew Sweet | Evangeline | 1990 | 99k | deezer | ⚠️ |
+| 829 | Boz Scaggs | Breakdown Dead Ahead | 1980 | 98k | musicbrainz |  |
+| 830 | Quarterflash | Find Another Fool | 1981 | 98k | musicbrainz |  |
+| 831 | The Psychedelic Furs | The Ghost In You | 1984 | 96k | musicbrainz |  |
+| 832 | Starcastle | Fountains | 1977 | 95k | musicbrainz |  |
+| 833 | Styx | Lonely Child | 1975 | 95k | musicbrainz |  |
+| 834 | Jackson Browne | Boulevard | 1980 | 91k | musicbrainz |  |
+| 835 | Blue Öyster Cult | We Gotta Get out of This Place | 1978 | 91k | musicbrainz |  |
+| 836 | Traffic | Glad | 1968 | 90k | musicbrainz |  |
+| 837 | Billy Joel | Miami 2017 (I've Seen The Lights Go Out On Broadway) | 2006 | 86k | musicbrainz |  |
+| 838 | Tabitha's Secret / Rob Thomas , Jay Stanley, John Goff, Paul Doucette, Brian Yale | 10 3am (acoustic) (3:45) | 2015 | 83k | deezer | ⚠️ |
+| 839 | Styx | Don't Let It End | 1983 | 82k | musicbrainz |  |
+| 840 | Marc Martel | Don't Stop Me Now | 2018 | 80k | musicbrainz |  |
+| 841 | Delbert McClinton | Giving It Up For Your Love | 1980 | 80k | musicbrainz |  |
+| 842 | The Cars | You Can't Hold on Too Long | 1979 | 79k | musicbrainz |  |
+| 843 | Warren Zevon | Lawyers, Guns and Money | 1978 | 79k | musicbrainz |  |
+| 844 | Orleans | Still the One | 1976 | 77k | musicbrainz |  |
+| 845 | Edgar Winter | Where Would I Be | 1971 | 77k | musicbrainz |  |
+| 846 | Daryl Hall & John Oates | You've Lost That Lovin' Feeling | 1980 | 76k | itunes | ⚠️ |
+| 847 | Martin Briley | Salt In My Tears | 1983 | 75k | musicbrainz | ⚠️ |
+| 848 | The Cars | It's All I Can Do | 1979 | 75k | musicbrainz |  |
+| 849 | Todd Rundgren | Just One Victory | 1973 | 75k | musicbrainz |  |
+| 850 | Loggins & Messina | You Need A Man/ Coming To You | 1972 | 75k | deezer | ⚠️ |
+| 851 | Loggins & Messina | Travelin' Blues | 1973 | 73k | itunes | ⚠️ |
+| 852 | Tom Petty and the Heartbreakers | Insider | 1981 | 70k | musicbrainz | ⚠️ |
+| 853 | Utopia | Jealousy | 1977 | 67k | musicbrainz |  |
+| 854 | Dave Mason | So High (Rock Me Baby and Roll Me Away) | 1977 | 66k | musicbrainz |  |
+| 855 | Gary U.S. Bonds | Out Of Work | 1982 | 64k | itunes | ⚠️ |
+| 856 | Marshall Crenshaw | Mary Anne | 1982 | 59k | musicbrainz |  |
+| 857 | Kenny Loggins | If You Be Wise | 1977 | 56k | musicbrainz |  |
+| 858 | Yes | Rhythm of Love | 1987 | 55k | musicbrainz |  |
+| 859 | Styx | Midnight Ride | 1975 | 53k | musicbrainz |  |
+| 860 | Utopia | The Road to Utopia | 1979 | 53k | itunes | ⚠️ |
+| 861 | Marc Martel | My Way | 2018 | 52k | musicbrainz |  |
+| 862 | Edgar Winter | Good Morning Music | 1971 | 52k | musicbrainz |  |
+| 863 | Gary Wright | Made to Love You | 1975 | 52k | musicbrainz |  |
+| 864 | Soul Survivors | Expressway to Your Heart | 1967 | 52k | musicbrainz |  |
+| 865 | Corey Hart | A Little Love | 1990 | 52k | musicbrainz |  |
+| 866 | Yes | Close to the Edge (I. The Solid Time of Change, II. Total Mass Retain, III. I Get up I Get Down, IV. Seasons of Man) | 1972 | 52k | itunes | ⚠️ |
+| 867 | Chicago | Old Days | 1975 | 51k | musicbrainz |  |
+| 868 | Crosby, Stills & Nash | Marrakesh Express | 1971 | 47k | musicbrainz |  |
+| 869 | Warren Zevon | Johnny Strikes up the Band | 1978 | 41k | musicbrainz |  |
+| 870 | Phish | 2001 | 1993 | 40k | musicbrainz | ⚠️ |
+| 871 | Grateful Dead | Loose Lucy | 1973 | 39k | musicbrainz |  |
+| 872 | Todd Rundgren | The Verb "To Love" | 1976 | 38k | musicbrainz |  |
+| 873 | Billy Joel | Stiletto | 1978 | 37k | musicbrainz |  |
+| 874 | Gary Wright | Feel for Me | 1975 | 37k | musicbrainz |  |
+| 875 | Styx | Build And Destroy | 2025 | 37k | musicbrainz |  |
+| 876 | The Guess Who | Bus Rider | 1970 | 36k | musicbrainz |  |
+| 877 | Harpers Bizarre | 59th Street Bridge Song | 1967 | 34k | musicbrainz |  |
+| 878 | Utopia | Singring and the Glass Guitar (An Electrified) | 1977 | 33k | musicbrainz |  |
+| 879 | Heatwave | Boogie Nights | 1976 | 32k | musicbrainz |  |
+| 880 | Grateful Dead | Throwing Stones | 1988 | 32k | musicbrainz |  |
+| 881 | The Gregg Allman Band | I'm No Angel | 1987 | 31k | musicbrainz |  |
+| 882 | Gunhill Road | Back When My Hair Was Short | 1972 | 31k | musicbrainz |  |
+| 883 | Stephen Kellogg And The Sixers | Start The Day Early | 2005 | 30k | musicbrainz |  |
+| 884 | Utopia | Just One Victory | 1975 | 28k | musicbrainz |  |
+| 885 | Marc Martel | Let Me Entertain You (feat. Warren Huart, Jamie Humphries, Tony Franklin, Steve Maggiora & Pete Riley) | 2021 | 26k | itunes |  |
+| 886 | Styx | Queen Of Spades | 1978 | 26k | musicbrainz |  |
+| 887 | Wendy Waldman | Long Hot Summer Nights | 1978 | 25k | musicbrainz |  |
+| 888 | ZZ Top | Cheap Sunglasses | 1979 | 25k | musicbrainz |  |
+| 889 | Grateful Dead | When Push Comes to Shove | 1987 | 25k | musicbrainz |  |
+| 890 | The Byrds | You Showed Me | 1969 | 25k | musicbrainz |  |
+| 891 | Marc Martel | God Only Knows | 2018 | 23k | musicbrainz |  |
+| 892 | Phish | While My Guitar Gently Weeps | 1994 | 18k | musicbrainz |  |
+| 893 | Jamie and the Guarded Heart | The Breakup Song | 2023 | 15k | itunes |  |
+| 894 | Grateful Dead | Don't Ease Me In | 1966 | 13k | musicbrainz | ⚠️ |

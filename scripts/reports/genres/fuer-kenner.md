@@ -1,6 +1,6 @@
 # für kenner — 713 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 17 · sorted by Deezer popularity (Rank).
 
@@ -13,7 +13,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 3 | Def Leppard | Hysteria | 1987 | 669k | musicbrainz |  |
 | 4 | Queen | Princes Of The Universe | 1986 | 659k | musicbrainz |  |
 | 5 | Madonna | Love Profusion | 2003 | 651k | musicbrainz |  |
-| 6 | Prince | Cream | 1991 | 622k | musicbrainz |  |
+| 6 | Prince | Cream | 1991 | 622k | override | ✏️ |
 | 7 | Queen | '39 | 1975 | 598k | musicbrainz |  |
 | 8 | U2 | Discotheque | 1992 | 589k | musicbrainz |  |
 | 9 | Queen | Hammer to Fall | 1984 | 584k | musicbrainz |  |
@@ -312,72 +312,72 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 302 | Prince | Private Joy | 1981 | 253k | musicbrainz |  |
 | 303 | Depeche Mode | Poison Heart | 2017 | 253k | musicbrainz |  |
 | 304 | Madonna | Bad Girl | 1992 | 253k | musicbrainz |  |
-| 305 | The Smiths | Stretch out and Wait | 1985 | 252k | musicbrainz |  |
-| 306 | Prince | Colonized Mind | 2009 | 252k | musicbrainz |  |
-| 307 | Elton John | My Father's Gun | 1970 | 252k | musicbrainz |  |
-| 308 | R.E.M. | The Lifting | 2001 | 252k | musicbrainz |  |
-| 309 | The Smiths | Girl Afraid | 1984 | 251k | musicbrainz |  |
-| 310 | R.E.M. | Leave | 1996 | 250k | musicbrainz |  |
-| 311 | Smif-N-Wessun | Stand Strong | 1995 | 249k | musicbrainz |  |
-| 312 | Depeche Mode | It Doesn't Matter | 1984 | 248k | musicbrainz |  |
-| 313 | Depeche Mode | More Than a Party | 1983 | 248k | musicbrainz |  |
-| 314 | U2 | Acrobat | 1991 | 248k | musicbrainz |  |
-| 315 | Orchestral Manoeuvres in the Dark | Tesla Girls | 1984 | 246k | musicbrainz |  |
-| 316 | Patti Smith | Free Money | 1975 | 246k | musicbrainz |  |
-| 317 | The Tubes | White Punks On Dope | 1975 | 245k | musicbrainz |  |
-| 318 | The Beatles | Everybody's Got Something To Hide Except Me And My Monkey | 1968 | 243k | musicbrainz |  |
-| 319 | Prince | If I Was Your Girlfriend | 1987 | 242k | musicbrainz |  |
-| 320 | Rotting Christ | Κατά τον Δαίμονα του Ἐαυτοὗ (Kata Ton Demona Eaftou) | 2006 | 242k | itunes | ⚠️ |
-| 321 | The Smiths | Sweet and Tender Hooligan | 1986 | 241k | musicbrainz |  |
-| 322 | Journey | Stone in Love | 1981 | 241k | musicbrainz |  |
-| 323 | Prince | Somewhere Here On Earth | 2007 | 239k | musicbrainz |  |
-| 324 | The Smiths | These Things Take Time | 1983 | 238k | musicbrainz |  |
-| 325 | Pig Destroyer | Trojan Whore | 2001 | 238k | musicbrainz |  |
-| 326 | The Bus Boys | Cleanin' Up the Town | 1984 | 237k | musicbrainz |  |
-| 327 | Falco | America | 1985 | 237k | musicbrainz |  |
-| 328 | The Go-Go's | This Town | 1981 | 237k | itunes | ⚠️ |
-| 329 | David Bowie | Strangers When We Meet | 1993 | 236k | musicbrainz |  |
-| 330 | Jimi Hendrix | Dolly Dagger | 1971 | 236k | musicbrainz |  |
-| 331 | Prince | Wonderful Ass | 1990 | 235k | musicbrainz |  |
-| 332 | XTC | Helicopter | 1979 | 234k | musicbrainz |  |
-| 333 | Depeche Mode | Dressed In Black | 1986 | 233k | musicbrainz |  |
-| 334 | R.E.M. | Be Mine | 1996 | 232k | musicbrainz |  |
-| 335 | Blue Öyster Cult | Career of Evil | 1974 | 232k | musicbrainz |  |
-| 336 | Cannibal Corpse | Red Before Black | 2017 | 231k | musicbrainz |  |
-| 337 | Baroness | Isak | 2007 | 230k | musicbrainz |  |
-| 338 | Mobb Deep | Allustrious | 1999 | 230k | musicbrainz |  |
-| 339 | Eurythmics | I've Got An Angel | 1983 | 230k | musicbrainz |  |
-| 340 | R.E.M. | Airportman | 1998 | 228k | musicbrainz |  |
-| 341 | Depeche Mode | I Want It All | 2005 | 227k | musicbrainz |  |
-| 342 | Fugees | Some Seek Stardom | 1994 | 227k | musicbrainz |  |
-| 343 | Depeche Mode | The Bottom Line | 1997 | 227k | musicbrainz |  |
-| 344 | Prince | The Morning Papers | 1992 | 227k | musicbrainz |  |
-| 345 | Rush | Prime Mover | 1987 | 226k | musicbrainz |  |
-| 346 | Madonna | Crazy | 1985 | 226k | musicbrainz | ⚠️ |
-| 347 | Madonna | Has to Be | 1994 | 225k | musicbrainz | ⚠️ |
-| 348 | The Rolling Stones | Live With Me | 1969 | 224k | musicbrainz |  |
-| 349 | Prince | 17 Days | 1984 | 224k | musicbrainz |  |
-| 350 | R.E.M. | Country Feedback | 1991 | 224k | musicbrainz |  |
-| 351 | Red Fang | Malverde | 2008 | 223k | musicbrainz | ⚠️ |
-| 352 | The Cure | Apart | 1992 | 223k | musicbrainz |  |
-| 353 | The Sisters of Mercy | Floorshow | 1982 | 222k | musicbrainz |  |
-| 354 | Dark Funeral | Goddess of Sodomy | 2001 | 222k | musicbrainz |  |
-| 355 | R.E.M. | The Flowers Of Guatemala | 1986 | 222k | musicbrainz |  |
-| 356 | The Psychedelic Furs | Sister Europe | 1980 | 221k | musicbrainz |  |
-| 357 | Madonna | Secret Garden | 1992 | 220k | musicbrainz |  |
-| 358 | Elton John | Elderberry Wine | 1972 | 219k | musicbrainz |  |
-| 359 | Busta Rhymes | When Disaster Strikes | 1997 | 219k | musicbrainz |  |
-| 360 | Jeff Beck | Going Down | 1972 | 219k | musicbrainz |  |
-| 361 | Elton John | The King Must Die | 1970 | 218k | musicbrainz |  |
-| 362 | Bachman-Turner Overdrive | Roll On Down The Highway | 1974 | 218k | musicbrainz |  |
-| 363 | Elton John | Teacher I Need You | 1973 | 218k | musicbrainz |  |
-| 364 | Madonna | You Must Love Me | 1996 | 218k | musicbrainz |  |
-| 365 | Prince | Slow Love | 1987 | 217k | musicbrainz |  |
-| 366 | The Jam | Precious | 1982 | 214k | musicbrainz |  |
-| 367 | The Clash | Brand New Cadillac | 1979 | 214k | musicbrainz |  |
-| 368 | The Smiths | Oscillate Wildly | 1985 | 213k | musicbrainz |  |
-| 369 | Joe Walsh | Turn To Stone | 1972 | 213k | musicbrainz |  |
-| 370 | Prince | I Can't Make U Love Me | 1996 | 212k | musicbrainz |  |
+| 305 | Prince | I Can't Make U Love Me | 1996 | 253k | musicbrainz |  |
+| 306 | The Smiths | Stretch out and Wait | 1985 | 252k | musicbrainz |  |
+| 307 | Prince | Colonized Mind | 2009 | 252k | musicbrainz |  |
+| 308 | Elton John | My Father's Gun | 1970 | 252k | musicbrainz |  |
+| 309 | R.E.M. | The Lifting | 2001 | 252k | musicbrainz |  |
+| 310 | The Smiths | Girl Afraid | 1984 | 251k | musicbrainz |  |
+| 311 | R.E.M. | Leave | 1996 | 250k | musicbrainz |  |
+| 312 | Smif-N-Wessun | Stand Strong | 1995 | 249k | musicbrainz |  |
+| 313 | Depeche Mode | It Doesn't Matter | 1984 | 248k | musicbrainz |  |
+| 314 | Depeche Mode | More Than a Party | 1983 | 248k | musicbrainz |  |
+| 315 | U2 | Acrobat | 1991 | 248k | musicbrainz |  |
+| 316 | Orchestral Manoeuvres in the Dark | Tesla Girls | 1984 | 246k | musicbrainz |  |
+| 317 | Patti Smith | Free Money | 1975 | 246k | musicbrainz |  |
+| 318 | The Tubes | White Punks On Dope | 1975 | 245k | musicbrainz |  |
+| 319 | The Beatles | Everybody's Got Something To Hide Except Me And My Monkey | 1968 | 243k | musicbrainz |  |
+| 320 | Prince | If I Was Your Girlfriend | 1987 | 242k | musicbrainz |  |
+| 321 | Rotting Christ | Κατά τον Δαίμονα του Ἐαυτοὗ (Kata Ton Demona Eaftou) | 2006 | 242k | itunes | ⚠️ |
+| 322 | The Smiths | Sweet and Tender Hooligan | 1986 | 241k | musicbrainz |  |
+| 323 | Journey | Stone in Love | 1981 | 241k | musicbrainz |  |
+| 324 | Prince | Somewhere Here On Earth | 2007 | 239k | musicbrainz |  |
+| 325 | The Smiths | These Things Take Time | 1983 | 238k | musicbrainz |  |
+| 326 | Pig Destroyer | Trojan Whore | 2001 | 238k | musicbrainz |  |
+| 327 | The Bus Boys | Cleanin' Up the Town | 1984 | 237k | musicbrainz |  |
+| 328 | Falco | America | 1985 | 237k | musicbrainz |  |
+| 329 | The Go-Go's | This Town | 1981 | 237k | itunes | ⚠️ |
+| 330 | David Bowie | Strangers When We Meet | 1993 | 236k | musicbrainz |  |
+| 331 | Jimi Hendrix | Dolly Dagger | 1971 | 236k | musicbrainz |  |
+| 332 | Prince | Wonderful Ass | 1990 | 235k | musicbrainz |  |
+| 333 | XTC | Helicopter | 1979 | 234k | musicbrainz |  |
+| 334 | Depeche Mode | Dressed In Black | 1986 | 233k | musicbrainz |  |
+| 335 | R.E.M. | Be Mine | 1996 | 232k | musicbrainz |  |
+| 336 | Blue Öyster Cult | Career of Evil | 1974 | 232k | musicbrainz |  |
+| 337 | Cannibal Corpse | Red Before Black | 2017 | 231k | musicbrainz |  |
+| 338 | Baroness | Isak | 2007 | 230k | musicbrainz |  |
+| 339 | Mobb Deep | Allustrious | 1999 | 230k | musicbrainz |  |
+| 340 | Eurythmics | I've Got An Angel | 1983 | 230k | musicbrainz |  |
+| 341 | R.E.M. | Airportman | 1998 | 228k | musicbrainz |  |
+| 342 | Depeche Mode | I Want It All | 2005 | 227k | musicbrainz |  |
+| 343 | Fugees | Some Seek Stardom | 1994 | 227k | musicbrainz |  |
+| 344 | Depeche Mode | The Bottom Line | 1997 | 227k | musicbrainz |  |
+| 345 | Prince | The Morning Papers | 1992 | 227k | musicbrainz |  |
+| 346 | Rush | Prime Mover | 1987 | 226k | musicbrainz |  |
+| 347 | Madonna | Crazy | 1985 | 226k | musicbrainz | ⚠️ |
+| 348 | Madonna | Has to Be | 1994 | 225k | musicbrainz | ⚠️ |
+| 349 | The Rolling Stones | Live With Me | 1969 | 224k | musicbrainz |  |
+| 350 | Prince | 17 Days | 1984 | 224k | musicbrainz |  |
+| 351 | R.E.M. | Country Feedback | 1991 | 224k | musicbrainz |  |
+| 352 | Red Fang | Malverde | 2008 | 223k | musicbrainz | ⚠️ |
+| 353 | The Cure | Apart | 1992 | 223k | musicbrainz |  |
+| 354 | The Sisters of Mercy | Floorshow | 1982 | 222k | musicbrainz |  |
+| 355 | Dark Funeral | Goddess of Sodomy | 2001 | 222k | musicbrainz |  |
+| 356 | R.E.M. | The Flowers Of Guatemala | 1986 | 222k | musicbrainz |  |
+| 357 | The Psychedelic Furs | Sister Europe | 1980 | 221k | musicbrainz |  |
+| 358 | Madonna | Secret Garden | 1992 | 220k | musicbrainz |  |
+| 359 | Elton John | Elderberry Wine | 1972 | 219k | musicbrainz |  |
+| 360 | Busta Rhymes | When Disaster Strikes | 1997 | 219k | musicbrainz |  |
+| 361 | Jeff Beck | Going Down | 1972 | 219k | musicbrainz |  |
+| 362 | Elton John | The King Must Die | 1970 | 218k | musicbrainz |  |
+| 363 | Bachman-Turner Overdrive | Roll On Down The Highway | 1974 | 218k | musicbrainz |  |
+| 364 | Elton John | Teacher I Need You | 1973 | 218k | musicbrainz |  |
+| 365 | Madonna | You Must Love Me | 1996 | 218k | musicbrainz |  |
+| 366 | Prince | Slow Love | 1987 | 217k | musicbrainz |  |
+| 367 | The Jam | Precious | 1982 | 214k | musicbrainz |  |
+| 368 | The Clash | Brand New Cadillac | 1979 | 214k | musicbrainz |  |
+| 369 | The Smiths | Oscillate Wildly | 1985 | 213k | musicbrainz |  |
+| 370 | Joe Walsh | Turn To Stone | 1972 | 213k | musicbrainz |  |
 | 371 | Mastodon | Divinations | 2009 | 212k | musicbrainz |  |
 | 372 | Fatlip | Today's Your Day (Wachagonedu?) (feat. Chali 2na) | 2005 | 212k | itunes | ⚠️ |
 | 373 | The Cure | Shiver And Shake | 1987 | 212k | musicbrainz |  |
@@ -506,26 +506,26 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 496 | Morbid Angel | Piles Of Little Arms | 2017 | 150k | musicbrainz |  |
 | 497 | Method Man | Meth Vs. Chef | 1994 | 150k | musicbrainz |  |
 | 498 | Prince | Valentina | 2009 | 150k | musicbrainz |  |
-| 499 | The Smiths | Is It Really so Strange? (John Peel session, 12/2/86) | 1987 | 149k | itunes | ⚠️ |
-| 500 | Unearth | This Glorious Nightmare | 2005 | 149k | musicbrainz |  |
-| 501 | Elton John | Grow Some Funk Of Your Own | 1975 | 147k | musicbrainz |  |
-| 502 | Delaney & Bonnie | Piece Of My Heart | 1969 | 145k | itunes | ⚠️ |
-| 503 | Prince | Dreamer | 2009 | 145k | musicbrainz |  |
-| 504 | Prince | Don't Play Me | 1997 | 145k | musicbrainz |  |
-| 505 | The Smiths | Girlfriend in a Coma | 1987 | 144k | musicbrainz |  |
-| 506 | Steve Lukather | Hate Everything About U | 1997 | 143k | musicbrainz |  |
-| 507 | The Moody Blues | The Story In Your Eyes | 1971 | 143k | musicbrainz |  |
-| 508 | Blood, Sweat & Tears | Lucretia Mac Evil | 1969 | 143k | itunes | ⚠️ |
-| 509 | Blondie | Fade Away And Radiate | 1978 | 143k | musicbrainz |  |
-| 510 | Prince | Prettyman | 1999 | 143k | musicbrainz |  |
-| 511 | John Mellencamp | Small Paradise | 1979 | 142k | itunes | ⚠️ |
-| 512 | Beastie Boys | Rhyme The Rhyme Well | 2004 | 142k | musicbrainz |  |
-| 513 | Outkast | Funkin' Around | 2001 | 141k | musicbrainz |  |
-| 514 | The Jam | Billy Hunt | 1978 | 141k | musicbrainz |  |
-| 515 | The Black Dahlia Murder | As Good as Dead | 2017 | 141k | musicbrainz |  |
-| 516 | Q-Tip | Do It, See It, Be It | 1999 | 140k | musicbrainz |  |
-| 517 | The Clash | Hitsville U.K. | 1980 | 139k | musicbrainz |  |
-| 518 | Mekons | Never Been In A Riot | 1978 | 139k | musicbrainz |  |
+| 499 | Black Breath | Doomed | 2012 | 149k | musicbrainz |  |
+| 500 | The Smiths | Is It Really so Strange? (John Peel session, 12/2/86) | 1987 | 149k | itunes | ⚠️ |
+| 501 | Unearth | This Glorious Nightmare | 2005 | 149k | musicbrainz |  |
+| 502 | Elton John | Grow Some Funk Of Your Own | 1975 | 147k | musicbrainz |  |
+| 503 | Delaney & Bonnie | Piece Of My Heart | 1969 | 145k | itunes | ⚠️ |
+| 504 | Prince | Dreamer | 2009 | 145k | musicbrainz |  |
+| 505 | Prince | Don't Play Me | 1997 | 145k | musicbrainz |  |
+| 506 | The Smiths | Girlfriend in a Coma | 1987 | 144k | musicbrainz |  |
+| 507 | Steve Lukather | Hate Everything About U | 1997 | 143k | musicbrainz |  |
+| 508 | The Moody Blues | The Story In Your Eyes | 1971 | 143k | musicbrainz |  |
+| 509 | Blood, Sweat & Tears | Lucretia Mac Evil | 1969 | 143k | itunes | ⚠️ |
+| 510 | Blondie | Fade Away And Radiate | 1978 | 143k | musicbrainz |  |
+| 511 | Prince | Prettyman | 1999 | 143k | musicbrainz |  |
+| 512 | John Mellencamp | Small Paradise | 1979 | 142k | itunes | ⚠️ |
+| 513 | Beastie Boys | Rhyme The Rhyme Well | 2004 | 142k | musicbrainz |  |
+| 514 | Outkast | Funkin' Around | 2001 | 141k | musicbrainz |  |
+| 515 | The Jam | Billy Hunt | 1978 | 141k | musicbrainz |  |
+| 516 | The Black Dahlia Murder | As Good as Dead | 2017 | 141k | musicbrainz |  |
+| 517 | Q-Tip | Do It, See It, Be It | 1999 | 140k | musicbrainz |  |
+| 518 | The Clash | Hitsville U.K. | 1980 | 139k | musicbrainz |  |
 | 519 | Scritti Politti | The "Sweetest Girl" | 1981 | 139k | musicbrainz |  |
 | 520 | Dilated Peoples | Ear Drums Pop | 2000 | 139k | musicbrainz |  |
 | 521 | Prince | Shy | 1995 | 139k | musicbrainz |  |
@@ -545,126 +545,126 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 535 | Watain | De Profundis | 2013 | 126k | musicbrainz |  |
 | 536 | The Smiths | I Keep Mine Hidden | 1987 | 125k | musicbrainz |  |
 | 537 | R.E.M. | Disturbance At The Heron House | 1987 | 124k | musicbrainz |  |
-| 538 | Blue Cheer | Pilot | 1970 | 123k | musicbrainz |  |
-| 539 | Echo and the Bunnymen | Monkeys | 1979 | 123k | musicbrainz |  |
-| 540 | R.E.M. | Wendell Gee | 1985 | 123k | musicbrainz |  |
-| 541 | Bathory | Winterblot | 2002 | 123k | itunes |  |
-| 542 | The Names | Nightshift | 1991 | 122k | musicbrainz |  |
-| 543 | R.E.M. | Moral Kiosk | 1983 | 121k | musicbrainz |  |
-| 544 | Wormrot | Fallen Into Disuse | 2016 | 120k | musicbrainz |  |
-| 545 | The Creatures | Mad Eyed Screamer | 1981 | 120k | musicbrainz |  |
-| 546 | David Bowie | Time Will Crawl | 1987 | 119k | musicbrainz |  |
-| 547 | Gang of Four | Ether | 1979 | 119k | musicbrainz |  |
-| 548 | The Smiths | Meat Is Murder | 1985 | 118k | musicbrainz |  |
-| 549 | Sonic's Rendezvous Band | City Slang (The Best Stuff You Havent Heard) | 2006 | 117k | itunes | ⚠️ |
-| 550 | Prince | Friend, Lover, Sister, Mother/Wife | 1996 | 117k | musicbrainz |  |
-| 551 | Prince | Dionne | 1997 | 116k | musicbrainz |  |
-| 552 | Prince | International Lover | 1982 | 115k | musicbrainz |  |
-| 553 | Misfits | Halloween | 1981 | 115k | musicbrainz | ⚠️ |
-| 554 | The Cure | The 13th | 1996 | 115k | musicbrainz |  |
-| 555 | Prince | Sea of Everything | 2010 | 115k | musicbrainz |  |
-| 556 | The Smiths | The Draize Train | 1986 | 114k | musicbrainz |  |
-| 557 | The Smiths | Unloveable | 1986 | 114k | musicbrainz |  |
-| 558 | Echo and the Bunnymen | Crocodiles | 1980 | 114k | musicbrainz |  |
-| 559 | Gang Starr | Above The Clouds | 1998 | 114k | musicbrainz |  |
-| 560 | Prince | Future Soul Song | 2010 | 113k | musicbrainz |  |
-| 561 | The Teardrop Explodes | Thief Of Baghdad | 1980 | 113k | musicbrainz |  |
-| 562 | R.E.M. | Feeling Gravitys Pull | 1985 | 113k | musicbrainz |  |
-| 563 | XTC | Life Begins At The Hop | 1979 | 113k | musicbrainz |  |
-| 564 | Scritti Politti | Hypnotize | 1984 | 112k | musicbrainz |  |
-| 565 | Entombed | Crawl | 1990 | 112k | musicbrainz |  |
-| 566 | The Dream Syndicate | Tell Me When It's Over | 1982 | 112k | musicbrainz |  |
-| 567 | Prince | Moonbeam Levels | 1991 | 111k | musicbrainz |  |
-| 568 | Spizzenergi | Soldier Soldier | 1979 | 111k | musicbrainz |  |
-| 569 | Mott the Hoople | All the Way from Memphis | 1973 | 110k | musicbrainz |  |
-| 570 | Prince | 2morrow | 1995 | 110k | musicbrainz | ⚠️ |
-| 571 | Prince | Mr. Goodnight | 2007 | 110k | musicbrainz |  |
-| 572 | Cradle of Filth | Lord Abortion | 2000 | 109k | musicbrainz |  |
-| 573 | The Smiths | London | 1983 | 109k | musicbrainz | ⚠️ |
-| 574 | Japan | All Tomorrow's Parties | 1979 | 109k | musicbrainz |  |
-| 575 | Ludacris | Hip Hop Quotables | 2003 | 108k | musicbrainz |  |
-| 576 | Blondie | Union City Blue | 1979 | 107k | musicbrainz |  |
-| 577 | Prince | Right the Wrong | 1996 | 107k | musicbrainz |  |
-| 578 | The Smiths | Golden Lights | 1986 | 106k | musicbrainz |  |
-| 579 | Buzzcocks | Nostalgia | 1978 | 106k | musicbrainz |  |
-| 580 | Onyx | Da Nex Niguz | 1993 | 106k | musicbrainz | ⚠️ |
-| 581 | R.E.M. | Perfect Circle | 1983 | 105k | musicbrainz |  |
-| 582 | Icicle Works | Love Is A Wonderful Colour | 1983 | 104k | musicbrainz | ⚠️ |
-| 583 | Big Country | Fragile Thing | 1999 | 104k | musicbrainz |  |
-| 584 | ABC | How To Be A Millionaire | 1984 | 104k | musicbrainz |  |
-| 585 | Prince | The Other Side of the Pillow | 1997 | 103k | musicbrainz |  |
-| 586 | Prince | Lavaux | 2010 | 102k | musicbrainz |  |
-| 587 | New Order | Truth | 1981 | 102k | musicbrainz |  |
-| 588 | Nice & Smooth | Return Of The Hip Hop Freaks | 1994 | 102k | itunes | ⚠️ |
-| 589 | New Order | Jetstream | 1994 | 100k | musicbrainz | ⚠️ |
-| 590 | Skeletonwitch | This Evil Embrace | 2013 | 98k | musicbrainz |  |
-| 591 | ALL PIGS MUST DIE | Hostage Animal | 2017 | 98k | musicbrainz |  |
-| 592 | Elton John | Hey Ahab | 2010 | 98k | musicbrainz |  |
-| 593 | Prince | So Far, So Pleased (feat. Gwen Stefani) | 1999 | 97k | itunes |  |
-| 594 | Moby Grape | Omaha | 1967 | 97k | musicbrainz |  |
-| 595 | Death Angel | Confused | 1988 | 97k | musicbrainz |  |
-| 596 | Billy Squier | She's A Runner | 1982 | 96k | musicbrainz |  |
-| 597 | Adam & The Ants | Zerøx | 1980 | 96k | itunes | ⚠️ |
-| 598 | Cheap Trick | Taxman, Mr. Thief | 1977 | 95k | musicbrainz |  |
-| 599 | Code Orange | No One Is Untouchable | 2017 | 95k | musicbrainz |  |
-| 600 | JAY Z | This Life Forever | 1999 | 93k | musicbrainz |  |
-| 601 | The Smiths | Handsome Devil | 1983 | 93k | musicbrainz |  |
-| 602 | Heaven 17 | Play To Win | 1981 | 92k | musicbrainz |  |
-| 603 | Wire | 12XU | 1981 | 92k | musicbrainz |  |
-| 604 | The Blow Monkeys | Wicked Ways | 1986 | 91k | musicbrainz |  |
-| 605 | David Bowie | Lady Stardust | 1972 | 91k | musicbrainz |  |
-| 606 | Revocation | Madness Opus | 2014 | 91k | musicbrainz |  |
-| 607 | Elton John | There's No Tomorrow | 2010 | 91k | musicbrainz |  |
-| 608 | The Raincoats | In Love | 1979 | 91k | musicbrainz |  |
-| 609 | Canibus | 100 Bars | 2000 | 89k | musicbrainz |  |
-| 610 | Darkthrone | The Key is Inside the Wall | 2019 | 88k | musicbrainz |  |
-| 611 | R.E.M. | Toys In The Attic | 1986 | 87k | musicbrainz |  |
-| 612 | The Smiths | Jeane | 1983 | 87k | musicbrainz |  |
-| 613 | Ultravox | The Man Who Dies Everyday | 1977 | 87k | musicbrainz |  |
-| 614 | T.I. | Prayin For Help | 2004 | 87k | musicbrainz |  |
-| 615 | The Bluebells | Cath | 1983 | 86k | musicbrainz |  |
-| 616 | Mental As Anything | If You Leave Me Can I Come Too? | 1981 | 84k | musicbrainz |  |
-| 617 | The Fall | Fiery Jack (Bonus Track) | 1980 | 84k | itunes | ⚠️ |
-| 618 | Toxic Holocaust | Rat Eater | 2013 | 82k | musicbrainz |  |
-| 619 | Mystikal | Neck Uv Da Woods (feat. Outkast) | 1999 | 79k | itunes | ⚠️ |
-| 620 | Prince | Zannalee | 1993 | 77k | musicbrainz |  |
-| 621 | The Only Ones | Peter And The Pets | 1977 | 74k | musicbrainz |  |
-| 622 | Modern English | Smiles And Laughter | 1981 | 74k | musicbrainz |  |
-| 623 | Saigon | Pain in My Life (feat. Trey Songz) | 2006 | 74k | deezer | ⚠️ |
-| 624 | The Smiths | Work Is a Four-Letter Word | 1987 | 74k | musicbrainz |  |
-| 625 | Elton John | Leather Jackets | 1986 | 74k | musicbrainz |  |
-| 626 | Cream | Those Were The Days | 1968 | 72k | musicbrainz |  |
-| 627 | Big Country | Where The Rose Is Sown | 1984 | 71k | musicbrainz |  |
-| 628 | Wang Chung | Don't Be My Enemy | 1983 | 71k | musicbrainz |  |
-| 629 | Prong | Contradictions | 1991 | 70k | musicbrainz |  |
-| 630 | Pallbearer | Given To The Grave | 2012 | 70k | musicbrainz |  |
-| 631 | Magazine | My Mind Ain't So Open | 1978 | 70k | musicbrainz |  |
-| 632 | Six Feet Under | Exploratory Homicide | 2017 | 69k | musicbrainz |  |
-| 633 | Ultravox | The Wild, The Beautiful & The Damned | 1977 | 69k | itunes | ⚠️ |
-| 634 | The Replacements | Kids Don't Follow | 1982 | 69k | musicbrainz |  |
-| 635 | Lene Lovich | It's You, Only You (Mein Schmerz) | 1982 | 69k | musicbrainz |  |
-| 636 | A Certain Ratio | Forced Laugh | 1981 | 68k | musicbrainz |  |
-| 637 | Depeche Mode | Surrender | 1998 | 67k | musicbrainz |  |
-| 638 | Carnifex | Last Words | 2014 | 67k | musicbrainz |  |
-| 639 | Mayhem | Fall of Serephs | 1997 | 66k | itunes | ⚠️ |
-| 640 | Jefferson Airplane | Crown of Creation | 1968 | 66k | musicbrainz |  |
-| 641 | Marillion | Rich | 1999 | 66k | musicbrainz |  |
-| 642 | O.C. | Bonafide (feat. Jay-Z) (Bonus Track) | 2015 | 65k | deezer | ⚠️ |
-| 643 | KRS-One | Wannabemceez (feat. Mad Lion) | 1995 | 65k | itunes |  |
-| 644 | Napalm Death | Dear Slum Landlord ... | 2015 | 65k | itunes |  |
-| 645 | Gorguts | Enemies of Compassion | 2013 | 65k | musicbrainz |  |
-| 646 | Styx | Miss America | 1977 | 65k | musicbrainz |  |
-| 647 | Crowbar | The Enemy Beside You | 2016 | 65k | musicbrainz |  |
-| 648 | The Psychedelic Furs | Into You Like a Train | 1981 | 64k | musicbrainz |  |
-| 649 | Theatre of Hate | Do You Believe In The Westworld | 2006 | 64k | deezer | ⚠️ |
-| 650 | Enchant | Colors Fade | 2000 | 64k | musicbrainz |  |
-| 651 | Spandau Ballet | Paint Me Down | 1981 | 63k | musicbrainz |  |
-| 652 | David Johansen | Cool Metro | 1978 | 62k | musicbrainz |  |
-| 653 | David Bowie | Black Country Rock | 1970 | 61k | musicbrainz |  |
-| 654 | Pete Rock | 1mc 1dj | 2004 | 60k | deezer | ⚠️ |
-| 655 | Sacred Reich | Pressure | 1993 | 59k | musicbrainz |  |
-| 656 | Culture Club | Unfortunate Thing | 1984 | 58k | musicbrainz |  |
-| 657 | Masta Ace | The Classes | 2001 | 58k | musicbrainz |  |
+| 538 | Crowbar | The Enemy Beside You | 2016 | 124k | musicbrainz |  |
+| 539 | Blue Cheer | Pilot | 1970 | 123k | musicbrainz |  |
+| 540 | Echo and the Bunnymen | Monkeys | 1979 | 123k | musicbrainz |  |
+| 541 | R.E.M. | Wendell Gee | 1985 | 123k | musicbrainz |  |
+| 542 | Bathory | Winterblot | 2002 | 123k | itunes |  |
+| 543 | The Names | Nightshift | 1991 | 122k | musicbrainz |  |
+| 544 | R.E.M. | Moral Kiosk | 1983 | 121k | musicbrainz |  |
+| 545 | Wormrot | Fallen Into Disuse | 2016 | 120k | musicbrainz |  |
+| 546 | The Creatures | Mad Eyed Screamer | 1981 | 120k | musicbrainz |  |
+| 547 | David Bowie | Time Will Crawl | 1987 | 119k | musicbrainz |  |
+| 548 | Gang of Four | Ether | 1979 | 119k | musicbrainz |  |
+| 549 | The Smiths | Meat Is Murder | 1985 | 118k | musicbrainz |  |
+| 550 | Sonic's Rendezvous Band | City Slang (The Best Stuff You Havent Heard) | 2006 | 117k | itunes | ⚠️ |
+| 551 | Prince | Friend, Lover, Sister, Mother/Wife | 1996 | 117k | musicbrainz |  |
+| 552 | Prince | Dionne | 1997 | 116k | musicbrainz |  |
+| 553 | Prince | International Lover | 1982 | 115k | musicbrainz |  |
+| 554 | Misfits | Halloween | 1981 | 115k | musicbrainz | ⚠️ |
+| 555 | The Cure | The 13th | 1996 | 115k | musicbrainz |  |
+| 556 | Prince | Sea of Everything | 2010 | 115k | musicbrainz |  |
+| 557 | The Smiths | The Draize Train | 1986 | 114k | musicbrainz |  |
+| 558 | The Smiths | Unloveable | 1986 | 114k | musicbrainz |  |
+| 559 | Echo and the Bunnymen | Crocodiles | 1980 | 114k | musicbrainz |  |
+| 560 | Gang Starr | Above The Clouds | 1998 | 114k | musicbrainz |  |
+| 561 | Prince | Future Soul Song | 2010 | 113k | musicbrainz |  |
+| 562 | The Teardrop Explodes | Thief Of Baghdad | 1980 | 113k | musicbrainz |  |
+| 563 | R.E.M. | Feeling Gravitys Pull | 1985 | 113k | musicbrainz |  |
+| 564 | XTC | Life Begins At The Hop | 1979 | 113k | musicbrainz |  |
+| 565 | Scritti Politti | Hypnotize | 1984 | 112k | musicbrainz |  |
+| 566 | Entombed | Crawl | 1990 | 112k | musicbrainz |  |
+| 567 | The Dream Syndicate | Tell Me When It's Over | 1982 | 112k | musicbrainz |  |
+| 568 | Prince | Moonbeam Levels | 1991 | 111k | musicbrainz |  |
+| 569 | Spizzenergi | Soldier Soldier | 1979 | 111k | musicbrainz |  |
+| 570 | Mott the Hoople | All the Way from Memphis | 1973 | 110k | musicbrainz |  |
+| 571 | Prince | 2morrow | 1995 | 110k | musicbrainz | ⚠️ |
+| 572 | Prince | Mr. Goodnight | 2007 | 110k | musicbrainz |  |
+| 573 | Cradle of Filth | Lord Abortion | 2000 | 109k | musicbrainz |  |
+| 574 | The Smiths | London | 1983 | 109k | musicbrainz | ⚠️ |
+| 575 | Japan | All Tomorrow's Parties | 1979 | 109k | musicbrainz |  |
+| 576 | Ludacris | Hip Hop Quotables | 2003 | 108k | musicbrainz |  |
+| 577 | Blondie | Union City Blue | 1979 | 107k | musicbrainz |  |
+| 578 | Prince | Right the Wrong | 1996 | 107k | musicbrainz |  |
+| 579 | The Smiths | Golden Lights | 1986 | 106k | musicbrainz |  |
+| 580 | Buzzcocks | Nostalgia | 1978 | 106k | musicbrainz |  |
+| 581 | Onyx | Da Nex Niguz | 1993 | 106k | musicbrainz | ⚠️ |
+| 582 | R.E.M. | Perfect Circle | 1983 | 105k | musicbrainz |  |
+| 583 | Icicle Works | Love Is A Wonderful Colour | 1983 | 104k | musicbrainz | ⚠️ |
+| 584 | Big Country | Fragile Thing | 1999 | 104k | musicbrainz |  |
+| 585 | ABC | How To Be A Millionaire | 1984 | 104k | musicbrainz |  |
+| 586 | Mekons | Never Been In A Riot | 1978 | 103k | musicbrainz |  |
+| 587 | Prince | The Other Side of the Pillow | 1997 | 103k | musicbrainz |  |
+| 588 | Prince | Lavaux | 2010 | 102k | musicbrainz |  |
+| 589 | New Order | Truth | 1981 | 102k | musicbrainz |  |
+| 590 | Nice & Smooth | Return Of The Hip Hop Freaks | 1994 | 102k | itunes | ⚠️ |
+| 591 | New Order | Jetstream | 1994 | 100k | musicbrainz | ⚠️ |
+| 592 | Skeletonwitch | This Evil Embrace | 2013 | 98k | musicbrainz |  |
+| 593 | ALL PIGS MUST DIE | Hostage Animal | 2017 | 98k | musicbrainz |  |
+| 594 | Elton John | Hey Ahab | 2010 | 98k | musicbrainz |  |
+| 595 | Prince | So Far, So Pleased (feat. Gwen Stefani) | 1999 | 97k | itunes |  |
+| 596 | Moby Grape | Omaha | 1967 | 97k | musicbrainz |  |
+| 597 | Death Angel | Confused | 1988 | 97k | musicbrainz |  |
+| 598 | Billy Squier | She's A Runner | 1982 | 96k | musicbrainz |  |
+| 599 | Adam & The Ants | Zerøx | 1980 | 96k | itunes | ⚠️ |
+| 600 | Cheap Trick | Taxman, Mr. Thief | 1977 | 95k | musicbrainz |  |
+| 601 | Code Orange | No One Is Untouchable | 2017 | 95k | musicbrainz |  |
+| 602 | JAY Z | This Life Forever | 1999 | 93k | musicbrainz |  |
+| 603 | The Smiths | Handsome Devil | 1983 | 93k | musicbrainz |  |
+| 604 | Heaven 17 | Play To Win | 1981 | 92k | musicbrainz |  |
+| 605 | Wire | 12XU | 1981 | 92k | musicbrainz |  |
+| 606 | The Blow Monkeys | Wicked Ways | 1986 | 91k | musicbrainz |  |
+| 607 | David Bowie | Lady Stardust | 1972 | 91k | musicbrainz |  |
+| 608 | Revocation | Madness Opus | 2014 | 91k | musicbrainz |  |
+| 609 | Elton John | There's No Tomorrow | 2010 | 91k | musicbrainz |  |
+| 610 | The Raincoats | In Love | 1979 | 91k | musicbrainz |  |
+| 611 | Canibus | 100 Bars | 2000 | 89k | musicbrainz |  |
+| 612 | Masta Ace | The Classes | 2001 | 88k | musicbrainz |  |
+| 613 | Darkthrone | The Key is Inside the Wall | 2019 | 88k | musicbrainz |  |
+| 614 | R.E.M. | Toys In The Attic | 1986 | 87k | musicbrainz |  |
+| 615 | The Smiths | Jeane | 1983 | 87k | musicbrainz |  |
+| 616 | Ultravox | The Man Who Dies Everyday | 1977 | 87k | musicbrainz |  |
+| 617 | T.I. | Prayin For Help | 2004 | 87k | musicbrainz |  |
+| 618 | The Bluebells | Cath | 1983 | 86k | musicbrainz |  |
+| 619 | Mental As Anything | If You Leave Me Can I Come Too? | 1981 | 84k | musicbrainz |  |
+| 620 | The Fall | Fiery Jack (Bonus Track) | 1980 | 84k | itunes | ⚠️ |
+| 621 | Toxic Holocaust | Rat Eater | 2013 | 82k | musicbrainz |  |
+| 622 | Mystikal | Neck Uv Da Woods (feat. Outkast) | 1999 | 79k | itunes | ⚠️ |
+| 623 | Prince | Zannalee | 1993 | 77k | musicbrainz |  |
+| 624 | The Only Ones | Peter And The Pets | 1977 | 74k | musicbrainz |  |
+| 625 | Modern English | Smiles And Laughter | 1981 | 74k | musicbrainz |  |
+| 626 | Saigon | Pain in My Life (feat. Trey Songz) | 2006 | 74k | deezer | ⚠️ |
+| 627 | The Smiths | Work Is a Four-Letter Word | 1987 | 74k | musicbrainz |  |
+| 628 | Elton John | Leather Jackets | 1986 | 74k | musicbrainz |  |
+| 629 | Cream | Those Were The Days | 1968 | 72k | musicbrainz |  |
+| 630 | Big Country | Where The Rose Is Sown | 1984 | 71k | musicbrainz |  |
+| 631 | Wang Chung | Don't Be My Enemy | 1983 | 71k | musicbrainz |  |
+| 632 | Prong | Contradictions | 1991 | 70k | musicbrainz |  |
+| 633 | Pallbearer | Given To The Grave | 2012 | 70k | musicbrainz |  |
+| 634 | Magazine | My Mind Ain't So Open | 1978 | 70k | musicbrainz |  |
+| 635 | Six Feet Under | Exploratory Homicide | 2017 | 69k | musicbrainz |  |
+| 636 | Ultravox | The Wild, The Beautiful & The Damned | 1977 | 69k | itunes | ⚠️ |
+| 637 | The Replacements | Kids Don't Follow | 1982 | 69k | musicbrainz |  |
+| 638 | Lene Lovich | It's You, Only You (Mein Schmerz) | 1982 | 69k | musicbrainz |  |
+| 639 | A Certain Ratio | Forced Laugh | 1981 | 68k | musicbrainz |  |
+| 640 | Depeche Mode | Surrender | 1998 | 67k | musicbrainz |  |
+| 641 | Carnifex | Last Words | 2014 | 67k | musicbrainz |  |
+| 642 | Mayhem | Fall of Serephs | 1997 | 66k | itunes | ⚠️ |
+| 643 | Jefferson Airplane | Crown of Creation | 1968 | 66k | musicbrainz |  |
+| 644 | Marillion | Rich | 1999 | 66k | musicbrainz |  |
+| 645 | O.C. | Bonafide (feat. Jay-Z) (Bonus Track) | 2015 | 65k | deezer | ⚠️ |
+| 646 | KRS-One | Wannabemceez (feat. Mad Lion) | 1995 | 65k | itunes |  |
+| 647 | Napalm Death | Dear Slum Landlord ... | 2015 | 65k | itunes |  |
+| 648 | Gorguts | Enemies of Compassion | 2013 | 65k | musicbrainz |  |
+| 649 | Styx | Miss America | 1977 | 65k | musicbrainz |  |
+| 650 | The Psychedelic Furs | Into You Like a Train | 1981 | 64k | musicbrainz |  |
+| 651 | Theatre of Hate | Do You Believe In The Westworld | 2006 | 64k | deezer | ⚠️ |
+| 652 | Enchant | Colors Fade | 2000 | 64k | musicbrainz |  |
+| 653 | Spandau Ballet | Paint Me Down | 1981 | 63k | musicbrainz |  |
+| 654 | David Johansen | Cool Metro | 1978 | 62k | musicbrainz |  |
+| 655 | David Bowie | Black Country Rock | 1970 | 61k | musicbrainz |  |
+| 656 | Sacred Reich | Pressure | 1993 | 59k | musicbrainz |  |
+| 657 | Culture Club | Unfortunate Thing | 1984 | 58k | musicbrainz |  |
 | 658 | Wire | Our Swimmer | 1981 | 58k | musicbrainz |  |
 | 659 | Nils Lofgren | You | 1975 | 55k | musicbrainz | ⚠️ |
 | 660 | WC | So Hard | 2002 | 55k | musicbrainz |  |
@@ -691,12 +691,12 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 681 | Punishment Of Luxury | Laughing Academy | 1979 | 35k | musicbrainz |  |
 | 682 | Patti Smith | Seven Ways Of Going | 1979 | 33k | musicbrainz |  |
 | 683 | Field Mob | At The Park | 2006 | 32k | musicbrainz |  |
-| 684 | Black Breath | Doomed | 2012 | 32k | musicbrainz |  |
-| 685 | Hüsker Dü | Deadly Skies | 1983 | 32k | musicbrainz |  |
-| 686 | Power Trip | Firing Squad | 2016 | 31k | deezer | ⚠️ |
-| 687 | Tubeway Army | That's Too Bad | 1978 | 31k | musicbrainz |  |
-| 688 | Pissgrave | Perpetual War | 2015 | 31k | musicbrainz |  |
-| 689 | Destroy All Monsters | Bored | 1979 | 31k | musicbrainz |  |
+| 684 | Hüsker Dü | Deadly Skies | 1983 | 32k | musicbrainz |  |
+| 685 | Power Trip | Firing Squad | 2016 | 31k | deezer | ⚠️ |
+| 686 | Tubeway Army | That's Too Bad | 1978 | 31k | musicbrainz |  |
+| 687 | Pissgrave | Perpetual War | 2015 | 31k | musicbrainz |  |
+| 688 | Destroy All Monsters | Bored | 1979 | 31k | musicbrainz |  |
+| 689 | Pete Rock | 1mc 1dj | 2004 | 29k | deezer | ⚠️ |
 | 690 | TV21 | Snakes And Ladders | 1981 | 27k | musicbrainz | ⚠️ |
 | 691 | Minutemen | More Joy | 1981 | 26k | musicbrainz |  |
 | 692 | LA Thunder | Hey Hey What Can I Do? | 2012 | 26k | itunes | ⚠️ |

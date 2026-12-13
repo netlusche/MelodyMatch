@@ -9,6 +9,15 @@
     "year": 1969
   },
   {
+    "id": 16702517,
+    "title": "19th Nervous Breakdown",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 364148,
+    "year": 1966
+  },
+  {
     "id": 2950821,
     "title": "96 Tears",
     "artist": "? and the Mysterians",
@@ -43,6 +52,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
     "rank": 662248,
     "year": 1964
+  },
+  {
+    "id": 15275280,
+    "title": "A Hazy Shade of Winter",
+    "artist": "Simon & Garfunkel",
+    "album": "Bookends",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cbfc885ed356567d48fe0a69f207f15b/500x500-000000-80-0-0.jpg",
+    "rank": 485898,
+    "year": 1966
   },
   {
     "id": 13816217,
@@ -81,6 +99,15 @@
     "year": 1960
   },
   {
+    "id": 7583483,
+    "title": "Albatross",
+    "artist": "Fleetwood Mac",
+    "album": "English Rose",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/770101dbed2a3c5837902f35f5cf7dc1/500x500-000000-80-0-0.jpg",
+    "rank": 532373,
+    "year": 1968
+  },
+  {
     "id": 1055722,
     "title": "A Little Bit of Green",
     "artist": "Elvis Presley",
@@ -99,6 +126,15 @@
     "year": 1968
   },
   {
+    "id": 3786363902,
+    "title": "All Day And All Of The Night",
+    "artist": "The Kinks",
+    "album": "Rockin'",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f53546a3e75886825710fbefd5e8db6/500x500-000000-80-0-0.jpg",
+    "rank": 630695,
+    "year": 1964
+  },
+  {
     "id": 116348700,
     "title": "All My Loving",
     "artist": "The Beatles",
@@ -115,6 +151,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5722e04a2ba2539c02ac2afb655a4f93/500x500-000000-80-0-0.jpg",
     "rank": 429226,
     "year": 1966
+  },
+  {
+    "id": 116348626,
+    "title": "All You Need Is Love",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 676708,
+    "year": 1967
+  },
+  {
+    "id": 679958822,
+    "title": "America",
+    "artist": "Simon & Garfunkel",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c15e536573125f63d9f262b952d8de42/500x500-000000-80-0-0.jpg",
+    "rank": 579410,
+    "year": 1968
   },
   {
     "id": 1057060,
@@ -180,6 +234,15 @@
     "year": 1960
   },
   {
+    "id": 116914256,
+    "title": "Arnold Layne",
+    "artist": "Pink Floyd",
+    "album": "Relics",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/94d7826584a5c13fa49a1c6411aee206/500x500-000000-80-0-0.jpg",
+    "rank": 433440,
+    "year": 1967
+  },
+  {
     "id": 1055597,
     "title": "Ask Me",
     "artist": "Elvis Presley",
@@ -214,6 +277,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a7a471ea9f14193811d0af5ece533585/500x500-000000-80-0-0.jpg",
     "rank": 465726,
     "year": 1960
+  },
+  {
+    "id": 3794177762,
+    "title": "A Well Respected Man",
+    "artist": "The Kinks",
+    "album": "The Journey (Pt. 2)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3076f4108b969a7da708721a6aa67c78/500x500-000000-80-0-0.jpg",
+    "rank": 547627,
+    "year": 1965
+  },
+  {
+    "id": 78670918,
+    "title": "Babe I'm Gonna Leave You",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/094600a763a5abfefb97157a031f578d/500x500-000000-80-0-0.jpg",
+    "rank": 716458,
+    "year": 1969
   },
   {
     "id": 82411468,
@@ -387,6 +468,24 @@
     "year": 1963
   },
   {
+    "id": 883641,
+    "title": "Born On The Bayou",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/236aacbb246ef0f6ff6a9e494a7fe9ac/500x500-000000-80-0-0.jpg",
+    "rank": 609356,
+    "year": 1969
+  },
+  {
+    "id": 3614124,
+    "title": "Break on Through (To the Other Side)",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/500x500-000000-80-0-0.jpg",
+    "rank": 748320,
+    "year": 1967
+  },
+  {
     "id": 71190943,
     "title": "Bring It On Home to Me",
     "artist": "Sam Cooke",
@@ -430,6 +529,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
     "rank": 409274,
     "year": 1965
+  },
+  {
+    "id": 116348438,
+    "title": "Can't Buy Me Love",
+    "artist": "The Beatles",
+    "album": "A Hard Day's Night (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7d1c6019481f5b2b2a6e5de1ee57425c/500x500-000000-80-0-0.jpg",
+    "rank": 673303,
+    "year": 1964
   },
   {
     "id": 363662111,
@@ -486,6 +594,15 @@
     "year": 1966
   },
   {
+    "id": 78621544,
+    "title": "Communication Breakdown",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin (Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/500x500-000000-80-0-0.jpg",
+    "rank": 446008,
+    "year": 1969
+  },
+  {
     "id": 542814742,
     "title": "Crazy",
     "artist": "Patsy Cline",
@@ -540,6 +657,15 @@
     "year": 1964
   },
   {
+    "id": 3091990,
+    "title": "Darlin'",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 438689,
+    "year": 1967
+  },
+  {
     "id": 600433,
     "title": "Daydream",
     "artist": "The Lovin' Spoonful",
@@ -556,6 +682,42 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bff29e9999f7ca9d10c1defe3ae0b2d/500x500-000000-80-0-0.jpg",
     "rank": 592279,
     "year": 1967
+  },
+  {
+    "id": 3803070822,
+    "title": "Days",
+    "artist": "The Kinks",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc9ab6ebca5087e6d286848e1a588783/500x500-000000-80-0-0.jpg",
+    "rank": 291929,
+    "year": 1968
+  },
+  {
+    "id": 116348614,
+    "title": "Day Tripper",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 773334,
+    "year": 1965
+  },
+  {
+    "id": 78670920,
+    "title": "Dazed and Confused",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/094600a763a5abfefb97157a031f578d/500x500-000000-80-0-0.jpg",
+    "rank": 589922,
+    "year": 1969
+  },
+  {
+    "id": 3786086782,
+    "title": "Dedicated Follower Of Fashion",
+    "artist": "The Kinks",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1f25990e3aefa3ee30066fefc2e51f9a/500x500-000000-80-0-0.jpg",
+    "rank": 289244,
+    "year": 1966
   },
   {
     "id": 1055550,
@@ -592,6 +754,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/18b4eeac942cf8f4e4fee33fd954ff17/500x500-000000-80-0-0.jpg",
     "rank": 338022,
     "year": 1965
+  },
+  {
+    "id": 3091988,
+    "title": "Do It Again",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 384721,
+    "year": 1968
   },
   {
     "id": 1055735,
@@ -666,6 +837,15 @@
     "year": 1966
   },
   {
+    "id": 883646,
+    "title": "Down On The Corner",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/236aacbb246ef0f6ff6a9e494a7fe9ac/500x500-000000-80-0-0.jpg",
+    "rank": 588941,
+    "year": 1969
+  },
+  {
     "id": 970592,
     "title": "Do You Believe in Magic?",
     "artist": "The Lovin' Spoonful",
@@ -693,6 +873,15 @@
     "year": 1962
   },
   {
+    "id": 116348252,
+    "title": "Drive My Car",
+    "artist": "The Beatles",
+    "album": "Rubber Soul (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da80520440d5d29876b9df3e375793b5/500x500-000000-80-0-0.jpg",
+    "rank": 670157,
+    "year": 1965
+  },
+  {
     "id": 1055512,
     "title": "(Such An) Easy Question",
     "artist": "Elvis Presley",
@@ -708,6 +897,15 @@
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 64279,
+    "year": 1964
+  },
+  {
+    "id": 116348606,
+    "title": "Eight Days A Week",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 550889,
     "year": 1964
   },
   {
@@ -891,6 +1089,24 @@
     "year": 1961
   },
   {
+    "id": 116348668,
+    "title": "Get Back",
+    "artist": "The Beatles",
+    "album": "Let It Be (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/500x500-000000-80-0-0.jpg",
+    "rank": 613412,
+    "year": 1969
+  },
+  {
+    "id": 9956008,
+    "title": "Get Off Of My Cloud",
+    "artist": "The Rolling Stones",
+    "album": "December’s Children (And Everybody’s)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f5d5d9ce817b36ffe11525a9a5afb54d/500x500-000000-80-0-0.jpg",
+    "rank": 447097,
+    "year": 1965
+  },
+  {
     "id": 13181220,
     "title": "Get Together",
     "artist": "The Youngbloods",
@@ -1008,6 +1224,15 @@
     "year": 1969
   },
   {
+    "id": 78621534,
+    "title": "Good Times Bad Times",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin (Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/500x500-000000-80-0-0.jpg",
+    "rank": 629426,
+    "year": 1969
+  },
+  {
     "id": 3091992,
     "title": "Good Vibrations",
     "artist": "The Beach Boys",
@@ -1026,6 +1251,15 @@
     "year": 1962
   },
   {
+    "id": 883645,
+    "title": "Green River",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/236aacbb246ef0f6ff6a9e494a7fe9ac/500x500-000000-80-0-0.jpg",
+    "rank": 624796,
+    "year": 1969
+  },
+  {
     "id": 1055658,
     "title": "Guitar Man",
     "artist": "Elvis Presley",
@@ -1041,6 +1275,15 @@
     "album": "Anthology",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c37a0f6be68d26ec05165cb4247de43a/500x500-000000-80-0-0.jpg",
     "rank": 299691,
+    "year": 1966
+  },
+  {
+    "id": 5250662,
+    "title": "Happy Jack",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 276012,
     "year": 1966
   },
   {
@@ -1071,6 +1314,15 @@
     "year": 1965
   },
   {
+    "id": 78671030,
+    "title": "Heartbreaker",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin II (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/500x500-000000-80-0-0.jpg",
+    "rank": 552982,
+    "year": 1969
+  },
+  {
     "id": 93354976,
     "title": "Heart Full of Soul",
     "artist": "The Yardbirds",
@@ -1087,6 +1339,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/18b4eeac942cf8f4e4fee33fd954ff17/500x500-000000-80-0-0.jpg",
     "rank": 520519,
     "year": 1963
+  },
+  {
+    "id": 116348628,
+    "title": "Hello, Goodbye",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 608720,
+    "year": 1967
   },
   {
     "id": 3613563,
@@ -1107,6 +1368,24 @@
     "year": 1963
   },
   {
+    "id": 116348610,
+    "title": "Help!",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 801707,
+    "year": 1965
+  },
+  {
+    "id": 3091972,
+    "title": "Help Me, Rhonda",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 402751,
+    "year": 1965
+  },
+  {
     "id": 116348464,
     "title": "Here Comes The Sun",
     "artist": "The Beatles",
@@ -1114,6 +1393,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
     "rank": 886736,
     "year": 1969
+  },
+  {
+    "id": 3091985,
+    "title": "Heroes And Villains",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 368032,
+    "year": 1967
   },
   {
     "id": 76520941,
@@ -1132,6 +1420,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/021ddfb48a222859aa12da805116ca8d/500x500-000000-80-0-0.jpg",
     "rank": 583317,
     "year": 1966
+  },
+  {
+    "id": 116348632,
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 859208,
+    "year": 1968
   },
   {
     "id": 6466306,
@@ -1170,6 +1467,24 @@
     "year": 1964
   },
   {
+    "id": 139138475,
+    "title": "Holiday",
+    "artist": "Bee Gees",
+    "album": "Bee Gees' 1st",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a61fbaba2cc87e7b160b06e7ace471fc/500x500-000000-80-0-0.jpg",
+    "rank": 533742,
+    "year": 1967
+  },
+  {
+    "id": 680009802,
+    "title": "Homeward Bound",
+    "artist": "Simon & Garfunkel",
+    "album": "The Essential Simon & Garfunkel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86cc48ace3e1914f936b55a1e1e43842/500x500-000000-80-0-0.jpg",
+    "rank": 535327,
+    "year": 1966
+  },
+  {
     "id": 3402894,
     "title": "Honey",
     "artist": "Bobby Goldsboro",
@@ -1177,6 +1492,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa1ee02df6207a84e9b2f23c6b1c2eab/500x500-000000-80-0-0.jpg",
     "rank": 447566,
     "year": 1968
+  },
+  {
+    "id": 16702525,
+    "title": "Honky Tonk Women",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 592802,
+    "year": 1969
   },
   {
     "id": 540515402,
@@ -1230,6 +1554,33 @@
     "album": "The Paul Simon Songbook",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab429b034494ab630e9af6a8f5ac395c/500x500-000000-80-0-0.jpg",
     "rank": 423061,
+    "year": 1965
+  },
+  {
+    "id": 679958782,
+    "title": "I Am a Rock",
+    "artist": "Simon & Garfunkel",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c15e536573125f63d9f262b952d8de42/500x500-000000-80-0-0.jpg",
+    "rank": 564546,
+    "year": 1965
+  },
+  {
+    "id": 65414410,
+    "title": "I Can See For Miles",
+    "artist": "The Who",
+    "album": "Meaty, Beaty, Big And Bouncy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d4faa71ab917822fb9e39dfa8616cd5/500x500-000000-80-0-0.jpg",
+    "rank": 422051,
+    "year": 1967
+  },
+  {
+    "id": 5250658,
+    "title": "I Can't Explain",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 428973,
     "year": 1965
   },
   {
@@ -1386,6 +1737,15 @@
     "year": 1965
   },
   {
+    "id": 670997632,
+    "title": "I'm Free",
+    "artist": "The Who",
+    "album": "Tommy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/93f4ab6d46cc9d96afa34c871123f69d/500x500-000000-80-0-0.jpg",
+    "rank": 434118,
+    "year": 1969
+  },
+  {
     "id": 1055732,
     "title": "I'm Movin' On",
     "artist": "Elvis Presley",
@@ -1467,6 +1827,15 @@
     "year": 1969
   },
   {
+    "id": 116348272,
+    "title": "In My Life",
+    "artist": "The Beatles",
+    "album": "Rubber Soul (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da80520440d5d29876b9df3e375793b5/500x500-000000-80-0-0.jpg",
+    "rank": 708945,
+    "year": 1965
+  },
+  {
     "id": 6596884,
     "title": "In The Ghetto",
     "artist": "Elvis Presley",
@@ -1492,6 +1861,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a07c10e54cdbd9b706658a98c174e8c7/500x500-000000-80-0-0.jpg",
     "rank": 482325,
     "year": 1963
+  },
+  {
+    "id": 883651,
+    "title": "I Put A Spell On You",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/236aacbb246ef0f6ff6a9e494a7fe9ac/500x500-000000-80-0-0.jpg",
+    "rank": 618262,
+    "year": 1968
   },
   {
     "id": 904905,
@@ -1584,6 +1962,15 @@
     "year": 1965
   },
   {
+    "id": 139138567,
+    "title": "I've Gotta Get A Message To You",
+    "artist": "Bee Gees",
+    "album": "Best Of Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eed6c6b7ecee31de8c19ed99f7d118bb/500x500-000000-80-0-0.jpg",
+    "rank": 392091,
+    "year": 1968
+  },
+  {
     "id": 687246072,
     "title": "I've Got To Love Somebody's Baby",
     "artist": "Johnnie Taylor",
@@ -1600,6 +1987,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/27559a761fa395a9a731296fc7aad63c/500x500-000000-80-0-0.jpg",
     "rank": 643228,
     "year": 1969
+  },
+  {
+    "id": 116348598,
+    "title": "I Want To Hold Your Hand",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 665582,
+    "year": 1963
   },
   {
     "id": 1057074,
@@ -1645,6 +2041,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 89446,
     "year": 1961
+  },
+  {
+    "id": 16702522,
+    "title": "Jumpin' Jack Flash",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 669490,
+    "year": 1968
   },
   {
     "id": 959903,
@@ -1708,6 +2113,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ae335bb657653ec7c9800d94bf28a142/500x500-000000-80-0-0.jpg",
     "rank": 513632,
     "year": 1966
+  },
+  {
+    "id": 7818910,
+    "title": "Lady Jane",
+    "artist": "The Rolling Stones",
+    "album": "Big Hits (High Tide and Green Grass)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3aed94e2a791cd0f1a3ec5c306f65e9e/500x500-000000-80-0-0.jpg",
+    "rank": 420153,
+    "year": 1966
+  },
+  {
+    "id": 116348630,
+    "title": "Lady Madonna",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 530344,
+    "year": 1968
   },
   {
     "id": 585614,
@@ -1782,6 +2205,15 @@
     "year": 1961
   },
   {
+    "id": 883647,
+    "title": "Lodi",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/236aacbb246ef0f6ff6a9e494a7fe9ac/500x500-000000-80-0-0.jpg",
+    "rank": 547721,
+    "year": 1969
+  },
+  {
     "id": 1057096,
     "title": "Long Black Limousine",
     "artist": "Elvis Presley",
@@ -1836,6 +2268,15 @@
     "year": 1966
   },
   {
+    "id": 116348592,
+    "title": "Love Me Do",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 713098,
+    "year": 1962
+  },
+  {
     "id": 1055572,
     "title": "Love Me Tonight",
     "artist": "Elvis Presley",
@@ -1843,6 +2284,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 89654,
     "year": 1963
+  },
+  {
+    "id": 3613546,
+    "title": "Love Me Two Times",
+    "artist": "The Doors",
+    "album": "The Very Best of the Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/502f7e54e553a04e12a09c9cd75e2b2c/500x500-000000-80-0-0.jpg",
+    "rank": 557967,
+    "year": 1967
+  },
+  {
+    "id": 1217232412,
+    "title": "Magic Bus",
+    "artist": "The Who",
+    "album": "The Who Sell Out (Super Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75daad3caf7667fca5184fbf2906879a/500x500-000000-80-0-0.jpg",
+    "rank": 315029,
+    "year": 1968
   },
   {
     "id": 1055370,
@@ -1861,6 +2320,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d2d8c0b46105647797c08aecd795b27/500x500-000000-80-0-0.jpg",
     "rank": 180719,
     "year": 1964
+  },
+  {
+    "id": 3803103802,
+    "title": "Man of the World",
+    "artist": "Fleetwood Mac",
+    "album": "Man of the World (The Anthology 1968-1988)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9976b2cdb766e44428b14f6c2a23c07b/500x500-000000-80-0-0.jpg",
+    "rank": 420459,
+    "year": 1969
   },
   {
     "id": 1184182,
@@ -1989,6 +2457,15 @@
     "year": 1967
   },
   {
+    "id": 136341550,
+    "title": "My Generation",
+    "artist": "The Who",
+    "album": "My Generation (50th Anniversary / Super Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23c805dcd2a98dd04131fcb5d89c1480/500x500-000000-80-0-0.jpg",
+    "rank": 646589,
+    "year": 1965
+  },
+  {
     "id": 729585822,
     "title": "My Girl",
     "artist": "The Temptations",
@@ -2016,6 +2493,15 @@
     "year": 1969
   },
   {
+    "id": 13145929,
+    "title": "Need Your Love So Bad",
+    "artist": "Fleetwood Mac",
+    "album": "The Essential",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f1098fcdaf800bfb0f5c6fdabe6d6b40/500x500-000000-80-0-0.jpg",
+    "rank": 396948,
+    "year": 1968
+  },
+  {
     "id": 1055558,
     "title": "Never Ending",
     "artist": "Elvis Presley",
@@ -2023,6 +2509,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 107725,
     "year": 1964
+  },
+  {
+    "id": 350027631,
+    "title": "New York Mining Disaster 1941",
+    "artist": "Bee Gees",
+    "album": "Timeless - The All-Time Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
+    "rank": 380048,
+    "year": 1967
   },
   {
     "id": 1055501,
@@ -2070,6 +2565,15 @@
     "year": 1964
   },
   {
+    "id": 116348258,
+    "title": "Nowhere Man",
+    "artist": "The Beatles",
+    "album": "Rubber Soul (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da80520440d5d29876b9df3e375793b5/500x500-000000-80-0-0.jpg",
+    "rank": 577982,
+    "year": 1965
+  },
+  {
     "id": 909586,
     "title": "Nowhere To Run",
     "artist": "Martha Reeves & The Vandellas",
@@ -2115,6 +2619,15 @@
     "year": 1964
   },
   {
+    "id": 585645222,
+    "title": "Oh Well",
+    "artist": "Fleetwood Mac",
+    "album": "50 Years - Don't Stop",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d430e148c87efa821d92afee06a2da3b/500x500-000000-80-0-0.jpg",
+    "rank": 488451,
+    "year": 1969
+  },
+  {
     "id": 1055806,
     "title": "Only the Strong Survive",
     "artist": "Elvis Presley",
@@ -2133,6 +2646,15 @@
     "year": 1966
   },
   {
+    "id": 116348618,
+    "title": "Paperback Writer",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 474270,
+    "year": 1966
+  },
+  {
     "id": 548275812,
     "title": "Paying The Cost To Be The Boss",
     "artist": "B.B. King",
@@ -2142,12 +2664,30 @@
     "year": 1968
   },
   {
+    "id": 116348624,
+    "title": "Penny Lane",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 654575,
+    "year": 1967
+  },
+  {
     "id": 424962492,
     "title": "People Are Strange",
     "artist": "The Doors",
     "album": "Strange Days (50th Anniversary Expanded Edition) (2017 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/631f756f9d6d886559fea811a4eb095e/500x500-000000-80-0-0.jpg",
     "rank": 428802,
+    "year": 1967
+  },
+  {
+    "id": 5250663,
+    "title": "Pictures Of Lily",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 295126,
     "year": 1967
   },
   {
@@ -2185,6 +2725,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f9aa2860df135703ced65ed16ca36029/500x500-000000-80-0-0.jpg",
     "rank": 548278,
     "year": 1961
+  },
+  {
+    "id": 116348326,
+    "title": "Please Please Me",
+    "artist": "The Beatles",
+    "album": "Please Please Me (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03a4debd84fd2769cf1beb7c2e7c40a4/500x500-000000-80-0-0.jpg",
+    "rank": 549659,
+    "year": 1963
   },
   {
     "id": 74219947,
@@ -2250,6 +2799,15 @@
     "year": 1969
   },
   {
+    "id": 78671033,
+    "title": "Ramble On",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin II (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/500x500-000000-80-0-0.jpg",
+    "rank": 627445,
+    "year": 1969
+  },
+  {
     "id": 909611,
     "title": "Reach Out I'll Be There",
     "artist": "Four Tops",
@@ -2295,6 +2853,24 @@
     "year": 1962
   },
   {
+    "id": 116348110,
+    "title": "Revolution",
+    "artist": "The Beatles",
+    "album": "The Beatles 1967 - 1970 (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32b6b5174e633cd6d182d00024dddcb5/500x500-000000-80-0-0.jpg",
+    "rank": 541661,
+    "year": 1968
+  },
+  {
+    "id": 115704642,
+    "title": "River Deep - Mountain High",
+    "artist": "Ike & Tina Turner",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3959b0984a8fb9b7592895a90a16a38d/500x500-000000-80-0-0.jpg",
+    "rank": 465269,
+    "year": 1966
+  },
+  {
     "id": 1055754,
     "title": "Rubberneckin'",
     "artist": "Elvis Presley",
@@ -2302,6 +2878,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 207268,
     "year": 1969
+  },
+  {
+    "id": 9938452,
+    "title": "Ruby Tuesday",
+    "artist": "The Rolling Stones",
+    "album": "Between The Buttons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/075a4b46ccfb884d37cf0bfdcfadaf70/500x500-000000-80-0-0.jpg",
+    "rank": 503648,
+    "year": 1967
   },
   {
     "id": 116783348,
@@ -2358,6 +2943,15 @@
     "year": 1960
   },
   {
+    "id": 680009792,
+    "title": "Scarborough Fair / Canticle",
+    "artist": "Simon & Garfunkel",
+    "album": "The Essential Simon & Garfunkel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86cc48ace3e1914f936b55a1e1e43842/500x500-000000-80-0-0.jpg",
+    "rank": 657203,
+    "year": 1966
+  },
+  {
     "id": 78638623,
     "title": "Sealed with a Kiss",
     "artist": "Brian Hyland",
@@ -2365,6 +2959,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e1ab06df601f7991028d611db61f4ca/500x500-000000-80-0-0.jpg",
     "rank": 39182,
     "year": 1962
+  },
+  {
+    "id": 116914280,
+    "title": "See Emily Play",
+    "artist": "Pink Floyd",
+    "album": "Echoes: The Best of Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af7adc3c0ce592bebcfc9651cb37caed/500x500-000000-80-0-0.jpg",
+    "rank": 479420,
+    "year": 1967
   },
   {
     "id": 904903,
@@ -2392,6 +2995,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/76661723209e0ba7c273d82a69661592/500x500-000000-80-0-0.jpg",
     "rank": 125784,
     "year": 1969
+  },
+  {
+    "id": 116348596,
+    "title": "She Loves You",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 601404,
+    "year": 1963
   },
   {
     "id": 725616,
@@ -2473,6 +3085,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7e2871d3eadc090848e900edf58f0fc7/500x500-000000-80-0-0.jpg",
     "rank": 239635,
     "year": 1965
+  },
+  {
+    "id": 3091977,
+    "title": "Sloop John B",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 537772,
+    "year": 1966
   },
   {
     "id": 1055584,
@@ -2628,6 +3249,15 @@
     "year": 1960
   },
   {
+    "id": 5250661,
+    "title": "Substitute",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 379169,
+    "year": 1966
+  },
+  {
     "id": 1055405,
     "title": "Such a Night",
     "artist": "Elvis Presley",
@@ -2673,6 +3303,15 @@
     "year": 1966
   },
   {
+    "id": 3786491532,
+    "title": "Sunny Afternoon",
+    "artist": "The Kinks",
+    "album": "Face to Face (Bonus Track Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f16b9e3a9b44365363686201fbf3f43/500x500-000000-80-0-0.jpg",
+    "rank": 716352,
+    "year": 1966
+  },
+  {
     "id": 1175615,
     "title": "Sunshine Of Your Love",
     "artist": "Cream",
@@ -2689,6 +3328,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 47010,
     "year": 1968
+  },
+  {
+    "id": 3091968,
+    "title": "Surfer Girl",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 445249,
+    "year": 1963
   },
   {
     "id": 3091966,
@@ -2716,6 +3364,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 361612,
     "year": 1962
+  },
+  {
+    "id": 96821722,
+    "title": "Suzie Q",
+    "artist": "Creedence Clearwater Revival",
+    "album": "Creedence Clearwater Revival (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d84749089d1a2f09f2fc97f9fcdc6249/500x500-000000-80-0-0.jpg",
+    "rank": 563536,
+    "year": 1968
   },
   {
     "id": 537895602,
@@ -2763,6 +3420,15 @@
     "year": 1962
   },
   {
+    "id": 13174769,
+    "title": "The Boxer",
+    "artist": "Simon & Garfunkel",
+    "album": "Bridge Over Troubled Water",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f7036f2c3632d9e1df142f1078cb5c1/500x500-000000-80-0-0.jpg",
+    "rank": 745272,
+    "year": 1969
+  },
+  {
     "id": 12809306,
     "title": "(Today I Met) The Boy I'm Gonna Marry",
     "artist": "Darlene Love",
@@ -2772,6 +3438,15 @@
     "year": 1963
   },
   {
+    "id": 3614126,
+    "title": "The Crystal Ship",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/500x500-000000-80-0-0.jpg",
+    "rank": 587101,
+    "year": 1967
+  },
+  {
     "id": 495824392,
     "title": "(Sittin' On) the Dock of the Bay",
     "artist": "Otis Redding",
@@ -2779,6 +3454,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/539e2e0041a338e69e2aa4b3469470f7/500x500-000000-80-0-0.jpg",
     "rank": 774560,
     "year": 1968
+  },
+  {
+    "id": 3614134,
+    "title": "The End",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/500x500-000000-80-0-0.jpg",
+    "rank": 694290,
+    "year": 1967
   },
   {
     "id": 956496,
@@ -2815,6 +3499,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/76661723209e0ba7c273d82a69661592/500x500-000000-80-0-0.jpg",
     "rank": 158738,
     "year": 1968
+  },
+  {
+    "id": 9955992,
+    "title": "The Last Time",
+    "artist": "The Rolling Stones",
+    "album": "Out Of Our Heads",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ed314d96e4c7888856922b388b69e4e3/500x500-000000-80-0-0.jpg",
+    "rank": 378517,
+    "year": 1965
   },
   {
     "id": 1093268,
@@ -3029,7 +3722,7 @@
     "artist": "Eddie Cochran",
     "album": "Eddie Cochran Top Ten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aaa3014ca3f7319a66f73807d54a963d/500x500-000000-80-0-0.jpg",
-    "rank": 117196,
+    "rank": 87075,
     "year": 1960
   },
   {
@@ -3039,6 +3732,15 @@
     "album": "1 (Remastered 2015)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
     "rank": 587918,
+    "year": 1965
+  },
+  {
+    "id": 3786491222,
+    "title": "Tired of Waiting for You",
+    "artist": "The Kinks",
+    "album": "Kinda Kinks (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c1081a7b5080598056b77dfc619afbed/500x500-000000-80-0-0.jpg",
+    "rank": 278953,
     "year": 1965
   },
   {
@@ -3069,6 +3771,15 @@
     "year": 1969
   },
   {
+    "id": 3614136,
+    "title": "Touch Me",
+    "artist": "The Doors",
+    "album": "The Soft Parade",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d20113c7d4edf347317555f6ec8a8811/500x500-000000-80-0-0.jpg",
+    "rank": 562885,
+    "year": 1968
+  },
+  {
     "id": 1055780,
     "title": "True Love Travels On a Gravel Road",
     "artist": "Elvis Presley",
@@ -3087,6 +3798,15 @@
     "year": 1965
   },
   {
+    "id": 116348340,
+    "title": "Twist And Shout",
+    "artist": "The Beatles",
+    "album": "Please Please Me (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03a4debd84fd2769cf1beb7c2e7c40a4/500x500-000000-80-0-0.jpg",
+    "rank": 788809,
+    "year": 1963
+  },
+  {
     "id": 855404,
     "title": "Um, Um, Um, Um, Um, Um",
     "artist": "Major Lance",
@@ -3103,6 +3823,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/341d2ff6e18789314303cb2073b8f9fb/500x500-000000-80-0-0.jpg",
     "rank": 754292,
     "year": 1965
+  },
+  {
+    "id": 16702519,
+    "title": "Under My Thumb",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 674569,
+    "year": 1966
   },
   {
     "id": 676880,
@@ -3175,6 +3904,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/07dfbd0d2eddd496d434a4746d089dc8/500x500-000000-80-0-0.jpg",
     "rank": 715525,
     "year": 1964
+  },
+  {
+    "id": 3802993412,
+    "title": "Waterloo Sunset",
+    "artist": "The Kinks",
+    "album": "Something Else",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8863c3e64139ccce5419965aef727c8a/500x500-000000-80-0-0.jpg",
+    "rank": 531811,
+    "year": 1967
   },
   {
     "id": 1055711,
@@ -3384,12 +4122,39 @@
     "year": 1960
   },
   {
+    "id": 350027661,
+    "title": "Words",
+    "artist": "Bee Gees",
+    "album": "Timeless - The All-Time Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
+    "rank": 446850,
+    "year": 1968
+  },
+  {
+    "id": 139138579,
+    "title": "World",
+    "artist": "Bee Gees",
+    "album": "Best Of Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eed6c6b7ecee31de8c19ed99f7d118bb/500x500-000000-80-0-0.jpg",
+    "rank": 277921,
+    "year": 1967
+  },
+  {
     "id": 3091978,
     "title": "Wouldn't It Be Nice",
     "artist": "The Beach Boys",
     "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
     "rank": 703855,
+    "year": 1966
+  },
+  {
+    "id": 116348724,
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "album": "Yellow Submarine (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c105ffd0f6855c565cd3a0be47a1ee31/500x500-000000-80-0-0.jpg",
+    "rank": 687116,
     "year": 1966
   },
   {
@@ -3409,6 +4174,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/44f87ff491af981fd129b6d159f47b96/500x500-000000-80-0-0.jpg",
     "rank": 651484,
     "year": 1965
+  },
+  {
+    "id": 9914842,
+    "title": "You Can't Always Get What You Want",
+    "artist": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/500x500-000000-80-0-0.jpg",
+    "rank": 735127,
+    "year": 1969
   },
   {
     "id": 540189172,
@@ -3499,6 +4273,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/eb9f664eea1d0a959d158926191232ae/500x500-000000-80-0-0.jpg",
     "rank": 383321,
     "year": 1968
+  },
+  {
+    "id": 3786490962,
+    "title": "You Really Got Me",
+    "artist": "The Kinks",
+    "album": "Kinks (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/071bb5380779383415c9f8822c89091e/500x500-000000-80-0-0.jpg",
+    "rank": 487688,
+    "year": 1964
   },
   {
     "id": 5902541,

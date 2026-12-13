@@ -1,6 +1,6 @@
 # electronic — 424 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 8 · sorted by Deezer popularity (Rank).
 
@@ -143,27 +143,27 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 133 | Alesso | When I'm Gone | 2021 | 635k | override | ✏️ |
 | 134 | Cassius | Cassius 1999 | 1998 | 632k | musicbrainz |  |
 | 135 | IDEMI | Feel The Power | 2026 | 629k | musicbrainz |  |
-| 136 | Marshall Jefferson | Move Your Body | 1986 | 627k | override | ✏️ |
-| 137 | Armand van Helden | My My My | 2004 | 626k | override | ✏️ |
-| 138 | Massive Attack | Safe From Harm | 1991 | 624k | override | ✏️ |
-| 139 | Age Of Love | The Age Of Love | 1990 | 620k | override | ✏️ |
-| 140 | Aphex Twin | Xtal | 1992 | 620k | override | ✏️ |
-| 141 | Rivo | All Your Love | 2026 | 619k | override | ✏️ |
-| 142 | Cappella | U Got 2 Let The Music | 1993 | 618k | override | ✏️ |
-| 143 | Larry Latenight | Addicted | 2026 | 618k | override | ✏️ |
-| 144 | Mylo | Drop the Pressure | 2003 | 617k | musicbrainz |  |
-| 145 | Phats & Small | Turn Around | 1999 | 616k | override | ✏️ |
-| 146 | Tricky | Hell Is Round The Corner | 1995 | 616k | override | ✏️ |
-| 147 | Paul Johnson | Get Get Down | 1999 | 615k | override | ✏️ |
-| 148 | Massive Attack | Karmacoma | 1994 | 614k | override | ✏️ |
-| 149 | Kraftwerk | The Model | 1978 | 614k | override | ✏️ |
-| 150 | Portishead | Mysterons | 1994 | 606k | override | ✏️ |
-| 151 | R3HAB | Hi Hello | 2026 | 605k | override | ✏️ |
-| 152 | Salomé de Bahia | Outro Lugar | 1999 | 603k | override | ✏️ |
-| 153 | Anyma | Other Dimension | 2026 | 602k | override | ✏️ 👻 |
-| 154 | James Hype | 1,2,3 | 2026 | 600k | override | ✏️ |
-| 155 | Diplo | On My Mind | 2019 | 595k | musicbrainz |  |
-| 156 | St Germain | Sure Thing | 2000 | 593k | musicbrainz |  |
+| 136 | St Germain | Sure Thing | 2000 | 628k | musicbrainz |  |
+| 137 | Marshall Jefferson | Move Your Body | 1986 | 627k | override | ✏️ |
+| 138 | Armand van Helden | My My My | 2004 | 626k | override | ✏️ |
+| 139 | Massive Attack | Safe From Harm | 1991 | 624k | override | ✏️ |
+| 140 | Age Of Love | The Age Of Love | 1990 | 620k | override | ✏️ |
+| 141 | Aphex Twin | Xtal | 1992 | 620k | override | ✏️ |
+| 142 | Rivo | All Your Love | 2026 | 619k | override | ✏️ |
+| 143 | Cappella | U Got 2 Let The Music | 1993 | 618k | override | ✏️ |
+| 144 | Larry Latenight | Addicted | 2026 | 618k | override | ✏️ |
+| 145 | Mylo | Drop the Pressure | 2003 | 617k | musicbrainz |  |
+| 146 | Phats & Small | Turn Around | 1999 | 616k | override | ✏️ |
+| 147 | Tricky | Hell Is Round The Corner | 1995 | 616k | override | ✏️ |
+| 148 | Paul Johnson | Get Get Down | 1999 | 615k | override | ✏️ |
+| 149 | Massive Attack | Karmacoma | 1994 | 614k | override | ✏️ |
+| 150 | Kraftwerk | The Model | 1978 | 614k | override | ✏️ |
+| 151 | Portishead | Mysterons | 1994 | 606k | override | ✏️ |
+| 152 | R3HAB | Hi Hello | 2026 | 605k | override | ✏️ |
+| 153 | Salomé de Bahia | Outro Lugar | 1999 | 603k | override | ✏️ |
+| 154 | Anyma | Other Dimension | 2026 | 602k | override | ✏️ 👻 |
+| 155 | James Hype | 1,2,3 | 2026 | 600k | override | ✏️ |
+| 156 | Diplo | On My Mind | 2019 | 595k | musicbrainz |  |
 | 157 | Argy | Keep Up | 2026 | 592k | musicbrainz | 👻 |
 | 158 | Cornershop | Brimful of Asha | 1997 | 591k | musicbrainz |  |
 | 159 | Massive Attack | Protection | 1994 | 588k | musicbrainz |  |
@@ -178,31 +178,31 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 168 | Morcheeba | Trigger Hippie | 1995 | 575k | musicbrainz |  |
 | 169 | Boris Brejcha | Purple Noise | 2014 | 574k | musicbrainz |  |
 | 170 | S'Express | Theme from S'Express | 1988 | 573k | override | ✏️ |
-| 171 | Cloonee | Get Up And Dance | 2026 | 572k | musicbrainz |  |
-| 172 | Bonobo | Kong | 2010 | 570k | musicbrainz |  |
-| 173 | Cassius | Feeling for You | 1999 | 567k | musicbrainz |  |
-| 174 | 740 Boyz | Shimmy Shake | 1995 | 566k | musicbrainz |  |
-| 175 | Marlon Hoffstadt | Water | 2026 | 566k | musicbrainz |  |
-| 176 | Eddie Amador | House Music | 1998 | 565k | musicbrainz |  |
-| 177 | Mr. Oizo | Flat Beat | 1999 | 559k | musicbrainz |  |
-| 178 | The Shapeshifters | Lola's Theme | 2004 | 559k | musicbrainz |  |
-| 179 | Blond:ish | Be Free | 2026 | 558k | musicbrainz |  |
-| 180 | Charlotte de Witte | The Portal | 2026 | 557k | musicbrainz |  |
-| 181 | The Chemical Brothers | Block Rockin' Beats | 1997 | 557k | musicbrainz |  |
-| 182 | Whomadewho | Lovers | 2026 | 557k | itunes |  |
-| 183 | Barry Can’t Swim | 5432! (feat. Erick the Architect) | 2026 | 556k | itunes |  |
-| 184 | Röyksopp | Eple | 2001 | 554k | musicbrainz |  |
-| 185 | INNA | Hot | 2008 | 554k | override | ✏️ |
-| 186 | R3HAB | Dramma | 2026 | 554k | musicbrainz |  |
-| 187 | Elvis Guetta | The Boss | 2026 | 553k | musicbrainz |  |
-| 188 | 2 Unlimited | Tribal Dance | 1993 | 553k | musicbrainz |  |
-| 189 | MORTEN | Gimme Dat | 2026 | 548k | musicbrainz |  |
-| 190 | Sofi Tukker | TSUNAMI | 2026 | 548k | musicbrainz |  |
-| 191 | Massive Attack | Be Thankful For What You've Got | 1991 | 547k | musicbrainz |  |
-| 192 | Los Del Río | Macarena | 1993 | 546k | musicbrainz |  |
-| 193 | Hooverphonic | 2 Wicky | 1997 | 545k | musicbrainz |  |
-| 194 | Mathame | Feel Feels | 2026 | 539k | musicbrainz |  |
-| 195 | Captain Jack | Captain Jack | 1995 | 537k | override | ✏️ |
+| 171 | Captain Jack | Captain Jack | 1995 | 572k | override | ✏️ |
+| 172 | Cloonee | Get Up And Dance | 2026 | 572k | musicbrainz |  |
+| 173 | Bonobo | Kong | 2010 | 570k | musicbrainz |  |
+| 174 | Cassius | Feeling for You | 1999 | 567k | musicbrainz |  |
+| 175 | 740 Boyz | Shimmy Shake | 1995 | 566k | musicbrainz |  |
+| 176 | Marlon Hoffstadt | Water | 2026 | 566k | musicbrainz |  |
+| 177 | Eddie Amador | House Music | 1998 | 565k | musicbrainz |  |
+| 178 | Mr. Oizo | Flat Beat | 1999 | 559k | musicbrainz |  |
+| 179 | The Shapeshifters | Lola's Theme | 2004 | 559k | musicbrainz |  |
+| 180 | Blond:ish | Be Free | 2026 | 558k | musicbrainz |  |
+| 181 | Charlotte de Witte | The Portal | 2026 | 557k | musicbrainz |  |
+| 182 | The Chemical Brothers | Block Rockin' Beats | 1997 | 557k | musicbrainz |  |
+| 183 | Whomadewho | Lovers | 2026 | 557k | itunes |  |
+| 184 | Barry Can’t Swim | 5432! (feat. Erick the Architect) | 2026 | 556k | itunes |  |
+| 185 | Röyksopp | Eple | 2001 | 554k | musicbrainz |  |
+| 186 | INNA | Hot | 2008 | 554k | override | ✏️ |
+| 187 | R3HAB | Dramma | 2026 | 554k | musicbrainz |  |
+| 188 | Elvis Guetta | The Boss | 2026 | 553k | musicbrainz |  |
+| 189 | 2 Unlimited | Tribal Dance | 1993 | 553k | musicbrainz |  |
+| 190 | MORTEN | Gimme Dat | 2026 | 548k | musicbrainz |  |
+| 191 | Sofi Tukker | TSUNAMI | 2026 | 548k | musicbrainz |  |
+| 192 | Massive Attack | Be Thankful For What You've Got | 1991 | 547k | musicbrainz |  |
+| 193 | Los Del Río | Macarena | 1993 | 546k | musicbrainz |  |
+| 194 | Hooverphonic | 2 Wicky | 1997 | 545k | musicbrainz |  |
+| 195 | Mathame | Feel Feels | 2026 | 539k | musicbrainz |  |
 | 196 | Shygirl | Eternal | 2026 | 537k | musicbrainz |  |
 | 197 | Bicep | Gas | 2026 | 537k | musicbrainz | 👻 |
 | 198 | Fatima Yamaha | What's a Girl to Do | 2004 | 533k | override | ✏️ |
@@ -340,19 +340,19 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 330 | Byron Stingily | Get Up | 1997 | 337k | musicbrainz |  |
 | 331 | Collect 200 | Sunshine | 2026 | 337k | itunes |  |
 | 332 | Kruder & Dorfmeister | Definition | 1993 | 337k | itunes | ⚠️ |
-| 333 | Groove Armada | I See You Baby (feat. Gramma Funk) | 1999 | 334k | itunes | ⚠️ |
-| 334 | Carlita | WYWD | 2026 | 333k | musicbrainz |  |
-| 335 | Four Tet | Two Thousand and Seventeen | 2017 | 329k | musicbrainz |  |
-| 336 | Enrico Sangiuliano | X-Pollination | 2016 | 326k | musicbrainz |  |
-| 337 | Meat Beat Manifesto | She's Unreal | 1996 | 324k | musicbrainz |  |
-| 338 | Charlotte de Witte | Liquid Slow | 2019 | 323k | musicbrainz |  |
-| 339 | Âme | Rej | 2005 | 322k | musicbrainz |  |
-| 340 | DJ Krush | Kemuri | 1994 | 317k | musicbrainz | ⚠️ |
-| 341 | nimino | I Should Say It More | 2026 | 317k | deezer | ⚠️ |
-| 342 | Joseph Capriati | Awake | 2013 | 313k | musicbrainz |  |
-| 343 | Charlotte de Witte | Heart of Mine | 2018 | 309k | musicbrainz |  |
-| 344 | Fluke | Atom Bomb | 1996 | 307k | musicbrainz |  |
-| 345 | Amelie Lens | Exhale | 2016 | 306k | musicbrainz |  |
+| 333 | Amelie Lens | Exhale | 2016 | 336k | musicbrainz |  |
+| 334 | Groove Armada | I See You Baby (feat. Gramma Funk) | 1999 | 334k | itunes | ⚠️ |
+| 335 | Carlita | WYWD | 2026 | 333k | musicbrainz |  |
+| 336 | Four Tet | Two Thousand and Seventeen | 2017 | 329k | musicbrainz |  |
+| 337 | Enrico Sangiuliano | X-Pollination | 2016 | 326k | musicbrainz |  |
+| 338 | Meat Beat Manifesto | She's Unreal | 1996 | 324k | musicbrainz |  |
+| 339 | Charlotte de Witte | Liquid Slow | 2019 | 323k | musicbrainz |  |
+| 340 | Âme | Rej | 2005 | 322k | musicbrainz |  |
+| 341 | DJ Krush | Kemuri | 1994 | 317k | musicbrainz | ⚠️ |
+| 342 | nimino | I Should Say It More | 2026 | 317k | deezer | ⚠️ |
+| 343 | Joseph Capriati | Awake | 2013 | 313k | musicbrainz |  |
+| 344 | Charlotte de Witte | Heart of Mine | 2018 | 309k | musicbrainz |  |
+| 345 | Fluke | Atom Bomb | 1996 | 307k | musicbrainz |  |
 | 346 | Funki Porcini | B Monkey | 1995 | 300k | musicbrainz |  |
 | 347 | Levity | Slipping Away | 2026 | 298k | musicbrainz |  |
 | 348 | Boris Brejcha | Black Unicorn | 2023 | 296k | musicbrainz |  |

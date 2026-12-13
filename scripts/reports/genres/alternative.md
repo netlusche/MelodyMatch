@@ -1,6 +1,6 @@
 # alternative — 1519 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 16 · sorted by Deezer popularity (Rank).
 
@@ -936,11 +936,11 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 926 | The Darkness | Every Inch of You | 2012 | 311k | override | ✏️ |
 | 927 | This Is Lorelei | Dancing in the Club | 2024 | 311k | musicbrainz |  |
 | 928 | Party Dozen | Toss My Coin | 2026 | 311k | musicbrainz |  |
-| 929 | The Score | Best Part | 2020 | 310k | musicbrainz |  |
-| 930 | Crossbone Skully | Condemned to Rock n' Roll | 2026 | 310k | itunes | ⚠️ |
-| 931 | Remy Bond | Cherry Red Balloon | 2026 | 310k | itunes |  |
-| 932 | Chastity | Blink and See God | 2026 | 309k | musicbrainz |  |
-| 933 | Ist Ist | No Mercy | 1999 | 309k | itunes | ⚠️ |
+| 929 | Ist Ist | No Mercy | 1999 | 310k | itunes | ⚠️ |
+| 930 | The Score | Best Part | 2020 | 310k | musicbrainz |  |
+| 931 | Crossbone Skully | Condemned to Rock n' Roll | 2026 | 310k | itunes | ⚠️ |
+| 932 | Remy Bond | Cherry Red Balloon | 2026 | 310k | itunes |  |
+| 933 | Chastity | Blink and See God | 2026 | 309k | musicbrainz |  |
 | 934 | Ice Nine Kills | Rocking The Boat | 2018 | 308k | musicbrainz |  |
 | 935 | Palaye Royale | Dead To Me | 2023 | 308k | musicbrainz |  |
 | 936 | Mallory Knox | Better To Die | 2026 | 308k | musicbrainz |  |
@@ -1250,148 +1250,148 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 1240 | The Wombats | I Think My Mind Has Made Its Mind Up | 2022 | 197k | musicbrainz |  |
 | 1241 | Windwaker | Nighthawk | 2022 | 196k | musicbrainz |  |
 | 1242 | The Struts | Another Hit Of Showmanship | 2020 | 196k | musicbrainz |  |
-| 1243 | Vienna Vienna | Cashgrab | 2025 | 195k | musicbrainz |  |
-| 1244 | Four Year Strong | Wasting Time (Eternal Summer) | 2010 | 195k | musicbrainz |  |
-| 1245 | Dream, Ivory | Lost Angeles | 2025 | 195k | musicbrainz |  |
-| 1246 | Stevie Bill | Take It Off For You | 2026 | 193k | musicbrainz |  |
-| 1247 | Winter | hollow | 1999 | 192k | musicbrainz | ⚠️ |
-| 1248 | Water From Your Eyes | Playing Classics | 2025 | 192k | musicbrainz |  |
-| 1249 | GIFT | The Fly | 2026 | 192k | override | ✏️ |
-| 1250 | Mt. Joy | Evergreen | 2022 | 191k | musicbrainz |  |
-| 1251 | The Backseat Lovers | Close Your Eyes | 2022 | 189k | musicbrainz |  |
-| 1252 | Claud | She Doesn't Love Me | 2026 | 189k | musicbrainz |  |
-| 1253 | Prophets Of Rage | Made With Hate | 2019 | 189k | musicbrainz |  |
-| 1254 | Pond | (I'm) Stung | 2024 | 188k | musicbrainz |  |
-| 1255 | YONAKA | Lane Girl | 2026 | 188k | override | ✏️ |
-| 1256 | Black Veil Brides | Saviour II | 2022 | 188k | musicbrainz |  |
-| 1257 | PUP | Anaphylaxis | 2020 | 188k | musicbrainz |  |
-| 1258 | Volbeat | Pelvis On Fire | 2019 | 187k | musicbrainz |  |
-| 1259 | Violet Grohl | 595 | 2026 | 187k | musicbrainz |  |
-| 1260 | Kid Kapichi | Rob the Supermarket | 2022 | 186k | musicbrainz |  |
-| 1261 | Gaz Coombes | Long Live The Strange | 2022 | 186k | musicbrainz |  |
-| 1262 | Sam Fender | Little Bit Closer | 2025 | 185k | musicbrainz |  |
-| 1263 | IAN SWEET | Wild Heart | 2026 | 185k | musicbrainz |  |
-| 1264 | Grey Daze | Soul Song | 1997 | 184k | musicbrainz | ⚠️ |
-| 1265 | Lia Lia | Audacity | 2026 | 182k | musicbrainz |  |
-| 1266 | Volbeat | Parasite | 2019 | 182k | musicbrainz |  |
-| 1267 | Eat Your Heart Out | Carousel | 2019 | 182k | musicbrainz |  |
-| 1268 | Marci | Butterfly Sticker | 2026 | 181k | musicbrainz |  |
-| 1269 | Uplink | Miracle | 2020 | 181k | musicbrainz |  |
-| 1270 | Cate Le Bon | About Time | 2025 | 180k | musicbrainz |  |
-| 1271 | Waxahatchee | Crimes of the Heart | 2024 | 179k | musicbrainz |  |
-| 1272 | The Amazons | Doubt It | 2019 | 179k | musicbrainz |  |
-| 1273 | caroline | Tell me I never knew that | 2025 | 179k | musicbrainz |  |
-| 1274 | Dreamers | Black Confetti | 2022 | 177k | musicbrainz |  |
-| 1275 | Badflower | London | 2025 | 177k | musicbrainz |  |
-| 1276 | GIRLBAND! | Neighbours House | 2026 | 177k | musicbrainz |  |
-| 1277 | Saul | JACK & JILL | 2022 | 175k | itunes |  |
-| 1278 | Chunk! No, captain chunk! | Bitter | 2021 | 175k | musicbrainz |  |
-| 1279 | Violet Grohl | Cool Buzz | 2026 | 174k | musicbrainz |  |
-| 1280 | SETYØURSAILS | Ghosts (feat. Rudi Schwarzer) | 2022 | 173k | deezer | ⚠️ |
-| 1281 | Rise Against | Last Man Standing | 2022 | 173k | musicbrainz |  |
-| 1282 | Saint Asonia | Wolf | 2022 | 172k | musicbrainz |  |
-| 1283 | Fangclub | Nightmare | 2019 | 171k | musicbrainz |  |
-| 1284 | Dorothy | A Beautiful Life | 2022 | 171k | musicbrainz |  |
-| 1285 | Death From Above 1979 | One + One | 2021 | 170k | itunes |  |
-| 1286 | Anti-Flag | Christian Nationalist | 2019 | 170k | musicbrainz |  |
-| 1287 | Dayseeker | Without Me | 2022 | 170k | musicbrainz |  |
-| 1288 | Anti-Flag | NVREVR (feat. Stacey Dee of Bad Cop/Bad Cop) | 2022 | 168k | deezer | ⚠️ |
-| 1289 | Windwaker | Fractured State of Mind | 2024 | 166k | musicbrainz |  |
-| 1290 | Anti-Flag | MODERN META MEDICINE (feat. Jesse Leach of Killswitch Engage) | 2022 | 166k | deezer | ⚠️ |
-| 1291 | Marilyn Manson | DON'T CHASE THE DEAD | 2020 | 166k | musicbrainz |  |
-| 1292 | feeble little horse | This Is Real | 2025 | 165k | musicbrainz |  |
-| 1293 | Life of Agony | Lay Down | 2019 | 165k | musicbrainz |  |
-| 1294 | SHVPES | Afterlife | 2018 | 165k | musicbrainz |  |
-| 1295 | Grey Daze | What's In The Eye | 1994 | 164k | itunes | ⚠️ |
-| 1296 | Atreyu | Nothing Will Ever Change | 2018 | 164k | musicbrainz |  |
-| 1297 | The Strypes | Heavenly Soul | 2017 | 164k | musicbrainz |  |
-| 1298 | Maria Somerville | Garden | 2025 | 163k | musicbrainz |  |
-| 1299 | Boys Like Girls | THE OUTSIDE | 2023 | 163k | musicbrainz |  |
-| 1300 | Shining | Drag Me Through Hell | 2022 | 162k | musicbrainz |  |
-| 1301 | Panda Bear | Ends Meet | 2025 | 162k | override | ✏️ |
-| 1302 | poorstacy | Love Spells | 2020 | 162k | musicbrainz |  |
-| 1303 | DeathbyRomy | Day I Die | 2021 | 162k | musicbrainz |  |
-| 1304 | Life of Agony | Black Heart | 2019 | 162k | musicbrainz |  |
-| 1305 | Varg | Zeichen | 2010 | 162k | musicbrainz | ⚠️ |
-| 1306 | Kacy Hill | What Would’ve Been | 2025 | 161k | musicbrainz |  |
-| 1307 | Badflower | Family (Blackbird) | 2022 | 161k | musicbrainz |  |
-| 1308 | BRKN LOVE | Under The Knife | 2022 | 161k | musicbrainz |  |
-| 1309 | Movements | Barbed Wire Body | 2022 | 161k | musicbrainz |  |
-| 1310 | Wage War | Surrounded | 2020 | 161k | musicbrainz |  |
-| 1311 | Audrey Horne | Devil´s Bell Feat. Frank Hammersland | 2022 | 161k | itunes |  |
-| 1312 | Windwaker | Toxic | 2021 | 160k | musicbrainz |  |
-| 1313 | Alter Bridge | Native Son | 2019 | 160k | musicbrainz |  |
+| 1243 | Four Year Strong | Wasting Time (Eternal Summer) | 2010 | 195k | musicbrainz |  |
+| 1244 | Dream, Ivory | Lost Angeles | 2025 | 195k | musicbrainz |  |
+| 1245 | Stevie Bill | Take It Off For You | 2026 | 193k | musicbrainz |  |
+| 1246 | Winter | hollow | 1999 | 192k | musicbrainz | ⚠️ |
+| 1247 | Water From Your Eyes | Playing Classics | 2025 | 192k | musicbrainz |  |
+| 1248 | GIFT | The Fly | 2026 | 192k | override | ✏️ |
+| 1249 | Mt. Joy | Evergreen | 2022 | 191k | musicbrainz |  |
+| 1250 | The Backseat Lovers | Close Your Eyes | 2022 | 189k | musicbrainz |  |
+| 1251 | Claud | She Doesn't Love Me | 2026 | 189k | musicbrainz |  |
+| 1252 | Prophets Of Rage | Made With Hate | 2019 | 189k | musicbrainz |  |
+| 1253 | Pond | (I'm) Stung | 2024 | 188k | musicbrainz |  |
+| 1254 | YONAKA | Lane Girl | 2026 | 188k | override | ✏️ |
+| 1255 | Black Veil Brides | Saviour II | 2022 | 188k | musicbrainz |  |
+| 1256 | PUP | Anaphylaxis | 2020 | 188k | musicbrainz |  |
+| 1257 | Volbeat | Pelvis On Fire | 2019 | 187k | musicbrainz |  |
+| 1258 | Violet Grohl | 595 | 2026 | 187k | musicbrainz |  |
+| 1259 | Kid Kapichi | Rob the Supermarket | 2022 | 186k | musicbrainz |  |
+| 1260 | Gaz Coombes | Long Live The Strange | 2022 | 186k | musicbrainz |  |
+| 1261 | Sam Fender | Little Bit Closer | 2025 | 185k | musicbrainz |  |
+| 1262 | IAN SWEET | Wild Heart | 2026 | 185k | musicbrainz |  |
+| 1263 | Grey Daze | Soul Song | 1997 | 184k | musicbrainz | ⚠️ |
+| 1264 | Lia Lia | Audacity | 2026 | 182k | musicbrainz |  |
+| 1265 | Volbeat | Parasite | 2019 | 182k | musicbrainz |  |
+| 1266 | Eat Your Heart Out | Carousel | 2019 | 182k | musicbrainz |  |
+| 1267 | Marci | Butterfly Sticker | 2026 | 181k | musicbrainz |  |
+| 1268 | Uplink | Miracle | 2020 | 181k | musicbrainz |  |
+| 1269 | Cate Le Bon | About Time | 2025 | 180k | musicbrainz |  |
+| 1270 | Waxahatchee | Crimes of the Heart | 2024 | 179k | musicbrainz |  |
+| 1271 | The Amazons | Doubt It | 2019 | 179k | musicbrainz |  |
+| 1272 | caroline | Tell me I never knew that | 2025 | 179k | musicbrainz |  |
+| 1273 | Dreamers | Black Confetti | 2022 | 177k | musicbrainz |  |
+| 1274 | Badflower | London | 2025 | 177k | musicbrainz |  |
+| 1275 | GIRLBAND! | Neighbours House | 2026 | 177k | musicbrainz |  |
+| 1276 | Saul | JACK & JILL | 2022 | 175k | itunes |  |
+| 1277 | Chunk! No, captain chunk! | Bitter | 2021 | 175k | musicbrainz |  |
+| 1278 | Violet Grohl | Cool Buzz | 2026 | 174k | musicbrainz |  |
+| 1279 | SETYØURSAILS | Ghosts (feat. Rudi Schwarzer) | 2022 | 173k | deezer | ⚠️ |
+| 1280 | Rise Against | Last Man Standing | 2022 | 173k | musicbrainz |  |
+| 1281 | Saint Asonia | Wolf | 2022 | 172k | musicbrainz |  |
+| 1282 | Fangclub | Nightmare | 2019 | 171k | musicbrainz |  |
+| 1283 | Dorothy | A Beautiful Life | 2022 | 171k | musicbrainz |  |
+| 1284 | Death From Above 1979 | One + One | 2021 | 170k | itunes |  |
+| 1285 | Anti-Flag | Christian Nationalist | 2019 | 170k | musicbrainz |  |
+| 1286 | Dayseeker | Without Me | 2022 | 170k | musicbrainz |  |
+| 1287 | Anti-Flag | NVREVR (feat. Stacey Dee of Bad Cop/Bad Cop) | 2022 | 168k | deezer | ⚠️ |
+| 1288 | Windwaker | Fractured State of Mind | 2024 | 166k | musicbrainz |  |
+| 1289 | Anti-Flag | MODERN META MEDICINE (feat. Jesse Leach of Killswitch Engage) | 2022 | 166k | deezer | ⚠️ |
+| 1290 | Marilyn Manson | DON'T CHASE THE DEAD | 2020 | 166k | musicbrainz |  |
+| 1291 | feeble little horse | This Is Real | 2025 | 165k | musicbrainz |  |
+| 1292 | Life of Agony | Lay Down | 2019 | 165k | musicbrainz |  |
+| 1293 | SHVPES | Afterlife | 2018 | 165k | musicbrainz |  |
+| 1294 | Grey Daze | What's In The Eye | 1994 | 164k | itunes | ⚠️ |
+| 1295 | Atreyu | Nothing Will Ever Change | 2018 | 164k | musicbrainz |  |
+| 1296 | The Strypes | Heavenly Soul | 2017 | 164k | musicbrainz |  |
+| 1297 | Maria Somerville | Garden | 2025 | 163k | musicbrainz |  |
+| 1298 | Boys Like Girls | THE OUTSIDE | 2023 | 163k | musicbrainz |  |
+| 1299 | Shining | Drag Me Through Hell | 2022 | 162k | musicbrainz |  |
+| 1300 | Panda Bear | Ends Meet | 2025 | 162k | override | ✏️ |
+| 1301 | poorstacy | Love Spells | 2020 | 162k | musicbrainz |  |
+| 1302 | DeathbyRomy | Day I Die | 2021 | 162k | musicbrainz |  |
+| 1303 | Life of Agony | Black Heart | 2019 | 162k | musicbrainz |  |
+| 1304 | Varg | Zeichen | 2010 | 162k | musicbrainz | ⚠️ |
+| 1305 | Kacy Hill | What Would’ve Been | 2025 | 161k | musicbrainz |  |
+| 1306 | Badflower | Family (Blackbird) | 2022 | 161k | musicbrainz |  |
+| 1307 | BRKN LOVE | Under The Knife | 2022 | 161k | musicbrainz |  |
+| 1308 | Movements | Barbed Wire Body | 2022 | 161k | musicbrainz |  |
+| 1309 | Wage War | Surrounded | 2020 | 161k | musicbrainz |  |
+| 1310 | Audrey Horne | Devil´s Bell Feat. Frank Hammersland | 2022 | 161k | itunes |  |
+| 1311 | Windwaker | Toxic | 2021 | 160k | musicbrainz |  |
+| 1312 | Alter Bridge | Native Son | 2019 | 160k | musicbrainz |  |
+| 1313 | Vienna Vienna | Cashgrab | 2025 | 160k | musicbrainz |  |
 | 1314 | Stone Broken | Black Sunrise | 2022 | 160k | musicbrainz |  |
-| 1315 | Me And That Man | Got Your Tongue (feat. Chris Georgiadis) | 2021 | 159k | itunes |  |
-| 1316 | Underoath | Pneumonia | 2021 | 159k | musicbrainz |  |
-| 1317 | Dorothy | THE DEVIL I KNOW | 2024 | 159k | musicbrainz |  |
-| 1318 | Russkaja | Shapka | 2023 | 159k | musicbrainz |  |
-| 1319 | Starcrawler | Roadkill | 2022 | 159k | musicbrainz |  |
-| 1320 | Darkside | Graucha Max | 2024 | 159k | musicbrainz |  |
-| 1321 | Spanish Love Songs | Sequels, Remakes, & Adaptations | 2018 | 157k | itunes |  |
-| 1322 | eee gee | Big Mistake | 2026 | 157k | musicbrainz |  |
-| 1323 | Pearl Jam | Get It Back | 2020 | 156k | musicbrainz |  |
-| 1324 | Alter Bridge | This is War | 2022 | 155k | musicbrainz |  |
-| 1325 | Unprocessed | Dinner | 2022 | 154k | musicbrainz |  |
-| 1326 | The Brew | Gin Soaked Loving Queen | 2018 | 153k | musicbrainz |  |
-| 1327 | Defeater | List & Heel | 2019 | 153k | itunes |  |
-| 1328 | The Record Company | I Wanna Get High | 2021 | 152k | deezer | ⚠️ |
-| 1329 | Helado Negro | Best For You and Me | 2024 | 151k | musicbrainz |  |
-| 1330 | Jade Bird | Nobody | 2025 | 150k | musicbrainz |  |
-| 1331 | King Gizzard & The Lizard Wizard | Hog Calling Contest | 2024 | 149k | itunes |  |
-| 1332 | Employed To Serve | Eternal Forward Motion | 2019 | 148k | musicbrainz |  |
-| 1333 | Puppy | Vengeance | 2019 | 148k | musicbrainz |  |
-| 1334 | Ihsahn | Spectre At The Feast | 2020 | 146k | musicbrainz |  |
-| 1335 | Egyptian Blue | Skin | 2023 | 145k | musicbrainz |  |
-| 1336 | Hangman's Chair | Lost Brothel | 2019 | 144k | musicbrainz |  |
-| 1337 | Throwing Muses | Hate My Way | 1986 | 143k | override | ✏️ |
-| 1338 | Capstan | shades of us | 2021 | 142k | musicbrainz |  |
-| 1339 | Stella Donnelly | Feel It Change | 2025 | 142k | musicbrainz |  |
-| 1340 | Sevendust | Fence | 2023 | 141k | musicbrainz |  |
-| 1341 | Frank Turner | Fatherless | 2022 | 141k | musicbrainz |  |
-| 1342 | Tommy Lefroy | Slush Puppy | 2026 | 141k | musicbrainz |  |
-| 1343 | Meat Wave | Brother | 2012 | 141k | musicbrainz |  |
-| 1344 | Ultra Q | VR Sex | 2023 | 141k | musicbrainz |  |
-| 1345 | SKULL FIST | You Belong to Me | 2018 | 140k | musicbrainz |  |
-| 1346 | Underoath | Rapture | 2018 | 140k | musicbrainz |  |
-| 1347 | NOISY | Where’s Your Head? | 2020 | 140k | musicbrainz |  |
-| 1348 | Unprocessed | Closer | 2022 | 140k | musicbrainz |  |
-| 1349 | Anti-Flag | SOLD EVERYTHING | 2023 | 139k | musicbrainz |  |
-| 1350 | Varials | The Cycle Of Violence : Chapter 1 | 2022 | 138k | deezer | ⚠️ |
-| 1351 | BRKN LOVE | Flies In The Honey | 2020 | 138k | musicbrainz |  |
-| 1352 | Militarie Gun | Throw Me Away | 2025 | 137k | musicbrainz |  |
-| 1353 | Set It Off | Catch Me If You Can | 2019 | 135k | musicbrainz |  |
-| 1354 | While She Sleeps | EYE TO EYE | 2022 | 134k | musicbrainz |  |
-| 1355 | August Burns Red | Westworld | 2021 | 134k | musicbrainz |  |
-| 1356 | The Vintage Caravan | Can't Get You off My Mind | 2021 | 133k | musicbrainz |  |
-| 1357 | VEXED | Anti-Fetish | 2023 | 132k | musicbrainz |  |
-| 1358 | Frank Turner | Non Serviam | 2021 | 132k | musicbrainz |  |
-| 1359 | Underoath | We’re All Gonna Die | 2022 | 131k | musicbrainz |  |
-| 1360 | Leoniden | Freaks | 2021 | 131k | musicbrainz |  |
-| 1361 | Dead To Me | Fear Is the New Bliss | 2018 | 129k | musicbrainz |  |
-| 1362 | Sumo Cyco | Vertigo | 2021 | 129k | musicbrainz |  |
-| 1363 | HEADSEND | Free | 2026 | 128k | musicbrainz |  |
-| 1364 | Ad Infinitum | Upside Down | 2022 | 126k | musicbrainz |  |
-| 1365 | The Browning | Final Breath | 2018 | 125k | musicbrainz |  |
-| 1366 | Free Throw | The Corner's Dilemma | 2019 | 125k | musicbrainz |  |
-| 1367 | Johnossi | CCCcowboys | 2020 | 125k | musicbrainz |  |
-| 1368 | BRKN LOVE | Buried | 2020 | 125k | musicbrainz |  |
-| 1369 | Myles Kennedy | In Stride | 2021 | 124k | musicbrainz |  |
-| 1370 | Maria Brink | Meet Me In The Fire | 2021 | 122k | musicbrainz |  |
-| 1371 | Wage War | Grave (Stripped) | 2020 | 121k | musicbrainz |  |
-| 1372 | Lucius | Thick as Thieves | 2025 | 120k | musicbrainz |  |
-| 1373 | Anamanaguchi | Magnet | 2025 | 119k | musicbrainz |  |
-| 1374 | Dropout Kings | Scratch & Claw | 2018 | 119k | deezer | ⚠️ |
-| 1375 | VOLUMES | Get Enough | 2021 | 118k | musicbrainz |  |
-| 1376 | The Amazons | 25 | 2019 | 118k | musicbrainz |  |
-| 1377 | Until I Wake | Forsaken | 2022 | 118k | musicbrainz |  |
-| 1378 | Varials | .50 | 2022 | 117k | musicbrainz |  |
-| 1379 | Dayseeker | Six Feet Under | 2017 | 117k | musicbrainz |  |
-| 1380 | Militarie Gun | B A D I D E A | 2025 | 117k | musicbrainz |  |
-| 1381 | Black Mirrors | Burning Warriors | 2018 | 116k | musicbrainz |  |
-| 1382 | Employed To Serve | Exist | 2015 | 115k | musicbrainz |  |
-| 1383 | Hiatus Kaiyote | Telescope | 2024 | 114k | musicbrainz |  |
-| 1384 | HEADSEND | And Angel | 2026 | 114k | musicbrainz |  |
+| 1315 | Underoath | Pneumonia | 2021 | 159k | musicbrainz |  |
+| 1316 | Dorothy | THE DEVIL I KNOW | 2024 | 159k | musicbrainz |  |
+| 1317 | Russkaja | Shapka | 2023 | 159k | musicbrainz |  |
+| 1318 | Starcrawler | Roadkill | 2022 | 159k | musicbrainz |  |
+| 1319 | Darkside | Graucha Max | 2024 | 159k | musicbrainz |  |
+| 1320 | Spanish Love Songs | Sequels, Remakes, & Adaptations | 2018 | 157k | itunes |  |
+| 1321 | eee gee | Big Mistake | 2026 | 157k | musicbrainz |  |
+| 1322 | Pearl Jam | Get It Back | 2020 | 156k | musicbrainz |  |
+| 1323 | Alter Bridge | This is War | 2022 | 155k | musicbrainz |  |
+| 1324 | Unprocessed | Dinner | 2022 | 154k | musicbrainz |  |
+| 1325 | The Brew | Gin Soaked Loving Queen | 2018 | 153k | musicbrainz |  |
+| 1326 | Defeater | List & Heel | 2019 | 153k | itunes |  |
+| 1327 | The Record Company | I Wanna Get High | 2021 | 152k | deezer | ⚠️ |
+| 1328 | Helado Negro | Best For You and Me | 2024 | 151k | musicbrainz |  |
+| 1329 | Jade Bird | Nobody | 2025 | 150k | musicbrainz |  |
+| 1330 | King Gizzard & The Lizard Wizard | Hog Calling Contest | 2024 | 149k | itunes |  |
+| 1331 | Employed To Serve | Eternal Forward Motion | 2019 | 148k | musicbrainz |  |
+| 1332 | Puppy | Vengeance | 2019 | 148k | musicbrainz |  |
+| 1333 | Ihsahn | Spectre At The Feast | 2020 | 146k | musicbrainz |  |
+| 1334 | Egyptian Blue | Skin | 2023 | 145k | musicbrainz |  |
+| 1335 | Hangman's Chair | Lost Brothel | 2019 | 144k | musicbrainz |  |
+| 1336 | Throwing Muses | Hate My Way | 1986 | 143k | override | ✏️ |
+| 1337 | Capstan | shades of us | 2021 | 142k | musicbrainz |  |
+| 1338 | Stella Donnelly | Feel It Change | 2025 | 142k | musicbrainz |  |
+| 1339 | Sevendust | Fence | 2023 | 141k | musicbrainz |  |
+| 1340 | Frank Turner | Fatherless | 2022 | 141k | musicbrainz |  |
+| 1341 | Tommy Lefroy | Slush Puppy | 2026 | 141k | musicbrainz |  |
+| 1342 | Meat Wave | Brother | 2012 | 141k | musicbrainz |  |
+| 1343 | Ultra Q | VR Sex | 2023 | 141k | musicbrainz |  |
+| 1344 | SKULL FIST | You Belong to Me | 2018 | 140k | musicbrainz |  |
+| 1345 | Underoath | Rapture | 2018 | 140k | musicbrainz |  |
+| 1346 | NOISY | Where’s Your Head? | 2020 | 140k | musicbrainz |  |
+| 1347 | Unprocessed | Closer | 2022 | 140k | musicbrainz |  |
+| 1348 | Anti-Flag | SOLD EVERYTHING | 2023 | 139k | musicbrainz |  |
+| 1349 | Varials | The Cycle Of Violence : Chapter 1 | 2022 | 138k | deezer | ⚠️ |
+| 1350 | BRKN LOVE | Flies In The Honey | 2020 | 138k | musicbrainz |  |
+| 1351 | Militarie Gun | Throw Me Away | 2025 | 137k | musicbrainz |  |
+| 1352 | Set It Off | Catch Me If You Can | 2019 | 135k | musicbrainz |  |
+| 1353 | While She Sleeps | EYE TO EYE | 2022 | 134k | musicbrainz |  |
+| 1354 | August Burns Red | Westworld | 2021 | 134k | musicbrainz |  |
+| 1355 | The Vintage Caravan | Can't Get You off My Mind | 2021 | 133k | musicbrainz |  |
+| 1356 | VEXED | Anti-Fetish | 2023 | 132k | musicbrainz |  |
+| 1357 | Frank Turner | Non Serviam | 2021 | 132k | musicbrainz |  |
+| 1358 | Underoath | We’re All Gonna Die | 2022 | 131k | musicbrainz |  |
+| 1359 | Leoniden | Freaks | 2021 | 131k | musicbrainz |  |
+| 1360 | Dead To Me | Fear Is the New Bliss | 2018 | 129k | musicbrainz |  |
+| 1361 | Sumo Cyco | Vertigo | 2021 | 129k | musicbrainz |  |
+| 1362 | HEADSEND | Free | 2026 | 128k | musicbrainz |  |
+| 1363 | Ad Infinitum | Upside Down | 2022 | 126k | musicbrainz |  |
+| 1364 | The Browning | Final Breath | 2018 | 125k | musicbrainz |  |
+| 1365 | Free Throw | The Corner's Dilemma | 2019 | 125k | musicbrainz |  |
+| 1366 | Johnossi | CCCcowboys | 2020 | 125k | musicbrainz |  |
+| 1367 | BRKN LOVE | Buried | 2020 | 125k | musicbrainz |  |
+| 1368 | Myles Kennedy | In Stride | 2021 | 124k | musicbrainz |  |
+| 1369 | Maria Brink | Meet Me In The Fire | 2021 | 122k | musicbrainz |  |
+| 1370 | Wage War | Grave (Stripped) | 2020 | 121k | musicbrainz |  |
+| 1371 | Lucius | Thick as Thieves | 2025 | 120k | musicbrainz |  |
+| 1372 | Anamanaguchi | Magnet | 2025 | 119k | musicbrainz |  |
+| 1373 | Dropout Kings | Scratch & Claw | 2018 | 119k | deezer | ⚠️ |
+| 1374 | VOLUMES | Get Enough | 2021 | 118k | musicbrainz |  |
+| 1375 | Me And That Man | Got Your Tongue (feat. Chris Georgiadis) | 2021 | 118k | itunes |  |
+| 1376 | Until I Wake | Forsaken | 2022 | 118k | musicbrainz |  |
+| 1377 | Varials | .50 | 2022 | 117k | musicbrainz |  |
+| 1378 | Dayseeker | Six Feet Under | 2017 | 117k | musicbrainz |  |
+| 1379 | Militarie Gun | B A D I D E A | 2025 | 117k | musicbrainz |  |
+| 1380 | Black Mirrors | Burning Warriors | 2018 | 116k | musicbrainz |  |
+| 1381 | Employed To Serve | Exist | 2015 | 115k | musicbrainz |  |
+| 1382 | Hiatus Kaiyote | Telescope | 2024 | 114k | musicbrainz |  |
+| 1383 | HEADSEND | And Angel | 2026 | 114k | musicbrainz |  |
+| 1384 | Sumo Cyco | Sun Eater | 2021 | 114k | musicbrainz |  |
 | 1385 | My Ugly Clementine | No | 2023 | 113k | musicbrainz |  |
 | 1386 | Alter Bridge | Wouldn't You Rather | 2019 | 113k | musicbrainz |  |
 | 1387 | Sinkane | Let Me Know | 2026 | 113k | override | ✏️ |
@@ -1436,17 +1436,17 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 1426 | Thunderpussy | Gentle Frame | 2018 | 93k | musicbrainz |  |
 | 1427 | Katie Gavin | Casual Drug Use | 2024 | 93k | musicbrainz |  |
 | 1428 | BPMD | Toys in the Attic | 2020 | 93k | musicbrainz |  |
-| 1429 | King Nun | Chinese Medicine | 2018 | 92k | musicbrainz |  |
-| 1430 | Fat White Family | What's That You Say | 2024 | 92k | musicbrainz |  |
-| 1431 | Fangclub | Knife | 2018 | 90k | musicbrainz |  |
-| 1432 | Underoath | Loneliness | 2018 | 90k | musicbrainz |  |
-| 1433 | While She Sleeps | FAKERS PLAGUE | 2019 | 90k | musicbrainz |  |
-| 1434 | BRKN LOVE | Allergic | 2021 | 89k | itunes |  |
-| 1435 | Acopia | Real Life | 2025 | 88k | musicbrainz |  |
-| 1436 | August Burns Red | Icarus | 2021 | 87k | musicbrainz |  |
-| 1437 | Katatonia | Birds | 2001 | 87k | musicbrainz | ⚠️ |
-| 1438 | The Hellfreaks | Old Tomorrows | 2021 | 86k | musicbrainz |  |
-| 1439 | August Burns Red | Defender | 2020 | 85k | musicbrainz |  |
+| 1429 | Fat White Family | What's That You Say | 2024 | 92k | musicbrainz |  |
+| 1430 | Fangclub | Knife | 2018 | 90k | musicbrainz |  |
+| 1431 | Underoath | Loneliness | 2018 | 90k | musicbrainz |  |
+| 1432 | While She Sleeps | FAKERS PLAGUE | 2019 | 90k | musicbrainz |  |
+| 1433 | BRKN LOVE | Allergic | 2021 | 89k | itunes |  |
+| 1434 | Acopia | Real Life | 2025 | 88k | musicbrainz |  |
+| 1435 | August Burns Red | Icarus | 2021 | 87k | musicbrainz |  |
+| 1436 | Katatonia | Birds | 2001 | 87k | musicbrainz | ⚠️ |
+| 1437 | The Hellfreaks | Old Tomorrows | 2021 | 86k | musicbrainz |  |
+| 1438 | August Burns Red | Defender | 2020 | 85k | musicbrainz |  |
+| 1439 | The Amazons | 25 | 2019 | 85k | musicbrainz |  |
 | 1440 | Johnossi | Heroes | 2022 | 83k | musicbrainz |  |
 | 1441 | Bloody Hammers | Not of This Earth | 2021 | 83k | musicbrainz |  |
 | 1442 | Sleater-Kinney | Untidy Creature | 2024 | 83k | musicbrainz |  |
@@ -1469,15 +1469,15 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 1459 | Anti-Flag | Unbreakable | 2019 | 69k | musicbrainz |  |
 | 1460 | Black Veil Brides | Sweet Blasphemy | 2010 | 68k | musicbrainz |  |
 | 1461 | Leoniden | Disappointing Life | 2021 | 67k | musicbrainz |  |
-| 1462 | Sumo Cyco | Sun Eater | 2021 | 67k | musicbrainz |  |
-| 1463 | The Horrors | Lout | 2021 | 66k | musicbrainz |  |
-| 1464 | NOISY | So What? | 2019 | 66k | musicbrainz |  |
-| 1465 | Cancer Bats | Inside Out | 2019 | 65k | musicbrainz |  |
-| 1466 | Antillectual | If You're Not Outraged | 2019 | 65k | itunes | ⚠️ |
-| 1467 | Anti-Flag | IMPERIALISM | 2022 | 63k | musicbrainz |  |
-| 1468 | Locket | All Out | 2019 | 62k | musicbrainz |  |
-| 1469 | Refused | REV001 | 2019 | 62k | musicbrainz |  |
-| 1470 | Shining | KMA (Kiss My Ass) | 2022 | 57k | musicbrainz |  |
+| 1462 | The Horrors | Lout | 2021 | 66k | musicbrainz |  |
+| 1463 | NOISY | So What? | 2019 | 66k | musicbrainz |  |
+| 1464 | Cancer Bats | Inside Out | 2019 | 65k | musicbrainz |  |
+| 1465 | Antillectual | If You're Not Outraged | 2019 | 65k | itunes | ⚠️ |
+| 1466 | Anti-Flag | IMPERIALISM | 2022 | 63k | musicbrainz |  |
+| 1467 | Locket | All Out | 2019 | 62k | musicbrainz |  |
+| 1468 | Refused | REV001 | 2019 | 62k | musicbrainz |  |
+| 1469 | Shining | KMA (Kiss My Ass) | 2022 | 57k | musicbrainz |  |
+| 1470 | King Nun | Chinese Medicine | 2018 | 56k | musicbrainz |  |
 | 1471 | Capstan | abandon | 2021 | 55k | musicbrainz |  |
 | 1472 | SHIRLEY HOLMES | Das Licht | 2020 | 55k | musicbrainz |  |
 | 1473 | The Dirty Nil | Wrestle Yü to Hüsker Dü | 2014 | 53k | musicbrainz |  |

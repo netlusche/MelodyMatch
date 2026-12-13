@@ -144,6 +144,15 @@
     "year": 2013
   },
   {
+    "id": 7583483,
+    "title": "Albatross",
+    "artist": "Fleetwood Mac",
+    "album": "English Rose",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/770101dbed2a3c5837902f35f5cf7dc1/500x500-000000-80-0-0.jpg",
+    "rank": 532373,
+    "year": 1968
+  },
+  {
     "id": 7675130,
     "title": "Alive",
     "artist": "Pearl Jam",
@@ -160,6 +169,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/021ddfb48a222859aa12da805116ca8d/500x500-000000-80-0-0.jpg",
     "rank": 786321,
     "year": 1968
+  },
+  {
+    "id": 3786363902,
+    "title": "All Day And All Of The Night",
+    "artist": "The Kinks",
+    "album": "Rockin'",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f53546a3e75886825710fbefd5e8db6/500x500-000000-80-0-0.jpg",
+    "rank": 630695,
+    "year": 1964
   },
   {
     "id": 747742,
@@ -232,6 +250,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b0443e5a93849644f2e128c0017ba2d3/500x500-000000-80-0-0.jpg",
     "rank": 582106,
     "year": 2024
+  },
+  {
+    "id": 538586982,
+    "title": "Always",
+    "artist": "Bon Jovi",
+    "album": "Cross Road",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/500x500-000000-80-0-0.jpg",
+    "rank": 818575,
+    "year": 1994
   },
   {
     "id": 1121936,
@@ -541,6 +568,15 @@
     "year": 1978
   },
   {
+    "id": 74628110,
+    "title": "Bed Of Roses",
+    "artist": "Bon Jovi",
+    "album": "Keep The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/500x500-000000-80-0-0.jpg",
+    "rank": 790927,
+    "year": 1992
+  },
+  {
     "id": 13158212,
     "title": "Beds Are Burning",
     "artist": "Midnight Oil",
@@ -767,6 +803,15 @@
     "year": 1990
   },
   {
+    "id": 69070922,
+    "title": "Blue Suede Shoes",
+    "artist": "Elvis Presley",
+    "album": "Elvis Presley",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8da05cbe5fece7dc8fd05a111b3b45c5/500x500-000000-80-0-0.jpg",
+    "rank": 560592,
+    "year": 1956
+  },
+  {
     "id": 623731972,
     "title": "Blurry",
     "artist": "Puddle of Mudd",
@@ -936,6 +981,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/91bf23f4436bf96e73f5e9003ddea70d/500x500-000000-80-0-0.jpg",
     "rank": 497504,
     "year": 2022
+  },
+  {
+    "id": 2514682,
+    "title": "Brothers In Arms",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 845842,
+    "year": 1985
   },
   {
     "id": 1341225162,
@@ -1224,6 +1278,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2942294fe29f749ca9ed2d1b25bb247/500x500-000000-80-0-0.jpg",
     "rank": 756199,
     "year": 2000
+  },
+  {
+    "id": 107474516,
+    "title": "Changes",
+    "artist": "David Bowie",
+    "album": "Hunky Dory (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d10ad234d6a298ef06cb0ed338700918/500x500-000000-80-0-0.jpg",
+    "rank": 675128,
+    "year": 1971
   },
   {
     "id": 5677465,
@@ -1910,6 +1973,15 @@
     "year": 2012
   },
   {
+    "id": 2162744,
+    "title": "Elevation",
+    "artist": "U2",
+    "album": "All That You Can't Leave Behind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b37725cd9d9771d7674df22fafdcc0a2/500x500-000000-80-0-0.jpg",
+    "rank": 651787,
+    "year": 2000
+  },
+  {
     "id": 1697110087,
     "title": "emo girl",
     "artist": "mgk",
@@ -2277,6 +2349,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a2922ddeea27f558d958c6bb35dffb6/500x500-000000-80-0-0.jpg",
     "rank": 840497,
     "year": 2021
+  },
+  {
+    "id": 14640457,
+    "title": "Follow You Follow Me",
+    "artist": "Genesis",
+    "album": "And Then There Were Three (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/19485889cad4f7fce45745ebff0146ff/500x500-000000-80-0-0.jpg",
+    "rank": 606464,
+    "year": 1978
   },
   {
     "id": 3960802,
@@ -2909,6 +2990,15 @@
     "year": 1980
   },
   {
+    "id": 116348610,
+    "title": "Help!",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 801707,
+    "year": 1965
+  },
+  {
     "id": 3590422,
     "title": "Helplessly Hoping",
     "artist": "Crosby, Stills & Nash",
@@ -2961,6 +3051,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cee743ec4b5f47d66b7c61dc67b1f127/500x500-000000-80-0-0.jpg",
     "rank": 483950,
     "year": 1992
+  },
+  {
+    "id": 116348632,
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 859208,
+    "year": 1968
   },
   {
     "id": 921959412,
@@ -3098,6 +3197,15 @@
     "year": 2025
   },
   {
+    "id": 16702525,
+    "title": "Honky Tonk Women",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 592802,
+    "year": 1969
+  },
+  {
     "id": 3340134021,
     "title": "Horses",
     "artist": "Yung Lean",
@@ -3114,6 +3222,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/500x500-000000-80-0-0.jpg",
     "rank": 977590,
     "year": 1976
+  },
+  {
+    "id": 17479889,
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "album": "Forrest Gump - The Soundtrack",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7923f08236596542918ed3b2247e4086/500x500-000000-80-0-0.jpg",
+    "rank": 561783,
+    "year": 1956
   },
   {
     "id": 116866566,
@@ -3186,6 +3303,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7a0a1ca91431861989efe5a22aad557/500x500-000000-80-0-0.jpg",
     "rank": 780137,
     "year": 2005
+  },
+  {
+    "id": 14637544,
+    "title": "I Can't Dance",
+    "artist": "Genesis",
+    "album": "I Can't Dance / On the Shoreline",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ade41e71897cafc574156046b9633c14/500x500-000000-80-0-0.jpg",
+    "rank": 821581,
+    "year": 1991
   },
   {
     "id": 3349000091,
@@ -3413,6 +3539,15 @@
     "year": 2001
   },
   {
+    "id": 14637100,
+    "title": "Invisible Touch",
+    "artist": "Genesis",
+    "album": "Invisible Touch (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fe34d9731f608634324ad239cabaae30/500x500-000000-80-0-0.jpg",
+    "rank": 726116,
+    "year": 1986
+  },
+  {
     "id": 67615719,
     "title": "I Sat by the Ocean",
     "artist": "Queens of the Stone Age",
@@ -3465,6 +3600,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/58b11988a3fd96f64532342a34d703f7/500x500-000000-80-0-0.jpg",
     "rank": 739571,
     "year": 2001
+  },
+  {
+    "id": 577487252,
+    "title": "It's My Life",
+    "artist": "Bon Jovi",
+    "album": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/500x500-000000-80-0-0.jpg",
+    "rank": 844602,
+    "year": 2000
   },
   {
     "id": 24246281,
@@ -3557,6 +3701,15 @@
     "year": 2005
   },
   {
+    "id": 6596867,
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "album": "The Essential Elvis Presley 3.0",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddd830fa6768774fdc110e4388b88992/500x500-000000-80-0-0.jpg",
+    "rank": 753962,
+    "year": 1957
+  },
+  {
     "id": 8175357,
     "title": "Jane Says",
     "artist": "Jane's Addiction",
@@ -3638,6 +3791,15 @@
     "year": 1983
   },
   {
+    "id": 16702522,
+    "title": "Jumpin' Jack Flash",
+    "artist": "The Rolling Stones",
+    "album": "Hot Rocks 1964-1971",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/500x500-000000-80-0-0.jpg",
+    "rank": 669490,
+    "year": 1968
+  },
+  {
     "id": 1006111382,
     "title": "Junge",
     "artist": "Die Ärzte",
@@ -3683,6 +3845,15 @@
     "year": 1978
   },
   {
+    "id": 95085780,
+    "title": "Kashmir",
+    "artist": "Led Zeppelin",
+    "album": "Physical Graffiti (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/500x500-000000-80-0-0.jpg",
+    "rank": 768424,
+    "year": 1975
+  },
+  {
     "id": 12754208,
     "title": "Keep on Loving You",
     "artist": "REO Speedwagon",
@@ -3690,6 +3861,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1a600d1a1f1c5c287f81d555ba286e64/500x500-000000-80-0-0.jpg",
     "rank": 486264,
     "year": 1980
+  },
+  {
+    "id": 74628107,
+    "title": "Keep The Faith",
+    "artist": "Bon Jovi",
+    "album": "Keep The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/500x500-000000-80-0-0.jpg",
+    "rank": 652579,
+    "year": 1992
   },
   {
     "id": 670865,
@@ -3764,6 +3944,15 @@
     "year": 2000
   },
   {
+    "id": 14637102,
+    "title": "Land of Confusion",
+    "artist": "Genesis",
+    "album": "Invisible Touch (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fe34d9731f608634324ad239cabaae30/500x500-000000-80-0-0.jpg",
+    "rank": 625557,
+    "year": 1986
+  },
+  {
     "id": 2986799581,
     "title": "LA Runaway",
     "artist": "The Horrors",
@@ -3809,6 +3998,15 @@
     "year": 2021
   },
   {
+    "id": 65445461,
+    "title": "L.A. Woman",
+    "artist": "The Doors",
+    "album": "L.A. Woman",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03f8ae4438cbf73c1e1cc435123deb72/500x500-000000-80-0-0.jpg",
+    "rank": 655763,
+    "year": 1971
+  },
+  {
     "id": 1175612,
     "title": "Layla",
     "artist": "Derek & The Dominos",
@@ -3816,6 +4014,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/196eaf4d3f7437f744a71d867a543dbb/500x500-000000-80-0-0.jpg",
     "rank": 744219,
     "year": 1970
+  },
+  {
+    "id": 116914166,
+    "title": "Learning to Fly",
+    "artist": "Pink Floyd",
+    "album": "A Momentary Lapse of Reason",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8be554debbd99b252723604247bea049/500x500-000000-80-0-0.jpg",
+    "rank": 690351,
+    "year": 1987
   },
   {
     "id": 4311599,
@@ -3854,6 +4061,15 @@
     "year": 1970
   },
   {
+    "id": 374282981,
+    "title": "Let's Go Crazy",
+    "artist": "Prince",
+    "album": "Purple Rain (Deluxe Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cc37398de3ee92bd31d286f30e7972d/500x500-000000-80-0-0.jpg",
+    "rank": 592639,
+    "year": 1984
+  },
+  {
     "id": 92722970,
     "title": "Let There Be Rock",
     "artist": "AC/DC",
@@ -3879,6 +4095,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/05c850a04ac3479dde51c51e38e3dd9e/500x500-000000-80-0-0.jpg",
     "rank": 467785,
     "year": 1978
+  },
+  {
+    "id": 3614129,
+    "title": "Light My Fire",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/500x500-000000-80-0-0.jpg",
+    "rank": 710081,
+    "year": 1967
   },
   {
     "id": 14477354,
@@ -3917,6 +4142,15 @@
     "year": 1972
   },
   {
+    "id": 664456,
+    "title": "Little Lies",
+    "artist": "Fleetwood Mac",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/500x500-000000-80-0-0.jpg",
+    "rank": 704115,
+    "year": 1987
+  },
+  {
     "id": 538660022,
     "title": "Livin' On A Prayer",
     "artist": "Bon Jovi",
@@ -3924,6 +4158,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/500x500-000000-80-0-0.jpg",
     "rank": 936708,
     "year": 1986
+  },
+  {
+    "id": 3788403772,
+    "title": "Lola",
+    "artist": "The Kinks",
+    "album": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e9b6cf5dec3a63b57167cce179281e88/500x500-000000-80-0-0.jpg",
+    "rank": 597555,
+    "year": 1970
   },
   {
     "id": 69924599,
@@ -4131,6 +4374,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/07bce5d08c8e0fb246e64211fb8cea86/500x500-000000-80-0-0.jpg",
     "rank": 628485,
     "year": 1999
+  },
+  {
+    "id": 14639826,
+    "title": "Mama",
+    "artist": "Genesis",
+    "album": "Genesis (2007 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f69bc45cd6e45319afb11a5258d91e69/500x500-000000-80-0-0.jpg",
+    "rank": 742008,
+    "year": 1983
   },
   {
     "id": 3285890751,
@@ -4365,6 +4617,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/eb5de0bf69a0ca9d26e4ec347e0c9798/500x500-000000-80-0-0.jpg",
     "rank": 240686,
     "year": 2016
+  },
+  {
+    "id": 136341550,
+    "title": "My Generation",
+    "artist": "The Who",
+    "album": "My Generation (50th Anniversary / Super Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23c805dcd2a98dd04131fcb5d89c1480/500x500-000000-80-0-0.jpg",
+    "rank": 646589,
+    "year": 1965
   },
   {
     "id": 518458152,
@@ -4727,6 +4988,15 @@
     "year": 2000
   },
   {
+    "id": 14343282,
+    "title": "One",
+    "artist": "U2",
+    "album": "Achtung Baby (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64b797ea83d52f3869593a448c790a4d/500x500-000000-80-0-0.jpg",
+    "rank": 830336,
+    "year": 1991
+  },
+  {
     "id": 2193499,
     "title": "One Headlight",
     "artist": "The Wallflowers",
@@ -4889,6 +5159,15 @@
     "year": 1968
   },
   {
+    "id": 670997552,
+    "title": "Pinball Wizard",
+    "artist": "The Who",
+    "album": "Tommy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/93f4ab6d46cc9d96afa34c871123f69d/500x500-000000-80-0-0.jpg",
+    "rank": 688376,
+    "year": 1969
+  },
+  {
     "id": 2960599,
     "title": "Pink Triangle",
     "artist": "Weezer",
@@ -5015,6 +5294,15 @@
     "year": 1967
   },
   {
+    "id": 374283061,
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "album": "Purple Rain (Deluxe Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cc37398de3ee92bd31d286f30e7972d/500x500-000000-80-0-0.jpg",
+    "rank": 959429,
+    "year": 1984
+  },
+  {
     "id": 3315433371,
     "title": "Pyramid of Health",
     "artist": "Viagra Boys",
@@ -5120,7 +5408,7 @@
     "artist": "VOWWS",
     "album": "I'll fill your house with an army",
     "cover": "https://cdn-images.dzcdn.net/images/cover/57eb12bfc9fdbbe555bb8b56d3d97d22/500x500-000000-80-0-0.jpg",
-    "rank": 298257,
+    "rank": 331790,
     "year": 2025
   },
   {
@@ -5277,6 +5565,15 @@
     "year": 2025
   },
   {
+    "id": 88003855,
+    "title": "Rock and Roll",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin IV (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/500x500-000000-80-0-0.jpg",
+    "rank": 651651,
+    "year": 1971
+  },
+  {
     "id": 1787639987,
     "title": "Rock Bottom",
     "artist": "UFO",
@@ -5329,6 +5626,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc844f574c47ba2f0db583115916472f/500x500-000000-80-0-0.jpg",
     "rank": 721696,
     "year": 2005
+  },
+  {
+    "id": 2514677,
+    "title": "Romeo And Juliet",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 786695,
+    "year": 1980
   },
   {
     "id": 10287067,
@@ -5664,6 +5970,15 @@
     "year": 1985
   },
   {
+    "id": 116914036,
+    "title": "Shine On You Crazy Diamond (Pts. 1-5)",
+    "artist": "Pink Floyd",
+    "album": "Wish You Were Here",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb029c785b8d0cd624ddee9d4127ceff/500x500-000000-80-0-0.jpg",
+    "rank": 835330,
+    "year": 1975
+  },
+  {
     "id": 2125579767,
     "title": "Sho Been Worse",
     "artist": "Tyler Bryant & the Shakedown",
@@ -5671,6 +5986,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0e12444f7a29b454afead6c00c718023/500x500-000000-80-0-0.jpg",
     "rank": 445071,
     "year": 2023
+  },
+  {
+    "id": 92720038,
+    "title": "Shoot to Thrill",
+    "artist": "AC/DC",
+    "album": "Back In Black",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/500x500-000000-80-0-0.jpg",
+    "rank": 780015,
+    "year": 1980
   },
   {
     "id": 69962764,
@@ -5916,6 +6240,15 @@
     "year": 2024
   },
   {
+    "id": 107465566,
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "album": "David Bowie (aka Space Oddity) (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8bd4a046f3d8c8895d9aff00a3b7c2df/500x500-000000-80-0-0.jpg",
+    "rank": 843738,
+    "year": 1969
+  },
+  {
     "id": 105281586,
     "title": "Speak For Me",
     "artist": "Cat Power",
@@ -6024,6 +6357,15 @@
     "year": 1971
   },
   {
+    "id": 3142366,
+    "title": "Steamy Windows",
+    "artist": "Tina Turner",
+    "album": "Tina!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/837d79a1e17f7bc27f3884b7d7e3f4fa/500x500-000000-80-0-0.jpg",
+    "rank": 428575,
+    "year": 1989
+  },
+  {
     "id": 3434800341,
     "title": "Stepper",
     "artist": "Good Charlotte",
@@ -6094,6 +6436,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/69fc606092ef471935605ab40784c561/500x500-000000-80-0-0.jpg",
     "rank": 546575,
     "year": 1975
+  },
+  {
+    "id": 552942362,
+    "title": "Streets of Philadelphia",
+    "artist": "Bruce Springsteen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/400cd2df4bc4d7019b3d6e0e24ef9087/500x500-000000-80-0-0.jpg",
+    "rank": 873530,
+    "year": 1994
   },
   {
     "id": 788807,
@@ -6681,6 +7032,15 @@
     "year": 1986
   },
   {
+    "id": 15177998,
+    "title": "The River",
+    "artist": "Bruce Springsteen",
+    "album": "The River",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a971f0ed2fda6d017adeb5e3af3c1619/500x500-000000-80-0-0.jpg",
+    "rank": 747653,
+    "year": 1980
+  },
+  {
     "id": 2124330447,
     "title": "The River",
     "artist": "Daisy Jones & The Six",
@@ -6814,6 +7174,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5ef1e469dc5c66a9852ec84d7157c8f1/500x500-000000-80-0-0.jpg",
     "rank": 329759,
     "year": 2025
+  },
+  {
+    "id": 92720102,
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "album": "The Razors Edge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/500x500-000000-80-0-0.jpg",
+    "rank": 950981,
+    "year": 1990
   },
   {
     "id": 1191627792,
@@ -6970,6 +7339,15 @@
     "year": 2026
   },
   {
+    "id": 5968645,
+    "title": "Tumbling Dice",
+    "artist": "The Rolling Stones",
+    "album": "Exile On Main Street (2010 Re-Mastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/28e5ea6c9e305a2cb85a589b1260a88a/500x500-000000-80-0-0.jpg",
+    "rank": 494857,
+    "year": 1972
+  },
+  {
     "id": 1013046,
     "title": "Turn! Turn! Turn! (To Everything There Is a Season)",
     "artist": "The Byrds",
@@ -6977,6 +7355,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9541c80aa2ff1a5338987d68f9bfff3c/500x500-000000-80-0-0.jpg",
     "rank": 588870,
     "year": 1965
+  },
+  {
+    "id": 116348340,
+    "title": "Twist And Shout",
+    "artist": "The Beatles",
+    "album": "Please Please Me (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03a4debd84fd2769cf1beb7c2e7c40a4/500x500-000000-80-0-0.jpg",
+    "rank": 788809,
+    "year": 1963
   },
   {
     "id": 668575472,
@@ -7075,6 +7462,15 @@
     "album": "Vol. 3: The Subliminal Verses (Special Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35b093d22fe1539003d5d18dd8f309eb/500x500-000000-80-0-0.jpg",
     "rank": 750193,
+    "year": 2004
+  },
+  {
+    "id": 2315240,
+    "title": "Vertigo",
+    "artist": "U2",
+    "album": "How To Dismantle An Atomic Bomb",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74985254012fb1794c487fe3f5aa3840/500x500-000000-80-0-0.jpg",
+    "rank": 759782,
     "year": 2004
   },
   {
@@ -7421,6 +7817,15 @@
     "year": 2026
   },
   {
+    "id": 347363351,
+    "title": "Where The Streets Have No Name",
+    "artist": "U2",
+    "album": "The Best Of 1980-1990 & B-Sides",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/76c4322b0ea4ab5ed1e3a9f7d3208e28/500x500-000000-80-0-0.jpg",
+    "rank": 729822,
+    "year": 1987
+  },
+  {
     "id": 994228,
     "title": "Wherever You Will Go",
     "artist": "The Calling",
@@ -7475,6 +7880,15 @@
     "year": 1982
   },
   {
+    "id": 540165792,
+    "title": "Who Are You",
+    "artist": "The Who",
+    "album": "Who Are You",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb414b06ebd9f8e8b397578283fb165/500x500-000000-80-0-0.jpg",
+    "rank": 614908,
+    "year": 1978
+  },
+  {
     "id": 78671026,
     "title": "Whole Lotta Love",
     "artist": "Led Zeppelin",
@@ -7500,6 +7914,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1c4a01ac2ec288be06f6491cb1a1f7b7/500x500-000000-80-0-0.jpg",
     "rank": 395945,
     "year": 2022
+  },
+  {
+    "id": 100914862,
+    "title": "Wild Horses",
+    "artist": "The Rolling Stones",
+    "album": "Sticky Fingers (Super Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/963a30f74c05a9fe130b3ba0b6765c43/500x500-000000-80-0-0.jpg",
+    "rank": 767862,
+    "year": 1971
   },
   {
     "id": 729595152,
@@ -7628,6 +8051,15 @@
     "year": 1986
   },
   {
+    "id": 3786490962,
+    "title": "You Really Got Me",
+    "artist": "The Kinks",
+    "album": "Kinks (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/071bb5380779383415c9f8822c89091e/500x500-000000-80-0-0.jpg",
+    "rank": 487688,
+    "year": 1964
+  },
+  {
     "id": 14113314,
     "title": "You're The Best",
     "artist": "Joe \"Bean\" Esposito",
@@ -7662,5 +8094,14 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1c788b488db35c7ea6c244931e3dc07c/500x500-000000-80-0-0.jpg",
     "rank": 740091,
     "year": 2001
+  },
+  {
+    "id": 107471936,
+    "title": "Ziggy Stardust",
+    "artist": "David Bowie",
+    "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars (2012 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23bdeda0503dec55e7ba6a9f56d0c3c2/500x500-000000-80-0-0.jpg",
+    "rank": 681913,
+    "year": 1972
   }
 ]

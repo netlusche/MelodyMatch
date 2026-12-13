@@ -9,6 +9,15 @@
     "year": 2005
   },
   {
+    "id": 690101,
+    "title": "1999",
+    "artist": "Prince",
+    "album": "1999",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d0ba6d84cda21d51c7a576c886ecad4/500x500-000000-80-0-0.jpg",
+    "rank": 546512,
+    "year": 1982
+  },
+  {
     "id": 2553109,
     "title": "1 Thing",
     "artist": "Amerie",
@@ -448,6 +457,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/de05f2102259396cbdd05c96f018b1df/500x500-000000-80-0-0.jpg",
     "rank": 425021,
     "year": 2023
+  },
+  {
+    "id": 4603408,
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "album": "Michael Jackson's This Is It",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg",
+    "rank": 971418,
+    "year": 1982
   },
   {
     "id": 580889,
@@ -936,6 +954,15 @@
     "year": 2022
   },
   {
+    "id": 664140,
+    "title": "Diamonds and Pearls",
+    "artist": "Prince",
+    "album": "Diamonds and Pearls",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69e3f69ae975e0e25b241d5a066c0ba2/500x500-000000-80-0-0.jpg",
+    "rank": 522714,
+    "year": 1991
+  },
+  {
     "id": 626283,
     "title": "Differences",
     "artist": "Ginuwine",
@@ -979,6 +1006,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/088a17bc9f452a4440e803f2fd40a209/500x500-000000-80-0-0.jpg",
     "rank": 652161,
     "year": 1996
+  },
+  {
+    "id": 15586296,
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/500x500-000000-80-0-0.jpg",
+    "rank": 926325,
+    "year": 1979
   },
   {
     "id": 13165815,
@@ -1211,7 +1247,7 @@
     "artist": "Lloyd",
     "album": "Southside",
     "cover": "https://cdn-images.dzcdn.net/images/cover/11b7981cec8d0689d19888bf88813586/500x500-000000-80-0-0.jpg",
-    "rank": 146122,
+    "rank": 199870,
     "year": 2004
   },
   {
@@ -1598,7 +1634,7 @@
     "artist": "Lloyd",
     "album": "Street Love",
     "cover": "https://cdn-images.dzcdn.net/images/cover/04e14d3286307ce645d0ded5d68d02f9/500x500-000000-80-0-0.jpg",
-    "rank": 278387,
+    "rank": 246383,
     "year": 2007
   },
   {
@@ -1771,6 +1807,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/56bdb7a86a27fadb96332c0c8f1b8e81/500x500-000000-80-0-0.jpg",
     "rank": 930526,
     "year": 2015
+  },
+  {
+    "id": 831196,
+    "title": "Human Nature",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/500x500-000000-80-0-0.jpg",
+    "rank": 914163,
+    "year": 1982
   },
   {
     "id": 663269,
@@ -2016,6 +2061,15 @@
     "year": 2002
   },
   {
+    "id": 2795617,
+    "title": "I'm Your Baby Tonight",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 488926,
+    "year": 1990
+  },
+  {
     "id": 135375446,
     "title": "In Common",
     "artist": "Alicia Keys",
@@ -2160,6 +2214,15 @@
     "year": 2002
   },
   {
+    "id": 7675403,
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 852352,
+    "year": 1992
+  },
+  {
     "id": 1616710022,
     "title": "jealousy (feat. rema)",
     "artist": "FKA twigs",
@@ -2230,6 +2293,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/500x500-000000-80-0-0.jpg",
     "rank": 803201,
     "year": 2022
+  },
+  {
+    "id": 664178,
+    "title": "Kiss",
+    "artist": "Prince",
+    "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6488e3e2ba3121f6e5c0b06a82c4effe/500x500-000000-80-0-0.jpg",
+    "rank": 839151,
+    "year": 1986
   },
   {
     "id": 118190296,
@@ -2732,7 +2804,7 @@
     "artist": "Johnny Gill",
     "album": "90s R&B Slow Jams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0752e0363a4343b767e4e6cb80227d32/500x500-000000-80-0-0.jpg",
-    "rank": 277230,
+    "rank": 240048,
     "year": 1990
   },
   {
@@ -2894,7 +2966,7 @@
     "artist": "Ashanti",
     "album": "Only U",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0b68db490a6f629534d0d07effa60a40/500x500-000000-80-0-0.jpg",
-    "rank": 182612,
+    "rank": 221113,
     "year": 2004
   },
   {
@@ -3231,6 +3303,15 @@
     "year": 1992
   },
   {
+    "id": 15586286,
+    "title": "Rock with You",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/500x500-000000-80-0-0.jpg",
+    "rank": 842468,
+    "year": 1979
+  },
+  {
     "id": 1649896022,
     "title": "Roster",
     "artist": "Jazmine Sullivan",
@@ -3283,6 +3364,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ad84a421d7190381989ea7a04f897381/500x500-000000-80-0-0.jpg",
     "rank": 639241,
     "year": 2017
+  },
+  {
+    "id": 1131191,
+    "title": "Saving All My Love for You",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+    "rank": 640350,
+    "year": 1985
   },
   {
     "id": 4763617,
@@ -3515,7 +3605,7 @@
     "artist": "Lloyd",
     "album": "Def Jam 25, Vol 18 - Shawty's A Rider (Explicit Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1f6cc895f4575fe60b4745c5d0c043f4/500x500-000000-80-0-0.jpg",
-    "rank": 68531,
+    "rank": 103966,
     "year": 2003
   },
   {
@@ -3929,7 +4019,7 @@
     "artist": "Afrodiziac",
     "album": "Ad Vitam Eternam",
     "cover": "https://cdn-images.dzcdn.net/images/cover/62288a2207f9a797a81f56095ea43793/500x500-000000-80-0-0.jpg",
-    "rank": 139900,
+    "rank": 108142,
     "year": 2001
   },
   {
@@ -4221,6 +4311,15 @@
     "year": 2001
   },
   {
+    "id": 3120266,
+    "title": "What's Love Got to Do with It",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 770498,
+    "year": 1984
+  },
+  {
     "id": 3905124,
     "title": "What's Luv? (feat. Ja-Rule & Ashanti)",
     "artist": "Fat Joe",
@@ -4284,12 +4383,21 @@
     "year": 1993
   },
   {
+    "id": 2806039672,
+    "title": "When Doves Cry",
+    "artist": "Prince",
+    "album": "Purple Rain",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/526d2d27a16da94b6f46fa4e786a34c9/500x500-000000-80-0-0.jpg",
+    "rank": 721685,
+    "year": 1984
+  },
+  {
     "id": 13158129,
     "title": "When I See U",
     "artist": "Fantasia",
     "album": "Fantasia",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2831a3cfc29431c26d72145151eb8e46/500x500-000000-80-0-0.jpg",
-    "rank": 584033,
+    "rank": 616702,
     "year": 2006
   },
   {
@@ -4444,6 +4552,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c10a3b0eb66321a38e8f5f5316d82839/500x500-000000-80-0-0.jpg",
     "rank": 738883,
     "year": 2006
+  },
+  {
+    "id": 8164649,
+    "title": "You Are Not Alone",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 812446,
+    "year": 1995
   },
   {
     "id": 629463,

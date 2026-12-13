@@ -1,6 +1,6 @@
 # ndw — 198 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 7 · sorted by Deezer popularity (Rank).
 
@@ -97,25 +97,25 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 87 | Spliff | Das Blech | 1982 | 222k | musicbrainz |  |
 | 88 | KIZ | Die Sennerin vom Königssee | 1982 | 221k | musicbrainz |  |
 | 89 | Foyer Des Arts | Wissenswertes über Erlangen | 1982 | 221k | musicbrainz |  |
-| 90 | Cosa Rosa | Millionenmal | 1985 | 216k | musicbrainz | ⚠️ |
-| 91 | Rodgau Monotones | Die Hesse komme | 1984 | 211k | musicbrainz |  |
-| 92 | Spider Murphy Gang | Wo bist du? | 1982 | 201k | musicbrainz |  |
-| 93 | S.T.S. | Fürstenfeld | 1984 | 195k | musicbrainz |  |
-| 94 | Combo Colossale | Puppen weinen nicht | 1982 | 194k | musicbrainz | ⚠️ |
-| 95 | Abwärts | Computerstaat | 1980 | 192k | musicbrainz |  |
-| 96 | Nichts | Tango 2000 | 1982 | 190k | musicbrainz |  |
-| 97 | Trio | Boom Boom | 1983 | 186k | musicbrainz | ⚠️ |
-| 98 | Purple Schulz | Verliebte Jungs | 1985 | 181k | musicbrainz | ⚠️ |
-| 99 | Ace Cats | Linda | 1983 | 178k | itunes | ⚠️ |
-| 100 | Ideal | Rote Liebe | 1980 | 175k | musicbrainz |  |
-| 101 | Niko | Am weißen Strand von Helgoland | 1983 | 171k | musicbrainz |  |
-| 102 | Kleenex | Die Matrosen | 1980 | 167k | itunes | ⚠️ |
-| 103 | DAF | Kebab Träume | 1981 | 166k | musicbrainz |  |
-| 104 | Bärchen und die Milchbubis | Ich will nicht älter werden | 1981 | 165k | override | ✏️ |
-| 105 | Fehlfarben | Grauschleier | 1980 | 164k | musicbrainz |  |
-| 106 | Trio | Turaluraluralu - Ich mach Bubu was machst du | 1982 | 164k | override | ✏️ |
-| 107 | Gebrüder Blattschuss | Kreuzberger Nächte | 1978 | 162k | musicbrainz | ⚠️ |
-| 108 | Grauzone | FILM 2 | 1981 | 160k | musicbrainz |  |
+| 90 | DöF | Taxi | 1983 | 218k | musicbrainz |  |
+| 91 | Cosa Rosa | Millionenmal | 1985 | 216k | musicbrainz | ⚠️ |
+| 92 | Rodgau Monotones | Die Hesse komme | 1984 | 211k | musicbrainz |  |
+| 93 | Spider Murphy Gang | Wo bist du? | 1982 | 201k | musicbrainz |  |
+| 94 | S.T.S. | Fürstenfeld | 1984 | 195k | musicbrainz |  |
+| 95 | Combo Colossale | Puppen weinen nicht | 1982 | 194k | musicbrainz | ⚠️ |
+| 96 | Abwärts | Computerstaat | 1980 | 192k | musicbrainz |  |
+| 97 | Nichts | Tango 2000 | 1982 | 190k | musicbrainz |  |
+| 98 | Trio | Boom Boom | 1983 | 186k | musicbrainz | ⚠️ |
+| 99 | Purple Schulz | Verliebte Jungs | 1985 | 181k | musicbrainz | ⚠️ |
+| 100 | Ace Cats | Linda | 1983 | 178k | itunes | ⚠️ |
+| 101 | Ideal | Rote Liebe | 1980 | 175k | musicbrainz |  |
+| 102 | Niko | Am weißen Strand von Helgoland | 1983 | 171k | musicbrainz |  |
+| 103 | Kleenex | Die Matrosen | 1980 | 167k | itunes | ⚠️ |
+| 104 | DAF | Kebab Träume | 1981 | 166k | musicbrainz |  |
+| 105 | Bärchen und die Milchbubis | Ich will nicht älter werden | 1981 | 165k | override | ✏️ |
+| 106 | Fehlfarben | Grauschleier | 1980 | 164k | musicbrainz |  |
+| 107 | Trio | Turaluraluralu - Ich mach Bubu was machst du | 1982 | 164k | override | ✏️ |
+| 108 | Gebrüder Blattschuss | Kreuzberger Nächte | 1978 | 162k | musicbrainz | ⚠️ |
 | 109 | Joachim Witt | Herbergsvater | 1982 | 154k | override | ✏️ |
 | 110 | Joachim Witt | Kosmetik - Ich bin das Glück dieser Erde | 1981 | 153k | musicbrainz |  |
 | 111 | Relax | Oh Rosita | 1984 | 153k | musicbrainz |  |
@@ -127,13 +127,13 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 117 | Spider Murphy Gang | Rock'N'Roll Rendezvous | 1997 | 140k | musicbrainz |  |
 | 118 | Humpe Humpe | Geschrien im Schlaf | 1985 | 138k | musicbrainz |  |
 | 119 | Extrabreit | Der Präsident ist tot | 1981 | 135k | musicbrainz |  |
-| 120 | DöF | Taxi | 1983 | 135k | musicbrainz |  |
-| 121 | Okay / O.K. | Okay! | 2010 | 134k | itunes | ⚠️ |
-| 122 | Trio | Sunday You Need Love Monday Be Alone | 1981 | 131k | musicbrainz |  |
-| 123 | Gänsehaut | Karl der Käfer | 1983 | 130k | override | ✏️ |
-| 124 | Trio | Bum Bum | 1983 | 127k | override | ✏️ |
-| 125 | Ideal | Roter Rolls Royce | 1980 | 126k | musicbrainz |  |
-| 126 | Extrabreit | Allegro für Annemarie | 1981 | 126k | musicbrainz |  |
+| 120 | Okay / O.K. | Okay! | 2010 | 134k | itunes | ⚠️ |
+| 121 | Trio | Sunday You Need Love Monday Be Alone | 1981 | 131k | musicbrainz |  |
+| 122 | Gänsehaut | Karl der Käfer | 1983 | 130k | override | ✏️ |
+| 123 | Trio | Bum Bum | 1983 | 127k | override | ✏️ |
+| 124 | Ideal | Roter Rolls Royce | 1980 | 126k | musicbrainz |  |
+| 125 | Extrabreit | Allegro für Annemarie | 1981 | 126k | musicbrainz |  |
+| 126 | Grauzone | FILM 2 | 1981 | 119k | musicbrainz |  |
 | 127 | Trio | Sabine Sabine Sabine | 1981 | 119k | musicbrainz |  |
 | 128 | Trio | Out In The Streets | 1983 | 116k | musicbrainz |  |
 | 129 | Stephan Remmler | Einer ist immer der Loser (Einer muss immer verliern) | 1988 | 116k | musicbrainz |  |
@@ -147,43 +147,43 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 137 | Stephan Remmler | Unter einer kleinen Decke in der Nacht (Das Kuschellied) | 1986 | 102k | deezer | ⚠️ |
 | 138 | Xmal Deutschland | Qual | 1983 | 100k | musicbrainz |  |
 | 139 | Extrabreit | Annemarie | 1980 | 98k | musicbrainz |  |
-| 140 | Dschinghis Khan | Moskau | 1979 | 98k | musicbrainz |  |
-| 141 | Extrabreit | Der Führer schenkt den Klonen eine Stadt | 1981 | 95k | musicbrainz |  |
-| 142 | UKW | Ich Will (Patitu) | 1983 | 93k | musicbrainz |  |
-| 143 | Foyer Des Arts | Hubschraubereinsatz | 1982 | 91k | musicbrainz |  |
-| 144 | Abwärts | Alkohol | 1987 | 90k | musicbrainz |  |
-| 145 | Trio | Energie | 1978 | 82k | musicbrainz |  |
-| 146 | Berlin Express | Die Russen kommen | 1982 | 76k | musicbrainz | ⚠️ |
-| 147 | Die Haut | Der Karibische Western | 1986 | 76k | musicbrainz |  |
-| 148 | Spider Murphy Gang | Rock 'N' Roll Schuah | 1980 | 73k | musicbrainz | ⚠️ |
-| 149 | Die Doraus Und Die Marinas | Fred Vom Jupiter | 1981 | 72k | itunes | ⚠️ |
-| 150 | Profil | Berühren | 1981 | 70k | musicbrainz | ⚠️ |
-| 151 | Der Moderne Man | Der Unbekannte | 1980 | 69k | musicbrainz |  |
-| 152 | Silberstreif | Bei dir ist noch Licht | 1983 | 69k | musicbrainz |  |
-| 153 | Spider Murphy Gang | Mir san a bayrische Band | 1983 | 69k | musicbrainz | ⚠️ |
-| 154 | Interzone | Hintermänner | 1981 | 68k | musicbrainz |  |
-| 155 | Intimspray | In leeren Räumen | 1982 | 68k | musicbrainz | ⚠️ |
-| 156 | Tabu | Allein | 1982 | 66k | musicbrainz | ⚠️ |
-| 157 | Relax | Radio hör'n | 1982 | 65k | musicbrainz |  |
-| 158 | Fux | Ich mag Mädchen | 1994 | 64k | itunes | ⚠️ |
-| 159 | Östro 430 | Sexueller Notstand | 1980 | 63k | musicbrainz | ⚠️ |
-| 160 | Der Moderne Man | Blaue Matrosen | 1982 | 63k | musicbrainz |  |
-| 161 | Trio | Energi | 1985 | 62k | musicbrainz |  |
-| 162 | Der Plan | Gummitwist | 1983 | 56k | musicbrainz | ⚠️ |
-| 163 | Weltklang | Veb Heimat | 1980 | 55k | musicbrainz | ⚠️ |
-| 164 | Frl. Menke | Hohe Berge | 1982 | 49k | musicbrainz | ⚠️ |
-| 165 | Trio | Broken Hearts For You And Me | 1981 | 48k | musicbrainz |  |
-| 166 | Stephan Remmler | I Don't Go To U.S.A. | 1986 | 47k | musicbrainz |  |
-| 167 | Extrabreit | Her mit den Abenteuern | 1982 | 46k | musicbrainz |  |
-| 168 | Deutsche Wertarbeit | Guten Abend, Leute | 1981 | 43k | musicbrainz |  |
-| 169 | Herwig Mitteregger | Immer mehr Single Version | 1983 | 42k | override | ✏️ |
-| 170 | Diether Krebs | Ich bin der Martin 'ne | 1991 | 41k | musicbrainz | ⚠️ |
-| 171 | F.S.K. | Was kostet die Welt | 1981 | 40k | musicbrainz | ⚠️ |
-| 172 | Trio | My Sweet Angel | 1985 | 40k | musicbrainz | ⚠️ |
-| 173 | Trio | Halt mich fest ich werd verrückt | 1981 | 40k | musicbrainz |  |
-| 174 | Silvia | Zuerst ich | 1982 | 39k | musicbrainz |  |
-| 175 | Puhdys | TV-Show | 1982 | 39k | musicbrainz | ⚠️ |
-| 176 | Der Moderne Man | Nicht warten | 1982 | 39k | musicbrainz | ⚠️ |
+| 140 | Extrabreit | Der Führer schenkt den Klonen eine Stadt | 1981 | 95k | musicbrainz |  |
+| 141 | UKW | Ich Will (Patitu) | 1983 | 93k | musicbrainz |  |
+| 142 | Foyer Des Arts | Hubschraubereinsatz | 1982 | 91k | musicbrainz |  |
+| 143 | Abwärts | Alkohol | 1987 | 90k | musicbrainz |  |
+| 144 | Trio | Energie | 1978 | 82k | musicbrainz |  |
+| 145 | Berlin Express | Die Russen kommen | 1982 | 76k | musicbrainz | ⚠️ |
+| 146 | Die Haut | Der Karibische Western | 1986 | 76k | musicbrainz |  |
+| 147 | Spider Murphy Gang | Rock 'N' Roll Schuah | 1980 | 73k | musicbrainz | ⚠️ |
+| 148 | Die Doraus Und Die Marinas | Fred Vom Jupiter | 1981 | 72k | itunes | ⚠️ |
+| 149 | Profil | Berühren | 1981 | 70k | musicbrainz | ⚠️ |
+| 150 | Der Moderne Man | Der Unbekannte | 1980 | 69k | musicbrainz |  |
+| 151 | Silberstreif | Bei dir ist noch Licht | 1983 | 69k | musicbrainz |  |
+| 152 | Spider Murphy Gang | Mir san a bayrische Band | 1983 | 69k | musicbrainz | ⚠️ |
+| 153 | Intimspray | In leeren Räumen | 1982 | 68k | musicbrainz | ⚠️ |
+| 154 | Tabu | Allein | 1982 | 66k | musicbrainz | ⚠️ |
+| 155 | Dschinghis Khan | Moskau | 1979 | 66k | musicbrainz |  |
+| 156 | Relax | Radio hör'n | 1982 | 65k | musicbrainz |  |
+| 157 | Fux | Ich mag Mädchen | 1994 | 64k | itunes | ⚠️ |
+| 158 | Östro 430 | Sexueller Notstand | 1980 | 63k | musicbrainz | ⚠️ |
+| 159 | Der Moderne Man | Blaue Matrosen | 1982 | 63k | musicbrainz |  |
+| 160 | Trio | Energi | 1985 | 62k | musicbrainz |  |
+| 161 | Der Plan | Gummitwist | 1983 | 56k | musicbrainz | ⚠️ |
+| 162 | Weltklang | Veb Heimat | 1980 | 55k | musicbrainz | ⚠️ |
+| 163 | Frl. Menke | Hohe Berge | 1982 | 49k | musicbrainz | ⚠️ |
+| 164 | Trio | Broken Hearts For You And Me | 1981 | 48k | musicbrainz |  |
+| 165 | Stephan Remmler | I Don't Go To U.S.A. | 1986 | 47k | musicbrainz |  |
+| 166 | Extrabreit | Her mit den Abenteuern | 1982 | 46k | musicbrainz |  |
+| 167 | Deutsche Wertarbeit | Guten Abend, Leute | 1981 | 43k | musicbrainz |  |
+| 168 | Herwig Mitteregger | Immer mehr Single Version | 1983 | 42k | override | ✏️ |
+| 169 | Diether Krebs | Ich bin der Martin 'ne | 1991 | 41k | musicbrainz | ⚠️ |
+| 170 | F.S.K. | Was kostet die Welt | 1981 | 40k | musicbrainz | ⚠️ |
+| 171 | Trio | My Sweet Angel | 1985 | 40k | musicbrainz | ⚠️ |
+| 172 | Trio | Halt mich fest ich werd verrückt | 1981 | 40k | musicbrainz |  |
+| 173 | Silvia | Zuerst ich | 1982 | 39k | musicbrainz |  |
+| 174 | Puhdys | TV-Show | 1982 | 39k | musicbrainz | ⚠️ |
+| 175 | Der Moderne Man | Nicht warten | 1982 | 39k | musicbrainz | ⚠️ |
+| 176 | Interzone | Hintermänner | 1981 | 37k | musicbrainz |  |
 | 177 | Stephan Remmler | Drei weisse Birrrken (Du bist meine Heimat) | 1997 | 35k | deezer | ⚠️ |
 | 178 | Andreas Dorau | Demokratie | 1988 | 33k | musicbrainz | ⚠️ |
 | 179 | Zoff | Weil ich dich liebe | 1983 | 33k | musicbrainz | ⚠️ |

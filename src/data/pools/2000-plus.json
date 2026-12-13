@@ -1368,6 +1368,15 @@
     "year": 2015
   },
   {
+    "id": 2315244,
+    "title": "City Of Blinding Lights",
+    "artist": "U2",
+    "album": "How To Dismantle An Atomic Bomb",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74985254012fb1794c487fe3f5aa3840/500x500-000000-80-0-0.jpg",
+    "rank": 648717,
+    "year": 2004
+  },
+  {
     "id": 2216510797,
     "title": "CLASSY 101",
     "artist": "Feid",
@@ -1755,6 +1764,15 @@
     "year": 2007
   },
   {
+    "id": 783963,
+    "title": "Die Another Day",
+    "artist": "Madonna",
+    "album": "American Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af94cdc12a0efb407953badd264ef5a8/500x500-000000-80-0-0.jpg",
+    "rank": 634749,
+    "year": 2002
+  },
+  {
     "id": 136889432,
     "title": "Die For You",
     "artist": "The Weeknd",
@@ -1944,6 +1962,15 @@
     "year": 2014
   },
   {
+    "id": 3667557,
+    "title": "Don't Tell Me",
+    "artist": "Madonna",
+    "album": "Music",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32fa1f6bf870f558de0e874ee04be456/500x500-000000-80-0-0.jpg",
+    "rank": 558941,
+    "year": 2000
+  },
+  {
     "id": 46711461,
     "title": "Don't Wake Me Up",
     "artist": "Chris Brown",
@@ -2106,6 +2133,15 @@
     "year": 2012
   },
   {
+    "id": 2162744,
+    "title": "Elevation",
+    "artist": "U2",
+    "album": "All That You Can't Leave Behind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b37725cd9d9771d7674df22fafdcc0a2/500x500-000000-80-0-0.jpg",
+    "rank": 651787,
+    "year": 2000
+  },
+  {
     "id": 125539666,
     "title": "Elizabeth Taylor",
     "artist": "Clare Maguire",
@@ -2212,6 +2248,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2fdd940748ac6ebd97defa13014953f7/500x500-000000-80-0-0.jpg",
     "rank": 832165,
     "year": 2003
+  },
+  {
+    "id": 24433391,
+    "title": "Everyday",
+    "artist": "Bon Jovi",
+    "album": "Bounce",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bd002ffa186341f906b3176732531a7/500x500-000000-80-0-0.jpg",
+    "rank": 459595,
+    "year": 2002
   },
   {
     "id": 803010392,
@@ -2707,6 +2752,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/36c185941d3fd043ff9861d89040ba46/500x500-000000-80-0-0.jpg",
     "rank": 878990,
     "year": 2012
+  },
+  {
+    "id": 440742002,
+    "title": "Girls In Their Summer Clothes",
+    "artist": "Bruce Springsteen",
+    "album": "Magic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/849863f48381fa6a756def80fecce963/500x500-000000-80-0-0.jpg",
+    "rank": 294246,
+    "year": 2007
   },
   {
     "id": 498130042,
@@ -3319,6 +3373,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/500x500-000000-80-0-0.jpg",
     "rank": 816161,
     "year": 2017
+  },
+  {
+    "id": 679217,
+    "title": "Hung Up",
+    "artist": "Madonna",
+    "album": "Confessions on a Dance Floor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8e499d7b0e9be5b77eb6c2697e179fe3/500x500-000000-80-0-0.jpg",
+    "rank": 882651,
+    "year": 2005
   },
   {
     "id": 1162527,
@@ -4869,6 +4932,15 @@
     "year": 2000
   },
   {
+    "id": 3667551,
+    "title": "Music",
+    "artist": "Madonna",
+    "album": "Music",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32fa1f6bf870f558de0e874ee04be456/500x500-000000-80-0-0.jpg",
+    "rank": 716681,
+    "year": 2000
+  },
+  {
     "id": 601626,
     "title": "My Boo",
     "artist": "Usher",
@@ -5571,6 +5643,15 @@
     "year": 2008
   },
   {
+    "id": 92208752,
+    "title": "Play Ball",
+    "artist": "AC/DC",
+    "album": "Rock or Bust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be68a4a2fb69bbf1569947aa10b5702e/500x500-000000-80-0-0.jpg",
+    "rank": 461250,
+    "year": 2014
+  },
+  {
     "id": 2032141427,
     "title": "Players",
     "artist": "Coi Leray",
@@ -5785,6 +5866,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7e8314f4280cffde363547a495a260bc/500x500-000000-80-0-0.jpg",
     "rank": 876598,
     "year": 2012
+  },
+  {
+    "id": 440741952,
+    "title": "Radio Nowhere",
+    "artist": "Bruce Springsteen",
+    "album": "Magic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/849863f48381fa6a756def80fecce963/500x500-000000-80-0-0.jpg",
+    "rank": 463429,
+    "year": 2007
   },
   {
     "id": 1732209207,
@@ -6028,6 +6118,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3622aa865aff6636f6594bd706b991d/500x500-000000-80-0-0.jpg",
     "rank": 540549,
     "year": 2024
+  },
+  {
+    "id": 92720154,
+    "title": "Rock N Roll Train",
+    "artist": "AC/DC",
+    "album": "Black Ice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08d269ed8e82823c9b0e9cc61f4afbb7/500x500-000000-80-0-0.jpg",
+    "rank": 725002,
+    "year": 2008
+  },
+  {
+    "id": 92208750,
+    "title": "Rock or Bust",
+    "artist": "AC/DC",
+    "album": "Rock or Bust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be68a4a2fb69bbf1569947aa10b5702e/500x500-000000-80-0-0.jpg",
+    "rank": 631950,
+    "year": 2014
   },
   {
     "id": 932661672,
@@ -6480,6 +6588,15 @@
     "year": 2021
   },
   {
+    "id": 1100296512,
+    "title": "Shot In The Dark",
+    "artist": "AC/DC",
+    "album": "Shot In The Dark",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d6082790e758f019ae5fb0d5d0855ab/500x500-000000-80-0-0.jpg",
+    "rank": 580171,
+    "year": 2020
+  },
+  {
     "id": 77861338,
     "title": "Shower",
     "artist": "Becky G",
@@ -6768,6 +6885,15 @@
     "year": 2017
   },
   {
+    "id": 1574231,
+    "title": "Sometimes You Can't Make It On Your Own",
+    "artist": "U2",
+    "album": "U218 Singles (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/94e650f8bfe979ee7b0a011943158640/500x500-000000-80-0-0.jpg",
+    "rank": 494099,
+    "year": 2004
+  },
+  {
     "id": 14381638,
     "title": "Sonne",
     "artist": "Rammstein",
@@ -6784,6 +6910,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/340283aafac320864b207c420124ee46/500x500-000000-80-0-0.jpg",
     "rank": 800014,
     "year": 2015
+  },
+  {
+    "id": 679225,
+    "title": "Sorry",
+    "artist": "Madonna",
+    "album": "Confessions on a Dance Floor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8e499d7b0e9be5b77eb6c2697e179fe3/500x500-000000-80-0-0.jpg",
+    "rank": 711204,
+    "year": 2005
   },
   {
     "id": 398897362,
@@ -6984,6 +7119,15 @@
     "year": 2015
   },
   {
+    "id": 2162743,
+    "title": "Stuck In A Moment You Can't Get Out Of",
+    "artist": "U2",
+    "album": "All That You Can't Leave Behind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b37725cd9d9771d7674df22fafdcc0a2/500x500-000000-80-0-0.jpg",
+    "rank": 696223,
+    "year": 2000
+  },
+  {
     "id": 2852650782,
     "title": "Stuck In My Head",
     "artist": "Sleep Theory",
@@ -7061,7 +7205,7 @@
     "artist": "Four Stroke Baron",
     "album": "Classics",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9823b2cdeb7e1301696c440322210fc/500x500-000000-80-0-0.jpg",
-    "rank": 253934,
+    "rank": 208311,
     "year": 2021
   },
   {
@@ -7308,6 +7452,15 @@
     "year": 2024
   },
   {
+    "id": 89870997,
+    "title": "Thank You For Loving Me",
+    "artist": "Bon Jovi",
+    "album": "Crush",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08a906bd35e5707ef08ceed3e36db1c7/500x500-000000-80-0-0.jpg",
+    "rank": 568337,
+    "year": 2000
+  },
+  {
     "id": 2923817281,
     "title": "That's How I'm Feeling",
     "artist": "Jack White",
@@ -7540,6 +7693,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/35d5f7dd0b398bb37287b3454f0b05b9/500x500-000000-80-0-0.jpg",
     "rank": 906259,
     "year": 2017
+  },
+  {
+    "id": 15177994,
+    "title": "The Rising",
+    "artist": "Bruce Springsteen",
+    "album": "The Rising",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/82d9e8aded79bbead5b83a32cd257831/500x500-000000-80-0-0.jpg",
+    "rank": 473830,
+    "year": 2002
   },
   {
     "id": 3098840,
@@ -8109,6 +8271,15 @@
     "year": 2006
   },
   {
+    "id": 2315240,
+    "title": "Vertigo",
+    "artist": "U2",
+    "album": "How To Dismantle An Atomic Bomb",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74985254012fb1794c487fe3f5aa3840/500x500-000000-80-0-0.jpg",
+    "rank": 759782,
+    "year": 2004
+  },
+  {
     "id": 1785940997,
     "title": "Vette Motors",
     "artist": "YoungBoy Never Broke Again",
@@ -8233,6 +8404,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbf468e6ead9a88670c36e236787bfce/500x500-000000-80-0-0.jpg",
     "rank": 726805,
     "year": 2018
+  },
+  {
+    "id": 2162745,
+    "title": "Walk On",
+    "artist": "U2",
+    "album": "All That You Can't Leave Behind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b37725cd9d9771d7674df22fafdcc0a2/500x500-000000-80-0-0.jpg",
+    "rank": 626759,
+    "year": 2000
   },
   {
     "id": 411474452,
@@ -8386,6 +8566,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ada2973cb75d10bfcc9a1666cffa5a5e/500x500-000000-80-0-0.jpg",
     "rank": 216107,
     "year": 2023
+  },
+  {
+    "id": 782721032,
+    "title": "We Weren't Born To Follow",
+    "artist": "Bon Jovi",
+    "album": "Bon Jovi Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24400e2151ea1dbbcc0d2970510760f/500x500-000000-80-0-0.jpg",
+    "rank": 486011,
+    "year": 2009
   },
   {
     "id": 12785907,
@@ -8548,6 +8737,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3ffee70a615564ac1238c493774bd9c/500x500-000000-80-0-0.jpg",
     "rank": 850257,
     "year": 2003
+  },
+  {
+    "id": 577487342,
+    "title": "Who Says You Can't Go Home",
+    "artist": "Bon Jovi",
+    "album": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/500x500-000000-80-0-0.jpg",
+    "rank": 395445,
+    "year": 2005
   },
   {
     "id": 1089860,

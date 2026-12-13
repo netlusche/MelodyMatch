@@ -27,6 +27,15 @@
     "year": 2025
   },
   {
+    "id": 690101,
+    "title": "1999",
+    "artist": "Prince",
+    "album": "1999",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d0ba6d84cda21d51c7a576c886ecad4/500x500-000000-80-0-0.jpg",
+    "rank": 546512,
+    "year": 1982
+  },
+  {
     "id": 535006142,
     "title": "2002",
     "artist": "Anne-Marie",
@@ -106,6 +115,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/500x500-000000-80-0-0.jpg",
     "rank": 964180,
     "year": 1982
+  },
+  {
+    "id": 134036230,
+    "title": "Against All Odds",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 626928,
+    "year": 1984
   },
   {
     "id": 4276560062,
@@ -306,6 +324,15 @@
     "year": 2010
   },
   {
+    "id": 134036248,
+    "title": "Another Day in Paradise",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 949542,
+    "year": 1989
+  },
+  {
     "id": 3262675101,
     "title": "Anxiety",
     "artist": "Doechii",
@@ -439,6 +466,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f633b47adbedc30c09bbbc8c94ed405/500x500-000000-80-0-0.jpg",
     "rank": 869846,
     "year": 2026
+  },
+  {
+    "id": 59509531,
+    "title": "Bad",
+    "artist": "Michael Jackson",
+    "album": "Bad 25th Anniversary",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/500x500-000000-80-0-0.jpg",
+    "rank": 907253,
+    "year": 1987
   },
   {
     "id": 6685848,
@@ -648,6 +684,15 @@
     "year": 2010
   },
   {
+    "id": 15593566,
+    "title": "Black or White",
+    "artist": "Michael Jackson",
+    "album": "Dangerous",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/500x500-000000-80-0-0.jpg",
+    "rank": 891451,
+    "year": 1991
+  },
+  {
     "id": 365137,
     "title": "Bleeding Love",
     "artist": "Leona Lewis",
@@ -747,6 +792,15 @@
     "year": 2004
   },
   {
+    "id": 13174764,
+    "title": "Bridge Over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "album": "Bridge Over Troubled Water",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f7036f2c3632d9e1df142f1078cb5c1/500x500-000000-80-0-0.jpg",
+    "rank": 701697,
+    "year": 1970
+  },
+  {
     "id": 632447,
     "title": "Bye Bye Bye",
     "artist": "*NSYNC",
@@ -783,6 +837,15 @@
     "year": 2026
   },
   {
+    "id": 44586851,
+    "title": "Candle In The Wind",
+    "artist": "Elton John",
+    "album": "Love Songs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75487ff41d0b649d6fc5742b30df9201/500x500-000000-80-0-0.jpg",
+    "rank": 701979,
+    "year": 1973
+  },
+  {
     "id": 145429544,
     "title": "Candy Shop",
     "artist": "50 Cent",
@@ -799,6 +862,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/786064c48201a628c6ac78028ab4d06f/500x500-000000-80-0-0.jpg",
     "rank": 860867,
     "year": 2001
+  },
+  {
+    "id": 551383,
+    "title": "Can't Help Falling In Love",
+    "artist": "Elvis Presley",
+    "album": "Elvis At The Movies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e7eb0f983c1ec5c6834edead263c871/500x500-000000-80-0-0.jpg",
+    "rank": 796010,
+    "year": 1961
+  },
+  {
+    "id": 3117869,
+    "title": "Can You Feel the Love Tonight",
+    "artist": "Elton John",
+    "album": "The Lion King: Special Edition Original Soundtrack (French Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/800bb546d0f86e60bccdb093b8664f6c/500x500-000000-80-0-0.jpg",
+    "rank": 720250,
+    "year": 1994
   },
   {
     "id": 95873824,
@@ -1134,6 +1215,15 @@
     "year": 2007
   },
   {
+    "id": 15586296,
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/500x500-000000-80-0-0.jpg",
+    "rank": 926325,
+    "year": 1979
+  },
+  {
     "id": 60842359,
     "title": "Don't You Worry Child",
     "artist": "Swedish House Mafia",
@@ -1193,7 +1283,7 @@
     "artist": "Myles Smith",
     "album": "Drive Safe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eaf89238495473e9d78eb75e7a181322/500x500-000000-80-0-0.jpg",
-    "rank": 912674,
+    "rank": 871647,
     "year": 2026
   },
   {
@@ -1269,6 +1359,15 @@
     "year": 2024
   },
   {
+    "id": 8164645,
+    "title": "Earth Song",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 820217,
+    "year": 1995
+  },
+  {
     "id": 525343612,
     "title": "Eastside",
     "artist": "Benny Blanco",
@@ -1276,6 +1375,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ef48b681b594d6b3e36dced51207f69/500x500-000000-80-0-0.jpg",
     "rank": 730270,
     "year": 2018
+  },
+  {
+    "id": 60698644,
+    "title": "Easy Lover",
+    "artist": "Phil Collins",
+    "album": "University of Washington Husky Marching Band - Tequila!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c29807b46ac4ea57a4c000522e1dc95/500x500-000000-80-0-0.jpg",
+    "rank": 164813,
+    "year": 1984
   },
   {
     "id": 5528232,
@@ -1521,6 +1629,15 @@
     "year": 2025
   },
   {
+    "id": 778758,
+    "title": "Frozen",
+    "artist": "Madonna",
+    "album": "Ray of Light",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b75d884b15db9c2b3376f93caa059a93/500x500-000000-80-0-0.jpg",
+    "rank": 739040,
+    "year": 1998
+  },
+  {
     "id": 7303269,
     "title": "Fuck You",
     "artist": "CeeLo Green",
@@ -1692,6 +1809,15 @@
     "year": 2012
   },
   {
+    "id": 3091992,
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 780501,
+    "year": 1966
+  },
+  {
     "id": 953602,
     "title": "Grace Kelly",
     "artist": "MIKA",
@@ -1699,6 +1825,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d3289fd4f54de200b437a804163a6fb/500x500-000000-80-0-0.jpg",
     "rank": 785837,
     "year": 2007
+  },
+  {
+    "id": 1131194,
+    "title": "Greatest Love of All",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+    "rank": 707722,
+    "year": 1985
   },
   {
     "id": 4115963491,
@@ -1836,6 +1971,15 @@
     "year": 2015
   },
   {
+    "id": 116348610,
+    "title": "Help!",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 801707,
+    "year": 1965
+  },
+  {
     "id": 4374766031,
     "title": "Here You Come, There You Go",
     "artist": "Gracie Abrams",
@@ -1845,12 +1989,21 @@
     "year": 2026
   },
   {
+    "id": 116348632,
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 859208,
+    "year": 1968
+  },
+  {
     "id": 4244695491,
     "title": "Hey, People",
     "artist": "James Blunt",
     "album": "Airplane Mode",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/500x500-000000-80-0-0.jpg",
-    "rank": 668381,
+    "rank": 671636,
     "year": 2026
   },
   {
@@ -1915,6 +2068,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bb119e6869e38e386abf276eef6fe1c2/500x500-000000-80-0-0.jpg",
     "rank": 565003,
     "year": 2016
+  },
+  {
+    "id": 723836,
+    "title": "Holiday",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 730754,
+    "year": 1983
   },
   {
     "id": 983450,
@@ -2014,6 +2176,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef1ffaad88a51594e210a1075c2f1c/500x500-000000-80-0-0.jpg",
     "rank": 573501,
     "year": 1982
+  },
+  {
+    "id": 679217,
+    "title": "Hung Up",
+    "artist": "Madonna",
+    "album": "Confessions on a Dance Floor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8e499d7b0e9be5b77eb6c2697e179fe3/500x500-000000-80-0-0.jpg",
+    "rank": 882651,
+    "year": 2005
   },
   {
     "id": 710164352,
@@ -2250,6 +2421,15 @@
     "year": 2011
   },
   {
+    "id": 134036212,
+    "title": "In the Air Tonight",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 911220,
+    "year": 1981
+  },
+  {
     "id": 129313094,
     "title": "In the Name of Love",
     "artist": "Martin Garrix",
@@ -2266,6 +2446,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4980c272257aa0c38dc2d22972b72dfe/500x500-000000-80-0-0.jpg",
     "rank": 821415,
     "year": 2001
+  },
+  {
+    "id": 3824997371,
+    "title": "Into the Groove",
+    "artist": "Madonna",
+    "album": "Celebration (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d2889b2f34142eef8fc1056dfda8ce9/500x500-000000-80-0-0.jpg",
+    "rank": 732554,
+    "year": 1984
   },
   {
     "id": 139874527,
@@ -2331,6 +2520,15 @@
     "year": 1987
   },
   {
+    "id": 116348598,
+    "title": "I Want To Hold Your Hand",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 665582,
+    "year": 1963
+  },
+  {
     "id": 4188287,
     "title": "I Want You Back",
     "artist": "Jackson 5",
@@ -2338,6 +2536,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6097a6304e58084181a2419595d88945/500x500-000000-80-0-0.jpg",
     "rank": 909204,
     "year": 1969
+  },
+  {
+    "id": 7675403,
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard - Original Soundtrack Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/500x500-000000-80-0-0.jpg",
+    "rank": 852352,
+    "year": 1992
   },
   {
     "id": 975366,
@@ -2466,6 +2673,15 @@
     "year": 1976
   },
   {
+    "id": 3091987,
+    "title": "Kokomo",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 721651,
+    "year": 1988
+  },
+  {
     "id": 1155001,
     "title": "La Camisa Negra",
     "artist": "Juanes",
@@ -2491,6 +2707,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc695e1eabfd0dd3d6a789c57176e3db/500x500-000000-80-0-0.jpg",
     "rank": 782820,
     "year": 2001
+  },
+  {
+    "id": 678372,
+    "title": "La Isla Bonita",
+    "artist": "Madonna",
+    "album": "True Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+    "rank": 943913,
+    "year": 1986
   },
   {
     "id": 4245874761,
@@ -2527,6 +2752,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a182ecd3cced945372759ffe1cfc432a/500x500-000000-80-0-0.jpg",
     "rank": 997208,
     "year": 2026
+  },
+  {
+    "id": 116348656,
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "album": "Let It Be (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/500x500-000000-80-0-0.jpg",
+    "rank": 892844,
+    "year": 1970
   },
   {
     "id": 504313072,
@@ -2601,6 +2835,24 @@
     "year": 2010
   },
   {
+    "id": 664507,
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "album": "Like a Prayer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb3560d83ededa230d78f7bf047c583a/500x500-000000-80-0-0.jpg",
+    "rank": 911457,
+    "year": 1989
+  },
+  {
+    "id": 678336,
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "album": "Like a Virgin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3836708e2d450cdaa61341112b972228/500x500-000000-80-0-0.jpg",
+    "rank": 748656,
+    "year": 1984
+  },
+  {
     "id": 111780384,
     "title": "Like I Can",
     "artist": "Sam Smith",
@@ -2671,6 +2923,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9801ef458ad49afbc613ca2abeb79734/500x500-000000-80-0-0.jpg",
     "rank": 988877,
     "year": 2024
+  },
+  {
+    "id": 104952372,
+    "title": "Love Me Tender (with The Royal Philharmonic Orchestra)",
+    "artist": "Elvis Presley",
+    "album": "If I Can Dream: Elvis Presley with the Royal Philharmonic Orchestra",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/134d8488c00bd4cf1d832e5fcd59e19b/500x500-000000-80-0-0.jpg",
+    "rank": 556139,
+    "year": 1956
   },
   {
     "id": 66190255,
@@ -2800,6 +3061,24 @@
     "year": 2025
   },
   {
+    "id": 4603411,
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "album": "Michael Jackson's This Is It",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg",
+    "rank": 842795,
+    "year": 1987
+  },
+  {
+    "id": 723861,
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 790776,
+    "year": 1984
+  },
+  {
     "id": 391786232,
     "title": "Meant to Be (feat. Florida Georgia Line)",
     "artist": "Bebe Rexha",
@@ -2924,6 +3203,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ae84b07e7cc79189d9f54948789633ac/500x500-000000-80-0-0.jpg",
     "rank": 990265,
     "year": 2026
+  },
+  {
+    "id": 16148946,
+    "title": "Mrs. Robinson",
+    "artist": "Simon & Garfunkel",
+    "album": "Old Friends",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb0905baf2a3a0f915ae902a3b719525/500x500-000000-80-0-0.jpg",
+    "rank": 798331,
+    "year": 1968
   },
   {
     "id": 963085,
@@ -3106,6 +3394,24 @@
     "year": 2026
   },
   {
+    "id": 139138751,
+    "title": "Night Fever (From \"Saturday Night Fever\" Soundtrack)",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 808760,
+    "year": 1977
+  },
+  {
+    "id": 1146286,
+    "title": "Nikita",
+    "artist": "Elton John",
+    "album": "Ice On Fire",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/255444f7eb6ad95d948fc099ed1d66dd/500x500-000000-80-0-0.jpg",
+    "rank": 750387,
+    "year": 1985
+  },
+  {
     "id": 4412778621,
     "title": "No Punctuation",
     "artist": "beabadoobee",
@@ -3268,6 +3574,15 @@
     "year": 2014
   },
   {
+    "id": 2795612,
+    "title": "One Moment in Time",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 708676,
+    "year": 1988
+  },
+  {
     "id": 3135553,
     "title": "One More Time",
     "artist": "Daft Punk",
@@ -3311,6 +3626,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/500x500-000000-80-0-0.jpg",
     "rank": 936580,
     "year": 2025
+  },
+  {
+    "id": 678363,
+    "title": "Papa Don't Preach",
+    "artist": "Madonna",
+    "album": "True Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+    "rank": 683597,
+    "year": 1986
   },
   {
     "id": 4709950,
@@ -3493,6 +3817,15 @@
     "year": 2011
   },
   {
+    "id": 3120269,
+    "title": "Private Dancer",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 624558,
+    "year": 1984
+  },
+  {
     "id": 542335432,
     "title": "Promises",
     "artist": "Calvin Harris",
@@ -3520,6 +3853,15 @@
     "year": 2005
   },
   {
+    "id": 374283061,
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "album": "Purple Rain (Deluxe Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cc37398de3ee92bd31d286f30e7972d/500x500-000000-80-0-0.jpg",
+    "rank": 959429,
+    "year": 1984
+  },
+  {
     "id": 4245256801,
     "title": "Question Of The Day",
     "artist": "Chloe Qisha",
@@ -3536,6 +3878,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/81572deeede9e5f691e4b1889b828197/500x500-000000-80-0-0.jpg",
     "rank": 770370,
     "year": 2020
+  },
+  {
+    "id": 775712,
+    "title": "Raspberry Beret",
+    "artist": "Prince",
+    "album": "Around the World in a Day",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52efb13d0fe33002a4079d321f7f9d69/500x500-000000-80-0-0.jpg",
+    "rank": 610919,
+    "year": 1985
   },
   {
     "id": 61085536,
@@ -3628,6 +3979,15 @@
     "year": 2018
   },
   {
+    "id": 1144863,
+    "title": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+    "artist": "Elton John",
+    "album": "Honky Chateau",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/56121010d25e75058e2cc817037ad19b/500x500-000000-80-0-0.jpg",
+    "rank": 862452,
+    "year": 1972
+  },
+  {
     "id": 491446942,
     "title": "rockstar",
     "artist": "Post Malone",
@@ -3644,6 +4004,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea30377840f4ef9ac62406c5e16e9c4b/500x500-000000-80-0-0.jpg",
     "rank": 841235,
     "year": 2009
+  },
+  {
+    "id": 15586286,
+    "title": "Rock with You",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/500x500-000000-80-0-0.jpg",
+    "rank": 842468,
+    "year": 1979
   },
   {
     "id": 8110298,
@@ -3761,6 +4130,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8771220d57522e79a4655759f0b4fc0a/500x500-000000-80-0-0.jpg",
     "rank": 952516,
     "year": 2026
+  },
+  {
+    "id": 1131191,
+    "title": "Saving All My Love for You",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+    "rank": 640350,
+    "year": 1985
   },
   {
     "id": 4261602111,
@@ -3997,6 +4375,15 @@
     "year": 2006
   },
   {
+    "id": 4603400,
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "album": "Michael Jackson's This Is It",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg",
+    "rank": 950613,
+    "year": 1987
+  },
+  {
     "id": 642966492,
     "title": "So Am I",
     "artist": "Ava Max",
@@ -4133,6 +4520,15 @@
     "year": 2017
   },
   {
+    "id": 139138743,
+    "title": "Stayin Alive",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 923327,
+    "year": 1977
+  },
+  {
     "id": 14495564,
     "title": "Stereo Hearts (feat. Adam Levine)",
     "artist": "Gym Class Heroes",
@@ -4239,6 +4635,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/846140432ce28fe778975f28e81912b8/500x500-000000-80-0-0.jpg",
     "rank": 628505,
     "year": 2026
+  },
+  {
+    "id": 1055776,
+    "title": "Suspicious Minds",
+    "artist": "Elvis Presley",
+    "album": "From Nashville To Memphis - The Essential 60s Masters I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
+    "rank": 727773,
+    "year": 1970
   },
   {
     "id": 539562302,
@@ -4520,6 +4925,15 @@
     "year": 2017
   },
   {
+    "id": 2468570,
+    "title": "The Sound Of Silence",
+    "artist": "Simon & Garfunkel",
+    "album": "Sounds Of Silence",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/897fc19e6fb7a4ae7c22bc9fb462388f/500x500-000000-80-0-0.jpg",
+    "rank": 844727,
+    "year": 1965
+  },
+  {
     "id": 886428,
     "title": "The Sweet Escape",
     "artist": "Gwen Stefani",
@@ -4545,6 +4959,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
     "rank": 930393,
     "year": 1980
+  },
+  {
+    "id": 4603398,
+    "title": "They Don't Care About Us",
+    "artist": "Michael Jackson",
+    "album": "Michael Jackson's This Is It",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg",
+    "rank": 949352,
+    "year": 1995
   },
   {
     "id": 396461832,
@@ -4581,6 +5004,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/251c4a99e0b9091072011236780b4ae2/500x500-000000-80-0-0.jpg",
     "rank": 601894,
     "year": 2009
+  },
+  {
+    "id": 1151503,
+    "title": "Tiny Dancer",
+    "artist": "Elton John",
+    "album": "Madman Across The Water",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2495297d07ca9ce5514bd3444e65f9c/500x500-000000-80-0-0.jpg",
+    "rank": 779816,
+    "year": 1971
   },
   {
     "id": 62847142,
@@ -4637,6 +5069,15 @@
     "year": 2006
   },
   {
+    "id": 139138787,
+    "title": "Too Much Heaven",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 683521,
+    "year": 1978
+  },
+  {
     "id": 532349,
     "title": "Total Eclipse of the Heart",
     "artist": "Bonnie Tyler",
@@ -4653,6 +5094,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a2b95cda407d004d829831d20e2e20b/500x500-000000-80-0-0.jpg",
     "rank": 903632,
     "year": 2003
+  },
+  {
+    "id": 350027801,
+    "title": "Tragedy",
+    "artist": "Bee Gees",
+    "album": "Timeless - The All-Time Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
+    "rank": 740148,
+    "year": 1979
   },
   {
     "id": 351594981,
@@ -4728,6 +5178,15 @@
     "year": 2008
   },
   {
+    "id": 723903,
+    "title": "Vogue",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 797330,
+    "year": 1990
+  },
+  {
     "id": 884040,
     "title": "Voulez-Vous",
     "artist": "ABBA",
@@ -4791,6 +5250,15 @@
     "year": 2011
   },
   {
+    "id": 102271990,
+    "title": "We Don't Need Another Hero (Thunderdome)",
+    "artist": "Tina Turner",
+    "album": "Private Dancer (30th Anniversary Issue)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af3de3dfc186dc55265c9a26ac455e94/500x500-000000-80-0-0.jpg",
+    "rank": 813922,
+    "year": 1985
+  },
+  {
     "id": 117797212,
     "title": "We Don't Talk Anymore (feat. Selena Gomez)",
     "artist": "Charlie Puth",
@@ -4836,6 +5304,15 @@
     "year": 2015
   },
   {
+    "id": 3120266,
+    "title": "What's Love Got to Do with It",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 770498,
+    "year": 1984
+  },
+  {
     "id": 3905124,
     "title": "What's Luv? (feat. Ja-Rule & Ashanti)",
     "artist": "Fat Joe",
@@ -4843,6 +5320,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cd032b913ab27874070b2fc0fef3bc93/500x500-000000-80-0-0.jpg",
     "rank": 818815,
     "year": 2007
+  },
+  {
+    "id": 2806039672,
+    "title": "When Doves Cry",
+    "artist": "Prince",
+    "album": "Purple Rain",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/526d2d27a16da94b6f46fa4e786a34c9/500x500-000000-80-0-0.jpg",
+    "rank": 721685,
+    "year": 1984
   },
   {
     "id": 15211178,
@@ -5025,6 +5511,15 @@
     "year": 2024
   },
   {
+    "id": 350027661,
+    "title": "Words",
+    "artist": "Bee Gees",
+    "album": "Timeless - The All-Time Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
+    "rank": 446850,
+    "year": 1968
+  },
+  {
     "id": 62557258,
     "title": "Work Hard, Play Hard",
     "artist": "Wiz Khalifa",
@@ -5041,6 +5536,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/99d4bfbbcc2b5fe8b29d79f490a39cdb/500x500-000000-80-0-0.jpg",
     "rank": 867826,
     "year": 2006
+  },
+  {
+    "id": 3091978,
+    "title": "Wouldn't It Be Nice",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 703855,
+    "year": 1966
   },
   {
     "id": 4001032461,
@@ -5061,6 +5565,24 @@
     "year": 2004
   },
   {
+    "id": 116348724,
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "album": "Yellow Submarine (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c105ffd0f6855c565cd3a0be47a1ee31/500x500-000000-80-0-0.jpg",
+    "rank": 687116,
+    "year": 1966
+  },
+  {
+    "id": 116348612,
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "album": "1 (Remastered 2015)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg",
+    "rank": 815446,
+    "year": 1965
+  },
+  {
     "id": 4357804182,
     "title": "You (Demo) (from Netflix Series \"Nobody Wants This\" Season 3)",
     "artist": "Miley Cyrus",
@@ -5068,6 +5590,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/259f8ee5946f242b8a0086178a8f6f12/500x500-000000-80-0-0.jpg",
     "rank": 656337,
     "year": 2026
+  },
+  {
+    "id": 8164649,
+    "title": "You Are Not Alone",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/500x500-000000-80-0-0.jpg",
+    "rank": 812446,
+    "year": 1995
+  },
+  {
+    "id": 134036220,
+    "title": "You Can't Hurry Love",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 831909,
+    "year": 1982
   },
   {
     "id": 866837,
@@ -5124,6 +5664,15 @@
     "year": 2010
   },
   {
+    "id": 880181,
+    "title": "Your Song",
+    "artist": "Elton John",
+    "album": "Elton John",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dba55570a13a8be5d20e457a75091dd5/500x500-000000-80-0-0.jpg",
+    "rank": 876287,
+    "year": 1970
+  },
+  {
     "id": 365994881,
     "title": "Your Song",
     "artist": "Rita Ora",
@@ -5140,5 +5689,14 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e4975860d7e182195ec9fb1464676b94/500x500-000000-80-0-0.jpg",
     "rank": 819460,
     "year": 2008
+  },
+  {
+    "id": 350027821,
+    "title": "You Win Again",
+    "artist": "Bee Gees",
+    "album": "Timeless - The All-Time Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff58c365559fb6061db49dbdcfdf2287/500x500-000000-80-0-0.jpg",
+    "rank": 608923,
+    "year": 1987
   }
 ]

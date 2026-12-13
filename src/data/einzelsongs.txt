@@ -310,3 +310,577 @@ Queen – Tie Your Mother Down
 Queen – Spread Your Wings
 Queen – Keep Yourself Alive
 Queen – Stone Cold Crazy
+
+# Block 1 for 0.8.4 — Rock & Pop legends (2026-12-13): hits → style genres + decade; fan songs stay in decades / Für Kenner
+
+[60s]
+The Beatles – Hey Jude
+The Beatles – Help!
+The Beatles – Yellow Submarine
+The Beatles – I Want To Hold Your Hand
+The Beatles – Can't Buy Me Love
+The Beatles – All You Need Is Love
+The Beatles – Penny Lane
+The Beatles – Lady Madonna
+The Beatles – Eight Days A Week
+The Beatles – Love Me Do
+The Beatles – Please Please Me
+The Beatles – She Loves You
+The Beatles – Twist And Shout
+The Beatles – Get Back
+The Beatles – Revolution
+The Beatles – Hello, Goodbye
+The Beatles – Paperback Writer
+The Beatles – Drive My Car
+The Beatles – In My Life
+The Beatles – Nowhere Man
+The Beatles – Day Tripper
+The Rolling Stones – Jumpin' Jack Flash
+The Rolling Stones – Honky Tonk Women
+The Rolling Stones – Ruby Tuesday
+The Rolling Stones – Get Off Of My Cloud
+The Rolling Stones – Under My Thumb
+The Rolling Stones – The Last Time
+The Rolling Stones – Lady Jane
+The Rolling Stones – 19th Nervous Breakdown
+The Rolling Stones – You Can't Always Get What You Want
+Pink Floyd – See Emily Play
+Pink Floyd – Arnold Layne
+Led Zeppelin – Good Times Bad Times
+Led Zeppelin – Dazed and Confused
+Led Zeppelin – Communication Breakdown
+Led Zeppelin – Babe I'm Gonna Leave You
+Led Zeppelin – Heartbreaker
+Led Zeppelin – Ramble On
+Fleetwood Mac – Albatross
+Fleetwood Mac – Oh Well
+Fleetwood Mac – Man Of The World
+Fleetwood Mac – Need Your Love So Bad
+The Who – My Generation
+The Who – I Can See For Miles
+The Who – Substitute
+The Who – Happy Jack
+The Who – I Can't Explain
+The Who – Magic Bus
+The Who – Pictures Of Lily
+The Who – I'm Free
+The Doors – Break on Through (To the Other Side)
+The Doors – Touch Me
+The Doors – Love Me Two Times
+The Doors – The End
+The Doors – The Crystal Ship
+The Kinks – You Really Got Me
+The Kinks – All Day and All of the Night
+The Kinks – Sunny Afternoon
+The Kinks – Waterloo Sunset
+The Kinks – Dedicated Follower of Fashion
+The Kinks – Tired of Waiting for You
+The Kinks – Days
+The Kinks – A Well Respected Man
+Simon & Garfunkel – The Boxer
+Simon & Garfunkel – Scarborough Fair / Canticle
+Simon & Garfunkel – Homeward Bound
+Simon & Garfunkel – I Am a Rock
+Simon & Garfunkel – A Hazy Shade of Winter
+Simon & Garfunkel – America
+The Beach Boys – Sloop John B
+The Beach Boys – Help Me, Rhonda
+The Beach Boys – Heroes And Villains
+The Beach Boys – Do It Again
+The Beach Boys – Darlin'
+The Beach Boys – Surfer Girl
+Creedence Clearwater Revival – Born On The Bayou
+Creedence Clearwater Revival – Green River
+Creedence Clearwater Revival – Down On The Corner
+Creedence Clearwater Revival – Lodi
+Creedence Clearwater Revival – Suzie Q
+Creedence Clearwater Revival – I Put A Spell On You
+Bee Gees – Words
+Bee Gees – New York Mining Disaster 1941
+Bee Gees – I've Gotta Get A Message To You
+Bee Gees – World
+Bee Gees – Holiday
+Elvis Presley – Suspicious Minds
+Ike & Tina Turner – River Deep - Mountain High
+
+[70s]
+The Rolling Stones – Wild Horses
+The Rolling Stones – Tumbling Dice
+The Rolling Stones – It's Only Rock 'n' Roll (But I Like It)
+The Rolling Stones – Fool To Cry
+Elton John – Tiny Dancer
+Elton John – Daniel
+Elton John – Goodbye Yellow Brick Road
+Elton John – Bennie And The Jets
+Elton John – Candle In The Wind
+Elton John – Saturday Night's Alright (For Fighting)
+Elton John – Philadelphia Freedom
+Elton John – Someone Saved My Life Tonight
+Elton John – Song For Guy
+David Bowie – Changes
+David Bowie – Ziggy Stardust
+David Bowie – Golden Years
+David Bowie – Rebel Rebel
+David Bowie – Starman
+David Bowie – The Jean Genie
+David Bowie – Young Americans
+David Bowie – Suffragette City
+Led Zeppelin – Kashmir
+Led Zeppelin – The Song Remains the Same
+Led Zeppelin – D'yer Mak'er
+Led Zeppelin – Fool in the Rain
+Led Zeppelin – All My Love
+Genesis – Follow You Follow Me
+Genesis – The Carpet Crawlers
+Genesis – Supper's Ready
+The Who – Won't Get Fooled Again
+The Who – Who Are You
+The Who – Behind Blue Eyes
+The Who – Squeeze Box
+The Who – Join Together
+The Who – 5:15
+The Who – Love, Reign O'er Me
+The Doors – Roadhouse Blues
+The Doors – L.A. Woman
+The Doors – Love Her Madly
+The Kinks – Lola
+The Kinks – Apeman
+The Kinks – Celluloid Heroes
+Simon & Garfunkel – Bridge Over Troubled Water
+Simon & Garfunkel – El Condor Pasa (If I Could)
+The Beach Boys – Sail On, Sailor
+Creedence Clearwater Revival – Hey Tonight
+Creedence Clearwater Revival – Sweet Hitch-Hiker
+Creedence Clearwater Revival – Someday Never Comes
+Creedence Clearwater Revival – Up Around The Bend
+Creedence Clearwater Revival – Run Through The Jungle
+Bee Gees – Lonely Days
+Bee Gees – How Can You Mend A Broken Heart
+Bee Gees – Love So Right
+Bee Gees – Nights On Broadway
+Supertramp – Dreamer
+Supertramp – Breakfast In America
+Supertramp – Goodbye Stranger
+Supertramp – Bloody Well Right
+Elvis Presley – Way Down
+Elvis Presley – Moody Blue
+Elvis Presley – An American Trilogy
+Elvis Presley – The Wonder of You
+Elvis Presley – Polk Salad Annie
+Elvis Presley – Promised Land
+Elvis Presley – My Way
+Ike & Tina Turner – Proud Mary
+
+[50s]
+Elvis Presley – Heartbreak Hotel
+Elvis Presley – Blue Suede Shoes
+Elvis Presley – Love Me Tender
+Elvis Presley – All Shook Up
+Elvis Presley – (Let Me Be Your) Teddy Bear
+Elvis Presley – Jailhouse Rock
+Elvis Presley – Don't
+Elvis Presley – Hard Headed Woman
+Elvis Presley – That's All Right
+Elvis Presley – Too Much
+Elvis Presley – Treat Me Nice
+Elvis Presley – King Creole
+Elvis Presley – Trouble
+
+[80s]
+The Rolling Stones – Start Me Up
+The Rolling Stones – Emotional Rescue
+The Rolling Stones – Undercover of the Night
+The Rolling Stones – Harlem Shuffle
+The Rolling Stones – Mixed Emotions
+Michael Jackson – Bad
+Michael Jackson – Dirty Diana
+Michael Jackson – Another Part of Me
+Michael Jackson – Leave Me Alone
+Michael Jackson – Liberian Girl
+Michael Jackson – Human Nature
+Michael Jackson – Wanna Be Startin' Somethin'
+Michael Jackson – P.Y.T. (Pretty Young Thing)
+Madonna – Holiday
+Madonna – Like a Virgin
+Madonna – Into the Groove
+Madonna – Papa Don't Preach
+Madonna – Live to Tell
+Madonna – Who's That Girl
+Madonna – True Blue
+Madonna – Express Yourself
+Madonna – Cherish
+Madonna – Lucky Star
+Madonna – Borderline
+Madonna – Dress You Up
+Madonna – Crazy for You
+Elton John – Nikita
+Elton John – Blue Eyes
+Elton John – Passengers
+Elton John – Sad Songs (Say So Much)
+Elton John – Kiss The Bride
+David Bowie – Absolute Beginners
+David Bowie – This Is Not America
+David Bowie – Loving the Alien
+Prince – When Doves Cry
+Prince – 1999
+Prince – Purple Rain
+Prince – Let's Go Crazy
+Prince – Little Red Corvette
+Prince – Raspberry Beret
+Prince – Kiss
+Prince – Sign o' the Times
+Prince – U Got the Look
+Prince – I Could Never Take the Place of Your Man
+Pink Floyd – Learning to Fly
+Pink Floyd – On the Turning Away
+Pink Floyd – Sorrow
+Pink Floyd – Not Now John
+AC/DC – Shoot to Thrill
+AC/DC – Who Made Who
+AC/DC – Heatseeker
+AC/DC – For Those About to Rock (We Salute You)
+AC/DC – Let's Get It Up
+Bruce Springsteen – Born in the U.S.A.
+Bruce Springsteen – Glory Days
+Bruce Springsteen – Cover Me
+Bruce Springsteen – My Hometown
+Bruce Springsteen – Brilliant Disguise
+Bruce Springsteen – Tunnel of Love
+Bruce Springsteen – Tougher Than the Rest
+Bruce Springsteen – I'm Goin' Down
+Fleetwood Mac – Big Love
+Fleetwood Mac – Seven Wonders
+Fleetwood Mac – Gypsy
+Fleetwood Mac – Hold Me
+Fleetwood Mac – Tango In The Night
+Phil Collins – Against All Odds (Take a Look at Me Now)
+Phil Collins – Two Hearts
+Phil Collins – A Groovy Kind of Love
+Phil Collins – I Wish It Would Rain Down
+Phil Collins – Easy Lover
+Phil Collins – Separate Lives
+Whitney Houston – Saving All My Love for You
+Whitney Houston – Greatest Love of All
+Whitney Houston – How Will I Know
+Whitney Houston – So Emotional
+Whitney Houston – Where Do Broken Hearts Go
+Whitney Houston – One Moment in Time
+Whitney Houston – Didn't We Almost Have It All
+Tina Turner – Private Dancer
+Tina Turner – Let's Stay Together
+Tina Turner – We Don't Need Another Hero
+Tina Turner – Typical Male
+Tina Turner – The Best
+Tina Turner – Steamy Windows
+The Who – You Better You Bet
+The Who – Eminence Front
+The Kinks – Come Dancing
+The Beach Boys – Kokomo
+Bee Gees – One
+Supertramp – It's Raining Again
+Supertramp – My Kind Of Lady
+Supertramp – Cannonball
+Dire Straits – Money For Nothing
+Dire Straits – Brothers In Arms
+Dire Straits – So Far Away
+Dire Straits – Walk Of Life
+Dire Straits – Your Latest Trick
+Dire Straits – Why Worry
+
+[90s]
+Michael Jackson – Earth Song
+Michael Jackson – You Are Not Alone
+Michael Jackson – Scream
+Michael Jackson – Jam
+Michael Jackson – Will You Be There
+Michael Jackson – Give In to Me
+Michael Jackson – Stranger in Moscow
+Michael Jackson – Blood on the Dance Floor
+Madonna – Vogue
+Madonna – Justify My Love
+Madonna – Frozen
+Madonna – Ray of Light
+Madonna – Don't Cry for Me Argentina
+Madonna – Take a Bow
+Madonna – Secret
+Madonna – Erotica
+Madonna – Rain
+Madonna – Beautiful Stranger
+The Rolling Stones – Love Is Strong
+The Rolling Stones – Anybody Seen My Baby?
+Elton John – Can You Feel The Love Tonight
+Elton John – Something About The Way You Look Tonight
+Elton John – Circle Of Life
+Elton John – Believe
+Elton John – Made In England
+David Bowie – Hallo Spaceboy
+David Bowie – Jump They Say
+Prince – Diamonds and Pearls
+Prince – The Most Beautiful Girl in the World
+Prince – Cream
+Prince – Gett Off
+U2 – Mysterious Ways
+U2 – Even Better Than The Real Thing
+U2 – Hold Me, Thrill Me, Kiss Me, Kill Me
+U2 – Stay (Faraway, So Close!)
+U2 – Staring At The Sun
+U2 – The Fly
+U2 – Who's Gonna Ride Your Wild Horses
+Pink Floyd – High Hopes
+Pink Floyd – Keep Talking
+Pink Floyd – Coming Back to Life
+AC/DC – Moneytalks
+AC/DC – Are You Ready
+AC/DC – Hard as a Rock
+AC/DC – Big Gun
+Bon Jovi – Always
+Bon Jovi – Bed Of Roses
+Bon Jovi – Keep The Faith
+Bon Jovi – In These Arms
+Bon Jovi – This Ain't A Love Song
+Bon Jovi – Someday I'll Be Saturday Night
+Bon Jovi – These Days
+Jon Bon Jovi – Blaze Of Glory
+Bruce Springsteen – Human Touch
+Bruce Springsteen – Secret Garden
+Bruce Springsteen – Better Days
+Genesis – I Can't Dance
+Genesis – No Son of Mine
+Genesis – Jesus He Knows Me
+Genesis – Hold on My Heart
+Genesis – Congo
+Phil Collins – Both Sides of the Story
+Phil Collins – Dance into the Light
+Phil Collins – Something Happened on the Way to Heaven
+Phil Collins – Do You Remember?
+Whitney Houston – I Will Always Love You
+Whitney Houston – I Have Nothing
+Whitney Houston – Run to You
+Whitney Houston – I'm Your Baby Tonight
+Whitney Houston – Queen of the Night
+Whitney Houston – Exhale (Shoop Shoop)
+Whitney Houston – My Love Is Your Love
+Tina Turner – I Don't Wanna Lose You
+Tina Turner – Way of the World
+Tina Turner – I Don't Wanna Fight
+Tina Turner – GoldenEye
+Tina Turner – Whatever You Want
+Tina Turner – On Silent Wings
+Bee Gees – Alone
+Bee Gees – For Whom The Bell Tolls
+Bee Gees – Secret Love
+Dire Straits – Calling Elvis
+Dire Straits – Heavy Fuel
+Dire Straits – On Every Street
+
+[2000+]
+Madonna – Music
+Madonna – Hung Up
+Madonna – Sorry
+Madonna – Don't Tell Me
+Madonna – Die Another Day
+U2 – Elevation
+U2 – Stuck In A Moment You Can't Get Out Of
+U2 – Vertigo
+U2 – City Of Blinding Lights
+U2 – Sometimes You Can't Make It On Your Own
+U2 – Walk On
+AC/DC – Rock 'n' Roll Train
+AC/DC – Rock or Bust
+AC/DC – Shot in the Dark
+AC/DC – Play Ball
+Bon Jovi – Everyday
+Bon Jovi – Thank You For Loving Me
+Bon Jovi – Who Says You Can't Go Home
+Bon Jovi – We Weren't Born To Follow
+Bruce Springsteen – The Rising
+Bruce Springsteen – Radio Nowhere
+Bruce Springsteen – Girls in Their Summer Clothes
+
+[pop]
+The Beatles – Hey Jude
+The Beatles – Let It Be
+The Beatles – Yesterday
+The Beatles – Yellow Submarine
+The Beatles – I Want To Hold Your Hand
+The Beatles – Help!
+Michael Jackson – Bad
+Michael Jackson – Smooth Criminal
+Michael Jackson – Black or White
+Michael Jackson – Earth Song
+Michael Jackson – Don't Stop 'Til You Get Enough
+Michael Jackson – Rock with You
+Michael Jackson – Man in the Mirror
+Michael Jackson – They Don't Care About Us
+Michael Jackson – You Are Not Alone
+Madonna – Like a Virgin
+Madonna – Like a Prayer
+Madonna – Vogue
+Madonna – Into the Groove
+Madonna – La Isla Bonita
+Madonna – Papa Don't Preach
+Madonna – Frozen
+Madonna – Hung Up
+Madonna – Material Girl
+Madonna – Holiday
+Elton John – Your Song
+Elton John – Tiny Dancer
+Elton John – Rocket Man (I Think It's Going To Be A Long, Long Time)
+Elton John – Candle In The Wind
+Elton John – Can You Feel The Love Tonight
+Elton John – Nikita
+Prince – When Doves Cry
+Prince – Purple Rain
+Prince – 1999
+Prince – Raspberry Beret
+Phil Collins – In the Air Tonight
+Phil Collins – Another Day in Paradise
+Phil Collins – Against All Odds (Take a Look at Me Now)
+Phil Collins – You Can't Hurry Love
+Phil Collins – Easy Lover
+Whitney Houston – I Will Always Love You
+Whitney Houston – Greatest Love of All
+Whitney Houston – One Moment in Time
+Whitney Houston – Saving All My Love for You
+Tina Turner – Private Dancer
+Tina Turner – We Don't Need Another Hero
+Tina Turner – What's Love Got to Do with It
+Simon & Garfunkel – Bridge Over Troubled Water
+Simon & Garfunkel – The Sound Of Silence
+Simon & Garfunkel – Mrs. Robinson
+The Beach Boys – Wouldn't It Be Nice
+The Beach Boys – Kokomo
+The Beach Boys – Good Vibrations
+Bee Gees – Stayin' Alive
+Bee Gees – Night Fever
+Bee Gees – Too Much Heaven
+Bee Gees – Tragedy
+Bee Gees – You Win Again
+Bee Gees – Words
+Elvis Presley – Can't Help Falling in Love
+Elvis Presley – Suspicious Minds
+Elvis Presley – Love Me Tender
+
+[rock]
+The Beatles – Hey Jude
+The Beatles – Help!
+The Beatles – Twist And Shout
+The Rolling Stones – Jumpin' Jack Flash
+The Rolling Stones – Honky Tonk Women
+The Rolling Stones – Wild Horses
+The Rolling Stones – Tumbling Dice
+David Bowie – Changes
+David Bowie – Ziggy Stardust
+David Bowie – Space Oddity
+Prince – Purple Rain
+Prince – Let's Go Crazy
+U2 – One
+U2 – Where The Streets Have No Name
+U2 – Vertigo
+U2 – Elevation
+Pink Floyd – Shine On You Crazy Diamond (Pts. 1-5)
+Pink Floyd – Learning to Fly
+Pink Floyd – Another Brick in the Wall, Pt. 2
+Led Zeppelin – Kashmir
+Led Zeppelin – Whole Lotta Love
+Led Zeppelin – Rock and Roll
+AC/DC – Thunderstruck
+AC/DC – Shoot to Thrill
+Bon Jovi – Always
+Bon Jovi – It's My Life
+Bon Jovi – Bed Of Roses
+Bon Jovi – Keep The Faith
+Bruce Springsteen – Streets of Philadelphia
+Bruce Springsteen – The River
+Fleetwood Mac – Little Lies
+Fleetwood Mac – Albatross
+Genesis – Land of Confusion
+Genesis – Invisible Touch
+Genesis – Mama
+Genesis – I Can't Dance
+Genesis – Follow You Follow Me
+Tina Turner – Steamy Windows
+The Who – My Generation
+The Who – Who Are You
+The Who – Pinball Wizard
+The Doors – Light My Fire
+The Doors – L.A. Woman
+The Kinks – You Really Got Me
+The Kinks – Lola
+The Kinks – All Day and All of the Night
+Dire Straits – Brothers In Arms
+Dire Straits – Romeo And Juliet
+Elvis Presley – Jailhouse Rock
+Elvis Presley – Hound Dog
+Elvis Presley – Blue Suede Shoes
+
+[classic rock]
+The Beatles – Hey Jude
+The Beatles – Help!
+The Rolling Stones – Jumpin' Jack Flash
+The Rolling Stones – Honky Tonk Women
+The Rolling Stones – Start Me Up
+The Rolling Stones – (I Can't Get No) Satisfaction
+David Bowie – Changes
+David Bowie – Ziggy Stardust
+David Bowie – Space Oddity
+David Bowie – Rebel Rebel
+Pink Floyd – Another Brick in the Wall, Pt. 2
+Pink Floyd – Comfortably Numb
+Pink Floyd – Money
+Pink Floyd – Time
+Pink Floyd – Wish You Were Here
+Led Zeppelin – Kashmir
+Led Zeppelin – Black Dog
+Led Zeppelin – Rock and Roll
+Led Zeppelin – Heartbreaker
+AC/DC – Thunderstruck
+AC/DC – You Shook Me All Night Long
+Bon Jovi – Wanted Dead Or Alive
+Bon Jovi – You Give Love A Bad Name
+Bruce Springsteen – Born to Run
+Bruce Springsteen – Born in the U.S.A.
+Fleetwood Mac – Go Your Own Way
+Fleetwood Mac – Dreams
+Eagles – Life in the Fast Lane
+Eagles – Take It Easy
+Eagles – Desperado
+Genesis – Land of Confusion
+Genesis – Invisible Touch
+Genesis – Follow You Follow Me
+The Who – My Generation
+The Who – Who Are You
+The Who – Behind Blue Eyes
+The Doors – Light My Fire
+The Doors – L.A. Woman
+The Doors – Roadhouse Blues
+The Kinks – You Really Got Me
+The Kinks – Lola
+The Kinks – Waterloo Sunset
+Simon & Garfunkel – The Boxer
+Simon & Garfunkel – Bridge Over Troubled Water
+Simon & Garfunkel – Mrs. Robinson
+Creedence Clearwater Revival – Proud Mary
+Creedence Clearwater Revival – Down On The Corner
+Supertramp – Breakfast In America
+Supertramp – Dreamer
+Supertramp – Goodbye Stranger
+Supertramp – Take The Long Way Home
+Dire Straits – Money For Nothing
+Dire Straits – Brothers In Arms
+Dire Straits – Private Investigations
+
+[r&b]
+Michael Jackson – Billie Jean
+Michael Jackson – Rock with You
+Michael Jackson – Don't Stop 'Til You Get Enough
+Michael Jackson – Human Nature
+Michael Jackson – You Are Not Alone
+Prince – When Doves Cry
+Prince – Kiss
+Prince – 1999
+Prince – Diamonds and Pearls
+Whitney Houston – I Will Always Love You
+Whitney Houston – I'm Your Baby Tonight
+Whitney Houston – Saving All My Love for You
+Tina Turner – What's Love Got to Do with It

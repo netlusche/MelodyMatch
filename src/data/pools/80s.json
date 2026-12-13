@@ -27,6 +27,15 @@
     "year": 1984
   },
   {
+    "id": 690101,
+    "title": "1999",
+    "artist": "Prince",
+    "album": "1999",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d0ba6d84cda21d51c7a576c886ecad4/500x500-000000-80-0-0.jpg",
+    "rank": 546512,
+    "year": 1982
+  },
+  {
     "id": 553951962,
     "title": "19 Destruction Mix",
     "artist": "Paul Hardcastle",
@@ -95,7 +104,7 @@
     "artist": "Jethro Tull",
     "album": "A (2004 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6703db61f02b2ac4ce7164c78691f7ad/500x500-000000-80-0-0.jpg",
-    "rank": 98168,
+    "rank": 66060,
     "year": 1980
   },
   {
@@ -215,6 +224,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9da272a49e67caca8acb71a6513866f/500x500-000000-80-0-0.jpg",
     "rank": 281400,
     "year": 1984
+  },
+  {
+    "id": 3108557,
+    "title": "Absolute Beginners",
+    "artist": "David Bowie",
+    "album": "Absolute Beginners",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9fc38d7417ce6169decba081e374dbd6/500x500-000000-80-0-0.jpg",
+    "rank": 649214,
+    "year": 1986
   },
   {
     "id": 1568636,
@@ -406,6 +424,15 @@
     "year": 1989
   },
   {
+    "id": 134036230,
+    "title": "Against All Odds",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 626928,
+    "year": 1984
+  },
+  {
     "id": 2425816295,
     "title": "Again We Love",
     "artist": "Visage",
@@ -440,6 +467,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/77cdcbfa989c2c77bbe49b674c57bba4/500x500-000000-80-0-0.jpg",
     "rank": 6979,
     "year": 1989
+  },
+  {
+    "id": 134036244,
+    "title": "A Groovy Kind of Love",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 681099,
+    "year": 1988
   },
   {
     "id": 1762372267,
@@ -991,6 +1027,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
     "rank": 918200,
     "year": 1980
+  },
+  {
+    "id": 59509471,
+    "title": "Another Part of Me",
+    "artist": "Michael Jackson",
+    "album": "Bad (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cad261eafd0c6c15811200d5039b5b50/500x500-000000-80-0-0.jpg",
+    "rank": 630353,
+    "year": 1987
   },
   {
     "id": 1787726277,
@@ -1551,6 +1596,15 @@
     "year": 1986
   },
   {
+    "id": 59509531,
+    "title": "Bad",
+    "artist": "Michael Jackson",
+    "album": "Bad 25th Anniversary",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/500x500-000000-80-0-0.jpg",
+    "rank": 907253,
+    "year": 1987
+  },
+  {
     "id": 3783855962,
     "title": "Bad Bad Man",
     "artist": "Uriah Heep",
@@ -1682,7 +1736,7 @@
     "artist": "Ennio Morricone",
     "album": "The Thing (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8414d56e175d5f898830d8bf1c1f6ad7/500x500-000000-80-0-0.jpg",
-    "rank": 195237,
+    "rank": 160159,
     "year": 1982
   },
   {
@@ -1718,7 +1772,7 @@
     "artist": "Blue Öyster Cult",
     "album": "Club Ninja",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a164e88e44a29df2804eff110b226f7/500x500-000000-80-0-0.jpg",
-    "rank": 133542,
+    "rank": 99221,
     "year": 1985
   },
   {
@@ -2010,6 +2064,15 @@
     "year": 1984
   },
   {
+    "id": 341024771,
+    "title": "Big Love",
+    "artist": "Fleetwood Mac",
+    "album": "Tango In the Night (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3df20a844e99c3278db5fdcbf2093f5/500x500-000000-80-0-0.jpg",
+    "rank": 615706,
+    "year": 1987
+  },
+  {
     "id": 13785970,
     "title": "Bigmouth Strikes Again",
     "artist": "The Smiths",
@@ -2132,7 +2195,7 @@
     "artist": "New Order",
     "album": "Substance (2023 Expanded Reissue)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/872ffb89eef7804f3ecb941107a72ff2/500x500-000000-80-0-0.jpg",
-    "rank": 109037,
+    "rank": 73375,
     "year": 1986
   },
   {
@@ -2344,6 +2407,15 @@
     "year": 1982
   },
   {
+    "id": 44586911,
+    "title": "Blue Eyes",
+    "artist": "Elton John",
+    "album": "Love Songs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75487ff41d0b649d6fc5742b30df9201/500x500-000000-80-0-0.jpg",
+    "rank": 592516,
+    "year": 1982
+  },
+  {
     "id": 3108562,
     "title": "Blue Jean",
     "artist": "David Bowie",
@@ -2396,6 +2468,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fbb17aa53a716599ff14e1ea485e3d5/500x500-000000-80-0-0.jpg",
     "rank": 71176,
     "year": 1986
+  },
+  {
+    "id": 2145820857,
+    "title": "Borderline",
+    "artist": "Madonna",
+    "album": "Borderline",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/37f8d10c7d61fe2f544cbb1e68025257/500x500-000000-80-0-0.jpg",
+    "rank": 484814,
+    "year": 1983
+  },
+  {
+    "id": 15586213,
+    "title": "Born in the U.S.A.",
+    "artist": "Bruce Springsteen",
+    "album": "Born In The U.S.A.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/500x500-000000-80-0-0.jpg",
+    "rank": 821012,
+    "year": 1984
   },
   {
     "id": 79595666,
@@ -2488,6 +2578,15 @@
     "year": 1982
   },
   {
+    "id": 15177279,
+    "title": "Brilliant Disguise",
+    "artist": "Bruce Springsteen",
+    "album": "Tunnel Of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5435fdb2b111a2987134cb90101f72cf/500x500-000000-80-0-0.jpg",
+    "rank": 525573,
+    "year": 1987
+  },
+  {
     "id": 751146,
     "title": "Bring on the Dancing Horses",
     "artist": "Echo and the Bunnymen",
@@ -2566,6 +2665,15 @@
     "album": "Brothers (Mix Gabi)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/01c8d1b312b0511dd54e342fed2f54b9/500x500-000000-80-0-0.jpg",
     "rank": 262920,
+    "year": 1985
+  },
+  {
+    "id": 2514682,
+    "title": "Brothers In Arms",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 845842,
     "year": 1985
   },
   {
@@ -2819,6 +2927,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6912891495ef483bd909718c32711b7d/500x500-000000-80-0-0.jpg",
     "rank": 427609,
     "year": 1980
+  },
+  {
+    "id": 2503286,
+    "title": "Cannonball",
+    "artist": "Supertramp",
+    "album": "The Very Best Of Supertramp",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6e982953fde60522577ef2958a17faa2/500x500-000000-80-0-0.jpg",
+    "rank": 598692,
+    "year": 1985
   },
   {
     "id": 2522653841,
@@ -3114,7 +3231,7 @@
     "artist": "New Musik",
     "album": "Anywhere",
     "cover": "https://cdn-images.dzcdn.net/images/cover/622280768b9aaa5cb11c2d3334fc0692/500x500-000000-80-0-0.jpg",
-    "rank": 117681,
+    "rank": 87435,
     "year": 1981
   },
   {
@@ -3186,7 +3303,7 @@
     "artist": "Rush",
     "album": "Signals",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21c0fa3e6b3b05fbcb8579ecfc256eab/500x500-000000-80-0-0.jpg",
-    "rank": 280072,
+    "rank": 234592,
     "year": 1982
   },
   {
@@ -3197,6 +3314,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e087110af2549642da54098a5c14b7ab/500x500-000000-80-0-0.jpg",
     "rank": 858216,
     "year": 1985
+  },
+  {
+    "id": 723897,
+    "title": "Cherish",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 470690,
+    "year": 1989
   },
   {
     "id": 3125739,
@@ -3470,6 +3596,15 @@
     "year": 1983
   },
   {
+    "id": 3730830292,
+    "title": "Come Dancing",
+    "artist": "The Kinks",
+    "album": "Come Dancing with the Kinks (The Best of the Kinks 1977-1986)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ebf546e438762e2f4de53f5242db37a/500x500-000000-80-0-0.jpg",
+    "rank": 295253,
+    "year": 1982
+  },
+  {
     "id": 7411024,
     "title": "Come Home With Me Baby",
     "artist": "Dead or Alive",
@@ -3556,7 +3691,7 @@
     "artist": "Aparato Raro",
     "album": "Conexiones Televisivas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d336d88cc7dd49c1f1d1cb8b8a764c2/500x500-000000-80-0-0.jpg",
-    "rank": 102656,
+    "rank": 142285,
     "year": 1987
   },
   {
@@ -3610,7 +3745,7 @@
     "artist": "Bel Canto",
     "album": "Birds of Passage",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b3b500a43e6606dedc6dfc8aa0920aa/500x500-000000-80-0-0.jpg",
-    "rank": 115848,
+    "rank": 81150,
     "year": 1989
   },
   {
@@ -3686,6 +3821,15 @@
     "year": 1989
   },
   {
+    "id": 15586214,
+    "title": "Cover Me",
+    "artist": "Bruce Springsteen",
+    "album": "Born In The U.S.A.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/500x500-000000-80-0-0.jpg",
+    "rank": 527715,
+    "year": 1984
+  },
+  {
     "id": 103190332,
     "title": "Crab Nebula",
     "artist": "Ozric Tentacles",
@@ -3693,6 +3837,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0f5b1bb1bd2ee7c8a56eb922ecc5f269/500x500-000000-80-0-0.jpg",
     "rank": 65083,
     "year": 1986
+  },
+  {
+    "id": 723867,
+    "title": "Crazy for You",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 568536,
+    "year": 1985
   },
   {
     "id": 70093718,
@@ -3772,7 +3925,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 142667,
+    "rank": 203506,
     "year": 1988
   },
   {
@@ -4348,7 +4501,7 @@
     "artist": "Ennio Morricone",
     "album": "The Thing (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8414d56e175d5f898830d8bf1c1f6ad7/500x500-000000-80-0-0.jpg",
-    "rank": 109445,
+    "rank": 142202,
     "year": 1982
   },
   {
@@ -4424,6 +4577,15 @@
     "year": 1987
   },
   {
+    "id": 2795618,
+    "title": "Didn't We Almost Have It All",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 530932,
+    "year": 1987
+  },
+  {
     "id": 5618782,
     "title": "Did You Hear Thunder",
     "artist": "George Benson",
@@ -4487,6 +4649,15 @@
     "year": 1980
   },
   {
+    "id": 59509611,
+    "title": "Dirty Diana",
+    "artist": "Michael Jackson",
+    "album": "Bad 25th Anniversary",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/500x500-000000-80-0-0.jpg",
+    "rank": 936950,
+    "year": 1987
+  },
+  {
     "id": 691923162,
     "title": "Discipline",
     "artist": "King Crimson",
@@ -4519,7 +4690,7 @@
     "artist": "Ozric Tentacles",
     "album": "Pungent Effulgent",
     "cover": "https://cdn-images.dzcdn.net/images/cover/77cdcbfa989c2c77bbe49b674c57bba4/500x500-000000-80-0-0.jpg",
-    "rank": 113177,
+    "rank": 76162,
     "year": 1989
   },
   {
@@ -5144,6 +5315,15 @@
     "year": 1985
   },
   {
+    "id": 678342,
+    "title": "Dress You Up",
+    "artist": "Madonna",
+    "album": "Like a Virgin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3836708e2d450cdaa61341112b972228/500x500-000000-80-0-0.jpg",
+    "rank": 520308,
+    "year": 1984
+  },
+  {
     "id": 3232851,
     "title": "Drift Away",
     "artist": "The Neville Brothers",
@@ -5295,6 +5475,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a5c7329b37fd62724cd9cd5d30a4390/500x500-000000-80-0-0.jpg",
     "rank": 457984,
     "year": 1989
+  },
+  {
+    "id": 60698644,
+    "title": "Easy Lover",
+    "artist": "Phil Collins",
+    "album": "University of Washington Husky Marching Band - Tequila!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c29807b46ac4ea57a4c000522e1dc95/500x500-000000-80-0-0.jpg",
+    "rank": 164813,
+    "year": 1984
   },
   {
     "id": 102241218,
@@ -5522,6 +5711,24 @@
     "year": 1983
   },
   {
+    "id": 5250674,
+    "title": "Eminence Front",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 591578,
+    "year": 1982
+  },
+  {
+    "id": 4124752,
+    "title": "Emotional Rescue",
+    "artist": "The Rolling Stones",
+    "album": "Emotional Rescue (2009 Re-Mastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36b8168a6f0d5e6b8198598bbecac293/500x500-000000-80-0-0.jpg",
+    "rank": 610849,
+    "year": 1980
+  },
+  {
     "id": 2230758,
     "title": "Emotional Slaughter",
     "artist": "Black Uhuru",
@@ -5662,7 +5869,7 @@
     "artist": "Eloy",
     "album": "Metromania",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc7d4254c5dff7687ecc7cef8ad2c008/500x500-000000-80-0-0.jpg",
-    "rank": 108739,
+    "rank": 150918,
     "year": 1984
   },
   {
@@ -5689,7 +5896,7 @@
     "artist": "Ennio Morricone",
     "album": "The Thing (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8414d56e175d5f898830d8bf1c1f6ad7/500x500-000000-80-0-0.jpg",
-    "rank": 126402,
+    "rank": 95761,
     "year": 1982
   },
   {
@@ -5890,6 +6097,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b0f3464bdb5407626f0219471fe723b/500x500-000000-80-0-0.jpg",
     "rank": 588717,
     "year": 1980
+  },
+  {
+    "id": 3824997421,
+    "title": "Express Yourself",
+    "artist": "Madonna",
+    "album": "Celebration (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d2889b2f34142eef8fc1056dfda8ce9/500x500-000000-80-0-0.jpg",
+    "rank": 480697,
+    "year": 1989
   },
   {
     "id": 2230752,
@@ -6266,7 +6482,7 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 205765,
+    "rank": 247971,
     "year": 1987
   },
   {
@@ -6482,7 +6698,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 363886,
+    "rank": 396266,
     "year": 1989
   },
   {
@@ -6601,6 +6817,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4164b9b69f0418efa74191116c42b2b6/500x500-000000-80-0-0.jpg",
     "rank": 21483,
     "year": 1984
+  },
+  {
+    "id": 92720016,
+    "title": "For Those About to Rock (We Salute You)",
+    "artist": "AC/DC",
+    "album": "For Those About to Rock (We Salute You)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f64c290ab2f64e158ff71e50f3e5c206/500x500-000000-80-0-0.jpg",
+    "rank": 690511,
+    "year": 1981
   },
   {
     "id": 1787739107,
@@ -7098,6 +7323,15 @@
     "year": 1982
   },
   {
+    "id": 15586215,
+    "title": "Glory Days",
+    "artist": "Bruce Springsteen",
+    "album": "Born In The U.S.A.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/500x500-000000-80-0-0.jpg",
+    "rank": 631953,
+    "year": 1984
+  },
+  {
     "id": 2895364201,
     "title": "Glowing in the Dark",
     "artist": "Experimental Products",
@@ -7305,6 +7539,15 @@
     "year": 1984
   },
   {
+    "id": 1131194,
+    "title": "Greatest Love of All",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+    "rank": 707722,
+    "year": 1985
+  },
+  {
     "id": 3511084,
     "title": "Great Heart",
     "artist": "Johnny Clegg",
@@ -7458,6 +7701,15 @@
     "year": 1988
   },
   {
+    "id": 664445,
+    "title": "Gypsy",
+    "artist": "Fleetwood Mac",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/500x500-000000-80-0-0.jpg",
+    "rank": 740720,
+    "year": 1982
+  },
+  {
     "id": 4092335541,
     "title": "Hammer to Fall",
     "artist": "Queen",
@@ -7530,6 +7782,15 @@
     "year": 1982
   },
   {
+    "id": 4124736,
+    "title": "Harlem Shuffle",
+    "artist": "The Rolling Stones",
+    "album": "Dirty Work (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5bcc3ca942ccc879a6f5efe0f8a4df30/500x500-000000-80-0-0.jpg",
+    "rank": 751567,
+    "year": 1986
+  },
+  {
     "id": 1581557,
     "title": "Harvest Home",
     "artist": "Big Country",
@@ -7598,7 +7859,7 @@
     "artist": "IQ",
     "album": "The Wake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b2b15e546741207477988bd30b76b0e3/500x500-000000-80-0-0.jpg",
-    "rank": 73513,
+    "rank": 40580,
     "year": 1985
   },
   {
@@ -7800,6 +8061,15 @@
     "year": 1982
   },
   {
+    "id": 92719920,
+    "title": "Heatseeker",
+    "artist": "AC/DC",
+    "album": "Blow Up Your Video",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0d624732551a84a546377032c7433e1/500x500-000000-80-0-0.jpg",
+    "rank": 457586,
+    "year": 1988
+  },
+  {
     "id": 88902737,
     "title": "Heaven",
     "artist": "Bryan Adams",
@@ -7841,7 +8111,7 @@
     "artist": "Jethro Tull",
     "album": "Rock Island (2006 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e5647c006c6f67f7bebae7558696c16/500x500-000000-80-0-0.jpg",
-    "rank": 67051,
+    "rank": 118644,
     "year": 1989
   },
   {
@@ -7931,7 +8201,7 @@
     "artist": "Saga",
     "album": "Behaviour",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d786ca393970f8dc81a2dfe135ba0a75/500x500-000000-80-0-0.jpg",
-    "rank": 97860,
+    "rank": 65853,
     "year": 1985
   },
   {
@@ -8079,6 +8349,15 @@
     "year": 1984
   },
   {
+    "id": 664442,
+    "title": "Hold Me",
+    "artist": "Fleetwood Mac",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/500x500-000000-80-0-0.jpg",
+    "rank": 540345,
+    "year": 1982
+  },
+  {
     "id": 6635057,
     "title": "Hold Me",
     "artist": "George Benson",
@@ -8104,6 +8383,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9a67f1ad60b7e28e75f9c48c19accd4f/500x500-000000-80-0-0.jpg",
     "rank": 83081,
     "year": 1989
+  },
+  {
+    "id": 723836,
+    "title": "Holiday",
+    "artist": "Madonna",
+    "album": "The Immaculate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/329c772be6103678d4c53c43d293cd51/500x500-000000-80-0-0.jpg",
+    "rank": 730754,
+    "year": 1983
   },
   {
     "id": 3346399,
@@ -8174,7 +8462,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 207560,
+    "rank": 224418,
     "year": 1988
   },
   {
@@ -8377,6 +8665,15 @@
     "year": 1985
   },
   {
+    "id": 5181151,
+    "title": "How Will I Know",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston (The Deluxe Anniversary Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac85bc3f01075fd854ff04f4446a7d6e/500x500-000000-80-0-0.jpg",
+    "rank": 667468,
+    "year": 1985
+  },
+  {
     "id": 1298843122,
     "title": "Héroes",
     "artist": "Friccion",
@@ -8420,6 +8717,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fe5cb8ed0570561c8a88c1eb9aa83df/500x500-000000-80-0-0.jpg",
     "rank": 101892,
     "year": 1987
+  },
+  {
+    "id": 831196,
+    "title": "Human Nature",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/500x500-000000-80-0-0.jpg",
+    "rank": 914163,
+    "year": 1982
   },
   {
     "id": 1129640,
@@ -8616,7 +8922,7 @@
     "artist": "Joe Satriani",
     "album": "Surfing With The Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc40cd8326a46d0925320e7df17486f3/500x500-000000-80-0-0.jpg",
-    "rank": 301545,
+    "rank": 308594,
     "year": 1987
   },
   {
@@ -8636,6 +8942,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/419b17777842e42a40f62a3605fd4def/500x500-000000-80-0-0.jpg",
     "rank": 3114,
     "year": 1986
+  },
+  {
+    "id": 775432,
+    "title": "I Could Never Take the Place of Your Man",
+    "artist": "Prince",
+    "album": "Sign \"O\" the Times",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10c6903b1f953a4054fbc14fc17e955f/500x500-000000-80-0-0.jpg",
+    "rank": 364481,
+    "year": 1987
   },
   {
     "id": 538660072,
@@ -8751,7 +9066,7 @@
     "artist": "UB40",
     "album": "Geffery Morgan",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0547f0db382cb3099e169c95763ba700/500x500-000000-80-0-0.jpg",
-    "rank": 79582,
+    "rank": 45846,
     "year": 1984
   },
   {
@@ -9052,6 +9367,15 @@
     "year": 1982
   },
   {
+    "id": 15586370,
+    "title": "I'm Goin' Down",
+    "artist": "Bruce Springsteen",
+    "album": "Born In The U.S.A.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/500x500-000000-80-0-0.jpg",
+    "rank": 530869,
+    "year": 1984
+  },
+  {
     "id": 1055267,
     "title": "I'm Gonna Miss You",
     "artist": "Kenny Loggins",
@@ -9156,7 +9480,7 @@
     "artist": "The Pointer Sisters",
     "album": "I'm So Excited - The Very Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/640b4527a6141e35d371a7c86bbcc15c/500x500-000000-80-0-0.jpg",
-    "rank": 672467,
+    "rank": 707411,
     "year": 1982
   },
   {
@@ -9511,6 +9835,15 @@
     "year": 1986
   },
   {
+    "id": 3824997371,
+    "title": "Into the Groove",
+    "artist": "Madonna",
+    "album": "Celebration (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d2889b2f34142eef8fc1056dfda8ce9/500x500-000000-80-0-0.jpg",
+    "rank": 732554,
+    "year": 1984
+  },
+  {
     "id": 8165074,
     "title": "Into the Light",
     "artist": "Joe Satriani",
@@ -9795,7 +10128,7 @@
     "artist": "Kon Kan",
     "album": "Move To Move",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a66529e6d688ff5cb005f68c066eb82/500x500-000000-80-0-0.jpg",
-    "rank": 39265,
+    "rank": 100283,
     "year": 1989
   },
   {
@@ -9922,6 +10255,15 @@
     "album": "Sweat",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b961aa502132f8b2cecb6a48bbe518d9/500x500-000000-80-0-0.jpg",
     "rank": 106086,
+    "year": 1982
+  },
+  {
+    "id": 2503285,
+    "title": "It's Raining Again",
+    "artist": "Supertramp",
+    "album": "The Very Best Of Supertramp",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6e982953fde60522577ef2958a17faa2/500x500-000000-80-0-0.jpg",
+    "rank": 734736,
     "year": 1982
   },
   {
@@ -10058,6 +10400,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d93d8e0bbc4dc9ca446e7ce7be00293c/500x500-000000-80-0-0.jpg",
     "rank": 495864,
     "year": 1981
+  },
+  {
+    "id": 134036250,
+    "title": "I Wish It Would Rain Down",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 773822,
+    "year": 1989
   },
   {
     "id": 1079665,
@@ -10547,6 +10898,15 @@
     "year": 1989
   },
   {
+    "id": 664178,
+    "title": "Kiss",
+    "artist": "Prince",
+    "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6488e3e2ba3121f6e5c0b06a82c4effe/500x500-000000-80-0-0.jpg",
+    "rank": 839151,
+    "year": 1986
+  },
+  {
     "id": 5618776,
     "title": "Kisses in the Moonlight",
     "artist": "George Benson",
@@ -10570,7 +10930,7 @@
     "artist": "It Bites",
     "album": "Once Around The World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f9f418deb91168d99cf0144a47bde77f/500x500-000000-80-0-0.jpg",
-    "rank": 118405,
+    "rank": 87973,
     "year": 1988
   },
   {
@@ -10590,6 +10950,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5304479c4fb1cb16bd88728c5b5ebc0f/500x500-000000-80-0-0.jpg",
     "rank": 181126,
     "year": 1982
+  },
+  {
+    "id": 1171168,
+    "title": "Kiss The Bride",
+    "artist": "Elton John",
+    "album": "Too Low For Zero",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f099560bed3f4813a8bf71e203cd3f0/500x500-000000-80-0-0.jpg",
+    "rank": 423926,
+    "year": 1983
   },
   {
     "id": 11289120,
@@ -10626,6 +10995,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/78dc5e42f0a8208b09941b3b54d76d1e/500x500-000000-80-0-0.jpg",
     "rank": 106563,
     "year": 1989
+  },
+  {
+    "id": 3091987,
+    "title": "Kokomo",
+    "artist": "The Beach Boys",
+    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab113555b056cb808b050dff43a9590a/500x500-000000-80-0-0.jpg",
+    "rank": 721651,
+    "year": 1988
   },
   {
     "id": 3427241,
@@ -10952,6 +11330,15 @@
     "year": 1980
   },
   {
+    "id": 116914166,
+    "title": "Learning to Fly",
+    "artist": "Pink Floyd",
+    "album": "A Momentary Lapse of Reason",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8be554debbd99b252723604247bea049/500x500-000000-80-0-0.jpg",
+    "rank": 690351,
+    "year": 1987
+  },
+  {
     "id": 68512663,
     "title": "Leave in Silence",
     "artist": "Depeche Mode",
@@ -10970,12 +11357,21 @@
     "year": 1983
   },
   {
+    "id": 59509521,
+    "title": "Leave Me Alone",
+    "artist": "Michael Jackson",
+    "album": "Bad (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cad261eafd0c6c15811200d5039b5b50/500x500-000000-80-0-0.jpg",
+    "rank": 692381,
+    "year": 1987
+  },
+  {
     "id": 709798982,
     "title": "Leaving The World Behind",
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 169796,
+    "rank": 202462,
     "year": 1988
   },
   {
@@ -11123,6 +11519,15 @@
     "year": 1988
   },
   {
+    "id": 92720020,
+    "title": "Let's Get It Up",
+    "artist": "AC/DC",
+    "album": "For Those About to Rock (We Salute You)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f64c290ab2f64e158ff71e50f3e5c206/500x500-000000-80-0-0.jpg",
+    "rank": 445227,
+    "year": 1981
+  },
+  {
     "id": 1441694142,
     "title": "Let's Get Ugly",
     "artist": "Pop Will Eat Itself",
@@ -11139,6 +11544,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0407fb0670a5399bbfcbfb0f4c83bbd3/500x500-000000-80-0-0.jpg",
     "rank": 343247,
     "year": 1985
+  },
+  {
+    "id": 374282981,
+    "title": "Let's Go Crazy",
+    "artist": "Prince",
+    "album": "Purple Rain (Deluxe Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cc37398de3ee92bd31d286f30e7972d/500x500-000000-80-0-0.jpg",
+    "rank": 592639,
+    "year": 1984
   },
   {
     "id": 514444312,
@@ -11166,6 +11580,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/10f573dd3a4c682f6ef96e96de397b2b/500x500-000000-80-0-0.jpg",
     "rank": 510852,
     "year": 1984
+  },
+  {
+    "id": 3120272,
+    "title": "Let's Stay Together",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 613356,
+    "year": 1983
   },
   {
     "id": 13200791,
@@ -11219,6 +11642,15 @@
     "album": "El Momento",
     "cover": "https://cdn-images.dzcdn.net/images/cover/450b9c6ceff2191f3b2cb0c402156ead/500x500-000000-80-0-0.jpg",
     "rank": 233594,
+    "year": 1987
+  },
+  {
+    "id": 59509561,
+    "title": "Liberian Girl",
+    "artist": "Michael Jackson",
+    "album": "Bad 25th Anniversary",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/500x500-000000-80-0-0.jpg",
+    "rank": 835154,
     "year": 1987
   },
   {
@@ -11318,6 +11750,15 @@
     "album": "Mirror Moves",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0af6fd35dc6f6349d0751d50ee02394b/500x500-000000-80-0-0.jpg",
     "rank": 120857,
+    "year": 1984
+  },
+  {
+    "id": 678336,
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "album": "Like a Virgin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3836708e2d450cdaa61341112b972228/500x500-000000-80-0-0.jpg",
+    "rank": 748656,
     "year": 1984
   },
   {
@@ -11438,6 +11879,15 @@
     "year": 1987
   },
   {
+    "id": 690106,
+    "title": "Little Red Corvette",
+    "artist": "Prince",
+    "album": "1999",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d0ba6d84cda21d51c7a576c886ecad4/500x500-000000-80-0-0.jpg",
+    "rank": 523216,
+    "year": 1982
+  },
+  {
     "id": 2747930871,
     "title": "(Forever) Live And Die (Extended Mix)",
     "artist": "Orchestral Manoeuvres in the Dark",
@@ -11479,8 +11929,17 @@
     "artist": "Tangerine Dream",
     "album": "Tangerine Dream Decades: 1980s",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9851aeb0ebac35d1da999dcaec842fe9/500x500-000000-80-0-0.jpg",
-    "rank": 43331,
+    "rank": 12379,
     "year": 1988
+  },
+  {
+    "id": 678369,
+    "title": "Live to Tell",
+    "artist": "Madonna",
+    "album": "True Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+    "rank": 756800,
+    "year": 1986
   },
   {
     "id": 79595668,
@@ -12144,6 +12603,15 @@
     "year": 1985
   },
   {
+    "id": 730400832,
+    "title": "Loving The Alien",
+    "artist": "David Bowie",
+    "album": "Tonight (2018 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d9920b698c4a6bac0ef13f862799c5c/500x500-000000-80-0-0.jpg",
+    "rank": 297445,
+    "year": 1984
+  },
+  {
     "id": 2814887,
     "title": "Luanne",
     "artist": "Foreigner",
@@ -12168,6 +12636,15 @@
     "album": "Quiet Skies (2019 Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cfc809be248387f85049122ac4063a8/500x500-000000-80-0-0.jpg",
     "rank": 40674,
+    "year": 1983
+  },
+  {
+    "id": 780984,
+    "title": "Lucky Star",
+    "artist": "Madonna",
+    "album": "Madonna",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c807810d6cf5a3894bad6fa91e6cc137/500x500-000000-80-0-0.jpg",
+    "rank": 535176,
     "year": 1983
   },
   {
@@ -12681,7 +13158,7 @@
     "artist": "Eloy",
     "album": "Metromania",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc7d4254c5dff7687ecc7cef8ad2c008/500x500-000000-80-0-0.jpg",
-    "rank": 85029,
+    "rank": 123683,
     "year": 1984
   },
   {
@@ -12919,6 +13396,15 @@
     "year": 1980
   },
   {
+    "id": 4126044,
+    "title": "Mixed Emotions",
+    "artist": "The Rolling Stones",
+    "album": "Steel Wheels (Remastered 2009)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c5d94f399581e39f7e8424783f33e84/500x500-000000-80-0-0.jpg",
+    "rank": 432851,
+    "year": 1989
+  },
+  {
     "id": 91182669,
     "title": "Mixmaster Suite: A. Startin' From Scratch B. Counter Irritant C. Nothin' Left To Burn",
     "artist": "George Clinton",
@@ -13025,6 +13511,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f5b00518a6d18b9367bca27bffec6c2a/500x500-000000-80-0-0.jpg",
     "rank": 25228,
     "year": 1987
+  },
+  {
+    "id": 2514681,
+    "title": "Money For Nothing",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 968490,
+    "year": 1985
   },
   {
     "id": 2624810892,
@@ -13221,7 +13716,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 179314,
+    "rank": 213710,
     "year": 1988
   },
   {
@@ -13266,7 +13761,7 @@
     "artist": "Lords Of The New Church",
     "album": "Killer Lords",
     "cover": "https://cdn-images.dzcdn.net/images/cover/13fa316a5e265c4c23b4aac6e61a303a/500x500-000000-80-0-0.jpg",
-    "rank": 110798,
+    "rank": 75355,
     "year": 1984
   },
   {
@@ -13340,6 +13835,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2f9a0f7acbb8726a784a0b14d8ad7c49/500x500-000000-80-0-0.jpg",
     "rank": 177982,
     "year": 1985
+  },
+  {
+    "id": 15586248,
+    "title": "My Hometown",
+    "artist": "Bruce Springsteen",
+    "album": "Born In The U.S.A.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/500x500-000000-80-0-0.jpg",
+    "rank": 562284,
+    "year": 1984
+  },
+  {
+    "id": 549271472,
+    "title": "My Kind Of Lady",
+    "artist": "Supertramp",
+    "album": "The Very Best Of Supertramp 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cff93646f7fce8e1a367db710be075e6/500x500-000000-80-0-0.jpg",
+    "rank": 538309,
+    "year": 1982
   },
   {
     "id": 709798992,
@@ -13702,6 +14215,15 @@
     "year": 1984
   },
   {
+    "id": 1146286,
+    "title": "Nikita",
+    "artist": "Elton John",
+    "album": "Ice On Fire",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/255444f7eb6ad95d948fc099ed1d66dd/500x500-000000-80-0-0.jpg",
+    "rank": 750387,
+    "year": 1985
+  },
+  {
     "id": 3062659,
     "title": "Nine Lives Of Miss Midi",
     "artist": "Saga",
@@ -13761,7 +14283,7 @@
     "artist": "IQ",
     "album": "Nomzamo",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fe5cb8ed0570561c8a88c1eb9aa83df/500x500-000000-80-0-0.jpg",
-    "rank": 104591,
+    "rank": 70383,
     "year": 1987
   },
   {
@@ -13943,6 +14465,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c4f931de08544938c584ab47a3c3e88/500x500-000000-80-0-0.jpg",
     "rank": 153169,
     "year": 1986
+  },
+  {
+    "id": 116914160,
+    "title": "Not Now John",
+    "artist": "Pink Floyd",
+    "album": "The Final Cut",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8786a773304efc7b1b6906f154096b79/500x500-000000-80-0-0.jpg",
+    "rank": 436032,
+    "year": 1983
   },
   {
     "id": 544970,
@@ -14152,6 +14683,15 @@
     "year": 1985
   },
   {
+    "id": 139138767,
+    "title": "One",
+    "artist": "Bee Gees",
+    "album": "The Ultimate Bee Gees",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/500x500-000000-80-0-0.jpg",
+    "rank": 387160,
+    "year": 1989
+  },
+  {
     "id": 8165063,
     "title": "One Big Rush",
     "artist": "Joe Satriani",
@@ -14195,6 +14735,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6ad9c582cdd98e1ca03e5f308e39744b/500x500-000000-80-0-0.jpg",
     "rank": 209113,
     "year": 1981
+  },
+  {
+    "id": 2795612,
+    "title": "One Moment in Time",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 708676,
+    "year": 1988
   },
   {
     "id": 61033340,
@@ -14402,6 +14951,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e88abfac1486fe2834126ac43a1ee3/500x500-000000-80-0-0.jpg",
     "rank": 254126,
     "year": 1980
+  },
+  {
+    "id": 116914172,
+    "title": "On the Turning Away",
+    "artist": "Pink Floyd",
+    "album": "A Momentary Lapse of Reason",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8be554debbd99b252723604247bea049/500x500-000000-80-0-0.jpg",
+    "rank": 638774,
+    "year": 1987
   },
   {
     "id": 1272811142,
@@ -14702,6 +15260,15 @@
     "year": 1986
   },
   {
+    "id": 678363,
+    "title": "Papa Don't Preach",
+    "artist": "Madonna",
+    "album": "True Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+    "rank": 683597,
+    "year": 1986
+  },
+  {
     "id": 3505478,
     "title": "Paparazzi",
     "artist": "Jethro Tull",
@@ -14772,6 +15339,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/160efbefe14187b9f10be467c492694c/500x500-000000-80-0-0.jpg",
     "rank": 75686,
     "year": 1985
+  },
+  {
+    "id": 2192139,
+    "title": "Passengers",
+    "artist": "Elton John",
+    "album": "Breaking Hearts",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b07203f92cf706261c63c787bafc6875/500x500-000000-80-0-0.jpg",
+    "rank": 204969,
+    "year": 1984
   },
   {
     "id": 521135232,
@@ -15257,7 +15833,7 @@
     "artist": "Wang Chung",
     "album": "The Warmer Side Of Cool",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4e8bbb728f283070da1c48ce50c4f678/500x500-000000-80-0-0.jpg",
-    "rank": 165187,
+    "rank": 122732,
     "year": 1989
   },
   {
@@ -15367,6 +15943,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/383a5cc3b1fcda7bea15b4e95950e141/500x500-000000-80-0-0.jpg",
     "rank": 658785,
     "year": 1986
+  },
+  {
+    "id": 3120269,
+    "title": "Private Dancer",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 624558,
+    "year": 1984
   },
   {
     "id": 2428801,
@@ -15585,6 +16170,15 @@
     "year": 1989
   },
   {
+    "id": 374283061,
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "album": "Purple Rain (Deluxe Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cc37398de3ee92bd31d286f30e7972d/500x500-000000-80-0-0.jpg",
+    "rank": 959429,
+    "year": 1984
+  },
+  {
     "id": 3106957,
     "title": "Pussy Willow",
     "artist": "Jethro Tull",
@@ -15609,6 +16203,15 @@
     "album": "Puttin' On The Ritz (Maxi Single)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d54ed153501dfafa8b55e2a24667970/500x500-000000-80-0-0.jpg",
     "rank": 53823,
+    "year": 1982
+  },
+  {
+    "id": 2015880517,
+    "title": "P.Y.T. (Pretty Young Thing)",
+    "artist": "Michael Jackson",
+    "album": "Thriller 40",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad147d71933eb449a3bc3417e2f8b62d/500x500-000000-80-0-0.jpg",
+    "rank": 746217,
     "year": 1982
   },
   {
@@ -15788,8 +16391,17 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 185758,
+    "rank": 249253,
     "year": 1987
+  },
+  {
+    "id": 775712,
+    "title": "Raspberry Beret",
+    "artist": "Prince",
+    "album": "Around the World in a Day",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52efb13d0fe33002a4079d321f7f9d69/500x500-000000-80-0-0.jpg",
+    "rank": 610919,
+    "year": 1985
   },
   {
     "id": 91182677,
@@ -16139,7 +16751,7 @@
     "artist": "Tangerine Dream",
     "album": "Underwater Sunlight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/256347c8fe606536cbb7813ab1640ca9/500x500-000000-80-0-0.jpg",
-    "rank": 119968,
+    "rank": 89134,
     "year": 1986
   },
   {
@@ -16328,7 +16940,7 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 194398,
+    "rank": 240964,
     "year": 1987
   },
   {
@@ -16427,7 +17039,7 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 172065,
+    "rank": 249253,
     "year": 1987
   },
   {
@@ -16575,6 +17187,15 @@
     "year": 1986
   },
   {
+    "id": 2192143,
+    "title": "Sad Songs (Say So Much)",
+    "artist": "Elton John",
+    "album": "Breaking Hearts",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b07203f92cf706261c63c787bafc6875/500x500-000000-80-0-0.jpg",
+    "rank": 532532,
+    "year": 1984
+  },
+  {
     "id": 13179900,
     "title": "Sailing Ship",
     "artist": "After The Fire",
@@ -16589,7 +17210,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 206952,
+    "rank": 248422,
     "year": 1988
   },
   {
@@ -16746,6 +17367,15 @@
     "year": 1989
   },
   {
+    "id": 1131191,
+    "title": "Saving All My Love for You",
+    "artist": "Whitney Houston",
+    "album": "Whitney Houston",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+    "rank": 640350,
+    "year": 1985
+  },
+  {
     "id": 749111702,
     "title": "Say Goodbye",
     "artist": "Samedi",
@@ -16841,7 +17471,7 @@
     "artist": "IQ",
     "album": "Nomzamo",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fe5cb8ed0570561c8a88c1eb9aa83df/500x500-000000-80-0-0.jpg",
-    "rank": 64459,
+    "rank": 32227,
     "year": 1987
   },
   {
@@ -17088,6 +17718,15 @@
     "year": 1983
   },
   {
+    "id": 134036242,
+    "title": "Separate Lives",
+    "artist": "Phil Collins",
+    "album": "The Singles (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/500x500-000000-80-0-0.jpg",
+    "rank": 513828,
+    "year": 1985
+  },
+  {
     "id": 13200792,
     "title": "Separate Lives",
     "artist": "The Alan Parsons Project",
@@ -17131,6 +17770,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a2462a328384c7efe3c1d5177cc7d312/500x500-000000-80-0-0.jpg",
     "rank": 149965,
     "year": 1984
+  },
+  {
+    "id": 341017521,
+    "title": "Seven Wonders",
+    "artist": "Fleetwood Mac",
+    "album": "Tango in the Night (2017 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9786e219f4c7e17f703d55119b7261a9/500x500-000000-80-0-0.jpg",
+    "rank": 694012,
+    "year": 1987
   },
   {
     "id": 1876150,
@@ -17183,7 +17831,7 @@
     "artist": "Iggy Pop",
     "album": "Blah-Blah-Blah",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7093a195a9c7b48240f2701ad8c18148/500x500-000000-80-0-0.jpg",
-    "rank": 233735,
+    "rank": 189386,
     "year": 1986
   },
   {
@@ -17502,6 +18150,15 @@
     "year": 1982
   },
   {
+    "id": 92720038,
+    "title": "Shoot to Thrill",
+    "artist": "AC/DC",
+    "album": "Back In Black",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/500x500-000000-80-0-0.jpg",
+    "rank": 780015,
+    "year": 1980
+  },
+  {
     "id": 13786010,
     "title": "Shoplifters of the World Unite",
     "artist": "The Smiths",
@@ -17563,6 +18220,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cfc809be248387f85049122ac4063a8/500x500-000000-80-0-0.jpg",
     "rank": 71013,
     "year": 1983
+  },
+  {
+    "id": 775350,
+    "title": "Sign 'O' the Times",
+    "artist": "Prince",
+    "album": "Sign \"O\" the Times",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10c6903b1f953a4054fbc14fc17e955f/500x500-000000-80-0-0.jpg",
+    "rank": 595060,
+    "year": 1987
   },
   {
     "id": 2624810922,
@@ -17723,7 +18389,7 @@
     "artist": "Peter Gabriel",
     "album": "Birdy (Music From The Film / Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c831ade2253f72aabe95f161b117448/500x500-000000-80-0-0.jpg",
-    "rank": 135880,
+    "rank": 177897,
     "year": 1985
   },
   {
@@ -17941,6 +18607,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c398585dbe13b29dfab4ae979ddc6a1/500x500-000000-80-0-0.jpg",
     "rank": 42303,
     "year": 1988
+  },
+  {
+    "id": 75981532,
+    "title": "So Emotional",
+    "artist": "Whitney Houston",
+    "album": "Whitney",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3142ddb39a5d0585b62268a3c56a72dc/500x500-000000-80-0-0.jpg",
+    "rank": 460558,
+    "year": 1987
+  },
+  {
+    "id": 2514680,
+    "title": "So Far Away",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 768967,
+    "year": 1985
   },
   {
     "id": 3153786,
@@ -18182,7 +18866,7 @@
     "artist": "Tangerine Dream",
     "album": "Underwater Sunlight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/256347c8fe606536cbb7813ab1640ca9/500x500-000000-80-0-0.jpg",
-    "rank": 121724,
+    "rank": 173681,
     "year": 1986
   },
   {
@@ -18211,6 +18895,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/890b7d12d41dc516a85fdee751c38ff4/500x500-000000-80-0-0.jpg",
     "rank": 315304,
     "year": 1985
+  },
+  {
+    "id": 116914184,
+    "title": "Sorrow",
+    "artist": "Pink Floyd",
+    "album": "A Momentary Lapse of Reason",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8be554debbd99b252723604247bea049/500x500-000000-80-0-0.jpg",
+    "rank": 506831,
+    "year": 1987
   },
   {
     "id": 102751326,
@@ -18399,7 +19092,7 @@
     "artist": "Blue Öyster Cult",
     "album": "Club Ninja",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a164e88e44a29df2804eff110b226f7/500x500-000000-80-0-0.jpg",
-    "rank": 171781,
+    "rank": 129440,
     "year": 1985
   },
   {
@@ -18529,12 +19222,21 @@
     "year": 1989
   },
   {
+    "id": 4125592,
+    "title": "Start Me Up",
+    "artist": "The Rolling Stones",
+    "album": "Tattoo You (2009 Re-Mastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b30759c8c8163d3f25aa10e27d873607/500x500-000000-80-0-0.jpg",
+    "rank": 872437,
+    "year": 1981
+  },
+  {
     "id": 16588032,
     "title": "State Of The Nation",
     "artist": "Industry",
     "album": "Lost Hits Of The 80's (Vol. 2)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7ff7c12a87a113c6a765f254d142c596/500x500-000000-80-0-0.jpg",
-    "rank": 257126,
+    "rank": 273174,
     "year": 1983
   },
   {
@@ -18581,6 +19283,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/058cec6dbb92cbc32a66fc43ac6098cd/500x500-000000-80-0-0.jpg",
     "rank": 100515,
     "year": 1981
+  },
+  {
+    "id": 3142366,
+    "title": "Steamy Windows",
+    "artist": "Tina Turner",
+    "album": "Tina!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/837d79a1e17f7bc27f3884b7d7e3f4fa/500x500-000000-80-0-0.jpg",
+    "rank": 428575,
+    "year": 1989
   },
   {
     "id": 3106941,
@@ -19175,7 +19886,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 160700,
+    "rank": 228766,
     "year": 1988
   },
   {
@@ -19383,6 +20094,15 @@
     "album": "Nouveau Calls",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c4c8d006ae45eb1476eb49feaac9f17/500x500-000000-80-0-0.jpg",
     "rank": 146101,
+    "year": 1987
+  },
+  {
+    "id": 341024811,
+    "title": "Tango in the Night",
+    "artist": "Fleetwood Mac",
+    "album": "Tango In the Night (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3df20a844e99c3278db5fdcbf2093f5/500x500-000000-80-0-0.jpg",
+    "rank": 450087,
     "year": 1987
   },
   {
@@ -19737,6 +20457,15 @@
     "year": 1989
   },
   {
+    "id": 3142379,
+    "title": "The Best",
+    "artist": "Tina Turner",
+    "album": "Tina!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/837d79a1e17f7bc27f3884b7d7e3f4fa/500x500-000000-80-0-0.jpg",
+    "rank": 806299,
+    "year": 1989
+  },
+  {
     "id": 3263239,
     "title": "The Big Heat",
     "artist": "Stan Ridgway",
@@ -20057,7 +20786,7 @@
     "artist": "John Carpenter",
     "album": "Big Trouble in Little China (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbbb4318ea8253487c0956e818125c82/500x500-000000-80-0-0.jpg",
-    "rank": 100739,
+    "rank": 65184,
     "year": 1986
   },
   {
@@ -20120,7 +20849,7 @@
     "artist": "Makoto Matsushita",
     "album": "The Pressures and the Pleasures (2018 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0486d341bba6509dbfad3c8c6879d052/500x500-000000-80-0-0.jpg",
-    "rank": 144398,
+    "rank": 107286,
     "year": 1982
   },
   {
@@ -21003,7 +21732,7 @@
     "artist": "Ultravox",
     "album": "Rage In Eden [Deluxe Edition]",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6782ded865b6574695b7c5190a2bffd8/500x500-000000-80-0-0.jpg",
-    "rank": 90571,
+    "rank": 55202,
     "year": 1981
   },
   {
@@ -21192,7 +21921,7 @@
     "artist": "Rush",
     "album": "Signals",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21c0fa3e6b3b05fbcb8579ecfc256eab/500x500-000000-80-0-0.jpg",
-    "rank": 289965,
+    "rank": 247134,
     "year": 1982
   },
   {
@@ -21255,7 +21984,7 @@
     "artist": "Saga",
     "album": "Heads Or Tales",
     "cover": "https://cdn-images.dzcdn.net/images/cover/964b966c2317895c6c201a4838e54603/500x500-000000-80-0-0.jpg",
-    "rank": 152456,
+    "rank": 113274,
     "year": 1983
   },
   {
@@ -21374,6 +22103,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc3da8b5036d2367262ff2b668e5152d/500x500-000000-80-0-0.jpg",
     "rank": 425842,
     "year": 1983
+  },
+  {
+    "id": 3155616,
+    "title": "This Is Not America",
+    "artist": "David Bowie",
+    "album": "Best Of Bowie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/141c9639bd95e780ac26e4a0a527e768/500x500-000000-80-0-0.jpg",
+    "rank": 672893,
+    "year": 1985
   },
   {
     "id": 1692911807,
@@ -21696,7 +22434,7 @@
     "artist": "INXS",
     "album": "Shabooh Shoobah (40th Anniversary / Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c9635d16cf53ccdeb53c7f47cf12bae/500x500-000000-80-0-0.jpg",
-    "rank": 227271,
+    "rank": 236129,
     "year": 1982
   },
   {
@@ -21853,6 +22591,15 @@
     "year": 1987
   },
   {
+    "id": 15177287,
+    "title": "Tougher Than the Rest",
+    "artist": "Bruce Springsteen",
+    "album": "Tunnel Of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5435fdb2b111a2987134cb90101f72cf/500x500-000000-80-0-0.jpg",
+    "rank": 579781,
+    "year": 1987
+  },
+  {
     "id": 1416117422,
     "title": "Train",
     "artist": "Andy Summers",
@@ -21997,6 +22744,15 @@
     "year": 1983
   },
   {
+    "id": 678371,
+    "title": "True Blue",
+    "artist": "Madonna",
+    "album": "True Blue",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+    "rank": 634934,
+    "year": 1986
+  },
+  {
     "id": 6067352,
     "title": "True Colors",
     "artist": "Cyndi Lauper",
@@ -22076,6 +22832,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e28c543fc5a4a712937a1d6c7b40760/500x500-000000-80-0-0.jpg",
     "rank": 105448,
     "year": 1984
+  },
+  {
+    "id": 15177143,
+    "title": "Tunnel of Love",
+    "artist": "Bruce Springsteen",
+    "album": "Tunnel Of Love",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5435fdb2b111a2987134cb90101f72cf/500x500-000000-80-0-0.jpg",
+    "rank": 385656,
+    "year": 1987
   },
   {
     "id": 2425588,
@@ -22186,6 +22951,15 @@
     "year": 1982
   },
   {
+    "id": 4290192,
+    "title": "Two Hearts",
+    "artist": "Phil Collins",
+    "album": "Love Songs (A Compilation Old and New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec2d744be32e49de57f59513d0e3d5c1/500x500-000000-80-0-0.jpg",
+    "rank": 438476,
+    "year": 1988
+  },
+  {
     "id": 1579281,
     "title": "Two Hearts Beat As One",
     "artist": "U2",
@@ -22213,12 +22987,30 @@
     "year": 1987
   },
   {
+    "id": 3120280,
+    "title": "Typical Male",
+    "artist": "Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 540338,
+    "year": 1986
+  },
+  {
     "id": 1638699912,
     "title": "U.B.L.U.D.",
     "artist": "Pop Will Eat Itself",
     "album": "Box Frenzy (25th Anniversary Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/439a776deeaad51944bb168dcf2830ab/500x500-000000-80-0-0.jpg",
     "rank": 22126,
+    "year": 1987
+  },
+  {
+    "id": 1087780702,
+    "title": "U Got The Look",
+    "artist": "Prince",
+    "album": "Sign O' The Times (Super Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d770788ec428a6219dd19fc49138b844/500x500-000000-80-0-0.jpg",
+    "rank": 394533,
     "year": 1987
   },
   {
@@ -22371,7 +23163,7 @@
     "artist": "Jethro Tull",
     "album": "A (2004 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6703db61f02b2ac4ce7164c78691f7ad/500x500-000000-80-0-0.jpg",
-    "rank": 98168,
+    "rank": 66060,
     "year": 1980
   },
   {
@@ -22453,7 +23245,7 @@
     "artist": "Diana Ross",
     "album": "Diana",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b7694952d41739a995da2e56eec6ee46/500x500-000000-80-0-0.jpg",
-    "rank": 834902,
+    "rank": 865997,
     "year": 1980
   },
   {
@@ -22741,7 +23533,7 @@
     "artist": "Eloy",
     "album": "Ra",
     "cover": "https://cdn-images.dzcdn.net/images/cover/614bebc505bb41be21f2b3f7c095a7ee/500x500-000000-80-0-0.jpg",
-    "rank": 111660,
+    "rank": 75140,
     "year": 1988
   },
   {
@@ -22907,12 +23699,30 @@
     "year": 1986
   },
   {
+    "id": 2514683,
+    "title": "Walk Of Life",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 900639,
+    "year": 1985
+  },
+  {
     "id": 540516642,
     "title": "Wallflower",
     "artist": "Peter Gabriel",
     "album": "Peter Gabriel 4: Security (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5304479c4fb1cb16bd88728c5b5ebc0f/500x500-000000-80-0-0.jpg",
     "rank": 230250,
+    "year": 1982
+  },
+  {
+    "id": 831216,
+    "title": "Wanna Be Startin' Somethin'",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/500x500-000000-80-0-0.jpg",
+    "rank": 821749,
     "year": 1982
   },
   {
@@ -23077,6 +23887,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a44cff0ab7a842716dc62235a211a30/500x500-000000-80-0-0.jpg",
     "rank": 699503,
     "year": 1989
+  },
+  {
+    "id": 102271990,
+    "title": "We Don't Need Another Hero (Thunderdome)",
+    "artist": "Tina Turner",
+    "album": "Private Dancer (30th Anniversary Issue)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af3de3dfc186dc55265c9a26ac455e94/500x500-000000-80-0-0.jpg",
+    "rank": 813922,
+    "year": 1985
   },
   {
     "id": 540503492,
@@ -23377,6 +24196,15 @@
     "year": 1985
   },
   {
+    "id": 2806039672,
+    "title": "When Doves Cry",
+    "artist": "Prince",
+    "album": "Purple Rain",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/526d2d27a16da94b6f46fa4e786a34c9/500x500-000000-80-0-0.jpg",
+    "rank": 721685,
+    "year": 1984
+  },
+  {
     "id": 1129125,
     "title": "When I Look In Your Eyes",
     "artist": "The Romantics",
@@ -23464,6 +24292,15 @@
     "album": "The Best Of Bros",
     "cover": "https://cdn-images.dzcdn.net/images/cover/15de8800246943d63d426b5fba5a072a/500x500-000000-80-0-0.jpg",
     "rank": 513095,
+    "year": 1987
+  },
+  {
+    "id": 2795616,
+    "title": "Where Do Broken Hearts Go",
+    "artist": "Whitney Houston",
+    "album": "The Ultimate Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
+    "rank": 516931,
     "year": 1987
   },
   {
@@ -23647,6 +24484,15 @@
     "year": 1986
   },
   {
+    "id": 92719960,
+    "title": "Who Made Who",
+    "artist": "AC/DC",
+    "album": "Who Made Who",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73faa702186c73cc8690bb0efe375f0f/500x500-000000-80-0-0.jpg",
+    "rank": 575694,
+    "year": 1986
+  },
+  {
     "id": 122021100,
     "title": "Who Said I Would",
     "artist": "Phil Collins",
@@ -23663,6 +24509,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8d0adee792e2e5cc78edef44955d958/500x500-000000-80-0-0.jpg",
     "rank": 37131,
     "year": 1980
+  },
+  {
+    "id": 4094775,
+    "title": "Who's That Girl",
+    "artist": "Madonna",
+    "album": "Who's That Girl Soundtrack",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43e1a475049d84e7e6ccd5264b92f7b3/500x500-000000-80-0-0.jpg",
+    "rank": 612319,
+    "year": 1987
   },
   {
     "id": 4092326671,
@@ -23736,6 +24591,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a94be9cffdbdb3788d7fe0b268bc5009/500x500-000000-80-0-0.jpg",
     "rank": 165989,
     "year": 1983
+  },
+  {
+    "id": 1358779872,
+    "title": "Why Worry",
+    "artist": "Dire Straits",
+    "album": "Brothers In Arms (Remastered 1996)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07348a1ee308434ec12bd86a8eccadc6/500x500-000000-80-0-0.jpg",
+    "rank": 702060,
+    "year": 1985
   },
   {
     "id": 74113879,
@@ -24296,6 +25160,15 @@
     "year": 1985
   },
   {
+    "id": 5250673,
+    "title": "You Better You Bet",
+    "artist": "The Who",
+    "album": "The Who- The Greatest Hits & More (International Version Edited)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
+    "rank": 385661,
+    "year": 1981
+  },
+  {
     "id": 69941234,
     "title": "You Came",
     "artist": "Kim Wilde",
@@ -24473,6 +25346,15 @@
     "album": "You're Under Arrest (2022 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1660eade0dfeb60dff5d03f0ce31e0c6/500x500-000000-80-0-0.jpg",
     "rank": 119026,
+    "year": 1985
+  },
+  {
+    "id": 2514684,
+    "title": "Your Latest Trick",
+    "artist": "Dire Straits",
+    "album": "The Best Of Dire Straits & Mark Knopfler - Private Investigations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
+    "rank": 750118,
     "year": 1985
   },
   {

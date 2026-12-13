@@ -1,6 +1,6 @@
 # deutscher rap — 299 songs
 
-Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -282,14 +282,14 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 272 | Blumentopf | Rendezvous | 1997 | 200k | musicbrainz |  |
 | 273 | DJ Tomekk | Ganxtaville, Pt. 2 | 2002 | 198k | deezer | ⚠️ |
 | 274 | Rödelheim Hartreim Projekt | Reime | 1994 | 197k | musicbrainz |  |
-| 275 | Freundeskreis | Sternstunde (oder die Revolution der Bärte) (feat. Mighty Tolga) | 1999 | 189k | itunes |  |
-| 276 | Rödelheim Hartreim Projekt | Mamaplazda | 1994 | 186k | musicbrainz |  |
-| 277 | Massive Töne | Rapgame (U.N.) [feat. Blahzay Blahzay] | 1999 | 183k | deezer | ⚠️ |
-| 278 | Beginner | Nicht allein | 1998 | 182k | deezer | ⚠️ |
-| 279 | Ferris MC | Im Zeichen des Freaks | 1999 | 179k | musicbrainz |  |
-| 280 | Freundeskreis | A-N-N-A Radio Version 96 | 2009 | 162k | musicbrainz |  |
-| 281 | Eko Fresh | König von Deutschland (feat. Kool Savas & Valezka) Remix | 2003 | 160k | deezer | ⚠️ |
-| 282 | Moses Pelham | Ein schöner Tag | 2004 | 160k | musicbrainz |  |
+| 275 | Moses Pelham | Ein schöner Tag | 2004 | 191k | musicbrainz |  |
+| 276 | Freundeskreis | Sternstunde (oder die Revolution der Bärte) (feat. Mighty Tolga) | 1999 | 189k | itunes |  |
+| 277 | Rödelheim Hartreim Projekt | Mamaplazda | 1994 | 186k | musicbrainz |  |
+| 278 | Massive Töne | Rapgame (U.N.) [feat. Blahzay Blahzay] | 1999 | 183k | deezer | ⚠️ |
+| 279 | Beginner | Nicht allein | 1998 | 182k | deezer | ⚠️ |
+| 280 | Ferris MC | Im Zeichen des Freaks | 1999 | 179k | musicbrainz |  |
+| 281 | Freundeskreis | A-N-N-A Radio Version 96 | 2009 | 162k | musicbrainz |  |
+| 282 | Eko Fresh | König von Deutschland (feat. Kool Savas & Valezka) Remix | 2003 | 160k | deezer | ⚠️ |
 | 283 | Fischmob | Checkt Den Flavour | 2003 | 151k | deezer | ⚠️ |
 | 284 | Massive Töne | Hände hoch | 1998 | 150k | musicbrainz |  |
 | 285 | Fischmob | Bonjour | 1998 | 148k | musicbrainz |  |
