@@ -1433,5 +1433,888 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg",
     "rank": 942478,
     "matchedTitle": "Don't Stop Me Now"
+  },
+  "deutschrock|sonderzugnachpankow-udolindenbergdaspanikorchester": null,
+  "70s|nutbushcitylimits-iketinaturner": {
+    "id": 3120273,
+    "title": "Nutbush City Limits",
+    "artist": "Ike and Tina Turner",
+    "album": "All the Best - the Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/500x500-000000-80-0-0.jpg",
+    "rank": 484442,
+    "matchedTitle": "Nutbush City Limits"
+  },
+  "rock|bohemianrhapsody-queen": {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 958949,
+    "matchedTitle": "Bohemian Rhapsody"
+  },
+  "rock|wewillrockyou-queen": {
+    "id": 4092312801,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 851674,
+    "matchedTitle": "We Will Rock You"
+  },
+  "rock|wearethechampions-queen": {
+    "id": 4092339021,
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 788332,
+    "matchedTitle": "We Are the Champions"
+  },
+  "rock|anotheronebitesthedust-queen": {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
+    "rank": 918200,
+    "matchedTitle": "Another One Bites The Dust"
+  },
+  "rock|dontstopmenow-queen": {
+    "id": 4092329741,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "album": "Jazz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg",
+    "rank": 942478,
+    "matchedTitle": "Don't Stop Me Now"
+  },
+  "rock|radiogaga-queen": {
+    "id": 4092326601,
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 873744,
+    "matchedTitle": "Radio Ga Ga"
+  },
+  "rock|underpressure-queen": {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "album": "Hot Space (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg",
+    "rank": 951938,
+    "matchedTitle": "Under Pressure (feat. David Bowie)"
+  },
+  "rock|iwanttobreakfree-queen": {
+    "id": 4092335521,
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 815586,
+    "matchedTitle": "I Want to Break Free"
+  },
+  "rock|theshowmustgoon-queen": {
+    "id": 4092326741,
+    "title": "The Show Must Go On",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 867070,
+    "matchedTitle": "The Show Must Go On"
+  },
+  "rock|whowantstoliveforever-queen": {
+    "id": 4092326671,
+    "title": "Who Wants To Live Forever",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 743948,
+    "matchedTitle": "Who Wants To Live Forever"
+  },
+  "pop|mammamia-abba": {
+    "id": 884030,
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 840813,
+    "matchedTitle": "Mamma Mia"
+  },
+  "pop|waterloo-abba": {
+    "id": 76376889,
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 758040,
+    "matchedTitle": "Waterloo"
+  },
+  "pop|sos-abba": {
+    "id": 884037,
+    "title": "SOS",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 744505,
+    "matchedTitle": "SOS"
+  },
+  "pop|moneymoneymoney-abba": {
+    "id": 884036,
+    "title": "Money, Money, Money",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 816488,
+    "matchedTitle": "Money, Money, Money"
+  },
+  "pop|knowingmeknowingyou-abba": {
+    "id": 884026,
+    "title": "Knowing Me, Knowing You",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 717775,
+    "matchedTitle": "Knowing Me, Knowing You"
+  },
+  "pop|takeachanceonme-abba": {
+    "id": 884028,
+    "title": "Take A Chance On Me",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 692579,
+    "matchedTitle": "Take A Chance On Me"
+  },
+  "pop|supertrouper-abba": {
+    "id": 884033,
+    "title": "Super Trouper",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 808726,
+    "matchedTitle": "Super Trouper"
+  },
+  "pop|thewinnertakesitall-abba": {
+    "id": 884035,
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 930393,
+    "matchedTitle": "The Winner Takes It All"
+  },
+  "pop|voulezvous-abba": {
+    "id": 884040,
+    "title": "Voulez-Vous",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 822295,
+    "matchedTitle": "Voulez-Vous"
+  },
+  "pop|thankyouforthemusic-abba": {
+    "id": 884045,
+    "title": "Thank You For The Music",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 626990,
+    "matchedTitle": "Thank You For The Music"
+  },
+  "classic rock|bohemianrhapsody-queen": {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 958949,
+    "matchedTitle": "Bohemian Rhapsody"
+  },
+  "classic rock|wewillrockyou-queen": {
+    "id": 4092312801,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 851674,
+    "matchedTitle": "We Will Rock You"
+  },
+  "classic rock|wearethechampions-queen": {
+    "id": 4092339021,
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 788332,
+    "matchedTitle": "We Are the Champions"
+  },
+  "classic rock|anotheronebitesthedust-queen": {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
+    "rank": 918200,
+    "matchedTitle": "Another One Bites The Dust"
+  },
+  "classic rock|dontstopmenow-queen": {
+    "id": 4092329741,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "album": "Jazz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg",
+    "rank": 942478,
+    "matchedTitle": "Don't Stop Me Now"
+  },
+  "classic rock|radiogaga-queen": {
+    "id": 4092326601,
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 873744,
+    "matchedTitle": "Radio Ga Ga"
+  },
+  "classic rock|underpressure-queen": {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "album": "Hot Space (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg",
+    "rank": 951938,
+    "matchedTitle": "Under Pressure (feat. David Bowie)"
+  },
+  "classic rock|iwanttobreakfree-queen": {
+    "id": 4092335521,
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 815586,
+    "matchedTitle": "I Want to Break Free"
+  },
+  "classic rock|theshowmustgoon-queen": {
+    "id": 4092326741,
+    "title": "The Show Must Go On",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 867070,
+    "matchedTitle": "The Show Must Go On"
+  },
+  "classic rock|whowantstoliveforever-queen": {
+    "id": 4092326671,
+    "title": "Who Wants To Live Forever",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 743948,
+    "matchedTitle": "Who Wants To Live Forever"
+  },
+  "für kenner|eagle-abba": {
+    "id": 76376893,
+    "title": "Eagle",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 444539,
+    "matchedTitle": "Eagle (Short Version)"
+  },
+  "für kenner|underattack-abba": {
+    "id": 76376907,
+    "title": "Under Attack",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 408586,
+    "matchedTitle": "Under Attack"
+  },
+  "für kenner|headoverheels-abba": {
+    "id": 76376903,
+    "title": "Head Over Heels",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 529648,
+    "matchedTitle": "Head Over Heels"
+  },
+  "für kenner|thedaybeforeyoucame-abba": {
+    "id": 76376892,
+    "title": "The Day Before You Came",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 547360,
+    "matchedTitle": "The Day Before You Came"
+  },
+  "für kenner|holeinyoursoul-abba": {
+    "id": 1184480,
+    "title": "Hole In Your Soul",
+    "artist": "ABBA",
+    "album": "The Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd70105b6486c98cbfa9481e367277f2/500x500-000000-80-0-0.jpg",
+    "rank": 368051,
+    "matchedTitle": "Hole In Your Soul"
+  },
+  "für kenner|tropicalloveland-abba": {
+    "id": 1113418,
+    "title": "Tropical Loveland",
+    "artist": "ABBA",
+    "album": "Abba",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/065db5953bf46f833dc6b3ca5dba2a51/500x500-000000-80-0-0.jpg",
+    "rank": 275098,
+    "matchedTitle": "Tropical Loveland"
+  },
+  "für kenner|whenikissedtheteacher-abba": {
+    "id": 76376904,
+    "title": "When I Kissed The Teacher",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 517920,
+    "matchedTitle": "When I Kissed The Teacher"
+  },
+  "für kenner|solong-abba": {
+    "id": 76376895,
+    "title": "So Long",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 431536,
+    "matchedTitle": "So Long"
+  },
+  "für kenner|rockme-abba": {
+    "id": 76376915,
+    "title": "Rock Me",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 376239,
+    "matchedTitle": "Rock Me"
+  },
+  "für kenner|moveon-abba": {
+    "id": 1184479,
+    "title": "Move On",
+    "artist": "ABBA",
+    "album": "The Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd70105b6486c98cbfa9481e367277f2/500x500-000000-80-0-0.jpg",
+    "rank": 458996,
+    "matchedTitle": "Move On"
+  },
+  "für kenner|angeleyes-abba": {
+    "id": 76376891,
+    "title": "Angeleyes",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 724663,
+    "matchedTitle": "Angeleyes"
+  },
+  "für kenner|sevenseasofrhye-queen": {
+    "id": 4092321591,
+    "title": "Seven Seas of Rhye",
+    "artist": "Queen",
+    "album": "Queen II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb1e0ee08a9f0052f83a8dd5df535498/500x500-000000-80-0-0.jpg",
+    "rank": 504591,
+    "matchedTitle": "Seven Seas of Rhye"
+  },
+  "für kenner|nowimhere-queen": {
+    "id": 4092338961,
+    "title": "Now I'm Here",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 455223,
+    "matchedTitle": "Now I'm Here"
+  },
+  "für kenner|hammertofall-queen": {
+    "id": 4092335541,
+    "title": "Hammer to Fall",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 583697,
+    "matchedTitle": "Hammer to Fall"
+  },
+  "für kenner|onevision-queen": {
+    "id": 4092326751,
+    "title": "One Vision",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 515623,
+    "matchedTitle": "One Vision"
+  },
+  "für kenner|princesoftheuniverse-queen": {
+    "id": 4091934451,
+    "title": "Princes Of The Universe",
+    "artist": "Queen",
+    "album": "A Kind Of Magic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/383a5cc3b1fcda7bea15b4e95950e141/500x500-000000-80-0-0.jpg",
+    "rank": 658785,
+    "matchedTitle": "Princes Of The Universe"
+  },
+  "für kenner|breakthru-queen": {
+    "id": 4092326661,
+    "title": "Breakthru",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 550078,
+    "matchedTitle": "Breakthru"
+  },
+  "für kenner|themiracle-queen": {
+    "id": 4092326691,
+    "title": "The Miracle",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 505071,
+    "matchedTitle": "The Miracle"
+  },
+  "für kenner|friendswillbefriends-queen": {
+    "id": 4092326731,
+    "title": "Friends Will Be Friends",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 551310,
+    "matchedTitle": "Friends Will Be Friends"
+  },
+  "für kenner|heavenforeveryone-queen": {
+    "id": 4092326881,
+    "title": "Heaven For Everyone",
+    "artist": "Queen",
+    "album": "Made In Heaven (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
+    "rank": 580031,
+    "matchedTitle": "Heaven For Everyone"
+  },
+  "für kenner|itsahardlife-queen": {
+    "id": 4092326651,
+    "title": "It's A Hard Life",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 560362,
+    "matchedTitle": "It's A Hard Life"
+  },
+  "für kenner|playthegame-queen": {
+    "id": 4092338981,
+    "title": "Play The Game",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 483926,
+    "matchedTitle": "Play The Game"
+  },
+  "für kenner|39-queen": {
+    "id": 4091937331,
+    "title": "'39",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 597857,
+    "matchedTitle": "'39"
+  },
+  "für kenner|tieyourmotherdown-queen": {
+    "id": 4091933791,
+    "title": "Tie Your Mother Down",
+    "artist": "Queen",
+    "album": "A Day At The Races",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4694f42c86b512499cc7285f8d8364f8/500x500-000000-80-0-0.jpg",
+    "rank": 449678,
+    "matchedTitle": "Tie Your Mother Down"
+  },
+  "für kenner|spreadyourwings-queen": {
+    "id": 4092312841,
+    "title": "Spread Your Wings",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 502472,
+    "matchedTitle": "Spread Your Wings"
+  },
+  "für kenner|keepyourselfalive-queen": {
+    "id": 4092323681,
+    "title": "Keep Yourself Alive",
+    "artist": "Queen",
+    "album": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a69df5c488cf77a8ec1a1a1ed17a020a/500x500-000000-80-0-0.jpg",
+    "rank": 414127,
+    "matchedTitle": "Keep Yourself Alive"
+  },
+  "für kenner|stonecoldcrazy-queen": {
+    "id": 4092333831,
+    "title": "Stone Cold Crazy",
+    "artist": "Queen",
+    "album": "Sheer Heart Attack",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32e0dbc2a33b6270de47897bda62794/500x500-000000-80-0-0.jpg",
+    "rank": 463765,
+    "matchedTitle": "Stone Cold Crazy"
+  },
+  "70s|voulezvous-abba": {
+    "id": 884040,
+    "title": "Voulez-Vous",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 822295,
+    "matchedTitle": "Voulez-Vous"
+  },
+  "70s|doesyourmotherknow-abba": {
+    "id": 884042,
+    "title": "Does Your Mother Know",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 654380,
+    "matchedTitle": "Does Your Mother Know"
+  },
+  "70s|thankyouforthemusic-abba": {
+    "id": 884045,
+    "title": "Thank You For The Music",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 626990,
+    "matchedTitle": "Thank You For The Music"
+  },
+  "70s|thenameofthegame-abba": {
+    "id": 884044,
+    "title": "The Name Of The Game",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 537525,
+    "matchedTitle": "The Name Of The Game"
+  },
+  "70s|eagle-abba": {
+    "id": 76376893,
+    "title": "Eagle",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 444539,
+    "matchedTitle": "Eagle (Short Version)"
+  },
+  "70s|bohemianrhapsody-queen": {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 958949,
+    "matchedTitle": "Bohemian Rhapsody"
+  },
+  "70s|wewillrockyou-queen": {
+    "id": 4092312801,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 851674,
+    "matchedTitle": "We Will Rock You"
+  },
+  "70s|wearethechampions-queen": {
+    "id": 4092339021,
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 788332,
+    "matchedTitle": "We Are the Champions"
+  },
+  "70s|youremybestfriend-queen": {
+    "id": 4092338911,
+    "title": "You're My Best Friend",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 651609,
+    "matchedTitle": "You're My Best Friend"
+  },
+  "70s|bicyclerace-queen": {
+    "id": 4092338901,
+    "title": "Bicycle Race",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 655275,
+    "matchedTitle": "Bicycle Race"
+  },
+  "70s|fatbottomedgirls-queen": {
+    "id": 4092338891,
+    "title": "Fat Bottomed Girls",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 692255,
+    "matchedTitle": "Fat Bottomed Girls"
+  },
+  "70s|crazylittlethingcalledlove-queen": {
+    "id": 4091936691,
+    "title": "Crazy Little Thing Called Love",
+    "artist": "Queen",
+    "album": "Bohemian Rhapsody (The Original Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/500x500-000000-80-0-0.jpg",
+    "rank": 769459,
+    "matchedTitle": "Crazy Little Thing Called Love"
+  },
+  "70s|sevenseasofrhye-queen": {
+    "id": 4092321591,
+    "title": "Seven Seas of Rhye",
+    "artist": "Queen",
+    "album": "Queen II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb1e0ee08a9f0052f83a8dd5df535498/500x500-000000-80-0-0.jpg",
+    "rank": 504591,
+    "matchedTitle": "Seven Seas of Rhye"
+  },
+  "70s|nowimhere-queen": {
+    "id": 4092338961,
+    "title": "Now I'm Here",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 455223,
+    "matchedTitle": "Now I'm Here"
+  },
+  "70s|tieyourmotherdown-queen": {
+    "id": 4091933791,
+    "title": "Tie Your Mother Down",
+    "artist": "Queen",
+    "album": "A Day At The Races",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4694f42c86b512499cc7285f8d8364f8/500x500-000000-80-0-0.jpg",
+    "rank": 449678,
+    "matchedTitle": "Tie Your Mother Down"
+  },
+  "70s|spreadyourwings-queen": {
+    "id": 4092312841,
+    "title": "Spread Your Wings",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 502472,
+    "matchedTitle": "Spread Your Wings"
+  },
+  "70s|39-queen": {
+    "id": 4091937331,
+    "title": "'39",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 597857,
+    "matchedTitle": "'39"
+  },
+  "80s|headoverheels-abba": {
+    "id": 76376903,
+    "title": "Head Over Heels",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 529648,
+    "matchedTitle": "Head Over Heels"
+  },
+  "80s|thedaybeforeyoucame-abba": {
+    "id": 76376892,
+    "title": "The Day Before You Came",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 547360,
+    "matchedTitle": "The Day Before You Came"
+  },
+  "80s|underattack-abba": {
+    "id": 76376907,
+    "title": "Under Attack",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 408586,
+    "matchedTitle": "Under Attack"
+  },
+  "80s|anotheronebitesthedust-queen": {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
+    "rank": 918200,
+    "matchedTitle": "Another One Bites The Dust"
+  },
+  "80s|underpressure-queen": {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "album": "Hot Space (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg",
+    "rank": 951938,
+    "matchedTitle": "Under Pressure (feat. David Bowie)"
+  },
+  "80s|radiogaga-queen": {
+    "id": 4092326601,
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 873744,
+    "matchedTitle": "Radio Ga Ga"
+  },
+  "80s|iwanttobreakfree-queen": {
+    "id": 4092335521,
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 815586,
+    "matchedTitle": "I Want to Break Free"
+  },
+  "80s|akindofmagic-queen": {
+    "id": 4092326581,
+    "title": "A Kind of Magic",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 849006,
+    "matchedTitle": "A Kind of Magic"
+  },
+  "80s|whowantstoliveforever-queen": {
+    "id": 4092326671,
+    "title": "Who Wants To Live Forever",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 743948,
+    "matchedTitle": "Who Wants To Live Forever"
+  },
+  "80s|onevision-queen": {
+    "id": 4092326751,
+    "title": "One Vision",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 515623,
+    "matchedTitle": "One Vision"
+  },
+  "80s|hammertofall-queen": {
+    "id": 4092335541,
+    "title": "Hammer to Fall",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 583697,
+    "matchedTitle": "Hammer to Fall"
+  },
+  "80s|friendswillbefriends-queen": {
+    "id": 4092326731,
+    "title": "Friends Will Be Friends",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 551310,
+    "matchedTitle": "Friends Will Be Friends"
+  },
+  "80s|princesoftheuniverse-queen": {
+    "id": 4091934451,
+    "title": "Princes Of The Universe",
+    "artist": "Queen",
+    "album": "A Kind Of Magic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/383a5cc3b1fcda7bea15b4e95950e141/500x500-000000-80-0-0.jpg",
+    "rank": 658785,
+    "matchedTitle": "Princes Of The Universe"
+  },
+  "80s|iwantitall-queen": {
+    "id": 4092323401,
+    "title": "I Want It All",
+    "artist": "Queen",
+    "album": "The Miracle (Collector's Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/154713f9b1b57b19f4f415f38a794879/500x500-000000-80-0-0.jpg",
+    "rank": 783007,
+    "matchedTitle": "I Want It All (Single Version)"
+  },
+  "80s|breakthru-queen": {
+    "id": 4092326661,
+    "title": "Breakthru",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 550078,
+    "matchedTitle": "Breakthru"
+  },
+  "80s|themiracle-queen": {
+    "id": 4092326691,
+    "title": "The Miracle",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 505071,
+    "matchedTitle": "The Miracle"
+  },
+  "80s|itsahardlife-queen": {
+    "id": 4092326651,
+    "title": "It's A Hard Life",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 560362,
+    "matchedTitle": "It's A Hard Life"
+  },
+  "80s|playthegame-queen": {
+    "id": 4092338981,
+    "title": "Play The Game",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 483926,
+    "matchedTitle": "Play The Game"
+  },
+  "90s|innuendo-queen": {
+    "id": 4092326631,
+    "title": "Innuendo",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 609919,
+    "matchedTitle": "Innuendo"
+  },
+  "90s|theshowmustgoon-queen": {
+    "id": 4092326741,
+    "title": "The Show Must Go On",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 867070,
+    "matchedTitle": "The Show Must Go On"
+  },
+  "90s|thesearethedaysofourlives-queen": {
+    "id": 4092338701,
+    "title": "These Are The Days Of Our Lives",
+    "artist": "Queen",
+    "album": "Innuendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ae58b7b789c2f0dec6e879820147617/500x500-000000-80-0-0.jpg",
+    "rank": 489362,
+    "matchedTitle": "These Are The Days Of Our Lives"
+  },
+  "90s|toomuchlovewillkillyou-queen": {
+    "id": 4092326081,
+    "title": "Too Much Love Will Kill You",
+    "artist": "Queen",
+    "album": "Made In Heaven",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
+    "rank": 530242,
+    "matchedTitle": "Too Much Love Will Kill You"
+  },
+  "90s|heavenforeveryone-queen": {
+    "id": 4092326881,
+    "title": "Heaven For Everyone",
+    "artist": "Queen",
+    "album": "Made In Heaven (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
+    "rank": 580031,
+    "matchedTitle": "Heaven For Everyone"
   }
 }

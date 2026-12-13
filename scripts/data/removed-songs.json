@@ -588,5 +588,1065 @@
     "year": 1996,
     "id": 16499761,
     "key": "sevendaysandoneweek-bbe"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Rheingold",
+    "title": "Fluss 2010",
+    "year": null,
+    "id": 7663591,
+    "key": "fluss2010-rheingold"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Marianne Rosenberg",
+    "title": "Er gehört zu mir",
+    "year": null,
+    "id": 985596,
+    "key": "ergehrtzumir-mariannerosenberg"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Lollies",
+    "title": "Wahnsinn",
+    "year": null,
+    "id": 40142641,
+    "key": "wahnsinn-lollies"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Nina Hagen",
+    "title": "Du hast den Farbfilm vergessen",
+    "year": null,
+    "id": 13235685,
+    "key": "duhastdenfarbfilmvergessen-ninahagen"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Puhdys",
+    "title": "Alt wie ein Baum",
+    "year": null,
+    "id": 1059060,
+    "key": "altwieeinbaum-puhdys"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Frank Zander",
+    "title": "Marlene (Das Original)",
+    "year": null,
+    "id": 88487377,
+    "key": "marlene-frankzander"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Drafi Deutscher",
+    "title": "Marmor, Stein und Eisen bricht",
+    "year": null,
+    "id": 1048909,
+    "key": "marmorsteinundeisenbricht-drafideutscher"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Deutscher Schlager",
+    "title": "Aloha Heja He",
+    "year": null,
+    "id": 136576434,
+    "key": "alohahejahe-deutscherschlager"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Daliah Lavi",
+    "title": "Willst du mit mir geh'n",
+    "year": null,
+    "id": 60763915,
+    "key": "willstdumitmirgehn-daliahlavi"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolkenfänger und Sternenreiter",
+    "title": "Computerliebe (Die Module spielen verrückt)",
+    "year": null,
+    "id": 17586957,
+    "key": "computerliebe-wolkenfngerundsternenreiter"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Extrabreit",
+    "title": "Hart wie Marmelade (2012)",
+    "year": null,
+    "id": 34942691,
+    "key": "hartwiemarmelade-extrabreit"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Abstürzende Brieftauben",
+    "title": "Blaue Augen",
+    "year": null,
+    "id": 2730922,
+    "key": "blaueaugen-abstrzendebrieftauben"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Abstürzende Brieftauben",
+    "title": "Goldener Reiter",
+    "year": null,
+    "id": 2730918,
+    "key": "goldenerreiter-abstrzendebrieftauben"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Partysingers - The United Dance People",
+    "title": "Kleine Taschenlampe Brenn",
+    "year": null,
+    "id": 61688003,
+    "key": "kleinetaschenlampebrenn-partysingers"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolkenfänger und Sternenreiter",
+    "title": "Detlev",
+    "year": null,
+    "id": 61939431,
+    "key": "detlev-wolkenfngerundsternenreiter"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolkenfänger und Sternenreiter",
+    "title": "Ab und los",
+    "year": null,
+    "id": 61863573,
+    "key": "abundlos-wolkenfngerundsternenreiter"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolkenfänger und Sternenreiter",
+    "title": "Pogo in Togo",
+    "year": null,
+    "id": 17586973,
+    "key": "pogointogo-wolkenfngerundsternenreiter"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "The Eight Group",
+    "title": "Rock Me Amadeus - 1986",
+    "year": null,
+    "id": 5697647,
+    "key": "rockmeamadeus-theeightgroup"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolkenfänger und Sternenreiter",
+    "title": "Schön sind wir sowieso",
+    "year": null,
+    "id": 61863567,
+    "key": "schnsindwirsowieso-wolkenfngerundsternenreiter"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "karaoke",
+    "artist": "Karaoke Star Explosion",
+    "title": "Pogo in Togo",
+    "year": null,
+    "id": 41550321,
+    "key": "pogointogo-karaokestarexplosion"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Rheingold",
+    "title": "Das steht Dir gut 2010",
+    "year": null,
+    "id": 7663600,
+    "key": "dasstehtdirgut2010-rheingold"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "The Dogcatmouse Singers",
+    "title": "Fan-Fan-Fantastisch",
+    "year": null,
+    "id": 13575382,
+    "key": "fanfanfantastisch-thedogcatmousesingers"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "karaoke",
+    "artist": "The Karaoke Channel",
+    "title": "Major Tom",
+    "year": null,
+    "id": 6851100,
+    "key": "majortom-thekaraokechannel"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Falco",
+    "title": "Jeanny / Coming Home (Falco Symphonic)",
+    "year": null,
+    "id": 838109,
+    "key": "jeannycominghome-falco"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Geier Sturzflug",
+    "title": "Hit-Revue: Die pure Lust am Leben / Bruttosozialprodukt / Wolfgang / Hasse ma 'ne Mark / Besuchen Sie Europa",
+    "year": null,
+    "id": 40801211,
+    "key": "hitrevuediepurelustamlebenbruttosozialproduktwolfganghassemanemarkbesuchensieeuropa-geiersturzflug"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Die Anstalt",
+    "title": "Schon OK",
+    "year": null,
+    "id": 2663742792,
+    "key": "schonok-dieanstalt"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Udo Lindenberg & Das Panikorchester",
+    "title": "Sonderzug nach Pankow",
+    "year": 1983,
+    "id": 7905863,
+    "key": "sonderzugnachpankow-udolindenbergdaspanikorchester"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "50s",
+    "reason": "karaoke",
+    "artist": "Ameritz Karaoke Entertainment",
+    "title": "Tallahassee Lassie (In the Style of Freddie Cannon)",
+    "year": 2014,
+    "id": 23966171,
+    "key": "tallahasseelassie-ameritzkaraokeentertainment"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Kerstin Ott",
+    "title": "Die immer lacht",
+    "year": 2015,
+    "id": 1939650897,
+    "key": "dieimmerlacht-kerstinott"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Olaf Henning",
+    "title": "Ibiza (feat. Ibo)",
+    "year": 2013,
+    "id": 69008317,
+    "key": "ibiza-olafhenning"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Stereoact",
+    "title": "Idiot",
+    "year": 2024,
+    "id": 3080655001,
+    "key": "idiot-stereoact"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Julia Lindholm",
+    "title": "Mamma Mia",
+    "year": 2016,
+    "id": 123858948,
+    "key": "mammamia-julialindholm"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Crystal Rock",
+    "title": "Sarà perché ti amo",
+    "year": 1981,
+    "id": 2355416505,
+    "key": "sarperchtiamo-crystalrock"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Julia Lindholm",
+    "title": "Super Trouper",
+    "year": 2016,
+    "id": 123858944,
+    "key": "supertrouper-julialindholm"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "DJ Herzbeat",
+    "title": "Verliebt, Verlobt, Verflixt nochmal",
+    "year": 2026,
+    "id": 3827222601,
+    "key": "verliebtverlobtverflixtnochmal-djherzbeat"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Francine Jordi",
+    "title": "Voyage Voyage",
+    "year": 2021,
+    "id": 1280015902,
+    "key": "voyagevoyage-francinejordi"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "partyhits",
+    "reason": "excluded",
+    "artist": "Olaf Henning",
+    "title": "Ibiza (feat. Ibo)",
+    "year": 2013,
+    "id": 69008317,
+    "key": "ibiza-olafhenning"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "partyhits",
+    "reason": "excluded",
+    "artist": "Stereoact",
+    "title": "Idiot",
+    "year": 2024,
+    "id": 3080655001,
+    "key": "idiot-stereoact"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "partyhits",
+    "reason": "excluded",
+    "artist": "Julia Lindholm",
+    "title": "Mamma Mia",
+    "year": 2016,
+    "id": 123858948,
+    "key": "mammamia-julialindholm"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "partyhits",
+    "reason": "excluded",
+    "artist": "DJ Herzbeat",
+    "title": "Verliebt, Verlobt, Verflixt nochmal",
+    "year": 2026,
+    "id": 3827222601,
+    "key": "verliebtverlobtverflixtnochmal-djherzbeat"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Alphabet St.",
+    "year": 1988,
+    "id": 3612803,
+    "key": "alphabetst-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Ask",
+    "year": 1986,
+    "id": 5093619,
+    "key": "ask-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Joy Division",
+    "title": "Atmosphere",
+    "year": 1980,
+    "id": 797409,
+    "key": "atmosphere-joydivision"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Batdance",
+    "year": 1989,
+    "id": 3917698,
+    "key": "batdance-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Bedtime Story",
+    "year": 1994,
+    "id": 775665,
+    "key": "bedtimestory-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Bigmouth Strikes Again",
+    "year": 1986,
+    "id": 14934994,
+    "key": "bigmouthstrikesagain-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Bitch I'm Madonna (feat. Nicki Minaj)",
+    "year": 2015,
+    "id": 3723481692,
+    "key": "bitchimmadonna-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Causing a Commotion",
+    "year": 1987,
+    "id": 4094776,
+    "key": "causingacommotion-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Controversy",
+    "year": 1981,
+    "id": 690032,
+    "key": "controversy-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Cream",
+    "year": 1991,
+    "id": 664142,
+    "key": "cream-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "David Bowie",
+    "title": "Dancing in the Street",
+    "year": 1985,
+    "id": 3432277,
+    "key": "dancinginthestreet-davidbowie"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "U2",
+    "title": "Discotheque",
+    "year": 1992,
+    "id": 2953323,
+    "key": "discotheque-u2"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Freur",
+    "title": "Doot Doot",
+    "year": 1983,
+    "id": 13180921,
+    "key": "dootdoot-freur"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Drowned World / Substitute for Love",
+    "year": 1998,
+    "id": 778688,
+    "key": "drownedworldsubstituteforlove-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "U2",
+    "title": "Electrical Storm",
+    "year": 2002,
+    "id": 4667299,
+    "key": "electricalstorm-u2"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Fever",
+    "year": 1992,
+    "id": 677375,
+    "key": "fever-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Girlfriend in a Coma",
+    "year": 1987,
+    "id": 14935001,
+    "key": "girlfriendinacoma-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.)",
+    "year": 2012,
+    "id": 3723481272,
+    "key": "givemeallyourluvin-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Hand in Glove",
+    "year": 1983,
+    "id": 5093603,
+    "key": "handinglove-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Heaven Knows I'm Miserable Now",
+    "year": 1984,
+    "id": 5093607,
+    "key": "heavenknowsimmiserablenow-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "How Soon Is Now?",
+    "year": 1984,
+    "id": 5093609,
+    "key": "howsoonisnow-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Def Leppard",
+    "title": "Hysteria",
+    "year": 1987,
+    "id": 447552872,
+    "key": "hysteria-defleppard"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "I'll Remember (Theme from the Motion Picture With Honors)",
+    "year": 1994,
+    "id": 776919,
+    "key": "illremember-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Men at Work",
+    "title": "It's A Mistake",
+    "year": 1982,
+    "id": 8164931,
+    "key": "itsamistake-menatwork"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Cure",
+    "title": "Just Like Heaven",
+    "year": 1987,
+    "id": 514444392,
+    "key": "justlikeheaven-thecure"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Love Profusion",
+    "year": 2003,
+    "id": 783915,
+    "key": "loveprofusion-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Cure",
+    "title": "Lovesong",
+    "year": 1989,
+    "id": 514409382,
+    "key": "lovesong-thecure"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Medellín",
+    "year": 2019,
+    "id": 3723476632,
+    "key": "medelln-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Miles Away",
+    "year": 2008,
+    "id": 794037,
+    "key": "milesaway-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Eagles",
+    "title": "New Kid in Town",
+    "year": 1976,
+    "id": 68116168,
+    "key": "newkidintown-eagles"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Nothing Fails",
+    "year": 2003,
+    "id": 783928,
+    "key": "nothingfails-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "U2",
+    "title": "One (Songs Of Surrender)",
+    "year": 1991,
+    "id": 2147102187,
+    "key": "one-u2"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Eagles",
+    "title": "One of These Nights",
+    "year": 1975,
+    "id": 68116160,
+    "key": "oneofthesenights-eagles"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Panic",
+    "year": 1986,
+    "id": 14934996,
+    "key": "panic-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Please, Please, Please, Let Me Get What I Want",
+    "year": 1984,
+    "id": 14934985,
+    "key": "pleasepleasepleaseletmegetwhatiwant-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Pop Life",
+    "year": 1985,
+    "id": 775733,
+    "key": "poplife-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "U2",
+    "title": "Pride (In The Name Of Love) (Songs Of Surrender)",
+    "year": 1984,
+    "id": 2104684247,
+    "key": "pride-u2"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "Rescue Me",
+    "year": 1990,
+    "id": 723915,
+    "key": "rescueme-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Prince",
+    "title": "Sexy M.F.",
+    "year": 1992,
+    "id": 677418,
+    "key": "sexymf-prince"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Sheila Take a Bow",
+    "year": 1987,
+    "id": 5093622,
+    "key": "sheilatakeabow-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "Shoplifters of the World Unite",
+    "year": 1987,
+    "id": 5093621,
+    "key": "shopliftersoftheworldunite-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Queensrÿche",
+    "title": "Silent Lucidity",
+    "year": 1990,
+    "id": 3135512,
+    "key": "silentlucidity-queensrche"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "New Order",
+    "title": "Temptation",
+    "year": 1982,
+    "id": 1069047692,
+    "key": "temptation-neworder"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "U2",
+    "title": "The Saints Are Coming",
+    "year": 2006,
+    "id": 1575986,
+    "key": "thesaintsarecoming-u2"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "This Charming Man",
+    "year": 1983,
+    "id": 5093604,
+    "key": "thischarmingman-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Genesis",
+    "title": "Turn It on Again",
+    "year": 1980,
+    "id": 14640058,
+    "key": "turnitonagain-genesis"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "What Difference Does It Make?",
+    "year": 1983,
+    "id": 13776517,
+    "key": "whatdifferencedoesitmake-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Madonna",
+    "title": "What It Feels Like for a Girl",
+    "year": 2000,
+    "id": 3667558,
+    "key": "whatitfeelslikeforagirl-madonna"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "The Smiths",
+    "title": "William, It Was Really Nothing",
+    "year": 1984,
+    "id": 5093608,
+    "key": "williamitwasreallynothing-thesmiths"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Die Draufgänger",
+    "title": "Cordula Grün 2020",
+    "year": 2020,
+    "id": 1536370382,
+    "key": "cordulagrn2020-diedraufgnger"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Isi Glück & Bianca Hill",
+    "title": "Die Kinder von Malle",
+    "year": 2018,
+    "id": 500597952,
+    "key": "diekindervonmalle-isiglckbiancahill"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Almklausi & Specktakel",
+    "title": "Mama Laudaaa",
+    "year": 2018,
+    "id": 565374032,
+    "key": "mamalaudaaa-almklausispecktakel"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "DJ Ötzi",
+    "title": "TIROL 2026",
+    "year": 2026,
+    "id": 3792255762,
+    "key": "tirol2026-djtzi"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "50s",
+    "reason": "excluded",
+    "artist": "Ray Anthony & His Orchestra",
+    "title": "Peter Gunn",
+    "year": 1959,
+    "id": 10322594,
+    "key": "petergunn-rayanthonyhisorchestra"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "70s",
+    "reason": "excluded",
+    "artist": "Les Humphries Singers",
+    "title": "Mama Loo",
+    "year": 1973,
+    "id": 2247584517,
+    "key": "mamaloo-leshumphriessingers"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "80s",
+    "reason": "excluded",
+    "artist": "Go-Go's",
+    "title": "Head Over Heels",
+    "year": 1984,
+    "id": 3361322,
+    "key": "headoverheels-gogos"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "80s",
+    "reason": "excluded",
+    "artist": "The Polecats",
+    "title": "Make a Circuit with Me",
+    "year": 1983,
+    "id": 1718752,
+    "key": "makeacircuitwithme-thepolecats"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "80s",
+    "reason": "excluded",
+    "artist": "Jimmy Somerville",
+    "title": "Smalltown Boy",
+    "year": 1984,
+    "id": 986843782,
+    "key": "smalltownboy-jimmysomerville"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "DJ Bash",
+    "title": "7 Sünden",
+    "year": 2018,
+    "id": 584190842,
+    "key": "7snden-djbash"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Tobee",
+    "title": "Cordula Grün",
+    "year": 2018,
+    "id": 561131592,
+    "key": "cordulagrn-tobee"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Buddy",
+    "title": "Der Wellerman Song (Geil Geil Es ist so geil)",
+    "year": 2021,
+    "id": 1685629767,
+    "key": "derwellermansong-buddy"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Ingo ohne Flamingo",
+    "title": "Der Zug hat keine Bremse",
+    "year": 2022,
+    "id": 1803923147,
+    "key": "derzughatkeinebremse-ingoohneflamingo"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Apres Ski 2017",
+    "title": "Die immer lacht",
+    "year": 2016,
+    "id": 137998319,
+    "key": "dieimmerlacht-apresski2017"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Oktoberfest",
+    "title": "Fürstenfeld",
+    "year": 2010,
+    "id": 107205998,
+    "key": "frstenfeld-oktoberfest"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Platzhirsch",
+    "title": "Fürstenfeld",
+    "year": 2017,
+    "id": 141681403,
+    "key": "frstenfeld-platzhirsch"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ballermann",
+    "reason": "excluded",
+    "artist": "Oktoberfest",
+    "title": "Trompetenecho",
+    "year": 2012,
+    "id": 107206024,
+    "key": "trompetenecho-oktoberfest"
   }
 ]

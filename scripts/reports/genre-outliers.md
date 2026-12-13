@@ -1,6 +1,6 @@
 # Genre outliers
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs whose artist mostly appears in other genres — e.g. a Deutschrock band in Schlager. A playlist put them there; check whether they really belong. Most popular first.
 
@@ -388,7 +388,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | goth | The Horrors | Sheena Is A Parasite | 2006 | 101k | 1 of 6 | alternative 3, rock 2 |
 | ndw | Xmal Deutschland | Qual | 1983 | 100k | 1 of 6 | goth 5 |
 | classic rock | The Psychedelic Furs | The Ghost In You | 1984 | 96k | 1 of 6 | goth 3, rock 1, new wave 1 |
-| new wave | Fields of the Nephilim | Blue Water | 1987 | 92k | 2 of 11 | goth 9 |
 | new wave | Peter Murphy | The Light Pours Out of Me | 1985 | 72k | 1 of 4 | goth 3 |
 | new wave | Fields of the Nephilim | Moonchild | 1988 | 70k | 2 of 11 | goth 9 |
+| new wave | Fields of the Nephilim | Blue Water | 1987 | 62k | 2 of 11 | goth 9 |
 | goth | Theatre of Hate | Propaganda | 1981 | 41k | 1 of 4 | new wave 3 |

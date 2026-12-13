@@ -279,6 +279,15 @@
     "year": 2017
   },
   {
+    "id": 2452602835,
+    "title": "Übermensch",
+    "artist": "Heldmaschine",
+    "album": "Flächenbrand",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/571141f1bca3b1cfbca348d910d95bff/500x500-000000-80-0-0.jpg",
+    "rank": 184383,
+    "year": 2023
+  },
+  {
     "id": 987947,
     "title": "Über sieben Brücken musst du gehn",
     "artist": "Karat",
@@ -843,7 +852,7 @@
     "album": "100 Jahre EAV",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd2bca2483af1e9417d5edddddc222a2/500x500-000000-80-0-0.jpg",
     "rank": 294726,
-    "year": 2005
+    "year": 1986
   },
   {
     "id": 1330344002,
@@ -1364,7 +1373,7 @@
     "artist": "Focus.",
     "album": "Stadt ohne Liebe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5b78865f081a3072ad9a2a718c089b17/500x500-000000-80-0-0.jpg",
-    "rank": 145336,
+    "rank": 179769,
     "year": 2021
   },
   {
@@ -1400,7 +1409,7 @@
     "artist": "Doppelbock",
     "album": "König vom Getränkemarkt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d581d3eed80fba6bb763f576482e942b/500x500-000000-80-0-0.jpg",
-    "rank": 150705,
+    "rank": 188239,
     "year": 2024
   },
   {
@@ -1418,7 +1427,7 @@
     "artist": "Nordlust",
     "album": "Komm' nackt und bring' Bier mit",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cafb4db226728244007c551734c46ca8/500x500-000000-80-0-0.jpg",
-    "rank": 54348,
+    "rank": 22289,
     "year": 2024
   },
   {
@@ -1715,7 +1724,7 @@
     "artist": "Rockwasser",
     "album": "C'est la vie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c969d21183699b4eed4234dc6e30d7ba/500x500-000000-80-0-0.jpg",
-    "rank": 54383,
+    "rank": 118380,
     "year": 2022
   },
   {
@@ -2212,15 +2221,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bbc6db38c14183a60de7d0ea4a09255a/500x500-000000-80-0-0.jpg",
     "rank": 96550,
     "year": 2001
-  },
-  {
-    "id": 2452602835,
-    "title": "Übermensch",
-    "artist": "Heldmaschine",
-    "album": "Flächenbrand",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/571141f1bca3b1cfbca348d910d95bff/500x500-000000-80-0-0.jpg",
-    "rank": 184383,
-    "year": 2023
   },
   {
     "id": 130032314,

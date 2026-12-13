@@ -1,6 +1,6 @@
 # k-pop — 342 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -189,7 +189,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 179 | i-dle | Morning | 2026 | 420k | musicbrainz |  |
 | 180 | aespa | Santa Baby | 2026 | 416k | musicbrainz |  |
 | 181 | NCT DREAM | Boogie Woogie | 2026 | 416k | musicbrainz |  |
-| 182 | Red Velvet - IRENE & SEULGI | Monster | 2020 | 415k | itunes |  |
+| 182 | Red Velvet - IRENE & SEULGI | Monster | 2020 | 415k | override | ✏️ |
 | 183 | EXID | Up & Down | 2013 | 413k | itunes | ⚠️ |
 | 184 | JESSI | 눈누난나 (NUNU NANA) | 2020 | 413k | musicbrainz |  |
 | 185 | Yves | Hysteric | 2026 | 411k | musicbrainz |  |
@@ -230,45 +230,45 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 220 | Kara | STEP | 2011 | 361k | musicbrainz |  |
 | 221 | Henry | Trap | 1974 | 359k | musicbrainz | ⚠️ |
 | 222 | SHINee | View | 2015 | 356k | musicbrainz |  |
-| 223 | GOT7 | NANANA | 2022 | 355k | musicbrainz |  |
-| 224 | HyunA | Bubble Pop! | 2011 | 352k | musicbrainz |  |
-| 225 | qwer | CEREMONY | 2026 | 352k | musicbrainz |  |
-| 226 | IU | Good day | 2010 | 351k | itunes | ⚠️ |
-| 227 | WINTER | Speed of Summer | 2026 | 348k | musicbrainz |  |
-| 228 | IU | Palette (Feat. G-DRAGON) | 2017 | 347k | itunes |  |
-| 229 | Monsta X | FANTASIA | 2020 | 345k | musicbrainz |  |
-| 230 | KANGDANIEL | Who U Are | 2020 | 344k | itunes |  |
-| 231 | IU | BBIBBI | 2018 | 344k | itunes |  |
-| 232 | HYO | DESSERT | 2020 | 342k | musicbrainz |  |
-| 233 | EXID | I Love You | 2018 | 342k | itunes | ⚠️ |
-| 234 | SUNMI | Siren | 2018 | 341k | musicbrainz |  |
-| 235 | T-ara | Bo Peep Bo Peep | 2009 | 340k | musicbrainz |  |
-| 236 | Underscores | Do It | 2025 | 338k | musicbrainz |  |
-| 237 | ARTMS | Born Stunner | 2026 | 333k | musicbrainz |  |
-| 238 | TAEYEON | I | 2015 | 333k | musicbrainz |  |
-| 239 | SuperM | Tiger Inside | 2020 | 332k | musicbrainz |  |
-| 240 | Kara | Mr. | 2009 | 330k | itunes | ⚠️ |
-| 241 | TEEN TOP | No more perfume on you | 2011 | 329k | itunes |  |
-| 242 | Apink | Mr. Chu | 2014 | 328k | musicbrainz |  |
-| 243 | THE BOYZ  | The Stealer | 2020 | 328k | musicbrainz |  |
-| 244 | INFINITE | Be Mine | 2011 | 328k | itunes | ⚠️ |
-| 245 | ASTRO | All Night | 1970 | 328k | musicbrainz | ⚠️ |
-| 246 | BTS | Stay Gold | 2020 | 326k | musicbrainz |  |
-| 247 | TOMORROW X TOGETHER | Over The Moon (English Ver.) | 2024 | 325k | musicbrainz |  |
-| 248 | NMIXX | Blue Valentine (Japanese ver.) | 2026 | 325k | musicbrainz |  |
-| 249 | TAEYEON | 불티 Spark | 2019 | 322k | musicbrainz |  |
-| 250 | S.E.S. | Dreams Come True | 1998 | 321k | musicbrainz |  |
-| 251 | Splayit | Last bus | 2026 | 320k | itunes |  |
-| 252 | NCT DREAM | When I'm With You | 2024 | 319k | musicbrainz |  |
-| 253 | Ailee | U & I | 2010 | 319k | itunes | ⚠️ |
-| 254 | Jay Park | GANADARA (Feat. IU) | 2022 | 317k | itunes |  |
-| 255 | Sistar | I Like That | 2016 | 316k | musicbrainz |  |
-| 256 | MeloMance | Gift | 2017 | 313k | itunes |  |
-| 257 | 4Minute | Volume Up | 2012 | 311k | musicbrainz |  |
-| 258 | VERIVERY | Don't Panic! | 2026 | 311k | musicbrainz |  |
-| 259 | SUNMI | LALALAY | 2019 | 310k | musicbrainz |  |
-| 260 | Apink | NoNoNo | 2013 | 308k | musicbrainz |  |
-| 261 | PinkPantheress | Illegal + SEVENTEEN | 2025 | 307k | deezer | ⚠️ |
+| 223 | PinkPantheress | Illegal + SEVENTEEN | 2025 | 356k | deezer | ⚠️ |
+| 224 | GOT7 | NANANA | 2022 | 355k | musicbrainz |  |
+| 225 | HyunA | Bubble Pop! | 2011 | 352k | musicbrainz |  |
+| 226 | qwer | CEREMONY | 2026 | 352k | musicbrainz |  |
+| 227 | IU | Good day | 2010 | 351k | itunes | ⚠️ |
+| 228 | WINTER | Speed of Summer | 2026 | 348k | musicbrainz |  |
+| 229 | IU | Palette (Feat. G-DRAGON) | 2017 | 347k | itunes |  |
+| 230 | Monsta X | FANTASIA | 2020 | 345k | musicbrainz |  |
+| 231 | KANGDANIEL | Who U Are | 2020 | 344k | itunes |  |
+| 232 | IU | BBIBBI | 2018 | 344k | itunes |  |
+| 233 | HYO | DESSERT | 2020 | 342k | musicbrainz |  |
+| 234 | EXID | I Love You | 2018 | 342k | itunes | ⚠️ |
+| 235 | SUNMI | Siren | 2018 | 341k | musicbrainz |  |
+| 236 | T-ara | Bo Peep Bo Peep | 2009 | 340k | musicbrainz |  |
+| 237 | Underscores | Do It | 2025 | 338k | musicbrainz |  |
+| 238 | ARTMS | Born Stunner | 2026 | 333k | musicbrainz |  |
+| 239 | TAEYEON | I | 2015 | 333k | musicbrainz |  |
+| 240 | SuperM | Tiger Inside | 2020 | 332k | musicbrainz |  |
+| 241 | Kara | Mr. | 2009 | 330k | itunes | ⚠️ |
+| 242 | TEEN TOP | No more perfume on you | 2011 | 329k | itunes |  |
+| 243 | Apink | Mr. Chu | 2014 | 328k | musicbrainz |  |
+| 244 | THE BOYZ  | The Stealer | 2020 | 328k | musicbrainz |  |
+| 245 | INFINITE | Be Mine | 2011 | 328k | itunes | ⚠️ |
+| 246 | ASTRO | All Night | 1970 | 328k | musicbrainz | ⚠️ |
+| 247 | BTS | Stay Gold | 2020 | 326k | musicbrainz |  |
+| 248 | TOMORROW X TOGETHER | Over The Moon (English Ver.) | 2024 | 325k | musicbrainz |  |
+| 249 | NMIXX | Blue Valentine (Japanese ver.) | 2026 | 325k | musicbrainz |  |
+| 250 | TAEYEON | 불티 Spark | 2019 | 322k | musicbrainz |  |
+| 251 | S.E.S. | Dreams Come True | 1998 | 321k | musicbrainz |  |
+| 252 | Splayit | Last bus | 2026 | 320k | itunes |  |
+| 253 | NCT DREAM | When I'm With You | 2024 | 319k | musicbrainz |  |
+| 254 | Ailee | U & I | 2010 | 319k | itunes | ⚠️ |
+| 255 | Jay Park | GANADARA (Feat. IU) | 2022 | 317k | itunes |  |
+| 256 | Sistar | I Like That | 2016 | 316k | musicbrainz |  |
+| 257 | MeloMance | Gift | 2017 | 313k | itunes |  |
+| 258 | 4Minute | Volume Up | 2012 | 311k | musicbrainz |  |
+| 259 | VERIVERY | Don't Panic! | 2026 | 311k | musicbrainz |  |
+| 260 | SUNMI | LALALAY | 2019 | 310k | musicbrainz |  |
+| 261 | Apink | NoNoNo | 2013 | 308k | musicbrainz |  |
 | 262 | F(x) | NU 예삐오 NU ABO | 2010 | 307k | musicbrainz |  |
 | 263 | F(x) | 첫 사랑니 Rum Pum Pum Pum | 2013 | 307k | musicbrainz |  |
 | 264 | NouerA | .exe | 2026 | 306k | musicbrainz |  |

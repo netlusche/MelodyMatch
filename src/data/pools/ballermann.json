@@ -63,15 +63,6 @@
     "year": 2025
   },
   {
-    "id": 584190842,
-    "title": "7 Sünden",
-    "artist": "DJ Bash",
-    "album": "Karneval 2020 (Party Schlager Hits der Stars zum Fasching und Apres Ski 2020)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/2aa6d5576b456a50a1f7c94d407234c7/500x500-000000-80-0-0.jpg",
-    "rank": 62777,
-    "year": 2018
-  },
-  {
     "id": 887610,
     "title": "7 Sünden",
     "artist": "DJ Ötzi",
@@ -702,15 +693,6 @@
     "year": 2018
   },
   {
-    "id": 561131592,
-    "title": "Cordula Grün",
-    "artist": "Tobee",
-    "album": "Cordula Grün (Ich hab' Dich tanzen gesehen)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/2ac599b85b6c040b9226f0abdfc5f011/500x500-000000-80-0-0.jpg",
-    "rank": 253329,
-    "year": 2018
-  },
-  {
     "id": 2321058875,
     "title": "Cotton Eye Joe (Reloaded)",
     "artist": "Harris & Ford",
@@ -837,15 +819,6 @@
     "year": 2017
   },
   {
-    "id": 1685629767,
-    "title": "Der Wellerman Song (Geil Geil Es ist so geil)",
-    "artist": "Buddy",
-    "album": "Ballermann Hits Party 2022",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/6af502233ae87a9a481028096c802962/500x500-000000-80-0-0.jpg",
-    "rank": 42146,
-    "year": 2021
-  },
-  {
     "id": 1275917212,
     "title": "Der Wellerman Song (Geil Geil Es ist so geil)",
     "artist": "Buddy Poke",
@@ -853,15 +826,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e397f6bfa4c0880ae4f81d5be2792b3/500x500-000000-80-0-0.jpg",
     "rank": 291243,
     "year": 2021
-  },
-  {
-    "id": 1803923147,
-    "title": "Der Zug hat keine Bremse",
-    "artist": "Ingo ohne Flamingo",
-    "album": "Der Zug hat keine Bremse",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/19c8cf016a8daff87c99660161f731ae/500x500-000000-80-0-0.jpg",
-    "rank": 261049,
-    "year": 2022
   },
   {
     "id": 1799764447,
@@ -934,24 +898,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/79d92164a9621f47211ae9eafa863d3b/500x500-000000-80-0-0.jpg",
     "rank": 123969,
     "year": 2013
-  },
-  {
-    "id": 137998319,
-    "title": "Die immer lacht",
-    "artist": "Apres Ski 2017",
-    "album": "Apres Ski XXL 2017 Hits - Die beste Schlager Discofox Party (Feier in der Karneval und Fasching Fox Hütte bis 2018)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e50239ad01d3df87a019eeacbf5361f3/500x500-000000-80-0-0.jpg",
-    "rank": 62701,
-    "year": 2016
-  },
-  {
-    "id": 500597952,
-    "title": "Die Kinder von Malle",
-    "artist": "Isi Glück & Bianca Hill",
-    "album": "Die Kinder von Malle",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/8025f63746d3d9e56589eb032fdf4d6d/500x500-000000-80-0-0.jpg",
-    "rank": 120472,
-    "year": 2018
   },
   {
     "id": 504101532,
@@ -1413,24 +1359,6 @@
     "year": 2023
   },
   {
-    "id": 107205998,
-    "title": "Fürstenfeld",
-    "artist": "Oktoberfest",
-    "album": "Öktöberfest - Die besten Wiesn Oktoberfest Hits für deine Schlager Party 2015 bis 2016",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/b210e45850c47a527df408e2dbe0f10f/500x500-000000-80-0-0.jpg",
-    "rank": 47512,
-    "year": 2010
-  },
-  {
-    "id": 141681403,
-    "title": "Fürstenfeld",
-    "artist": "Platzhirsch",
-    "album": "Après Ski XXL 2017 Hits: Das Beste der Berge meets Karneval",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/d36c41481422de71df2457367310cf2c/500x500-000000-80-0-0.jpg",
-    "rank": 25779,
-    "year": 2017
-  },
-  {
     "id": 78386143,
     "title": "Geh mal Bier hol'n - GmBh",
     "artist": "Mickie Krause",
@@ -1760,7 +1688,7 @@
     "artist": "Jürgen Drews",
     "album": "Schlossallee",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b34ec2b28c98e04df3a30d56e55dc4bd/500x500-000000-80-0-0.jpg",
-    "rank": 172765,
+    "rank": 208129,
     "year": 2009
   },
   {
@@ -1931,7 +1859,7 @@
     "artist": "Rumbombe",
     "album": "INSELBANDE",
     "cover": "https://cdn-images.dzcdn.net/images/cover/25508b52aaf8d1a3f4df04d48ad3cd7e/500x500-000000-80-0-0.jpg",
-    "rank": 408608,
+    "rank": 446177,
     "year": 2026
   },
   {
@@ -2084,7 +2012,7 @@
     "artist": "Ikke Hüftgold",
     "album": "Keine Farbe im Urin",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0f1f01e06516146fbd7e174215cbe610/500x500-000000-80-0-0.jpg",
-    "rank": 61903,
+    "rank": 30949,
     "year": 2014
   },
   {
@@ -2336,7 +2264,7 @@
     "artist": "Snollebollekes",
     "album": "Links Rechts",
     "cover": "https://cdn-images.dzcdn.net/images/cover/59d93a4e84d924f1b889e841d6cfdb25/500x500-000000-80-0-0.jpg",
-    "rank": 422455,
+    "rank": 479313,
     "year": 2015
   },
   {
@@ -2526,15 +2454,6 @@
     "album": "Mama Laudaaa (Après Ski Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6284abd1c7c8f0d661348ea141abcc45/500x500-000000-80-0-0.jpg",
     "rank": 233162,
-    "year": 2018
-  },
-  {
-    "id": 565374032,
-    "title": "Mama Laudaaa",
-    "artist": "Almklausi & Specktakel",
-    "album": "Mama Laudaaa (Après Ski Edition)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/b9fdbe0657c0a016e7cc84b091845cfa/500x500-000000-80-0-0.jpg",
-    "rank": 115763,
     "year": 2018
   },
   {
@@ -3492,15 +3411,6 @@
     "year": 1999
   },
   {
-    "id": 3792255762,
-    "title": "TIROL 2026",
-    "artist": "DJ Ötzi",
-    "album": "TIROL 2026",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/8d04fb4ff40b23d161c828f07eff3051/500x500-000000-80-0-0.jpg",
-    "rank": 485803,
-    "year": 2026
-  },
-  {
     "id": 3284166901,
     "title": "Tretboot",
     "artist": "Der Zipfelbube",
@@ -3519,15 +3429,6 @@
     "year": 2022
   },
   {
-    "id": 107206024,
-    "title": "Trompetenecho",
-    "artist": "Oktoberfest",
-    "album": "Öktöberfest - Die besten Wiesn Oktoberfest Hits für deine Schlager Party 2015 bis 2016",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/b210e45850c47a527df408e2dbe0f10f/500x500-000000-80-0-0.jpg",
-    "rank": 53477,
-    "year": 2012
-  },
-  {
     "id": 131343028,
     "title": "Tuesday",
     "artist": "Burak Yeter",
@@ -3542,7 +3443,7 @@
     "artist": "Y.V.E.",
     "album": "Atemlos durch die Nacht - Die XXL Apres Ski Schlager Party (Die besten Karneval Hits und Discofox Stars! Rock mi beim Schifoan Hitmix pur 2013 bis 2014)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bcb6d241987ae37750916537a151114d/500x500-000000-80-0-0.jpg",
-    "rank": 64884,
+    "rank": 32439,
     "year": 2013
   },
   {

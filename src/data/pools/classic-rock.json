@@ -78,7 +78,7 @@
     "album": "The Madding Crowd",
     "cover": "https://cdn-images.dzcdn.net/images/cover/37dd9d0fff31cfa168d855e1d21ebda5/500x500-000000-80-0-0.jpg",
     "rank": 549052,
-    "year": 1999
+    "year": 2000
   },
   {
     "id": 145425722,
@@ -176,7 +176,7 @@
     "artist": "Corey Hart",
     "album": "The Singles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f88debc72e2f01829c0d6864136de11/500x500-000000-80-0-0.jpg",
-    "rank": 84937,
+    "rank": 51768,
     "year": 1990
   },
   {
@@ -351,6 +351,15 @@
     "year": 1971
   },
   {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
+    "rank": 918200,
+    "year": 1980
+  },
+  {
     "id": 3616593,
     "title": "Another Park, Another Sunday",
     "artist": "The Doobie Brothers",
@@ -365,7 +374,7 @@
     "artist": "Lucky Boys Confusion",
     "album": "How to Get out Alive",
     "cover": "https://cdn-images.dzcdn.net/images/cover/941d2357c7b3a166b98d8d9c751a9c20/500x500-000000-80-0-0.jpg",
-    "rank": 117395,
+    "rank": 150525,
     "year": 2006
   },
   {
@@ -710,6 +719,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5e4fa09fd2de120d601098123f43e328/500x500-000000-80-0-0.jpg",
     "rank": 723111,
     "year": 1976
+  },
+  {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 958949,
+    "year": 1975
   },
   {
     "id": 7891153,
@@ -1430,6 +1448,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b3e09881195ffde06903a67fd4aa795/500x500-000000-80-0-0.jpg",
     "rank": 80381,
     "year": 2018
+  },
+  {
+    "id": 4092329741,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "album": "Jazz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg",
+    "rank": 942478,
+    "year": 1978
   },
   {
     "id": 1559556,
@@ -2436,7 +2463,7 @@
     "artist": "Glen Hansard",
     "album": "Didn't He Ramble",
     "cover": "https://cdn-images.dzcdn.net/images/cover/53a9cc5145bf242f5780dd03772bb2ba/500x500-000000-80-0-0.jpg",
-    "rank": 258204,
+    "rank": 304420,
     "year": 2015
   },
   {
@@ -2473,7 +2500,7 @@
     "album": "Experience Hendrix: The Best Of Jimi Hendrix",
     "cover": "https://cdn-images.dzcdn.net/images/cover/021ddfb48a222859aa12da805116ca8d/500x500-000000-80-0-0.jpg",
     "rank": 583317,
-    "year": 1971
+    "year": 1966
   },
   {
     "id": 116914112,
@@ -2636,7 +2663,7 @@
     "album": "The Very Best Of The Human League",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d8b5c34bfbaec2eee767f14fef9880b5/500x500-000000-80-0-0.jpg",
     "rank": 327057,
-    "year": 1979
+    "year": 1986
   },
   {
     "id": 15347259,
@@ -3186,6 +3213,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b0eee848aa6ae0c1fbb96ffcda029491/500x500-000000-80-0-0.jpg",
     "rank": 236704,
     "year": 1982
+  },
+  {
+    "id": 4092335521,
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 815586,
+    "year": 1984
   },
   {
     "id": 117262948,
@@ -3923,7 +3959,7 @@
     "artist": "Paul Simon",
     "album": "Paul Simon",
     "cover": "https://cdn-images.dzcdn.net/images/cover/95200dbcee79d925b0cd3ae74e21937e/500x500-000000-80-0-0.jpg",
-    "rank": 473255,
+    "rank": 436139,
     "year": 1972
   },
   {
@@ -3941,7 +3977,7 @@
     "artist": "Switchfoot",
     "album": "The Best Yet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/25376666ce544ae5e2f3a71072aab75c/500x500-000000-80-0-0.jpg",
-    "rank": 352324,
+    "rank": 289023,
     "year": 2003
   },
   {
@@ -4737,6 +4773,15 @@
     "year": 1969
   },
   {
+    "id": 4092326601,
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 873744,
+    "year": 1984
+  },
+  {
     "id": 116348856,
     "title": "Rain",
     "artist": "The Beatles",
@@ -5022,7 +5067,7 @@
     "album": "Some Enchanted Evening (Live)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/938754fb72c30e28c5f7442da79bf840/500x500-000000-80-0-0.jpg",
     "rank": 147644,
-    "year": 1992
+    "year": 1977
   },
   {
     "id": 62285846,
@@ -6268,6 +6313,15 @@
     "year": 1992
   },
   {
+    "id": 4092326741,
+    "title": "The Show Must Go On",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 867070,
+    "year": 1991
+  },
+  {
     "id": 933164,
     "title": "The Story In Your Eyes",
     "artist": "The Moody Blues",
@@ -6372,7 +6426,7 @@
     "artist": "Kenny Loggins",
     "album": "The Essential Kenny Loggins",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f5aa0ac48002e806cfe587b83bbfb3f1/500x500-000000-80-0-0.jpg",
-    "rank": 175061,
+    "rank": 205205,
     "year": 1979
   },
   {
@@ -6599,7 +6653,7 @@
     "album": "I Love Dad",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1a3adde034d32fc36f84cac4df912bbe/500x500-000000-80-0-0.jpg",
     "rank": 327277,
-    "year": 1988
+    "year": 1990
   },
   {
     "id": 907306,
@@ -6618,6 +6672,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/923029dc4f804c6fb40ffa8578404b43/500x500-000000-80-0-0.jpg",
     "rank": 656781,
     "year": 1987
+  },
+  {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "album": "Hot Space (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg",
+    "rank": 951938,
+    "year": 1981
   },
   {
     "id": 785176,
@@ -6782,6 +6845,15 @@
     "year": 1973
   },
   {
+    "id": 4092339021,
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 788332,
+    "year": 1977
+  },
+  {
     "id": 3142492,
     "title": "We Don't Talk Anymore",
     "artist": "Cliff Richard",
@@ -6863,6 +6935,15 @@
     "year": 1985
   },
   {
+    "id": 4092312801,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 851674,
+    "year": 1977
+  },
+  {
     "id": 6617147,
     "title": "Whammer Jammer",
     "artist": "The J. Geils Band",
@@ -6878,7 +6959,7 @@
     "album": "What I Like About You (And Other Romantic Hits)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7294b49c629a099302cca6e23c7ef320/500x500-000000-80-0-0.jpg",
     "rank": 505730,
-    "year": 1979
+    "year": 1980
   },
   {
     "id": 127354205,
@@ -7059,6 +7140,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/500x500-000000-80-0-0.jpg",
     "rank": 828993,
     "year": 1969
+  },
+  {
+    "id": 4092326671,
+    "title": "Who Wants To Live Forever",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 743948,
+    "year": 1986
   },
   {
     "id": 3826810,
@@ -7417,7 +7507,7 @@
     "artist": "Sammy Hagar",
     "album": "The Essential Red Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eac94945b427071210ef9c675fac9c86/500x500-000000-80-0-0.jpg",
-    "rank": 256126,
+    "rank": 221256,
     "year": 1982
   },
   {

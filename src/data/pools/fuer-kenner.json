@@ -81,6 +81,15 @@
     "year": 2001
   },
   {
+    "id": 4091937331,
+    "title": "'39",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 597857,
+    "year": 1975
+  },
+  {
     "id": 2121036,
     "title": "4 Seasons",
     "artist": "Method Man",
@@ -185,7 +194,7 @@
     "artist": "R.E.M.",
     "album": "Up",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cef270d91be3cf8e728c43917a0399ad/500x500-000000-80-0-0.jpg",
-    "rank": 209387,
+    "rank": 227602,
     "year": 1998
   },
   {
@@ -194,7 +203,7 @@
     "artist": "The Guess Who",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/58e7da7160efd7442fd3b84423a22c47/500x500-000000-80-0-0.jpg",
-    "rank": 65607,
+    "rank": 130800,
     "year": 1971
   },
   {
@@ -333,6 +342,15 @@
     "year": 1986
   },
   {
+    "id": 76376891,
+    "title": "Angeleyes",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 724663,
+    "year": 1979
+  },
+  {
     "id": 2022011797,
     "title": "Apart",
     "artist": "The Cure",
@@ -403,15 +421,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/be3a3090261903c6e69c8fc3170184a2/500x500-000000-80-0-0.jpg",
     "rank": 165820,
     "year": 1999
-  },
-  {
-    "id": 797409,
-    "title": "Atmosphere",
-    "artist": "Joy Division",
-    "album": "The Best Of",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/0a27f24db62a35ed17ffac3e65c4dd10/500x500-000000-80-0-0.jpg",
-    "rank": 621563,
-    "year": 1980
   },
   {
     "id": 121921346,
@@ -682,6 +691,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd0e9551db5e036d85225063e334f4a2/500x500-000000-80-0-0.jpg",
     "rank": 134499,
     "year": 2004
+  },
+  {
+    "id": 4092326661,
+    "title": "Breakthru",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 550078,
+    "year": 1989
   },
   {
     "id": 65393484,
@@ -1062,15 +1080,6 @@
     "year": 2003
   },
   {
-    "id": 3432277,
-    "title": "Dancing in the Street",
-    "artist": "David Bowie",
-    "album": "Dancing In The Street E.P.",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/407c2d8d5789f25094f8cc47d2be18d4/500x500-000000-80-0-0.jpg",
-    "rank": 567237,
-    "year": 1985
-  },
-  {
     "id": 1123753,
     "title": "Da Nex Niguz",
     "artist": "Onyx",
@@ -1238,7 +1247,7 @@
     "artist": "TOOL",
     "album": "Lateralus",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1645f3b192206dc412353b06491290d4/500x500-000000-80-0-0.jpg",
-    "rank": 454320,
+    "rank": 420070,
     "year": 2001
   },
   {
@@ -1467,6 +1476,15 @@
     "year": 1984
   },
   {
+    "id": 76376893,
+    "title": "Eagle",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 444539,
+    "year": 1977
+  },
+  {
     "id": 12821093,
     "title": "Ear Drums Pop",
     "artist": "Dilated Peoples",
@@ -1517,7 +1535,7 @@
     "artist": "Gorguts",
     "album": "Colored Sands",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6e31794e3e6f39941e608f019088f5f2/500x500-000000-80-0-0.jpg",
-    "rank": 95961,
+    "rank": 64982,
     "year": 2013
   },
   {
@@ -1762,6 +1780,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a67ab5ad901aeaf99bc3138066ff88b9/500x500-000000-80-0-0.jpg",
     "rank": 116728,
     "year": 1996
+  },
+  {
+    "id": 4092326731,
+    "title": "Friends Will Be Friends",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 551310,
+    "year": 1986
   },
   {
     "id": 967472,
@@ -2025,6 +2052,15 @@
     "year": 1981
   },
   {
+    "id": 4092335541,
+    "title": "Hammer to Fall",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 583697,
+    "year": 1984
+  },
+  {
     "id": 5093603,
     "title": "Hand in Glove",
     "artist": "The Smiths",
@@ -2088,6 +2124,15 @@
     "year": 1963
   },
   {
+    "id": 76376903,
+    "title": "Head Over Heels",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 529648,
+    "year": 1981
+  },
+  {
     "id": 2230227,
     "title": "Headstart For Happiness",
     "artist": "The Style Council",
@@ -2115,13 +2160,13 @@
     "year": 1984
   },
   {
-    "id": 5093607,
-    "title": "Heaven Knows I'm Miserable Now",
-    "artist": "The Smiths",
-    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
-    "rank": 738974,
-    "year": 1984
+    "id": 4092326881,
+    "title": "Heaven For Everyone",
+    "artist": "Queen",
+    "album": "Made In Heaven (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
+    "rank": 580031,
+    "year": 1995
   },
   {
     "id": 4737254,
@@ -2196,6 +2241,15 @@
     "year": 1980
   },
   {
+    "id": 1184480,
+    "title": "Hole In Your Soul",
+    "artist": "ABBA",
+    "album": "The Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd70105b6486c98cbfa9481e367277f2/500x500-000000-80-0-0.jpg",
+    "rank": 368051,
+    "year": 1977
+  },
+  {
     "id": 722093282,
     "title": "Hooker With A Penis",
     "artist": "TOOL",
@@ -2221,16 +2275,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1f5992672b77a29ba326575cc0ecc5a3/500x500-000000-80-0-0.jpg",
     "rank": 461147,
     "year": 2020
-  },
-  {
-    "id": 5093609,
-    "title": "How Soon Is Now?",
-    "artist": "The Smiths",
-    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
-    "rank": 723923,
-    "year": 1984,
-    "gold": true
   },
   {
     "id": 1174014,
@@ -2548,6 +2592,15 @@
     "year": 1980
   },
   {
+    "id": 4092326651,
+    "title": "It's A Hard Life",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 560362,
+    "year": 1984
+  },
+  {
     "id": 8164931,
     "title": "It's A Mistake",
     "artist": "Men at Work",
@@ -2625,7 +2678,7 @@
     "artist": "Bruce Springsteen",
     "album": "The River",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a971f0ed2fda6d017adeb5e3af3c1619/500x500-000000-80-0-0.jpg",
-    "rank": 289462,
+    "rank": 305610,
     "year": 1980
   },
   {
@@ -2674,21 +2727,12 @@
     "year": 1978
   },
   {
-    "id": 514444392,
-    "title": "Just Like Heaven",
-    "artist": "The Cure",
-    "album": "Mixed Up (Remastered 2018 / Deluxe Edition)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/8307f3ce5eaa313872a7bb2711f77081/500x500-000000-80-0-0.jpg",
-    "rank": 178902,
-    "year": 1987
-  },
-  {
     "id": 13142661,
     "title": "Keeping It Moving",
     "artist": "A Tribe Called Quest",
     "album": "The Anthology",
     "cover": "https://cdn-images.dzcdn.net/images/cover/38e9eee8a1d844043618006e140536d5/500x500-000000-80-0-0.jpg",
-    "rank": 210493,
+    "rank": 292070,
     "year": 1996
   },
   {
@@ -2699,6 +2743,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cb3560d83ededa230d78f7bf047c583a/500x500-000000-80-0-0.jpg",
     "rank": 273664,
     "year": 1989
+  },
+  {
+    "id": 4092323681,
+    "title": "Keep Yourself Alive",
+    "artist": "Queen",
+    "album": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a69df5c488cf77a8ec1a1a1ed17a020a/500x500-000000-80-0-0.jpg",
+    "rank": 414127,
+    "year": 1973
   },
   {
     "id": 1080291,
@@ -2949,7 +3002,7 @@
     "artist": "Cradle of Filth",
     "album": "Lovecraft & Witch Hearts",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c516ced2e1010ecee692b59bd3022c34/500x500-000000-80-0-0.jpg",
-    "rank": 147319,
+    "rank": 109456,
     "year": 2000
   },
   {
@@ -2984,7 +3037,7 @@
     "title": "Love on the Air",
     "artist": "David Gilmour",
     "album": "About Face",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/2d277f90d01d25a9cd34a216e3741415/500x500-000000-80-0-0.jpg",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5911f960cc02c78af5c24add21cecb8f/500x500-000000-80-0-0.jpg",
     "rank": 177773,
     "year": 1984
   },
@@ -3005,15 +3058,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/619442f104cdac2fbca3b67ff73cc87e/500x500-000000-80-0-0.jpg",
     "rank": 180116,
     "year": 1994
-  },
-  {
-    "id": 514409382,
-    "title": "Lovesong",
-    "artist": "The Cure",
-    "album": "Mixed Up (Remastered 2018)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/7afe491e9c76784a8c73a5b821efc9fa/500x500-000000-80-0-0.jpg",
-    "rank": 321044,
-    "year": 1989
   },
   {
     "id": 3723481322,
@@ -3313,12 +3357,21 @@
     "year": 1983
   },
   {
+    "id": 1184479,
+    "title": "Move On",
+    "artist": "ABBA",
+    "album": "The Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd70105b6486c98cbfa9481e367277f2/500x500-000000-80-0-0.jpg",
+    "rank": 458996,
+    "year": 1977
+  },
+  {
     "id": 1040911,
     "title": "Move Over",
     "artist": "Janis Joplin",
     "album": "Pearl (Legacy Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/25e2cefd69f4f69c08a6b49a39e1e998/500x500-000000-80-0-0.jpg",
-    "rank": 293472,
+    "rank": 327087,
     "year": 1970
   },
   {
@@ -3435,7 +3488,7 @@
     "artist": "Enslaved",
     "album": "In Times",
     "cover": "https://cdn-images.dzcdn.net/images/cover/94c842e68d101647beaff4a71eebf253/500x500-000000-80-0-0.jpg",
-    "rank": 108604,
+    "rank": 159996,
     "year": 2015
   },
   {
@@ -3464,15 +3517,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/daa1cb1deb2d0ebfb64f1cbc2bed9919/500x500-000000-80-0-0.jpg",
     "rank": 39274,
     "year": 1981
-  },
-  {
-    "id": 68116168,
-    "title": "New Kid in Town",
-    "artist": "Eagles",
-    "album": "The Complete Greatest Hits (2013 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/caff1be8c69e55e1b5ea8ac4eefa05fb/500x500-000000-80-0-0.jpg",
-    "rank": 305861,
-    "year": 1976
   },
   {
     "id": 1140834,
@@ -3543,7 +3587,7 @@
     "artist": "Buzzcocks",
     "album": "Love Bites (2018 Remastered Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c326571e18abcba9af119b678e11392e/500x500-000000-80-0-0.jpg",
-    "rank": 142938,
+    "rank": 106201,
     "year": 1978
   },
   {
@@ -3563,6 +3607,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/af94cdc12a0efb407953badd264ef5a8/500x500-000000-80-0-0.jpg",
     "rank": 483628,
     "year": 2003
+  },
+  {
+    "id": 4092338961,
+    "title": "Now I'm Here",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 455223,
+    "year": 1974
   },
   {
     "id": 68513422,
@@ -3590,15 +3643,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/333f6869f3a14f5ca028ccd6ad81a9c5/500x500-000000-80-0-0.jpg",
     "rank": 96617,
     "year": 1967
-  },
-  {
-    "id": 2147102187,
-    "title": "One (Songs Of Surrender)",
-    "artist": "U2",
-    "album": "One (Songs Of Surrender)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ff34117d14ea62a431e6e16f1a74fa72/500x500-000000-80-0-0.jpg",
-    "rank": 451100,
-    "year": 1991
   },
   {
     "id": 117644948,
@@ -3637,13 +3681,13 @@
     "year": 1987
   },
   {
-    "id": 68116160,
-    "title": "One of These Nights",
-    "artist": "Eagles",
-    "album": "The Complete Greatest Hits (2013 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/caff1be8c69e55e1b5ea8ac4eefa05fb/500x500-000000-80-0-0.jpg",
-    "rank": 448926,
-    "year": 1975
+    "id": 4092326751,
+    "title": "One Vision",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 515623,
+    "year": 1985
   },
   {
     "id": 534461,
@@ -3908,6 +3952,15 @@
     "year": 1981
   },
   {
+    "id": 4092338981,
+    "title": "Play The Game",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 483926,
+    "year": 1980
+  },
+  {
     "id": 3112507,
     "title": "Play To Win",
     "artist": "Heaven 17",
@@ -3924,15 +3977,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dbf60cf97184ec0d135ae6d040f9c20d/500x500-000000-80-0-0.jpg",
     "rank": 265479,
     "year": 1991
-  },
-  {
-    "id": 14934985,
-    "title": "Please, Please, Please, Let Me Get What I Want",
-    "artist": "The Smiths",
-    "album": "The Sound of the Smiths (2008 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/a7b1d60a817a97e7d7d389172fb3b4ac/500x500-000000-80-0-0.jpg",
-    "rank": 652625,
-    "year": 1984
   },
   {
     "id": 136334650,
@@ -4052,15 +4096,6 @@
     "year": 1999
   },
   {
-    "id": 2104684247,
-    "title": "Pride (In The Name Of Love) (Songs Of Surrender)",
-    "artist": "U2",
-    "album": "Pride (In The Name Of Love) (Songs Of Surrender)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ff34117d14ea62a431e6e16f1a74fa72/500x500-000000-80-0-0.jpg",
-    "rank": 576328,
-    "year": 1984
-  },
-  {
     "id": 3124313,
     "title": "Pride Of Man",
     "artist": "Quicksilver Messenger Service",
@@ -4077,6 +4112,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ee02fc0e61bcb906c732e097b94fd6d/500x500-000000-80-0-0.jpg",
     "rank": 226420,
     "year": 1987
+  },
+  {
+    "id": 4091934451,
+    "title": "Princes Of The Universe",
+    "artist": "Queen",
+    "album": "A Kind Of Magic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/383a5cc3b1fcda7bea15b4e95950e141/500x500-000000-80-0-0.jpg",
+    "rank": 658785,
+    "year": 1986
   },
   {
     "id": 690044,
@@ -4246,7 +4290,7 @@
     "artist": "Prince",
     "album": "Chaos and Disorder",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35dafbfbea256be94638efa56cc85ed9/500x500-000000-80-0-0.jpg",
-    "rank": 67131,
+    "rank": 106987,
     "year": 1996
   },
   {
@@ -4284,6 +4328,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4f11e9f12273f3054a30aba88c251ab5/500x500-000000-80-0-0.jpg",
     "rank": 288520,
     "year": 1996
+  },
+  {
+    "id": 76376915,
+    "title": "Rock Me",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 376239,
+    "year": 1975
   },
   {
     "id": 2447244,
@@ -4466,6 +4519,15 @@
     "year": 1968
   },
   {
+    "id": 4092321591,
+    "title": "Seven Seas of Rhye",
+    "artist": "Queen",
+    "album": "Queen II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb1e0ee08a9f0052f83a8dd5df535498/500x500-000000-80-0-0.jpg",
+    "rank": 504591,
+    "year": 1974
+  },
+  {
     "id": 974529,
     "title": "Seven Ways Of Going",
     "artist": "Patti Smith",
@@ -4525,7 +4587,7 @@
     "artist": "Billy Squier",
     "album": "Emotions In Motion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6967cc8ffa9e8127e83e4051eb677120/500x500-000000-80-0-0.jpg",
-    "rank": 129075,
+    "rank": 95901,
     "year": 1982
   },
   {
@@ -4736,6 +4798,15 @@
     "year": 1979
   },
   {
+    "id": 76376895,
+    "title": "So Long",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 431536,
+    "year": 1974
+  },
+  {
     "id": 3460932,
     "title": "So Long",
     "artist": "Fischer-Z",
@@ -4817,6 +4888,15 @@
     "year": 1993
   },
   {
+    "id": 4092312841,
+    "title": "Spread Your Wings",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 502472,
+    "year": 1977
+  },
+  {
     "id": 1190348,
     "title": "Stand Strong",
     "artist": "Smif-N-Wessun",
@@ -4860,6 +4940,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f53e759501cfe70ad8abcae03ca01b57/500x500-000000-80-0-0.jpg",
     "rank": 183360,
     "year": 1991
+  },
+  {
+    "id": 4092333831,
+    "title": "Stone Cold Crazy",
+    "artist": "Queen",
+    "album": "Sheer Heart Attack",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c32e0dbc2a33b6270de47897bda62794/500x500-000000-80-0-0.jpg",
+    "rank": 463765,
+    "year": 1974
   },
   {
     "id": 625780,
@@ -5078,15 +5167,6 @@
     "year": 1982
   },
   {
-    "id": 1069047692,
-    "title": "Temptation",
-    "artist": "New Order",
-    "album": "Substance",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/32c6f0d26778b4eddb5d6a6ba5436ef2/500x500-000000-80-0-0.jpg",
-    "rank": 589195,
-    "year": 1982
-  },
-  {
     "id": 775755,
     "title": "Temptation",
     "artist": "Prince",
@@ -5222,6 +5302,15 @@
     "year": 1983
   },
   {
+    "id": 76376892,
+    "title": "The Day Before You Came",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 547360,
+    "year": 1982
+  },
+  {
     "id": 13776609,
     "title": "The Draize Train",
     "artist": "The Smiths",
@@ -5328,6 +5417,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1cba7c7110c735b13f91b47c57de086d/500x500-000000-80-0-0.jpg",
     "rank": 175092,
     "year": 2004
+  },
+  {
+    "id": 4092326691,
+    "title": "The Miracle",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 505071,
+    "year": 1989
   },
   {
     "id": 677427,
@@ -5582,15 +5680,6 @@
     "year": 1983
   },
   {
-    "id": 5093604,
-    "title": "This Charming Man",
-    "artist": "The Smiths",
-    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
-    "rank": 753695,
-    "year": 1983
-  },
-  {
     "id": 70721626,
     "title": "This Evil Embrace",
     "artist": "Skeletonwitch",
@@ -5643,6 +5732,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/86c3b00aa81009038b142af7f9d23a83/500x500-000000-80-0-0.jpg",
     "rank": 358827,
     "year": 1999
+  },
+  {
+    "id": 4091933791,
+    "title": "Tie Your Mother Down",
+    "artist": "Queen",
+    "album": "A Day At The Races",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4694f42c86b512499cc7285f8d8364f8/500x500-000000-80-0-0.jpg",
+    "rank": 449678,
+    "year": 1976
   },
   {
     "id": 664511,
@@ -5753,6 +5851,15 @@
     "year": 2001
   },
   {
+    "id": 1113418,
+    "title": "Tropical Loveland",
+    "artist": "ABBA",
+    "album": "Abba",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/065db5953bf46f833dc6b3ca5dba2a51/500x500-000000-80-0-0.jpg",
+    "rank": 275098,
+    "year": 1975
+  },
+  {
     "id": 658790702,
     "title": "Truth",
     "artist": "New Order",
@@ -5760,15 +5867,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3f4319f3d7af50258719661504c4bfff/500x500-000000-80-0-0.jpg",
     "rank": 102387,
     "year": 1981
-  },
-  {
-    "id": 14640058,
-    "title": "Turn It on Again",
-    "artist": "Genesis",
-    "album": "Turn It on Again: The Hits (The Tour Edition)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/2f5e61b0110087a8bfecbf74151b2e57/500x500-000000-80-0-0.jpg",
-    "rank": 174168,
-    "year": 1980
   },
   {
     "id": 697327,
@@ -5805,6 +5903,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d640e1f6e452182a559b844b23e8dc73/500x500-000000-80-0-0.jpg",
     "rank": 286204,
     "year": 1991
+  },
+  {
+    "id": 76376907,
+    "title": "Under Attack",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 408586,
+    "year": 1982
   },
   {
     "id": 77940190,
@@ -6085,6 +6192,16 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/52e56ec727b0b020309da847ec6d35b3/500x500-000000-80-0-0.jpg",
     "rank": 219255,
     "year": 1997
+  },
+  {
+    "id": 76376904,
+    "title": "When I Kissed The Teacher",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 517920,
+    "year": 1976,
+    "gold": true
   },
   {
     "id": 775307,

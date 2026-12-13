@@ -46,6 +46,7 @@ import {
   earliestItunesYear,
   getYearFromString,
   normalizeString,
+  artistsMatch,
 } from '../src/utils/stringUtils.ts';
 
 // ── Paths & args ─────────────────────────────────────────────────────────────
@@ -127,6 +128,17 @@ const getJson = async (url, { gate, headers = {}, retries = 6 } = {}) => {
     }
   }
   throw new Error(`Giving up on ${url}`);
+};
+
+/**
+ * Splits "Artist – Title". An en/em dash wins over a hyphen, so artists like
+ * "Partysingers - The United Dance People – Kleine Taschenlampe Brenn" split correctly;
+ * a hyphen only counts with a space on at least one side (a-ha, blink-182 stay intact).
+ * Returns [artist, title] or null.
+ */
+const splitSongLine = (line) => {
+  const m = line.match(/^(.+?)\s*[–—]\s*(.+)$/) || line.match(/^(.+?)(?:\s+-\s*|\s*-\s+)(.+)$/);
+  return m ? [m[1].trim(), m[2].trim()] : null;
 };
 
 // ── Data sources ─────────────────────────────────────────────────────────────
@@ -238,9 +250,9 @@ const main = async () => {
   const textProblems = [];
   const readLines = (file) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '')
     .split('\n').map((l, i) => ({ line: l.trim(), no: i + 1 })).filter(l => l.line && !l.line.startsWith('#'));
-  const SONG_LINE = /^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/;
   const keyOfLine = (text) => {
-    const m = text.match(SONG_LINE);
+    const sp = splitSongLine(text);
+    const m = sp ? [text, ...sp] : null;
     return m ? songKey(cleanSongTitle(m[2].trim()), m[1].trim()) : null;
   };
   const overrides = {};
@@ -269,6 +281,11 @@ const main = async () => {
   }
   if (textProblems.length) textProblems.forEach(p => log(`  ⚠ ${p}`));
   const cache = readJson(CACHE_FILE, {});
+  // Only unambiguous markers: real artists like "Stray Kids" or "Les Humphries Singers" must survive.
+  // Cover/kids versions without such a marker go into excludes.txt by name.
+  const KARAOKE_ARTIST = /karaoke|sound-?alike|backing tracks?/i;
+  const KARAOKE_TITLE = /karaoke|made popular by|originally performed by|in the style of|backing version/i;
+  const isKaraoke = (e) => KARAOKE_ARTIST.test(e?.artist || '') || KARAOKE_TITLE.test(e?.title || '');
   const isExcluded = (genre, key) => (exclude['*'] || []).includes(key) || (exclude[genre] || []).includes(key);
 
   // Einzelsongs: songs added to a genre although no playlist contains them.
@@ -281,7 +298,8 @@ const main = async () => {
       if (!line || line.startsWith('#')) continue;
       const sec = line.match(/^\[(.+)\]$/);
       if (sec) { section = sec[1].trim().toLowerCase(); continue; }
-      const m = line.match(/^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/);
+      const sp = splitSongLine(line);
+      const m = sp ? [line, ...sp] : null;
       singleLines.push({
         line, genre: section, artist: m?.[1].trim(), title: m?.[2].trim(),
         key: m ? songKey(cleanSongTitle(m[2]), m[1]) : null,
@@ -300,7 +318,7 @@ const main = async () => {
   };
   const pickSingle = (results, { artist, title, key }) => {
     const hits = results.filter(t => t?.id && t.readable !== false && t.preview &&
-      normalizeString(t.artist?.name || '') === normalizeString(artist));
+      artistsMatch(artist, t.artist?.name || ''));
     const wantsVariant = BAD_VERSION.test(title);
     // live/demo/… versions are skipped — also when only the album says so ("Live '98")
     const LIVE_ALBUM = /\(live|\blive\)|\blive\s+(?:at|in|aus|from|'?\d{2,4})\b|\bunplugged\b|\bmtv\b/i;
@@ -395,8 +413,13 @@ const main = async () => {
       }
     }
 
-    // apply exclude list
+    // apply exclude list — plus karaoke / sound-alike versions, which never belong in a quiz
     for (const key of [...current.keys()]) {
+      if (isKaraoke(current.get(key))) {
+        removed.push({ genre, entry: current.get(key), reason: 'karaoke' });
+        current.delete(key);
+        continue;
+      }
       if (isExcluded(genre, key)) {
         removed.push({ genre, entry: current.get(key), reason: 'excluded' });
         current.delete(key);
@@ -502,7 +525,8 @@ const main = async () => {
     .map(line => {
       // "Artist – Title": en/em dash with any spacing, or a hyphen with a space on at least one
       // side (so names like a-ha or blink-182 stay intact)
-      const m = line.match(/^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/);
+      const sp = splitSongLine(line);
+      const m = sp ? [line, ...sp] : null;
       return { line, key: m ? songKey(cleanSongTitle(m[2]), m[1]) : null };
     });
   const goldKeys = new Set(goldLines.map(g => g.key).filter(Boolean));
@@ -722,6 +746,7 @@ const main = async () => {
     '',
     '- **not playable** — Deezer no longer streams any version of it',
     '- **excluded** — listed in `src/data/excludes.txt`',
+    '- **karaoke** — karaoke / sound-alike version (artist or title says \"karaoke\", \"made popular by\", \"originally performed by\" …)',
     '',
     `**${removedLog.length}** entries.`,
     '',
@@ -777,6 +802,38 @@ const main = async () => {
     ] : ['_None._']),
   ]);
 
+  // 5e3. Possible duplicates: the same song twice in one genre (original + remix / re-release / other credit)
+  const titleId = (t) => normalizeString(cleanSongTitle(t)).replace(/(19|20)\d\d$/, '');
+  const dupRows = [];
+  for (const g of allGenres) {
+    const byTitle = new Map();
+    for (const e of poolOf(g)) {
+      const t = titleId(e.title);
+      if (t.length < 3) continue;
+      (byTitle.get(t) || byTitle.set(t, []).get(t)).push(e);
+    }
+    for (const group of byTitle.values()) {
+      if (group.length < 2) continue;
+      const sameArtist = group.some((a, i) => group.some((b, j) => i !== j && artistsMatch(a.artist, b.artist)));
+      dupRows.push({ genre: g, group: [...group].sort((a, b) => (b.rank || 0) - (a.rank || 0)), sameArtist, rank: Math.max(...group.map(e => e.rank || 0)) });
+    }
+  }
+  dupRows.sort((a, b) => Number(b.sameArtist) - Number(a.sameArtist) || b.rank - a.rank);
+  writeMd('duplicates.md', [
+    ...header('Possible duplicates'),
+    'Songs with the same title more than once in one genre — often an original plus a remix, re-release or a version with another credit (e.g. Kerstin Ott and Stereoact – *Die immer lacht*). Same-titled songs by unrelated artists are listed too (marked \"different songs?\") — usually fine.',
+    '',
+    'Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually keep the better-known one).',
+    '',
+    `**${dupRows.length}** groups (${dupRows.filter(r => r.sameArtist).length} with a shared artist).`,
+    '',
+    ...(dupRows.length ? [
+      '| Genre | Versions (most popular first) | Shared artist |',
+      '|---|---|---|',
+      ...dupRows.map(r => `| ${r.genre} | ${r.group.map(e => `${esc(e.artist)} – ${esc(e.title)} (${fmt(e.year)}, ${fmtRank(e.rank)})`).join('<br>')} | ${r.sameArtist ? 'yes' : 'different songs?'} |`),
+    ] : ['_None._']),
+  ]);
+
   // 5f. Songs added in the last online run — to check their years before a release
   const addedRows = Object.entries(addedState.genres).flatMap(([g, keys]) => {
     const inPool = new Map(poolOf(g).map(e => [keyOf(e), e]));
@@ -828,6 +885,7 @@ const main = async () => {
     '',
     '## Reports',
     '',
+    `- [Possible duplicates](${reportLink('duplicates.md')}) — ${dupRows.length} titles twice in one genre (${dupRows.filter(r => r.sameArtist).length} with a shared artist)`,
     `- [Genre outliers](${reportLink('genre-outliers.md')}) — ${outlierRows.length} songs whose artist mostly appears in other genres`,
     `- [Songs added in the last online run](${reportLink('added-songs.md')}) — ${addedCount} (${addedState.date ?? '–'}), check their years before a release`,
     `- [Years to check](${reportLink('years-to-check.md')}) — ${openChecks} open (${Object.entries(flagged).map(([k, r]) => `${k}: ${r.length}`).join(', ')})`,

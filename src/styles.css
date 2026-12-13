@@ -1698,6 +1698,20 @@ body {
   overflow-y: auto;
 }
 
+.selected-difficulty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.selected-difficulty strong {
+  color: var(--text);
+}
+
 .genres-chips-container {
   display: flex;
   flex-wrap: wrap;

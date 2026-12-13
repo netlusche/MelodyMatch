@@ -1,6 +1,6 @@
 # deutschpop — 229 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -47,26 +47,26 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 37 | Juli | Perfekte Welle | 2004 | 569k | musicbrainz |  |
 | 38 | Bausa | Was du Liebe nennst | 2017 | 566k | override | ✏️ |
 | 39 | Mark Forster | Au Revoir (feat. Sido) | 2014 | 564k | itunes |  |
-| 40 | Sido | Liebe | 2011 | 563k | musicbrainz |  |
-| 41 | Paula Hartmann | Gegenteil von Glück | 2025 | 563k | musicbrainz |  |
-| 42 | Mark Forster | Drei Uhr Nachts | 2021 | 561k | musicbrainz |  |
-| 43 | Unheilig | Geboren um zu leben | 2010 | 547k | musicbrainz |  |
-| 44 | Polarkreis 18 | Allein Allein | 2008 | 544k | override | ✏️ |
-| 45 | Juli | Geile Zeit | 2004 | 544k | override | ✏️ |
-| 46 | Mark Forster | 194 Länder | 2018 | 544k | musicbrainz |  |
-| 47 | Glasperlenspiel | Geiles Leben | 2015 | 543k | musicbrainz |  |
-| 48 | Sido | Tausend Tattoos | 2018 | 542k | musicbrainz |  |
-| 49 | Mark Forster | Wir Sind Groß | 2016 | 541k | musicbrainz |  |
-| 50 | Sarah Connor | Wie schön du bist | 2015 | 540k | musicbrainz |  |
-| 51 | Cassandra Steen | Stadt | 2009 | 539k | override | ✏️ |
-| 52 | Santos | Geschlossene Augen | 2024 | 538k | musicbrainz |  |
-| 53 | Peter Fox | Schwarz zu blau | 2008 | 537k | override | ✏️ |
-| 54 | Philipp Dittberner | Wolke 4 | 2015 | 534k | musicbrainz |  |
-| 55 | SXTN | Fotzen im Club | 2016 | 531k | override | ✏️ |
-| 56 | JEREMIAS | meer | 2015 | 531k | musicbrainz | ⚠️ |
-| 57 | RIAN | Verwandtschaftstreffen | 2024 | 529k | musicbrainz |  |
-| 58 | Montez | Wenn du mich fragst | 2026 | 528k | musicbrainz |  |
-| 59 | Andreas Bourani | Auf uns | 2014 | 527k | musicbrainz |  |
+| 40 | Andreas Bourani | Auf uns | 2014 | 563k | musicbrainz |  |
+| 41 | Sido | Liebe | 2011 | 563k | musicbrainz |  |
+| 42 | Paula Hartmann | Gegenteil von Glück | 2025 | 563k | musicbrainz |  |
+| 43 | Mark Forster | Drei Uhr Nachts | 2021 | 561k | musicbrainz |  |
+| 44 | Unheilig | Geboren um zu leben | 2010 | 547k | musicbrainz |  |
+| 45 | Polarkreis 18 | Allein Allein | 2008 | 544k | override | ✏️ |
+| 46 | Juli | Geile Zeit | 2004 | 544k | override | ✏️ |
+| 47 | Mark Forster | 194 Länder | 2018 | 544k | musicbrainz |  |
+| 48 | Glasperlenspiel | Geiles Leben | 2015 | 543k | musicbrainz |  |
+| 49 | Sido | Tausend Tattoos | 2018 | 542k | musicbrainz |  |
+| 50 | Mark Forster | Wir Sind Groß | 2016 | 541k | musicbrainz |  |
+| 51 | Sarah Connor | Wie schön du bist | 2015 | 540k | musicbrainz |  |
+| 52 | Cassandra Steen | Stadt | 2009 | 539k | override | ✏️ |
+| 53 | Santos | Geschlossene Augen | 2024 | 538k | musicbrainz |  |
+| 54 | Peter Fox | Schwarz zu blau | 2008 | 537k | override | ✏️ |
+| 55 | Philipp Dittberner | Wolke 4 | 2015 | 534k | musicbrainz |  |
+| 56 | SXTN | Fotzen im Club | 2016 | 531k | override | ✏️ |
+| 57 | JEREMIAS | meer | 2015 | 531k | musicbrainz | ⚠️ |
+| 58 | RIAN | Verwandtschaftstreffen | 2024 | 529k | musicbrainz |  |
+| 59 | Montez | Wenn du mich fragst | 2026 | 528k | musicbrainz |  |
 | 60 | Joris | Sommerregen | 2015 | 526k | musicbrainz |  |
 | 61 | Lena | Satellite | 2010 | 525k | override | ✏️ |
 | 62 | Namika | Lieblingsmensch | 2015 | 524k | musicbrainz |  |

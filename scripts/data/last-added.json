@@ -2,11 +2,9 @@
   "date": "2026-12-13",
   "genres": {
     "80s": [
-      "spirit-bauhaus",
-      "kickintheeye-bauhaus",
-      "inthenameoflove-thompsontwins",
-      "lies-thompsontwins",
-      "layyourhandsonme-thompsontwins"
+      "makeacircuitwithme-thepolecats",
+      "smalltownboy-jimmysomerville",
+      "headoverheels-gogos"
     ],
     "electronic": [
       "notoriousthugs-thenotoriousbig"
@@ -29,22 +27,6 @@
       "troy-diefantastischenvier",
       "cruisen-massivetne"
     ],
-    "pop": [
-      "runawaywithme-carlyraejepsen",
-      "myonlyvice-justice",
-      "thenightscoming-justice",
-      "free-postmalone",
-      "ilovemyself-leony"
-    ],
-    "heavy metal": [
-      "magnolia-silentplanet",
-      "lethaldose-thewordalive",
-      "supernova-riseofthenorthstar",
-      "inferno-inotherclimes",
-      "comfort-icesealedeyes",
-      "sheen-venues",
-      "hollowspine-accvsed"
-    ],
     "classic rock": [
       "duhastdenfarbfilmvergessen-ninahagen"
     ],
@@ -64,13 +46,49 @@
       "ichwillspass-markus",
       "monotonie-ideal",
       "anna-trio",
-      "berlin-ideal"
+      "berlin-ideal",
+      "verliebtverlobtverflixtnochmal-djherzbeat",
+      "idiot-stereoact",
+      "mammamia-julialindholm",
+      "ibiza-olafhenning",
+      "cordulagrn2020-diedraufgnger",
+      "sarperchtiamo-crystalrock",
+      "voyagevoyage-francinejordi",
+      "dieimmerlacht-kerstinott",
+      "supertrouper-julialindholm"
     ],
     "ndw": [
+      "sonderzugnachpankow-udolindenbergdaspanikorchester",
+      "fluss2010-rheingold",
       "wahnsinn-wolfgangpetry",
+      "ergehrtzumir-mariannerosenberg",
+      "wahnsinn-lollies",
+      "duhastdenfarbfilmvergessen-ninahagen",
+      "altwieeinbaum-puhdys",
+      "marlene-frankzander",
+      "marmorsteinundeisenbricht-drafideutscher",
       "westerland-dierzte",
+      "alohahejahe-deutscherschlager",
       "wenndudenkstdudenkstdanndenkstdunurdudenkst-julianewerding",
-      "freiheit-westernhagen"
+      "willstdumitmirgehn-daliahlavi",
+      "computerliebe-wolkenfngerundsternenreiter",
+      "hartwiemarmelade-extrabreit",
+      "blaueaugen-abstrzendebrieftauben",
+      "goldenerreiter-abstrzendebrieftauben",
+      "kleinetaschenlampebrenn-partysingers",
+      "detlev-wolkenfngerundsternenreiter",
+      "abundlos-wolkenfngerundsternenreiter",
+      "pogointogo-wolkenfngerundsternenreiter",
+      "rockmeamadeus-theeightgroup",
+      "schnsindwirsowieso-wolkenfngerundsternenreiter",
+      "pogointogo-karaokestarexplosion",
+      "dasstehtdirgut2010-rheingold",
+      "fanfanfantastisch-thedogcatmousesingers",
+      "majortom-thekaraokechannel",
+      "jeannycominghome-falco",
+      "hitrevuediepurelustamlebenbruttosozialproduktwolfganghassemanemarkbesuchensieeuropa-geiersturzflug",
+      "freiheit-westernhagen",
+      "schonok-dieanstalt"
     ],
     "new wave": [
       "hardenmyheart-maryjblige"
@@ -78,11 +96,47 @@
     "k-pop": [
       "popstar-cococlairclair"
     ],
-    "xmas": [
-      "calicochristmas-lanadelrey"
-    ],
     "70s": [
-      "dontstopmenow-queen"
+      "mamaloo-leshumphriessingers"
+    ],
+    "für kenner": [
+      "turnitonagain-genesis",
+      "oneofthesenights-eagles",
+      "newkidintown-eagles",
+      "lovesong-thecure",
+      "justlikeheaven-thecure",
+      "atmosphere-joydivision",
+      "temptation-neworder",
+      "thischarmingman-thesmiths",
+      "heavenknowsimmiserablenow-thesmiths",
+      "pleasepleasepleaseletmegetwhatiwant-thesmiths",
+      "howsoonisnow-thesmiths",
+      "dancinginthestreet-davidbowie",
+      "one-u2",
+      "pride-u2"
+    ],
+    "ballermann": [
+      "7snden-djbash",
+      "mamalaudaaa-almklausispecktakel",
+      "dieimmerlacht-apresski2017",
+      "frstenfeld-platzhirsch",
+      "frstenfeld-oktoberfest",
+      "trompetenecho-oktoberfest",
+      "tirol2026-djtzi",
+      "cordulagrn-tobee",
+      "diekindervonmalle-isiglckbiancahill",
+      "derwellermansong-buddy",
+      "derzughatkeinebremse-ingoohneflamingo"
+    ],
+    "partyhits": [
+      "verliebtverlobtverflixtnochmal-djherzbeat",
+      "idiot-stereoact",
+      "mammamia-julialindholm",
+      "ibiza-olafhenning"
+    ],
+    "50s": [
+      "tallahasseelassie-ameritzkaraokeentertainment",
+      "petergunn-rayanthonyhisorchestra"
     ]
   }
 }

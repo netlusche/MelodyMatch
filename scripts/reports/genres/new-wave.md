@@ -1,6 +1,6 @@
 # new wave — 357 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -122,24 +122,24 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 112 | Kim Wilde | You Came | 1988 | 638k | override | ✏️ |
 | 113 | Joy Division | Disorder (2019 Digital Master) | 1979 | 638k | override | ✏️ |
 | 114 | Alphaville | Sounds Like a Melody | 1984 | 637k | override | ⭐ ✏️ |
-| 115 | Bananarama | Venus | 1986 | 627k | override | ✏️ |
-| 116 | Al Corley | Square Rooms | 1984 | 625k | override | ✏️ |
-| 117 | Duran Duran | The Wild Boys | 1984 | 621k | override | ✏️ |
-| 118 | Depeche Mode | Just Can't Get Enough | 1981 | 615k | override | ✏️ |
-| 119 | Kraftwerk | The Model | 1978 | 614k | override | ✏️ |
-| 120 | Fine Young Cannibals | Johnny Come Home | 1985 | 610k | override | ✏️ |
-| 121 | Robert Palmer | Every Kinda People | 1978 | 610k | override | ✏️ |
-| 122 | Frankie Goes to Hollywood | Relax (Come Fighting) | 1983 | 608k | override | ✏️ |
-| 123 | Siouxsie and The Banshees | Cities In Dust | 1985 | 607k | override | ✏️ |
-| 124 | Gary Numan | Cars | 1979 | 604k | override | ✏️ |
-| 125 | The Stranglers | Always the Sun | 1986 | 603k | override | ✏️ |
-| 126 | New Order | Age of Consent | 1983 | 601k | override | ✏️ |
-| 127 | The Motors | Airport | 1978 | 599k | musicbrainz |  |
-| 128 | Men at Work | Overkill | 1982 | 599k | musicbrainz |  |
-| 129 | Les Rita Mitsouko | Singing in the Shower | 1988 | 598k | musicbrainz |  |
-| 130 | Lebanon Hanover | Gallowdance | 2013 | 596k | musicbrainz |  |
-| 131 | The Church | Under the Milky Way | 1988 | 596k | musicbrainz |  |
-| 132 | Icehouse | Hey, Little Girl | 1982 | 596k | musicbrainz |  |
+| 115 | Icehouse | Hey, Little Girl | 1982 | 631k | musicbrainz |  |
+| 116 | Bananarama | Venus | 1986 | 627k | override | ✏️ |
+| 117 | Al Corley | Square Rooms | 1984 | 625k | override | ✏️ |
+| 118 | Duran Duran | The Wild Boys | 1984 | 621k | override | ✏️ |
+| 119 | Depeche Mode | Just Can't Get Enough | 1981 | 615k | override | ✏️ |
+| 120 | Kraftwerk | The Model | 1978 | 614k | override | ✏️ |
+| 121 | Fine Young Cannibals | Johnny Come Home | 1985 | 610k | override | ✏️ |
+| 122 | Robert Palmer | Every Kinda People | 1978 | 610k | override | ✏️ |
+| 123 | Frankie Goes to Hollywood | Relax (Come Fighting) | 1983 | 608k | override | ✏️ |
+| 124 | Siouxsie and The Banshees | Cities In Dust | 1985 | 607k | override | ✏️ |
+| 125 | Gary Numan | Cars | 1979 | 604k | override | ✏️ |
+| 126 | The Stranglers | Always the Sun | 1986 | 603k | override | ✏️ |
+| 127 | New Order | Age of Consent | 1983 | 601k | override | ✏️ |
+| 128 | The Motors | Airport | 1978 | 599k | musicbrainz |  |
+| 129 | Men at Work | Overkill | 1982 | 599k | musicbrainz |  |
+| 130 | Les Rita Mitsouko | Singing in the Shower | 1988 | 598k | musicbrainz |  |
+| 131 | Lebanon Hanover | Gallowdance | 2013 | 596k | musicbrainz |  |
+| 132 | The Church | Under the Milky Way | 1988 | 596k | musicbrainz |  |
 | 133 | Martha and the Muffins | Echo Beach | 1980 | 595k | override | ✏️ |
 | 134 | a-ha | The Living Daylights | 1987 | 589k | musicbrainz |  |
 | 135 | New Order | Temptation | 1982 | 589k | musicbrainz |  |
@@ -337,31 +337,31 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 327 | Lords Of The New Church | Open Your Eyes | 1982 | 150k | musicbrainz |  |
 | 328 | Bush Tetras | Too Many Creeps | 1980 | 148k | musicbrainz |  |
 | 329 | Covenant | Dies Irae | 2016 | 143k | musicbrainz |  |
-| 330 | The Wake | Talk About the Past | 1991 | 140k | musicbrainz |  |
-| 331 | Haunt Me | Surrender to the Night | 2021 | 131k | musicbrainz |  |
-| 332 | Fad Gadget | Back to Nature | 1979 | 129k | musicbrainz | ⚠️ |
-| 333 | Plastique Noir | Shadowrun | 2008 | 126k | musicbrainz |  |
-| 334 | In Death It Ends | We All Die | 2012 | 125k | musicbrainz |  |
+| 330 | Haunt Me | Surrender to the Night | 2021 | 131k | musicbrainz |  |
+| 331 | Fad Gadget | Back to Nature | 1979 | 129k | musicbrainz | ⚠️ |
+| 332 | Plastique Noir | Shadowrun | 2008 | 126k | musicbrainz |  |
+| 333 | In Death It Ends | We All Die | 2012 | 125k | musicbrainz |  |
+| 334 | The Wake | Talk About the Past | 1991 | 104k | musicbrainz |  |
 | 335 | Spear of Destiny | Liberator | 1984 | 98k | musicbrainz | ⚠️ |
 | 336 | The Flaming Lips | Everything's Explodin' | 1987 | 97k | musicbrainz |  |
 | 337 | Spear of Destiny | Mickey | 1985 | 94k | musicbrainz |  |
-| 338 | Fields of the Nephilim | Blue Water | 1987 | 92k | musicbrainz |  |
-| 339 | This Cold Night | Holding On | 2016 | 91k | musicbrainz |  |
-| 340 | Theatre of Hate | Original Sin | 1980 | 77k | musicbrainz | ⚠️ |
-| 341 | Peter Murphy | The Light Pours Out of Me | 1985 | 72k | musicbrainz |  |
-| 342 | Gang of Four | I Love a Man in a Uniform | 1982 | 71k | musicbrainz |  |
-| 343 | Then Comes Silence | Judgement Day | 2026 | 70k | musicbrainz |  |
-| 344 | Fields of the Nephilim | Moonchild | 1988 | 70k | musicbrainz | ⭐ |
-| 345 | Corpus Delicti | …Of All Desperations | 1994 | 63k | musicbrainz |  |
-| 346 | James | Charlie Dance | 1988 | 55k | musicbrainz |  |
-| 347 | Magazine | A Song From Under The Floorboards | 1980 | 55k | musicbrainz |  |
-| 348 | Solitary Experiments | Miracle | 2002 | 52k | musicbrainz |  |
-| 349 | Diary of Dreams | King of Nowhere | 2009 | 50k | musicbrainz |  |
-| 350 | New Order | Krafty | 2005 | 49k | override | ⭐ ✏️ |
-| 351 | The Teardrop Explodes | Colours Fly Away | 1981 | 47k | musicbrainz |  |
-| 352 | Heimberg | Bury My Soul | 2025 | 42k | musicbrainz |  |
-| 353 | Public Image Limited | Albatross | 1979 | 41k | itunes | ⚠️ |
-| 354 | Theatre of Hate | Legion - Original | 2006 | 40k | deezer | ⚠️ |
-| 355 | Heimberg | Carved | 2025 | 39k | musicbrainz |  |
+| 338 | This Cold Night | Holding On | 2016 | 91k | musicbrainz |  |
+| 339 | Theatre of Hate | Original Sin | 1980 | 77k | musicbrainz | ⚠️ |
+| 340 | Peter Murphy | The Light Pours Out of Me | 1985 | 72k | musicbrainz |  |
+| 341 | Gang of Four | I Love a Man in a Uniform | 1982 | 71k | musicbrainz |  |
+| 342 | Then Comes Silence | Judgement Day | 2026 | 70k | musicbrainz |  |
+| 343 | Fields of the Nephilim | Moonchild | 1988 | 70k | musicbrainz | ⭐ |
+| 344 | Fields of the Nephilim | Blue Water | 1987 | 62k | musicbrainz |  |
+| 345 | James | Charlie Dance | 1988 | 55k | musicbrainz |  |
+| 346 | Magazine | A Song From Under The Floorboards | 1980 | 55k | musicbrainz |  |
+| 347 | Solitary Experiments | Miracle | 2002 | 52k | musicbrainz |  |
+| 348 | Diary of Dreams | King of Nowhere | 2009 | 50k | musicbrainz |  |
+| 349 | New Order | Krafty | 2005 | 49k | override | ⭐ ✏️ |
+| 350 | The Teardrop Explodes | Colours Fly Away | 1981 | 47k | musicbrainz |  |
+| 351 | Heimberg | Bury My Soul | 2025 | 42k | musicbrainz |  |
+| 352 | Public Image Limited | Albatross | 1979 | 41k | itunes | ⚠️ |
+| 353 | Theatre of Hate | Legion - Original | 2006 | 40k | deezer | ⚠️ |
+| 354 | Heimberg | Carved | 2025 | 39k | musicbrainz |  |
+| 355 | Corpus Delicti | …Of All Desperations | 1994 | 31k | musicbrainz |  |
 | 356 | Diary of Dreams | Kindrom | 2004 | 28k | musicbrainz |  |
 | 357 | Platinum Blonde | Not in Love | 1983 | 22k | musicbrainz | ⚠️ |

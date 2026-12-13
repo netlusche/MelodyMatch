@@ -1,6 +1,6 @@
 # xmas — 319 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -32,37 +32,37 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 22 | Ava Max | 1 Wish | 2024 | 928k | override | ✏️ |
 | 23 | Lana Del Rey | Calico Christmas | 2026 | 925k | override | ✏️ |
 | 24 | Paul McCartney | Wonderful Christmastime | 1979 | 925k | override | ✏️ |
-| 25 | Elton John | Step Into Christmas | 1973 | 916k | override | ✏️ |
-| 26 | Darlene Love | Christmas (Baby Please Come Home) | 1963 | 915k | override | ✏️ |
-| 27 | Jonas Brothers | Like It's Christmas | 2019 | 912k | override | ✏️ |
-| 28 | Kylie Minogue | Santa Baby | 2000 | 906k | override | ✏️ |
-| 29 | Charlie Puth | December 25th | 2024 | 905k | override | ✏️ |
-| 30 | Sabrina Carpenter | A Nonsense Christmas | 2022 | 900k | override | ✏️ |
-| 31 | Leona Lewis | One More Sleep | 2013 | 897k | override | ✏️ |
-| 32 | José Feliciano | Feliz Navidad | 1970 | 895k | override | ✏️ |
-| 33 | Gene Autry | Rudolph the Red-Nosed Reindeer | 1949 | 892k | override | ✏️ |
-| 34 | Britney Spears | My Only Wish (This Year) | 2000 | 886k | override | ✏️ |
-| 35 | Jackson 5 | I Saw Mommy Kissing Santa Claus | 1970 | 882k | override | ✏️ |
-| 36 | Jackson 5 | Santa Claus Is Coming To Town | 1970 | 875k | override | ✏️ |
-| 37 | Shakin' Stevens | Merry Christmas Everyone | 1985 | 873k | override | ✏️ |
-| 38 | Donny Hathaway | This Christmas | 1970 | 867k | override | ✏️ |
-| 39 | Perry Como | (There's No Place Like) Home for the Holidays (1959 Version) | 1954 | 862k | override | ✏️ |
-| 40 | Robbie Williams | Santa Baby (feat. Helene Fischer) | 2019 | 859k | override | ✏️ |
-| 41 | Ed Sheeran | Under the Tree (from “That Christmas”) | 2024 | 858k | override | ✏️ |
-| 42 | Alessia Cara | Make It To Christmas | 2019 | 855k | override | ✏️ |
-| 43 | Eartha Kitt | Santa Baby (with Henri René & His Orchestra) | 1953 | 855k | override | ✏️ |
-| 44 | Wizzard | I Wish It Could Be Christmas Everyday | 1973 | 853k | override | ✏️ |
-| 45 | Bobby Helms | Jingle Bell Rock | 1957 | 852k | override | ✏️ |
-| 46 | Sabrina Carpenter | white xmas | 2023 | 852k | override | ✏️ |
-| 47 | Andy Williams | It's the Most Wonderful Time of the Year | 1963 | 850k | override | ✏️ |
-| 48 | The Beach Boys | Little Saint Nick | 1963 | 848k | override | ✏️ |
-| 49 | Steve Lawrence | Sleigh Ride | 1965 | 848k | musicbrainz |  |
-| 50 | The Glenn Miller Orchestra | Winter Wonderland | 1991 | 845k | musicbrainz |  |
-| 51 | Sam Fender | You Can't Always Get What You Want | 2026 | 844k | override | ✏️ |
-| 52 | Louis Armstrong | What A Wonderful World | 1967 | 843k | override | ✏️ |
-| 53 | Bing Crosby | It's Beginning To Look A Lot Like Christmas | 1951 | 842k | override | ✏️ |
-| 54 | Melanie Thornton | Wonderful Dream | 2001 | 840k | override | ✏️ |
-| 55 | John Legend | What Christmas Means to Me (feat. Stevie Wonder) | 2018 | 837k | override | ✏️ |
+| 25 | Robbie Williams | Santa Baby (feat. Helene Fischer) | 2019 | 921k | override | ✏️ |
+| 26 | Elton John | Step Into Christmas | 1973 | 916k | override | ✏️ |
+| 27 | Darlene Love | Christmas (Baby Please Come Home) | 1963 | 915k | override | ✏️ |
+| 28 | Jonas Brothers | Like It's Christmas | 2019 | 912k | override | ✏️ |
+| 29 | Kylie Minogue | Santa Baby | 2000 | 906k | override | ✏️ |
+| 30 | Charlie Puth | December 25th | 2024 | 905k | override | ✏️ |
+| 31 | Sabrina Carpenter | A Nonsense Christmas | 2022 | 900k | override | ✏️ |
+| 32 | Leona Lewis | One More Sleep | 2013 | 897k | override | ✏️ |
+| 33 | José Feliciano | Feliz Navidad | 1970 | 895k | override | ✏️ |
+| 34 | Gene Autry | Rudolph the Red-Nosed Reindeer | 1949 | 892k | override | ✏️ |
+| 35 | John Legend | What Christmas Means to Me (feat. Stevie Wonder) | 2018 | 891k | override | ✏️ |
+| 36 | Britney Spears | My Only Wish (This Year) | 2000 | 886k | override | ✏️ |
+| 37 | Jackson 5 | I Saw Mommy Kissing Santa Claus | 1970 | 882k | override | ✏️ |
+| 38 | Jackson 5 | Santa Claus Is Coming To Town | 1970 | 875k | override | ✏️ |
+| 39 | Shakin' Stevens | Merry Christmas Everyone | 1985 | 873k | override | ✏️ |
+| 40 | Donny Hathaway | This Christmas | 1970 | 867k | override | ✏️ |
+| 41 | Perry Como | (There's No Place Like) Home for the Holidays (1959 Version) | 1954 | 862k | override | ✏️ |
+| 42 | Ed Sheeran | Under the Tree (from “That Christmas”) | 2024 | 858k | override | ✏️ |
+| 43 | Alessia Cara | Make It To Christmas | 2019 | 855k | override | ✏️ |
+| 44 | Eartha Kitt | Santa Baby (with Henri René & His Orchestra) | 1953 | 855k | override | ✏️ |
+| 45 | Wizzard | I Wish It Could Be Christmas Everyday | 1973 | 853k | override | ✏️ |
+| 46 | Bobby Helms | Jingle Bell Rock | 1957 | 852k | override | ✏️ |
+| 47 | Sabrina Carpenter | white xmas | 2023 | 852k | override | ✏️ |
+| 48 | Andy Williams | It's the Most Wonderful Time of the Year | 1963 | 850k | override | ✏️ |
+| 49 | The Beach Boys | Little Saint Nick | 1963 | 848k | override | ✏️ |
+| 50 | Steve Lawrence | Sleigh Ride | 1965 | 848k | musicbrainz |  |
+| 51 | The Glenn Miller Orchestra | Winter Wonderland | 1991 | 845k | musicbrainz |  |
+| 52 | Sam Fender | You Can't Always Get What You Want | 2026 | 844k | override | ✏️ |
+| 53 | Louis Armstrong | What A Wonderful World | 1967 | 843k | override | ✏️ |
+| 54 | Bing Crosby | It's Beginning To Look A Lot Like Christmas | 1951 | 842k | override | ✏️ |
+| 55 | Melanie Thornton | Wonderful Dream | 2001 | 840k | override | ✏️ |
 | 56 | Gwen Stefani | You Make It Feel Like Christmas | 2017 | 828k | override | ✏️ |
 | 57 | Griff | Love Is A Compass (Disney supporting Make-A-Wish) | 2020 | 827k | override | ✏️ |
 | 58 | Bleachers | Merry Christmas, Please Don't Call | 2024 | 825k | override | ✏️ |
@@ -96,82 +96,82 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 86 | Nancy Wilson | The Christmas Waltz | 1967 | 769k | musicbrainz | ⚠️ |
 | 87 | Bruce Springsteen | Santa Claus Is Comin' to Town | 1980 | 763k | musicbrainz |  |
 | 88 | Katy Perry | Cozy Little Christmas | 2018 | 751k | override | ✏️ |
-| 89 | The Pogues | Fairytale of New York | 1987 | 750k | override | ✏️ |
-| 90 | Lionel Hampton | Boogie Woogie Santa Claus | 1950 | 747k | override | ✏️ |
-| 91 | OneRepublic | Dear Santa | 2023 | 747k | override | ✏️ |
-| 92 | Isaak | Silent Night | 2017 | 746k | musicbrainz |  |
-| 93 | Idina Menzel | Baby It's Cold Outside (with Michael Bublé) | 2014 | 746k | override | ✏️ |
-| 94 | Joy Denalane | Christmas (Baby Please Come Home) | 2026 | 741k | override | ✏️ |
-| 95 | The Ronettes | Frosty the Snowman | 1963 | 739k | override | ✏️ |
-| 96 | Michael Jackson | Little Christmas Tree | 1973 | 739k | override | ✏️ |
-| 97 | Percy Faith and his Orchestra | O Come, All Ye Faithful - Adeste Fideles | 1954 | 737k | override | ✏️ |
-| 98 | Meghan Trainor | I'll Be Home | 2014 | 730k | override | ✏️ |
-| 99 | Andy Williams | White Christmas | 1963 | 728k | override | ✏️ |
-| 100 | Revelle | weihnachten mit dir (feat. Wilhelmine) | 2025 | 728k | override | ✏️ |
-| 101 | SOPHIA | Ein bisschen Weihnachten | 2025 | 728k | override | ✏️ |
-| 102 | Katy Perry | All You Need Is Love | 2021 | 727k | override | ✏️ |
-| 103 | The Supremes | Silver Bells | 1965 | 725k | override | ✏️ |
-| 104 | Eydie Gorme | Have Yourself A Merry Little Christmas | 2002 | 724k | override | ✏️ |
-| 105 | Sabrina Carpenter | buy me presents | 2023 | 724k | override | ✏️ |
-| 106 | The Glenn Miller Orchestra | We Wish You a Merry Christmas | 1990 | 722k | override | ✏️ |
-| 107 | Liam Payne | Naughty List | 2020 | 720k | override | ✏️ |
-| 108 | Nat King Cole Trio | All I Want For Christmas | 1954 | 718k | override | ✏️ |
-| 109 | Frankie Valli & The Four Seasons | The Carol of the Bells | 1983 | 716k | override | ✏️ |
-| 110 | Bon Jovi | Christmas Isn’t Christmas | 2023 | 715k | override | ✏️ |
-| 111 | Pentatonix | Kid On Christmas (feat. Meghan Trainor) | 2022 | 713k | override | ✏️ |
-| 112 | Ray Conniff | The Twelve Days of Christmas | 1962 | 711k | override | ✏️ |
-| 113 | Christina Aguilera | Have Yourself a Merry Little Christmas | 2000 | 711k | override | ✏️ |
-| 114 | Wincent Weiss | Jeden Tag Weihnachten | 2024 | 711k | override | ✏️ |
-| 115 | Meghan Trainor | Rockin' Around The Christmas Tree | 2021 | 710k | override | ✏️ |
-| 116 | Patricia Kelly | Christmas With You | 2023 | 710k | override | ✏️ |
-| 117 | Smokey Robinson & The Miracles | I Believe In Christmas Eve | 1970 | 710k | override | ✏️ |
-| 118 | *NSYNC | Merry Christmas, Happy Holidays | 1998 | 709k | override | ✏️ |
-| 119 | Frank Sinatra | Mistletoe And Holly | 1957 | 708k | override | ✏️ |
-| 120 | Train | Shake Up Christmas (Xmas Anthem) | 2010 | 704k | override | ✏️ |
-| 121 | Bing Crosby | The Little Drummer Boy | 1962 | 704k | override | ✏️ |
-| 122 | Rea Garvey | Happy Christmas | 2025 | 703k | override | ✏️ |
-| 123 | Andrea Bocelli | White Christmas | 2009 | 702k | override | ✏️ |
-| 124 | Ella Fitzgerald | Jingle Bells - [HD Digitally Re-Mastered 2011] | 1960 | 702k | override | ✏️ |
-| 125 | The Andrews Sisters with Orchestra | Christmas Island | 1946 | 702k | override | ✏️ |
-| 126 | Glen Campbell | It Must Be Getting Close To Christmas | 1968 | 698k | override | ✏️ |
-| 127 | Whitney Houston | The First Noël | 2003 | 698k | override | ✏️ |
-| 128 | Kelly Clarkson | Christmas Eve | 2017 | 696k | override | ✏️ |
-| 129 | BTS | Butter | 2021 | 695k | override | ✏️ |
-| 130 | Darren Criss | (Everybody’s Waitin’ For) The Man With The Bag | 2021 | 694k | override | ✏️ |
-| 131 | Mimi Webb | Back Home For Christmas | 2023 | 694k | override | ✏️ |
-| 132 | Dasha | Driving Home for Christmas | 2024 | 692k | override | ✏️ |
-| 133 | Dean Martin | I've Got My Love To Keep Me Warm | 1959 | 691k | override | ✏️ |
-| 134 | Picture This | Ho Ho Home | 2025 | 687k | override | ✏️ |
-| 135 | The Crystals | Santa Claus Is Coming to Town | 1963 | 686k | override | ✏️ |
-| 136 | Carly Rae Jepsen | Last Christmas | 2015 | 686k | override | ✏️ |
-| 137 | Bryan Adams | Christmas Time | 1985 | 684k | override | ✏️ |
-| 138 | Johnny Mathis | Do You Hear What I Hear? | 1969 | 680k | override | ✏️ |
-| 139 | Liberace | O Holy Night | 1981 | 680k | musicbrainz |  |
-| 140 | Audrey Hannah | It's December | 1999 | 679k | musicbrainz | ⚠️ |
-| 141 | Ariana Grande | Winter Things | 2015 | 679k | override | ✏️ |
-| 142 | Lauren Spencer Smith | Broke Christmas | 2023 | 678k | override | ✏️ |
-| 143 | Vanessa Mai | Schneemann | 2024 | 677k | override | ✏️ |
-| 144 | Leony | Home to Me | 2025 | 677k | override | ✏️ |
-| 145 | John Legend | You Deserve It All | 2021 | 677k | override | ✏️ |
-| 146 | Helene Fischer | Rudolph The Red-Nosed Reindeer | 2015 | 676k | override | ✏️ |
-| 147 | Kakkmaddafakka | Christmas Miracle | 2024 | 675k | itunes |  |
-| 148 | Solomon Burke | Presents for Christmas | 1966 | 674k | override | ✏️ |
-| 149 | Tony Bennett | Winter Wonderland | 1968 | 669k | override | ✏️ |
-| 150 | The BossHoss | It's Christmas Again | 2024 | 668k | musicbrainz |  |
-| 151 | Lukas Graham | HERE (For Christmas) | 2019 | 668k | override | ✏️ |
-| 152 | aespa | Jingle Bell Rock | 2023 | 663k | override | ✏️ |
-| 153 | Twenty One Pilots | Christmas Saves The Year | 2020 | 658k | override | ✏️ |
-| 154 | Stevie Wonder | One Little Christmas Tree | 1967 | 657k | override | ✏️ |
-| 155 | Lou Rawls | Christmas Is | 1967 | 657k | override | ✏️ |
-| 156 | Bing Crosby | Santa Claus Is Coming to Town | 1987 | 657k | musicbrainz | ⚠️ |
-| 157 | Ramones | Merry Christmas (I Don't Want to Fight Tonight) | 1989 | 655k | musicbrainz |  |
-| 158 | The Beach Boys | We Three Kings Of Orient Are | 1964 | 655k | override | ✏️ |
-| 159 | LISA | Moonlit Floor | 2024 | 655k | override | ✏️ |
-| 160 | Cher | Christmas (Baby, Please Come Home) [with Darlene Love] | 1965 | 654k | override | ✏️ |
-| 161 | Sam Smith | Night Before Christmas | 2020 | 650k | override | ✏️ |
-| 162 | Backstreet Boys | Christmas Time | 1996 | 650k | override | ✏️ |
-| 163 | Cher | What Christmas Means To Me (with Stevie Wonder) | 2023 | 650k | override | ✏️ |
-| 164 | Isaac Hayes | The Mistletoe And Me | 1970 | 650k | override | ✏️ |
+| 89 | *NSYNC | Merry Christmas, Happy Holidays | 1998 | 751k | override | ✏️ |
+| 90 | The Pogues | Fairytale of New York | 1987 | 750k | override | ✏️ |
+| 91 | Lionel Hampton | Boogie Woogie Santa Claus | 1950 | 747k | override | ✏️ |
+| 92 | OneRepublic | Dear Santa | 2023 | 747k | override | ✏️ |
+| 93 | Isaak | Silent Night | 2017 | 746k | musicbrainz |  |
+| 94 | Idina Menzel | Baby It's Cold Outside (with Michael Bublé) | 2014 | 746k | override | ✏️ |
+| 95 | Joy Denalane | Christmas (Baby Please Come Home) | 2026 | 741k | override | ✏️ |
+| 96 | The Ronettes | Frosty the Snowman | 1963 | 739k | override | ✏️ |
+| 97 | Michael Jackson | Little Christmas Tree | 1973 | 739k | override | ✏️ |
+| 98 | Percy Faith and his Orchestra | O Come, All Ye Faithful - Adeste Fideles | 1954 | 737k | override | ✏️ |
+| 99 | Meghan Trainor | I'll Be Home | 2014 | 730k | override | ✏️ |
+| 100 | Andy Williams | White Christmas | 1963 | 728k | override | ✏️ |
+| 101 | Revelle | weihnachten mit dir (feat. Wilhelmine) | 2025 | 728k | override | ✏️ |
+| 102 | SOPHIA | Ein bisschen Weihnachten | 2025 | 728k | override | ✏️ |
+| 103 | Katy Perry | All You Need Is Love | 2021 | 727k | override | ✏️ |
+| 104 | The Supremes | Silver Bells | 1965 | 725k | override | ✏️ |
+| 105 | Eydie Gorme | Have Yourself A Merry Little Christmas | 2002 | 724k | override | ✏️ |
+| 106 | Bryan Adams | Christmas Time | 1985 | 724k | override | ✏️ |
+| 107 | Sabrina Carpenter | buy me presents | 2023 | 724k | override | ✏️ |
+| 108 | The Glenn Miller Orchestra | We Wish You a Merry Christmas | 1990 | 722k | override | ✏️ |
+| 109 | Liam Payne | Naughty List | 2020 | 720k | override | ✏️ |
+| 110 | Isaac Hayes | The Mistletoe And Me | 1970 | 719k | override | ✏️ |
+| 111 | Nat King Cole Trio | All I Want For Christmas | 1954 | 718k | override | ✏️ |
+| 112 | Frankie Valli & The Four Seasons | The Carol of the Bells | 1983 | 716k | override | ✏️ |
+| 113 | Bon Jovi | Christmas Isn’t Christmas | 2023 | 715k | override | ✏️ |
+| 114 | Pentatonix | Kid On Christmas (feat. Meghan Trainor) | 2022 | 713k | override | ✏️ |
+| 115 | Ray Conniff | The Twelve Days of Christmas | 1962 | 711k | override | ✏️ |
+| 116 | Christina Aguilera | Have Yourself a Merry Little Christmas | 2000 | 711k | override | ✏️ |
+| 117 | Wincent Weiss | Jeden Tag Weihnachten | 2024 | 711k | override | ✏️ |
+| 118 | Meghan Trainor | Rockin' Around The Christmas Tree | 2021 | 710k | override | ✏️ |
+| 119 | Patricia Kelly | Christmas With You | 2023 | 710k | override | ✏️ |
+| 120 | Smokey Robinson & The Miracles | I Believe In Christmas Eve | 1970 | 710k | override | ✏️ |
+| 121 | Frank Sinatra | Mistletoe And Holly | 1957 | 708k | override | ✏️ |
+| 122 | LISA | Moonlit Floor | 2024 | 705k | override | ✏️ |
+| 123 | Train | Shake Up Christmas (Xmas Anthem) | 2010 | 704k | override | ✏️ |
+| 124 | Bing Crosby | The Little Drummer Boy | 1962 | 704k | override | ✏️ |
+| 125 | Rea Garvey | Happy Christmas | 2025 | 703k | override | ✏️ |
+| 126 | Andrea Bocelli | White Christmas | 2009 | 702k | override | ✏️ |
+| 127 | Ella Fitzgerald | Jingle Bells - [HD Digitally Re-Mastered 2011] | 1960 | 702k | override | ✏️ |
+| 128 | The Andrews Sisters with Orchestra | Christmas Island | 1946 | 702k | override | ✏️ |
+| 129 | Glen Campbell | It Must Be Getting Close To Christmas | 1968 | 698k | override | ✏️ |
+| 130 | Whitney Houston | The First Noël | 2003 | 698k | override | ✏️ |
+| 131 | Kelly Clarkson | Christmas Eve | 2017 | 696k | override | ✏️ |
+| 132 | BTS | Butter | 2021 | 695k | override | ✏️ |
+| 133 | Darren Criss | (Everybody’s Waitin’ For) The Man With The Bag | 2021 | 694k | override | ✏️ |
+| 134 | Mimi Webb | Back Home For Christmas | 2023 | 694k | override | ✏️ |
+| 135 | Dasha | Driving Home for Christmas | 2024 | 692k | override | ✏️ |
+| 136 | Dean Martin | I've Got My Love To Keep Me Warm | 1959 | 691k | override | ✏️ |
+| 137 | Picture This | Ho Ho Home | 2025 | 687k | override | ✏️ |
+| 138 | The Crystals | Santa Claus Is Coming to Town | 1963 | 686k | override | ✏️ |
+| 139 | Carly Rae Jepsen | Last Christmas | 2015 | 686k | override | ✏️ |
+| 140 | Johnny Mathis | Do You Hear What I Hear? | 1969 | 680k | override | ✏️ |
+| 141 | Liberace | O Holy Night | 1981 | 680k | musicbrainz |  |
+| 142 | Audrey Hannah | It's December | 1999 | 679k | musicbrainz | ⚠️ |
+| 143 | Ariana Grande | Winter Things | 2015 | 679k | override | ✏️ |
+| 144 | Lauren Spencer Smith | Broke Christmas | 2023 | 678k | override | ✏️ |
+| 145 | Vanessa Mai | Schneemann | 2024 | 677k | override | ✏️ |
+| 146 | Leony | Home to Me | 2025 | 677k | override | ✏️ |
+| 147 | John Legend | You Deserve It All | 2021 | 677k | override | ✏️ |
+| 148 | Helene Fischer | Rudolph The Red-Nosed Reindeer | 2015 | 676k | override | ✏️ |
+| 149 | Kakkmaddafakka | Christmas Miracle | 2024 | 675k | itunes |  |
+| 150 | Solomon Burke | Presents for Christmas | 1966 | 674k | override | ✏️ |
+| 151 | Tony Bennett | Winter Wonderland | 1968 | 669k | override | ✏️ |
+| 152 | The BossHoss | It's Christmas Again | 2024 | 668k | musicbrainz |  |
+| 153 | Lukas Graham | HERE (For Christmas) | 2019 | 668k | override | ✏️ |
+| 154 | aespa | Jingle Bell Rock | 2023 | 663k | override | ✏️ |
+| 155 | Twenty One Pilots | Christmas Saves The Year | 2020 | 658k | override | ✏️ |
+| 156 | Stevie Wonder | One Little Christmas Tree | 1967 | 657k | override | ✏️ |
+| 157 | Lou Rawls | Christmas Is | 1967 | 657k | override | ✏️ |
+| 158 | Bing Crosby | Santa Claus Is Coming to Town | 1987 | 657k | musicbrainz | ⚠️ |
+| 159 | Ramones | Merry Christmas (I Don't Want to Fight Tonight) | 1989 | 655k | musicbrainz |  |
+| 160 | The Beach Boys | We Three Kings Of Orient Are | 1964 | 655k | override | ✏️ |
+| 161 | Cher | Christmas (Baby, Please Come Home) [with Darlene Love] | 1965 | 654k | override | ✏️ |
+| 162 | Sam Smith | Night Before Christmas | 2020 | 650k | override | ✏️ |
+| 163 | Backstreet Boys | Christmas Time | 1996 | 650k | override | ✏️ |
+| 164 | Cher | What Christmas Means To Me (with Stevie Wonder) | 2023 | 650k | override | ✏️ |
 | 165 | James Brown | Let's Make Christmas Mean Something This Year | 1966 | 649k | override | ✏️ |
 | 166 | The Andrews Sisters with Orchestra | Merry Christmas Polka | 2016 | 648k | deezer | ⚠️ |
 | 167 | KATI K | Oh Weihnacht | 2026 | 648k | override | ✏️ |
@@ -210,78 +210,78 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 200 | Steve Lawrence | That Holiday Feeling | 1970 | 610k | override | ✏️ |
 | 201 | Jackson 5 | Give Love On Christmas Day | 1970 | 610k | musicbrainz |  |
 | 202 | Ray Anthony | A Marshmallow World | 2005 | 609k | musicbrainz |  |
-| 203 | The Beach Boys | Frosty The Snowman | 1964 | 608k | override | ✏️ |
-| 204 | Tom Jones | Baby It's Cold Outside | 1999 | 607k | override | ✏️ |
-| 205 | Sarah Connor | Ring Out The Bells | 2022 | 607k | override | ✏️ |
-| 206 | Raye | O Holy Night | 2024 | 606k | override | ✏️ |
-| 207 | Simple Plan | Christmas Every Day | 2016 | 605k | musicbrainz |  |
-| 208 | Doris Day | Snowfall | 1964 | 605k | override | ✏️ |
-| 209 | Jimmy Fallon | It Was A… (Masked Christmas) | 2021 | 604k | override | ✏️ |
-| 210 | Ella Fitzgerald & Bing Crosby | Jingle Bells | 1977 | 603k | itunes | ⚠️ |
-| 211 | Olivia Holt | Christmas (Baby Please Come Home) | 2017 | 603k | musicbrainz |  |
-| 212 | Green Day | Xmas Time of the Year | 2016 | 602k | musicbrainz |  |
-| 213 | Jason Derulo | Closer To Christmas | 2023 | 601k | override | ✏️ |
-| 214 | Nancy Wilson | That's What I Want For Christmas | 1963 | 600k | musicbrainz | ⚠️ |
-| 215 | Robbie Williams | Bad Sharon (feat. Tyson Fury) | 2019 | 597k | itunes |  |
-| 216 | The New Christy Minstrels | Here We Come A-Caroling | 1967 | 597k | override | ✏️ |
-| 217 | Bob B. Soxx and the Blue Jeans | The Bells of St. Mary | 1963 | 596k | musicbrainz |  |
-| 218 | Cassandra Steen | This Christmas | 2020 | 596k | musicbrainz |  |
-| 219 | Joss Stone | What Christmas Means to Me | 2022 | 595k | musicbrainz |  |
-| 220 | Jon Bon Jovi | Please Come Home For Christmas | 1992 | 595k | musicbrainz |  |
-| 221 | Harry Simeone Chorale | Christmas Tree | 1965 | 593k | musicbrainz |  |
-| 222 | The Goo Goo Dolls | Christmas All Over Again | 2020 | 591k | itunes | ⚠️ |
-| 223 | Gregory Porter | Everything's Not Lost  (Deezer Sessions) | 2023 | 587k | deezer | ⚠️ |
-| 224 | Ray Conniff | O Tannenbaum | 1965 | 587k | musicbrainz |  |
-| 225 | Jessica Simpson | It's Christmas Time Again | 2004 | 587k | musicbrainz |  |
-| 226 | Pentatonix | Christmastime Is Finally Here | 2024 | 586k | musicbrainz |  |
-| 227 | Justin Bieber | Rockin' Around The Christmas Tree | 2020 | 586k | musicbrainz |  |
-| 228 | The Glenn Miller Orchestra | Good King Wenceslas | 1993 | 585k | musicbrainz |  |
-| 229 | Glen Campbell | Christmas Day | 1968 | 583k | musicbrainz |  |
-| 230 | Dido | Christmas Day | 2000 | 583k | musicbrainz |  |
-| 231 | The Temptations | My Christmas Tree | 1970 | 582k | musicbrainz |  |
-| 232 | The Beach Boys | The Man With All The Toys | 1964 | 581k | musicbrainz |  |
-| 233 | Isaac Hayes | Winter Snow | 1970 | 578k | musicbrainz |  |
+| 203 | Isaac Hayes | Winter Snow | 1970 | 609k | musicbrainz |  |
+| 204 | The Beach Boys | Frosty The Snowman | 1964 | 608k | override | ✏️ |
+| 205 | Tom Jones | Baby It's Cold Outside | 1999 | 607k | override | ✏️ |
+| 206 | Sarah Connor | Ring Out The Bells | 2022 | 607k | override | ✏️ |
+| 207 | Raye | O Holy Night | 2024 | 606k | override | ✏️ |
+| 208 | Simple Plan | Christmas Every Day | 2016 | 605k | musicbrainz |  |
+| 209 | Doris Day | Snowfall | 1964 | 605k | override | ✏️ |
+| 210 | Jimmy Fallon | It Was A… (Masked Christmas) | 2021 | 604k | override | ✏️ |
+| 211 | Ella Fitzgerald & Bing Crosby | Jingle Bells | 1977 | 603k | itunes | ⚠️ |
+| 212 | Olivia Holt | Christmas (Baby Please Come Home) | 2017 | 603k | musicbrainz |  |
+| 213 | Green Day | Xmas Time of the Year | 2016 | 602k | musicbrainz |  |
+| 214 | Jason Derulo | Closer To Christmas | 2023 | 601k | override | ✏️ |
+| 215 | Nancy Wilson | That's What I Want For Christmas | 1963 | 600k | musicbrainz | ⚠️ |
+| 216 | Robbie Williams | Bad Sharon (feat. Tyson Fury) | 2019 | 597k | itunes |  |
+| 217 | The New Christy Minstrels | Here We Come A-Caroling | 1967 | 597k | override | ✏️ |
+| 218 | Bob B. Soxx and the Blue Jeans | The Bells of St. Mary | 1963 | 596k | musicbrainz |  |
+| 219 | Cassandra Steen | This Christmas | 2020 | 596k | musicbrainz |  |
+| 220 | Joss Stone | What Christmas Means to Me | 2022 | 595k | musicbrainz |  |
+| 221 | Jon Bon Jovi | Please Come Home For Christmas | 1992 | 595k | musicbrainz |  |
+| 222 | Harry Simeone Chorale | Christmas Tree | 1965 | 593k | musicbrainz |  |
+| 223 | The Goo Goo Dolls | Christmas All Over Again | 2020 | 591k | itunes | ⚠️ |
+| 224 | Gregory Porter | Everything's Not Lost  (Deezer Sessions) | 2023 | 587k | deezer | ⚠️ |
+| 225 | Ray Conniff | O Tannenbaum | 1965 | 587k | musicbrainz |  |
+| 226 | Jessica Simpson | It's Christmas Time Again | 2004 | 587k | musicbrainz |  |
+| 227 | Pentatonix | Christmastime Is Finally Here | 2024 | 586k | musicbrainz |  |
+| 228 | Justin Bieber | Rockin' Around The Christmas Tree | 2020 | 586k | musicbrainz |  |
+| 229 | The Glenn Miller Orchestra | Good King Wenceslas | 1993 | 585k | musicbrainz |  |
+| 230 | Glen Campbell | Christmas Day | 1968 | 583k | musicbrainz |  |
+| 231 | Dido | Christmas Day | 2000 | 583k | musicbrainz |  |
+| 232 | The Temptations | My Christmas Tree | 1970 | 582k | musicbrainz |  |
+| 233 | The Beach Boys | The Man With All The Toys | 1964 | 581k | musicbrainz |  |
 | 234 | Udo Jürgens | Merry Christmas allerseits | 2003 | 575k | musicbrainz |  |
 | 235 | The Crystals | Parade Of The Wooden Soldiers | 1963 | 575k | musicbrainz |  |
 | 236 | Anne-Marie | Think of Christmas | 2020 | 574k | musicbrainz |  |
 | 237 | Why Don't We | Hey Good Lookin | 2017 | 573k | musicbrainz |  |
-| 238 | Straight No Chaser | White Christmas (feat. CeeLo Green) | 2013 | 572k | itunes | ⚠️ |
-| 239 | Maisie Peters | Together This Christmas | 2022 | 569k | musicbrainz |  |
-| 240 | Peter Alexander | Schöne Weihnacht | 1965 | 569k | musicbrainz |  |
-| 241 | Pentatonix | Please Santa Please | 2023 | 567k | musicbrainz |  |
-| 242 | Sarah Connor | A Ride In The Snow | 2005 | 567k | musicbrainz |  |
-| 243 | U2 | Christmas (Baby Please Come Home) | 1987 | 567k | musicbrainz |  |
-| 244 | Meghan Trainor | Last Christmas | 2020 | 566k | override | ✏️ |
-| 245 | Corey Taylor | X-M@$ | 2010 | 565k | musicbrainz |  |
-| 246 | Smokey Robinson & The Miracles | Christmas Every Day | 1963 | 564k | itunes | ⚠️ |
-| 247 | Percy Faith and his Orchestra | The First Noel | 1954 | 562k | musicbrainz |  |
-| 248 | Storm Orchestra | Jingle Bell Rock | 2025 | 561k | itunes |  |
-| 249 | Nick Jonas | Say All You Want For Christmas | 2017 | 560k | musicbrainz |  |
-| 250 | Johnny Mathis | Give Me Your Love for Christmas | 1969 | 559k | musicbrainz |  |
-| 251 | Esther Graf | Merry Christmas Everyone | 2022 | 558k | musicbrainz |  |
-| 252 | Bebe Rexha | Count on Christmas | 2017 | 555k | musicbrainz |  |
-| 253 | Bobby Vinton | The Bell That Couldn't Jingle | 1964 | 553k | musicbrainz |  |
-| 254 | Cher | Put A Little Holiday In Your Heart (with Cyndi Lauper) | 2023 | 553k | itunes |  |
-| 255 | Roger Cicero | My Christmas Present For You | 2021 | 541k | musicbrainz |  |
-| 256 | Die Roten Rosen | Stille Nacht, Heilige Nacht | 1998 | 539k | musicbrainz |  |
-| 257 | Johannes Strate | In der Weihnachtsbäckerei (aus "Sing meinen Song - Das Weihnachtskonzert, Vol. 5") | 2018 | 537k | deezer | ⚠️ |
-| 258 | The Wombats | Is This Christmas? | 2007 | 533k | musicbrainz |  |
-| 259 | Alanis Morissette | Last Christmas | 2023 | 530k | musicbrainz |  |
-| 260 | Kylie Minogue | Hot in December | 2025 | 529k | musicbrainz |  |
-| 261 | The Offspring | Bells Will Be Ringing (Please Come Home For Christmas) | 2022 | 528k | musicbrainz |  |
-| 262 | Ella Henderson | Filthy Richmas | 2024 | 526k | deezer | ⚠️ |
-| 263 | Manfred Krug | Morgen kommt der Weihnachtsmann | 2002 | 526k | musicbrainz |  |
-| 264 | My Chemical Romance | All I Want for Christmas Is You (2005) | 2004 | 524k | itunes | ⚠️ |
-| 265 | Alessia Cara | Jingle Bell Rock | 2021 | 520k | musicbrainz |  |
-| 266 | Nina Nesbitt | Last December | 2019 | 517k | musicbrainz |  |
-| 267 | Seal | Christmas Song (Chestnuts Roasting) | 2017 | 516k | musicbrainz |  |
-| 268 | UPSAHL | Snowglobe | 2023 | 516k | musicbrainz |  |
-| 269 | CoCo Jones | A Timeless Christmas | 2023 | 514k | musicbrainz |  |
-| 270 | Alicia Keys | Little Drummer Girl | 1996 | 513k | musicbrainz |  |
-| 271 | Future Islands | Last Christmas | 2022 | 507k | musicbrainz |  |
-| 272 | Victoria Monét | On My Mama (Christmas Medley) | 2024 | 505k | musicbrainz |  |
-| 273 | Weezer | We Wish You A Merry Christmas | 2008 | 504k | musicbrainz |  |
-| 274 | Dropkick Murphys | Christmas (Baby Please Come Home) | 2020 | 502k | musicbrainz |  |
+| 238 | Dropkick Murphys | Christmas (Baby Please Come Home) | 2020 | 573k | musicbrainz |  |
+| 239 | Straight No Chaser | White Christmas (feat. CeeLo Green) | 2013 | 572k | itunes | ⚠️ |
+| 240 | Maisie Peters | Together This Christmas | 2022 | 569k | musicbrainz |  |
+| 241 | Peter Alexander | Schöne Weihnacht | 1965 | 569k | musicbrainz |  |
+| 242 | Pentatonix | Please Santa Please | 2023 | 567k | musicbrainz |  |
+| 243 | Sarah Connor | A Ride In The Snow | 2005 | 567k | musicbrainz |  |
+| 244 | U2 | Christmas (Baby Please Come Home) | 1987 | 567k | musicbrainz |  |
+| 245 | Meghan Trainor | Last Christmas | 2020 | 566k | override | ✏️ |
+| 246 | Corey Taylor | X-M@$ | 2010 | 565k | musicbrainz |  |
+| 247 | Smokey Robinson & The Miracles | Christmas Every Day | 1963 | 564k | itunes | ⚠️ |
+| 248 | Percy Faith and his Orchestra | The First Noel | 1954 | 562k | musicbrainz |  |
+| 249 | Storm Orchestra | Jingle Bell Rock | 2025 | 561k | itunes |  |
+| 250 | Nick Jonas | Say All You Want For Christmas | 2017 | 560k | musicbrainz |  |
+| 251 | Johnny Mathis | Give Me Your Love for Christmas | 1969 | 559k | musicbrainz |  |
+| 252 | Esther Graf | Merry Christmas Everyone | 2022 | 558k | musicbrainz |  |
+| 253 | Bebe Rexha | Count on Christmas | 2017 | 555k | musicbrainz |  |
+| 254 | Bobby Vinton | The Bell That Couldn't Jingle | 1964 | 553k | musicbrainz |  |
+| 255 | Cher | Put A Little Holiday In Your Heart (with Cyndi Lauper) | 2023 | 553k | itunes |  |
+| 256 | Roger Cicero | My Christmas Present For You | 2021 | 541k | musicbrainz |  |
+| 257 | Die Roten Rosen | Stille Nacht, Heilige Nacht | 1998 | 539k | musicbrainz |  |
+| 258 | Johannes Strate | In der Weihnachtsbäckerei (aus "Sing meinen Song - Das Weihnachtskonzert, Vol. 5") | 2018 | 537k | deezer | ⚠️ |
+| 259 | The Wombats | Is This Christmas? | 2007 | 533k | musicbrainz |  |
+| 260 | Alanis Morissette | Last Christmas | 2023 | 530k | musicbrainz |  |
+| 261 | Kylie Minogue | Hot in December | 2025 | 529k | musicbrainz |  |
+| 262 | The Offspring | Bells Will Be Ringing (Please Come Home For Christmas) | 2022 | 528k | musicbrainz |  |
+| 263 | Ella Henderson | Filthy Richmas | 2024 | 526k | deezer | ⚠️ |
+| 264 | Manfred Krug | Morgen kommt der Weihnachtsmann | 2002 | 526k | musicbrainz |  |
+| 265 | My Chemical Romance | All I Want for Christmas Is You (2005) | 2004 | 524k | itunes | ⚠️ |
+| 266 | Alessia Cara | Jingle Bell Rock | 2021 | 520k | musicbrainz |  |
+| 267 | Nina Nesbitt | Last December | 2019 | 517k | musicbrainz |  |
+| 268 | Seal | Christmas Song (Chestnuts Roasting) | 2017 | 516k | musicbrainz |  |
+| 269 | UPSAHL | Snowglobe | 2023 | 516k | musicbrainz |  |
+| 270 | CoCo Jones | A Timeless Christmas | 2023 | 514k | musicbrainz |  |
+| 271 | Alicia Keys | Little Drummer Girl | 1996 | 513k | musicbrainz |  |
+| 272 | Future Islands | Last Christmas | 2022 | 507k | musicbrainz |  |
+| 273 | Victoria Monét | On My Mama (Christmas Medley) | 2024 | 505k | musicbrainz |  |
+| 274 | Weezer | We Wish You A Merry Christmas | 2008 | 504k | musicbrainz |  |
 | 275 | Sara Bareilles | Love Is Christmas | 2011 | 500k | musicbrainz |  |
 | 276 | Brandy | Christmas Party for Two | 2023 | 499k | musicbrainz |  |
 | 277 | Spice Girls | Sleigh Ride | 1996 | 498k | musicbrainz |  |
@@ -316,14 +316,14 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 306 | Lordi | Merry Blah Blah Blah | 2021 | 395k | musicbrainz |  |
 | 307 | The Linda Lindas | Groovy Xmas | 2022 | 380k | musicbrainz |  |
 | 308 | Deine Cousine | Stille Nächte | 2023 | 379k | musicbrainz |  |
-| 309 | Keule | Morgen Kinder wird's nichts geben | 2013 | 355k | musicbrainz |  |
-| 310 | Deine Cousine | Leise rieselt der Schnee | 2023 | 348k | musicbrainz |  |
-| 311 | Mando Diao | Christmas Could Have Been Good | 2011 | 331k | musicbrainz |  |
-| 312 | Max Richard Leßmann | Wenn es Weihnachten wird | 2017 | 329k | musicbrainz |  |
-| 313 | The Goo Goo Dolls | This Is Christmas | 2023 | 320k | musicbrainz |  |
-| 314 | Saltatio Mortis | Alle Jahre wieder | 2015 | 318k | musicbrainz |  |
-| 315 | Kontrollverlust | In der Weihnachtsbäckerei | 2020 | 308k | musicbrainz |  |
-| 316 | CAiN | Save a Heart (When Jane and John Depart) | 2012 | 308k | musicbrainz |  |
+| 309 | CAiN | Save a Heart (When Jane and John Depart) | 2012 | 369k | musicbrainz |  |
+| 310 | Keule | Morgen Kinder wird's nichts geben | 2013 | 355k | musicbrainz |  |
+| 311 | Deine Cousine | Leise rieselt der Schnee | 2023 | 348k | musicbrainz |  |
+| 312 | Mando Diao | Christmas Could Have Been Good | 2011 | 331k | musicbrainz |  |
+| 313 | Max Richard Leßmann | Wenn es Weihnachten wird | 2017 | 329k | musicbrainz |  |
+| 314 | The Goo Goo Dolls | This Is Christmas | 2023 | 320k | musicbrainz |  |
+| 315 | Saltatio Mortis | Alle Jahre wieder | 2015 | 318k | musicbrainz |  |
+| 316 | Kontrollverlust | In der Weihnachtsbäckerei | 2020 | 308k | musicbrainz |  |
 | 317 | The Used | Alone This Holiday | 2002 | 289k | musicbrainz |  |
 | 318 | Elvis Presley | Blue Christmas | 1976 | 274k | musicbrainz |  |
 | 319 | Kontrollverlust | Weihnachtsmann & Co. Kg Intro Song (TV-Theme) | 2021 | 266k | itunes | ⚠️ |

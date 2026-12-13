@@ -1,6 +1,6 @@
 # hip-hop — 396 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -231,7 +231,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 221 | Rakim | When I B On Tha Mic | 1999 | 533k | override | ✏️ |
 | 222 | Big L | Put It On | 1994 | 533k | override | ✏️ |
 | 223 | JAY Z | La-La-La (Excuse Me Again) | 2003 | 532k | musicbrainz |  |
-| 224 | Das EFX | Real Hip-Hop | 1970 | 532k | deezer | ⚠️ |
+| 224 | Das EFX | Real Hip-Hop | 1995 | 532k | override | ✏️ |
 | 225 | Yung Miami | Just Might Go | 2026 | 531k | musicbrainz |  |
 | 226 | Offset | Something I Need | 2026 | 530k | musicbrainz |  |
 | 227 | Yeat | Lil Krazy | 2026 | 529k | musicbrainz |  |
@@ -314,25 +314,25 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 304 | Salt-N-Pepa | Push It | 1987 | 428k | override | ✏️ |
 | 305 | Eric B. & Rakim | Paid In Full | 1987 | 428k | itunes | ⚠️ |
 | 306 | Future | WAIT FOR U (feat. Drake & Tems) | 2022 | 426k | itunes |  |
-| 307 | The Lady of Rage | Afro Puffs | 1994 | 422k | override | ✏️ |
-| 308 | Rod Wave | Street Runner | 2021 | 416k | musicbrainz |  |
-| 309 | Lil' Kim | Crush on You | 1996 | 415k | musicbrainz |  |
-| 310 | Beastie Boys | Shake Your Rump | 1989 | 415k | override | ✏️ |
-| 311 | Diddy | Been Around the World (feat. The Notorious B.I.G. & Mase) | 2005 | 414k | deezer | ⚠️ |
-| 312 | Nas | Nas Is Coming (feat. Dr. Dre) | 1996 | 414k | override | ✏️ |
-| 313 | JAY Z | Brooklyn's Finest | 1996 | 414k | musicbrainz |  |
-| 314 | The Notorious B.I.G. | Big Poppa | 1994 | 410k | override | ✏️ |
-| 315 | The Diplomats | Dipset Anthem | 2003 | 410k | musicbrainz |  |
-| 316 | YoungBoy Never Broke Again | Vette Motors | 2021 | 406k | musicbrainz |  |
-| 317 | Lil Baby | California Breeze | 2022 | 405k | musicbrainz |  |
-| 318 | $uicideboy$ | Carrollton | 2018 | 402k | override | ✏️ |
-| 319 | Ab-Soul | Control (feat. Kendrick Lamar, Big Sean & Jay Electronica) | 2013 | 401k | deezer | ⚠️ |
-| 320 | Camp Lo | Luchini AKA This Is It | 1997 | 400k | musicbrainz |  |
-| 321 | Public Enemy | Don't Believe The Hype | 1988 | 399k | override | ✏️ |
-| 322 | CMW - Compton's Most Wanted | Late Night Hype | 1990 | 398k | deezer | ⚠️ |
-| 323 | Mobb Deep | Right Back at You (feat. Ghostface Killah, Raekwon & Big Noyd) | 1995 | 397k | deezer | ⚠️ |
-| 324 | Beastie Boys | Egg Man | 1989 | 393k | override | ✏️ |
-| 325 | EPMD | Da Joint | 1997 | 389k | override | ✏️ |
+| 307 | Rod Wave | Street Runner | 2021 | 416k | musicbrainz |  |
+| 308 | Lil' Kim | Crush on You | 1996 | 415k | musicbrainz |  |
+| 309 | Beastie Boys | Shake Your Rump | 1989 | 415k | override | ✏️ |
+| 310 | Diddy | Been Around the World (feat. The Notorious B.I.G. & Mase) | 2005 | 414k | deezer | ⚠️ |
+| 311 | Nas | Nas Is Coming (feat. Dr. Dre) | 1996 | 414k | override | ✏️ |
+| 312 | JAY Z | Brooklyn's Finest | 1996 | 414k | musicbrainz |  |
+| 313 | The Notorious B.I.G. | Big Poppa | 1994 | 410k | override | ✏️ |
+| 314 | The Diplomats | Dipset Anthem | 2003 | 410k | musicbrainz |  |
+| 315 | YoungBoy Never Broke Again | Vette Motors | 2021 | 406k | musicbrainz |  |
+| 316 | Lil Baby | California Breeze | 2022 | 405k | musicbrainz |  |
+| 317 | $uicideboy$ | Carrollton | 2018 | 402k | override | ✏️ |
+| 318 | Ab-Soul | Control (feat. Kendrick Lamar, Big Sean & Jay Electronica) | 2013 | 401k | deezer | ⚠️ |
+| 319 | Camp Lo | Luchini AKA This Is It | 1997 | 400k | musicbrainz |  |
+| 320 | Public Enemy | Don't Believe The Hype | 1988 | 399k | override | ✏️ |
+| 321 | CMW - Compton's Most Wanted | Late Night Hype | 1990 | 398k | override | ✏️ |
+| 322 | Mobb Deep | Right Back at You (feat. Ghostface Killah, Raekwon & Big Noyd) | 1995 | 397k | deezer | ⚠️ |
+| 323 | Beastie Boys | Egg Man | 1989 | 393k | override | ✏️ |
+| 324 | EPMD | Da Joint | 1997 | 389k | override | ✏️ |
+| 325 | The Lady of Rage | Afro Puffs | 1994 | 386k | override | ✏️ |
 | 326 | The Conscious Daughters | We Roll Deep | 1993 | 384k | override | ✏️ |
 | 327 | Whodini | Friends | 1984 | 382k | override | ✏️ |
 | 328 | The 2 Live Crew | Me So Horny | 1989 | 380k | override | ✏️ |

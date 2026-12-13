@@ -37,21 +37,12 @@
     "year": 2010
   },
   {
-    "id": 61863573,
-    "title": "Ab und los",
-    "artist": "Wolkenfänger und Sternenreiter",
-    "album": "Neue Deutsche Welle, Vol. 2",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/fc8862292365b774a09a390e230ba6cf/500x500-000000-80-0-0.jpg",
-    "rank": 2007,
-    "year": 2009
-  },
-  {
     "id": 46716751,
     "title": "African Reggae",
     "artist": "Nina Hagen",
     "album": "Nunsexmonkrock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/32972dc81b5c70e368d89ad240a827dd/500x500-000000-80-0-0.jpg",
-    "rank": 508704,
+    "rank": 539298,
     "year": 1979
   },
   {
@@ -100,24 +91,6 @@
     "year": 1986
   },
   {
-    "id": 136576434,
-    "title": "Aloha Heja He",
-    "artist": "Deutscher Schlager",
-    "album": "Best of Deutscher Schlager 2017 (Die besten XXL Apres Ski Schlager Hits bis zur Karneval Party 2018)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/1a23efa029f4f5752e1dfaae470ab04d/500x500-000000-80-0-0.jpg",
-    "rank": 101280,
-    "year": 2010
-  },
-  {
-    "id": 1059060,
-    "title": "Alt wie ein Baum",
-    "artist": "Puhdys",
-    "album": "Jugendliebe Vol. III",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/50750006081e9635cd02dbccbf0a98c7/500x500-000000-80-0-0.jpg",
-    "rank": 54318,
-    "year": 1976
-  },
-  {
     "id": 15563811,
     "title": "Amerika",
     "artist": "Fee",
@@ -151,7 +124,7 @@
     "album": "Da Da Da",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bfc6ae8d433e8a05c798cf9b0631458e/500x500-000000-80-0-0.jpg",
     "rank": 289901,
-    "year": 1997
+    "year": 1982
   },
   {
     "id": 1140813,
@@ -169,7 +142,7 @@
     "album": "Alles beim Alten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f4460f338c696dfea9bd639ff3fb406d/500x500-000000-80-0-0.jpg",
     "rank": 11491,
-    "year": 2002
+    "year": 1983
   },
   {
     "id": 2190203,
@@ -187,7 +160,7 @@
     "album": "Geld Oder Leben",
     "cover": "https://cdn-images.dzcdn.net/images/cover/42abb9fa6794f42f19663d796cca5e34/500x500-000000-80-0-0.jpg",
     "rank": 435218,
-    "year": 1993
+    "year": 1985
   },
   {
     "id": 576944112,
@@ -213,7 +186,7 @@
     "artist": "Profil",
     "album": "Profil",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5c23e5f35436054868585b55d64ce033/500x500-000000-80-0-0.jpg",
-    "rank": 101613,
+    "rank": 70304,
     "year": 1981
   },
   {
@@ -224,15 +197,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3bcd0e69d6596b9a0e9e6e56e71408ae/500x500-000000-80-0-0.jpg",
     "rank": 341568,
     "year": 1980
-  },
-  {
-    "id": 2730922,
-    "title": "Blaue Augen",
-    "artist": "Abstürzende Brieftauben",
-    "album": "Wer hat an der Uhr gedreht...?",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c850e80913cc6bb21290024b266b99af/500x500-000000-80-0-0.jpg",
-    "rank": 37851,
-    "year": 1994
   },
   {
     "id": 725925,
@@ -304,7 +268,7 @@
     "album": "Die NDW Hits - Das beste aus 40 Jahren Hitparade",
     "cover": "https://cdn-images.dzcdn.net/images/cover/14455a4e5d257ca7812c5eb6bfaa56d8/500x500-000000-80-0-0.jpg",
     "rank": 437335,
-    "year": 2009
+    "year": 1983
   },
   {
     "id": 728386,
@@ -314,15 +278,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b88f4529dc55c5485d807a4d8ae9570a/500x500-000000-80-0-0.jpg",
     "rank": 430487,
     "year": 1984
-  },
-  {
-    "id": 17586957,
-    "title": "Computerliebe (Die Module spielen verrückt)",
-    "artist": "Wolkenfänger und Sternenreiter",
-    "album": "Ndw Hits of the 80s",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/890e89886b2e17f30c902ea190adeb62/500x500-000000-80-0-0.jpg",
-    "rank": 154645,
-    "year": 2007
   },
   {
     "id": 1779813737,
@@ -359,15 +314,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c584b96eb0c57371d3e9571a6f09ee5/500x500-000000-80-0-0.jpg",
     "rank": 409257,
     "year": 1978
-  },
-  {
-    "id": 7663600,
-    "title": "Das steht Dir gut 2010",
-    "artist": "Rheingold",
-    "album": "Best of Rheingold",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ae1120f8e3d5f61cff599eb5734389ba/500x500-000000-80-0-0.jpg",
-    "rank": 112527,
-    "year": 2010
   },
   {
     "id": 699130,
@@ -411,7 +357,7 @@
     "artist": "Die Haut",
     "album": "JD Twitch Presents Kreaturen Der Nacht",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bffa40d39dde89950b5c56fe450f464/500x500-000000-80-0-0.jpg",
-    "rank": 108929,
+    "rank": 76029,
     "year": 1986
   },
   {
@@ -467,15 +413,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1212b042c7a285e0869426f3195b6e6a/500x500-000000-80-0-0.jpg",
     "rank": 68978,
     "year": 1980
-  },
-  {
-    "id": 61939431,
-    "title": "Detlev",
-    "artist": "Wolkenfänger und Sternenreiter",
-    "album": "50 Best of Neue Deutsche Welle",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c1ba4325f19bf36a9059d6d830b005a9/500x500-000000-80-0-0.jpg",
-    "rank": 18595,
-    "year": 2009
   },
   {
     "id": 6778472,
@@ -550,22 +487,13 @@
     "year": 1997
   },
   {
-    "id": 13235685,
-    "title": "Du hast den Farbfilm vergessen",
-    "artist": "Nina Hagen",
-    "album": "Jugendliebe Vol. I",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/eddb30a1f46c0400163969f00a8ce615/500x500-000000-80-0-0.jpg",
-    "rank": 126821,
-    "year": 1974
-  },
-  {
     "id": 3458985,
     "title": "Egoist",
     "artist": "Falco",
     "album": "Egoist",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2aa6b348a02b22ba0c981712af14f485/500x500-000000-80-0-0.jpg",
     "rank": 553685,
-    "year": 1998
+    "year": 1982
   },
   {
     "id": 2504563,
@@ -640,15 +568,6 @@
     "year": 1984
   },
   {
-    "id": 985596,
-    "title": "Er gehört zu mir",
-    "artist": "Marianne Rosenberg",
-    "album": "Nur das Beste",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/9e1956f41c01a4b8b9706c88ac398f1e/500x500-000000-80-0-0.jpg",
-    "rank": 168180,
-    "year": 1975
-  },
-  {
     "id": 662388,
     "title": "Erschiessen",
     "artist": "Ideal",
@@ -676,22 +595,13 @@
     "year": 1981
   },
   {
-    "id": 13575382,
-    "title": "Fan-Fan-Fantastisch",
-    "artist": "The Dogcatmouse Singers",
-    "album": "50 Hits Neue Deutsche Welle - The Very Best of NDW",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/b0b9a0c39bb52fc1edfa4472f133451a/500x500-000000-80-0-0.jpg",
-    "rank": 6684,
-    "year": 2011
-  },
-  {
     "id": 3444763,
     "title": "Fata Morgana",
     "artist": "EAV",
     "album": "Geld Oder Leben",
     "cover": "https://cdn-images.dzcdn.net/images/cover/42abb9fa6794f42f19663d796cca5e34/500x500-000000-80-0-0.jpg",
     "rank": 430019,
-    "year": 2005
+    "year": 1986
   },
   {
     "id": 1285881652,
@@ -712,15 +622,6 @@
     "year": 1980
   },
   {
-    "id": 7663591,
-    "title": "Fluss 2010",
-    "artist": "Rheingold",
-    "album": "Best of Rheingold",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ae1120f8e3d5f61cff599eb5734389ba/500x500-000000-80-0-0.jpg",
-    "rank": 107413,
-    "year": 2010
-  },
-  {
     "id": 1574643,
     "title": "Fragezeichen",
     "artist": "Nena",
@@ -736,7 +637,7 @@
     "album": "Ernte",
     "cover": "https://cdn-images.dzcdn.net/images/cover/54214e87dea376c5515df97a002d5378/500x500-000000-80-0-0.jpg",
     "rank": 347542,
-    "year": 1991
+    "year": 1981
   },
   {
     "id": 3208864,
@@ -775,15 +676,6 @@
     "year": 1985
   },
   {
-    "id": 2730918,
-    "title": "Goldener Reiter",
-    "artist": "Abstürzende Brieftauben",
-    "album": "Wer hat an der Uhr gedreht...?",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c850e80913cc6bb21290024b266b99af/500x500-000000-80-0-0.jpg",
-    "rank": 162746,
-    "year": 1994
-  },
-  {
     "id": 700835,
     "title": "Goldener Reiter",
     "artist": "Joachim Witt",
@@ -807,7 +699,7 @@
     "artist": "Der Plan",
     "album": "Perlen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2aa99f17d60ba12abd078560076a2fac/500x500-000000-80-0-0.jpg",
-    "rank": 91569,
+    "rank": 56022,
     "year": 1983
   },
   {
@@ -836,15 +728,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd64081f2cd50c25a23ebbdba3346167/500x500-000000-80-0-0.jpg",
     "rank": 39615,
     "year": 1981
-  },
-  {
-    "id": 34942691,
-    "title": "Hart wie Marmelade (2012)",
-    "artist": "Extrabreit",
-    "album": "Ewigkeit",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ac9b68490724e2354cf2da9547bb72b2/500x500-000000-80-0-0.jpg",
-    "rank": 11094,
-    "year": 2012
   },
   {
     "id": 2224952007,
@@ -892,15 +775,6 @@
     "year": 1981
   },
   {
-    "id": 40801211,
-    "title": "Hit-Revue: Die pure Lust am Leben / Bruttosozialprodukt / Wolfgang / Hasse ma 'ne Mark / Besuchen Sie Europa",
-    "artist": "Geier Sturzflug",
-    "album": "Party Hits! Party Hits! Party Hits! Just The Best!",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/1a0884f515155868aac40eb29310c233/500x500-000000-80-0-0.jpg",
-    "rank": 25975,
-    "year": 2010
-  },
-  {
     "id": 89077585,
     "title": "Hohe Berge",
     "artist": "Frl. Menke",
@@ -942,7 +816,7 @@
     "artist": "Nicki",
     "album": "Nicki - All The Best",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3671c764adb387959cea0aa8ca92ab8c/500x500-000000-80-0-0.jpg",
-    "rank": 202711,
+    "rank": 293161,
     "year": 1987
   },
   {
@@ -1024,7 +898,7 @@
     "album": "Ich will nicht älter werden (Single Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/47cb8c85d44b6dfe510c346ebc97a9ff/500x500-000000-80-0-0.jpg",
     "rank": 164600,
-    "year": 2019
+    "year": 1981
   },
   {
     "id": 663173602,
@@ -1060,7 +934,7 @@
     "album": "BAMS 80er - Deutsch Rock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6bd7df4179be41d43a6a51c2ebd0fe7c/500x500-000000-80-0-0.jpg",
     "rank": 42241,
-    "year": 1993
+    "year": 1983
   },
   {
     "id": 61429578,
@@ -1078,7 +952,7 @@
     "album": "Mittagspause",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e8afb1bd0be3e1e10319c2a428c27394/500x500-000000-80-0-0.jpg",
     "rank": 32010,
-    "year": 2004
+    "year": 1979
   },
   {
     "id": 3806147312,
@@ -1106,15 +980,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c850e80913cc6bb21290024b266b99af/500x500-000000-80-0-0.jpg",
     "rank": 21892,
     "year": 1994
-  },
-  {
-    "id": 838109,
-    "title": "Jeanny / Coming Home (Falco Symphonic)",
-    "artist": "Falco",
-    "album": "Falco Symphonic",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/54c1d2c0fc5518b877fef37843982ef6/500x500-000000-80-0-0.jpg",
-    "rank": 272107,
-    "year": 2025
   },
   {
     "id": 1048689,
@@ -1207,15 +1072,6 @@
     "year": 1982
   },
   {
-    "id": 61688003,
-    "title": "Kleine Taschenlampe Brenn",
-    "artist": "Partysingers - The United Dance People",
-    "album": "Neue Deutsche Welle - Best of Ndw - Party",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e00ecc5e88e5eb9c06cb028954a831dc/500x500-000000-80-0-0.jpg",
-    "rank": 144189,
-    "year": 2006
-  },
-  {
     "id": 2197548,
     "title": "Klempner beim Reaktor",
     "artist": "Geier Sturzflug",
@@ -1304,33 +1160,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2d9e877767b4c31be9a7ac73979e8e2a/500x500-000000-80-0-0.jpg",
     "rank": 497935,
     "year": 1982
-  },
-  {
-    "id": 6851100,
-    "title": "Major Tom",
-    "artist": "The Karaoke Channel",
-    "album": "The Karaoke Channel - In the style of Peter Schilling - Vol. 1",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/30f3c1fdf2dca78c36a56656854a2d07/500x500-000000-80-0-0.jpg",
-    "rank": 1305,
-    "year": 2010
-  },
-  {
-    "id": 88487377,
-    "title": "Marlene (Das Original)",
-    "artist": "Frank Zander",
-    "album": "Marlene 2015",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/f5a39019e7eeca5acd4ed6cfc103d478/500x500-000000-80-0-0.jpg",
-    "rank": 93661,
-    "year": 2014
-  },
-  {
-    "id": 1048909,
-    "title": "Marmor, Stein und Eisen bricht",
-    "artist": "Drafi Deutscher",
-    "album": "Marmor, Stein und Eisen bricht",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/2ed0cd524742c3403a4b0d41e109ac18/500x500-000000-80-0-0.jpg",
-    "rank": 183774,
-    "year": 1965
   },
   {
     "id": 2862101,
@@ -1486,24 +1315,6 @@
     "year": 1984
   },
   {
-    "id": 41550321,
-    "title": "Pogo in Togo",
-    "artist": "Karaoke Star Explosion",
-    "album": "Ndw - Neue Deutsche Welle Karaoke Hits Vol. 2",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c63bdd16fd8be7c081a7bd467c0eda8e/500x500-000000-80-0-0.jpg",
-    "rank": 15924,
-    "year": 2010
-  },
-  {
-    "id": 17586973,
-    "title": "Pogo in Togo",
-    "artist": "Wolkenfänger und Sternenreiter",
-    "album": "Ndw Hits of the 80s",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/890e89886b2e17f30c902ea190adeb62/500x500-000000-80-0-0.jpg",
-    "rank": 73027,
-    "year": 2009
-  },
-  {
     "id": 1140815,
     "title": "Polizisten",
     "artist": "Extrabreit",
@@ -1574,15 +1385,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f968d862e01e51594337e8e64e939e1b/500x500-000000-80-0-0.jpg",
     "rank": 572835,
     "year": 1985
-  },
-  {
-    "id": 5697647,
-    "title": "Rock Me Amadeus - 1986",
-    "artist": "The Eight Group",
-    "album": "Lo Mejor De Los 80'S Vol.2",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/234b67b5c129ea209de5035ed9bcee25/500x500-000000-80-0-0.jpg",
-    "rank": 131903,
-    "year": 2010
   },
   {
     "id": 2368518485,
@@ -1675,24 +1477,6 @@
     "year": 1985
   },
   {
-    "id": 61863567,
-    "title": "Schön sind wir sowieso",
-    "artist": "Wolkenfänger und Sternenreiter",
-    "album": "Neue Deutsche Welle, Vol. 2",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/fc8862292365b774a09a390e230ba6cf/500x500-000000-80-0-0.jpg",
-    "rank": 1481,
-    "year": 2009
-  },
-  {
-    "id": 2663742792,
-    "title": "Schon OK",
-    "artist": "Die Anstalt",
-    "album": "Schon OK",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/8cbff77b40f75f613038e09eb715747a/500x500-000000-80-0-0.jpg",
-    "rank": 155479,
-    "year": 2024
-  },
-  {
     "id": 702455012,
     "title": "Science Fiction",
     "artist": "Christof Glowalla",
@@ -1736,15 +1520,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6fb94935ad20eccc7edef488526ad822/500x500-000000-80-0-0.jpg",
     "rank": 278702,
     "year": 1983
-  },
-  {
-    "id": 7905863,
-    "title": "Sonderzug nach Pankow",
-    "artist": "Udo Lindenberg & Das Panikorchester",
-    "album": "Glanzlichter",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
-    "rank": 315803,
-    "year": 2003
   },
   {
     "id": 65461711,
@@ -1861,7 +1636,7 @@
     "album": "Da Da Da",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bfc6ae8d433e8a05c798cf9b0631458e/500x500-000000-80-0-0.jpg",
     "rank": 164269,
-    "year": 1997
+    "year": 1982
   },
   {
     "id": 559365,
@@ -1905,7 +1680,7 @@
     "artist": "Purple Schulz",
     "album": "Verliebte Jungs",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a744276f37b14c3fa4c0d0cd71430249/500x500-000000-80-0-0.jpg",
-    "rank": 222302,
+    "rank": 180547,
     "year": 1985
   },
   {
@@ -1925,15 +1700,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/82124063819baba02b4af25154ecc477/500x500-000000-80-0-0.jpg",
     "rank": 359871,
     "year": 1986
-  },
-  {
-    "id": 40142641,
-    "title": "Wahnsinn",
-    "artist": "Lollies",
-    "album": "Fasching, Fasnet, Karneval ! Alaaf, Helau, Narrio und Narro - Die Stimmung pur von Köln über Düsseldorf nach Mainz - Feiern in Deu",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/606ca2c7d11f560acd3bc524de67f432/500x500-000000-80-0-0.jpg",
-    "rank": 68844,
-    "year": 1997
   },
   {
     "id": 3551502461,
@@ -1970,15 +1736,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/dcaad7497cfa34ee4683b13e23d99851/500x500-000000-80-0-0.jpg",
     "rank": 30002,
     "year": 2011
-  },
-  {
-    "id": 60763915,
-    "title": "Willst du mit mir geh'n",
-    "artist": "Daliah Lavi",
-    "album": "Meine Welt - Das Beste",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/402244575f99b091235ea1ded6eb19b9/500x500-000000-80-0-0.jpg",
-    "rank": 271299,
-    "year": 1971
   },
   {
     "id": 46716761,

@@ -1,16 +1,123 @@
 # Removed songs (permanent log)
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).
 
 - **not playable** — Deezer no longer streams any version of it
 - **excluded** — listed in `src/data/excludes.txt`
+- **karaoke** — karaoke / sound-alike version (artist or title says "karaoke", "made popular by", "originally performed by" …)
 
-**59** entries.
+**165** entries.
 
 | Date | Genre | Artist | Title | Year | Reason | Key |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | ballermann | Oktoberfest | Trompetenecho | 2012 | excluded | `trompetenecho-oktoberfest` |
+| 2026-12-13 | ballermann | Platzhirsch | Fürstenfeld | 2017 | excluded | `frstenfeld-platzhirsch` |
+| 2026-12-13 | ballermann | Oktoberfest | Fürstenfeld | 2010 | excluded | `frstenfeld-oktoberfest` |
+| 2026-12-13 | ballermann | Apres Ski 2017 | Die immer lacht | 2016 | excluded | `dieimmerlacht-apresski2017` |
+| 2026-12-13 | ballermann | Ingo ohne Flamingo | Der Zug hat keine Bremse | 2022 | excluded | `derzughatkeinebremse-ingoohneflamingo` |
+| 2026-12-13 | ballermann | Buddy | Der Wellerman Song (Geil Geil Es ist so geil) | 2021 | excluded | `derwellermansong-buddy` |
+| 2026-12-13 | ballermann | Tobee | Cordula Grün | 2018 | excluded | `cordulagrn-tobee` |
+| 2026-12-13 | ballermann | DJ Bash | 7 Sünden | 2018 | excluded | `7snden-djbash` |
+| 2026-12-13 | 80s | Jimmy Somerville | Smalltown Boy | 1984 | excluded | `smalltownboy-jimmysomerville` |
+| 2026-12-13 | 80s | The Polecats | Make a Circuit with Me | 1983 | excluded | `makeacircuitwithme-thepolecats` |
+| 2026-12-13 | 80s | Go-Go's | Head Over Heels | 1984 | excluded | `headoverheels-gogos` |
+| 2026-12-13 | 70s | Les Humphries Singers | Mama Loo | 1973 | excluded | `mamaloo-leshumphriessingers` |
+| 2026-12-13 | 50s | Ray Anthony & His Orchestra | Peter Gunn | 1959 | excluded | `petergunn-rayanthonyhisorchestra` |
+| 2026-12-13 | ballermann | DJ Ötzi | TIROL 2026 | 2026 | excluded | `tirol2026-djtzi` |
+| 2026-12-13 | ballermann | Almklausi & Specktakel | Mama Laudaaa | 2018 | excluded | `mamalaudaaa-almklausispecktakel` |
+| 2026-12-13 | ballermann | Isi Glück & Bianca Hill | Die Kinder von Malle | 2018 | excluded | `diekindervonmalle-isiglckbiancahill` |
+| 2026-12-13 | schlager | Die Draufgänger | Cordula Grün 2020 | 2020 | excluded | `cordulagrn2020-diedraufgnger` |
+| 2026-12-13 | für kenner | The Smiths | William, It Was Really Nothing | 1984 | excluded | `williamitwasreallynothing-thesmiths` |
+| 2026-12-13 | für kenner | Madonna | What It Feels Like for a Girl | 2000 | excluded | `whatitfeelslikeforagirl-madonna` |
+| 2026-12-13 | für kenner | The Smiths | What Difference Does It Make? | 1983 | excluded | `whatdifferencedoesitmake-thesmiths` |
+| 2026-12-13 | für kenner | Genesis | Turn It on Again | 1980 | excluded | `turnitonagain-genesis` |
+| 2026-12-13 | für kenner | The Smiths | This Charming Man | 1983 | excluded | `thischarmingman-thesmiths` |
+| 2026-12-13 | für kenner | U2 | The Saints Are Coming | 2006 | excluded | `thesaintsarecoming-u2` |
+| 2026-12-13 | für kenner | New Order | Temptation | 1982 | excluded | `temptation-neworder` |
+| 2026-12-13 | für kenner | Queensrÿche | Silent Lucidity | 1990 | excluded | `silentlucidity-queensrche` |
+| 2026-12-13 | für kenner | The Smiths | Shoplifters of the World Unite | 1987 | excluded | `shopliftersoftheworldunite-thesmiths` |
+| 2026-12-13 | für kenner | The Smiths | Sheila Take a Bow | 1987 | excluded | `sheilatakeabow-thesmiths` |
+| 2026-12-13 | für kenner | Prince | Sexy M.F. | 1992 | excluded | `sexymf-prince` |
+| 2026-12-13 | für kenner | Madonna | Rescue Me | 1990 | excluded | `rescueme-madonna` |
+| 2026-12-13 | für kenner | U2 | Pride (In The Name Of Love) (Songs Of Surrender) | 1984 | excluded | `pride-u2` |
+| 2026-12-13 | für kenner | Prince | Pop Life | 1985 | excluded | `poplife-prince` |
+| 2026-12-13 | für kenner | The Smiths | Please, Please, Please, Let Me Get What I Want | 1984 | excluded | `pleasepleasepleaseletmegetwhatiwant-thesmiths` |
+| 2026-12-13 | für kenner | The Smiths | Panic | 1986 | excluded | `panic-thesmiths` |
+| 2026-12-13 | für kenner | Eagles | One of These Nights | 1975 | excluded | `oneofthesenights-eagles` |
+| 2026-12-13 | für kenner | U2 | One (Songs Of Surrender) | 1991 | excluded | `one-u2` |
+| 2026-12-13 | für kenner | Madonna | Nothing Fails | 2003 | excluded | `nothingfails-madonna` |
+| 2026-12-13 | für kenner | Eagles | New Kid in Town | 1976 | excluded | `newkidintown-eagles` |
+| 2026-12-13 | für kenner | Madonna | Miles Away | 2008 | excluded | `milesaway-madonna` |
+| 2026-12-13 | für kenner | Madonna | Medellín | 2019 | excluded | `medelln-madonna` |
+| 2026-12-13 | für kenner | The Cure | Lovesong | 1989 | excluded | `lovesong-thecure` |
+| 2026-12-13 | für kenner | Madonna | Love Profusion | 2003 | excluded | `loveprofusion-madonna` |
+| 2026-12-13 | für kenner | The Cure | Just Like Heaven | 1987 | excluded | `justlikeheaven-thecure` |
+| 2026-12-13 | für kenner | Men at Work | It's A Mistake | 1982 | excluded | `itsamistake-menatwork` |
+| 2026-12-13 | für kenner | Madonna | I'll Remember (Theme from the Motion Picture With Honors) | 1994 | excluded | `illremember-madonna` |
+| 2026-12-13 | für kenner | Def Leppard | Hysteria | 1987 | excluded | `hysteria-defleppard` |
+| 2026-12-13 | für kenner | The Smiths | How Soon Is Now? | 1984 | excluded | `howsoonisnow-thesmiths` |
+| 2026-12-13 | für kenner | The Smiths | Heaven Knows I'm Miserable Now | 1984 | excluded | `heavenknowsimmiserablenow-thesmiths` |
+| 2026-12-13 | für kenner | The Smiths | Hand in Glove | 1983 | excluded | `handinglove-thesmiths` |
+| 2026-12-13 | für kenner | Madonna | Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.) | 2012 | excluded | `givemeallyourluvin-madonna` |
+| 2026-12-13 | für kenner | The Smiths | Girlfriend in a Coma | 1987 | excluded | `girlfriendinacoma-thesmiths` |
+| 2026-12-13 | für kenner | Madonna | Fever | 1992 | excluded | `fever-madonna` |
+| 2026-12-13 | für kenner | U2 | Electrical Storm | 2002 | excluded | `electricalstorm-u2` |
+| 2026-12-13 | für kenner | Madonna | Drowned World / Substitute for Love | 1998 | excluded | `drownedworldsubstituteforlove-madonna` |
+| 2026-12-13 | für kenner | Freur | Doot Doot | 1983 | excluded | `dootdoot-freur` |
+| 2026-12-13 | für kenner | U2 | Discotheque | 1992 | excluded | `discotheque-u2` |
+| 2026-12-13 | für kenner | David Bowie | Dancing in the Street | 1985 | excluded | `dancinginthestreet-davidbowie` |
+| 2026-12-13 | für kenner | Prince | Cream | 1991 | excluded | `cream-prince` |
+| 2026-12-13 | für kenner | Prince | Controversy | 1981 | excluded | `controversy-prince` |
+| 2026-12-13 | für kenner | Madonna | Causing a Commotion | 1987 | excluded | `causingacommotion-madonna` |
+| 2026-12-13 | für kenner | Madonna | Bitch I'm Madonna (feat. Nicki Minaj) | 2015 | excluded | `bitchimmadonna-madonna` |
+| 2026-12-13 | für kenner | The Smiths | Bigmouth Strikes Again | 1986 | excluded | `bigmouthstrikesagain-thesmiths` |
+| 2026-12-13 | für kenner | Madonna | Bedtime Story | 1994 | excluded | `bedtimestory-madonna` |
+| 2026-12-13 | für kenner | Prince | Batdance | 1989 | excluded | `batdance-prince` |
+| 2026-12-13 | für kenner | Joy Division | Atmosphere | 1980 | excluded | `atmosphere-joydivision` |
+| 2026-12-13 | für kenner | The Smiths | Ask | 1986 | excluded | `ask-thesmiths` |
+| 2026-12-13 | für kenner | Prince | Alphabet St. | 1988 | excluded | `alphabetst-prince` |
+| 2026-12-13 | partyhits | DJ Herzbeat | Verliebt, Verlobt, Verflixt nochmal | 2026 | excluded | `verliebtverlobtverflixtnochmal-djherzbeat` |
+| 2026-12-13 | partyhits | Julia Lindholm | Mamma Mia | 2016 | excluded | `mammamia-julialindholm` |
+| 2026-12-13 | partyhits | Stereoact | Idiot | 2024 | excluded | `idiot-stereoact` |
+| 2026-12-13 | partyhits | Olaf Henning | Ibiza (feat. Ibo) | 2013 | excluded | `ibiza-olafhenning` |
+| 2026-12-13 | schlager | Francine Jordi | Voyage Voyage | 2021 | excluded | `voyagevoyage-francinejordi` |
+| 2026-12-13 | schlager | DJ Herzbeat | Verliebt, Verlobt, Verflixt nochmal | 2026 | excluded | `verliebtverlobtverflixtnochmal-djherzbeat` |
+| 2026-12-13 | schlager | Julia Lindholm | Super Trouper | 2016 | excluded | `supertrouper-julialindholm` |
+| 2026-12-13 | schlager | Crystal Rock | Sarà perché ti amo | 1981 | excluded | `sarperchtiamo-crystalrock` |
+| 2026-12-13 | schlager | Julia Lindholm | Mamma Mia | 2016 | excluded | `mammamia-julialindholm` |
+| 2026-12-13 | schlager | Stereoact | Idiot | 2024 | excluded | `idiot-stereoact` |
+| 2026-12-13 | schlager | Olaf Henning | Ibiza (feat. Ibo) | 2013 | excluded | `ibiza-olafhenning` |
+| 2026-12-13 | schlager | Kerstin Ott | Die immer lacht | 2015 | excluded | `dieimmerlacht-kerstinott` |
+| 2026-12-13 | 50s | Ameritz Karaoke Entertainment | Tallahassee Lassie (In the Style of Freddie Cannon) | 2014 | karaoke | `tallahasseelassie-ameritzkaraokeentertainment` |
+| 2026-12-13 | ndw | Udo Lindenberg & Das Panikorchester | Sonderzug nach Pankow | 1983 | excluded | `sonderzugnachpankow-udolindenbergdaspanikorchester` |
+| 2026-12-13 | ndw | Die Anstalt | Schon OK | – | excluded | `schonok-dieanstalt` |
+| 2026-12-13 | ndw | Geier Sturzflug | Hit-Revue: Die pure Lust am Leben / Bruttosozialprodukt / Wolfgang / Hasse ma 'ne Mark / Besuchen Sie Europa | – | excluded | `hitrevuediepurelustamlebenbruttosozialproduktwolfganghassemanemarkbesuchensieeuropa-geiersturzflug` |
+| 2026-12-13 | ndw | Falco | Jeanny / Coming Home (Falco Symphonic) | – | excluded | `jeannycominghome-falco` |
+| 2026-12-13 | ndw | The Karaoke Channel | Major Tom | – | karaoke | `majortom-thekaraokechannel` |
+| 2026-12-13 | ndw | The Dogcatmouse Singers | Fan-Fan-Fantastisch | – | excluded | `fanfanfantastisch-thedogcatmousesingers` |
+| 2026-12-13 | ndw | Rheingold | Das steht Dir gut 2010 | – | excluded | `dasstehtdirgut2010-rheingold` |
+| 2026-12-13 | ndw | Karaoke Star Explosion | Pogo in Togo | – | karaoke | `pogointogo-karaokestarexplosion` |
+| 2026-12-13 | ndw | Wolkenfänger und Sternenreiter | Schön sind wir sowieso | – | excluded | `schnsindwirsowieso-wolkenfngerundsternenreiter` |
+| 2026-12-13 | ndw | The Eight Group | Rock Me Amadeus - 1986 | – | excluded | `rockmeamadeus-theeightgroup` |
+| 2026-12-13 | ndw | Wolkenfänger und Sternenreiter | Pogo in Togo | – | excluded | `pogointogo-wolkenfngerundsternenreiter` |
+| 2026-12-13 | ndw | Wolkenfänger und Sternenreiter | Ab und los | – | excluded | `abundlos-wolkenfngerundsternenreiter` |
+| 2026-12-13 | ndw | Wolkenfänger und Sternenreiter | Detlev | – | excluded | `detlev-wolkenfngerundsternenreiter` |
+| 2026-12-13 | ndw | Partysingers - The United Dance People | Kleine Taschenlampe Brenn | – | excluded | `kleinetaschenlampebrenn-partysingers` |
+| 2026-12-13 | ndw | Abstürzende Brieftauben | Goldener Reiter | – | excluded | `goldenerreiter-abstrzendebrieftauben` |
+| 2026-12-13 | ndw | Abstürzende Brieftauben | Blaue Augen | – | excluded | `blaueaugen-abstrzendebrieftauben` |
+| 2026-12-13 | ndw | Extrabreit | Hart wie Marmelade (2012) | – | excluded | `hartwiemarmelade-extrabreit` |
+| 2026-12-13 | ndw | Wolkenfänger und Sternenreiter | Computerliebe (Die Module spielen verrückt) | – | excluded | `computerliebe-wolkenfngerundsternenreiter` |
+| 2026-12-13 | ndw | Daliah Lavi | Willst du mit mir geh'n | – | excluded | `willstdumitmirgehn-daliahlavi` |
+| 2026-12-13 | ndw | Deutscher Schlager | Aloha Heja He | – | excluded | `alohahejahe-deutscherschlager` |
+| 2026-12-13 | ndw | Drafi Deutscher | Marmor, Stein und Eisen bricht | – | excluded | `marmorsteinundeisenbricht-drafideutscher` |
+| 2026-12-13 | ndw | Frank Zander | Marlene (Das Original) | – | excluded | `marlene-frankzander` |
+| 2026-12-13 | ndw | Puhdys | Alt wie ein Baum | – | excluded | `altwieeinbaum-puhdys` |
+| 2026-12-13 | ndw | Nina Hagen | Du hast den Farbfilm vergessen | – | excluded | `duhastdenfarbfilmvergessen-ninahagen` |
+| 2026-12-13 | ndw | Lollies | Wahnsinn | – | excluded | `wahnsinn-lollies` |
+| 2026-12-13 | ndw | Marianne Rosenberg | Er gehört zu mir | – | excluded | `ergehrtzumir-mariannerosenberg` |
+| 2026-12-13 | ndw | Rheingold | Fluss 2010 | – | excluded | `fluss2010-rheingold` |
 | 2026-12-13 | 70s | BBE | Seven Days and One Week | 1996 | not playable | `sevendaysandoneweek-bbe` |
 | 2026-12-13 | 70s | Alex Party | Don't Give Me Your Life | 1995 | not playable | `dontgivemeyourlife-alexparty` |
 | 2026-12-13 | 70s | Queen | Don't Stop Me Now | 1978 | not playable | `dontstopmenow-queen` |

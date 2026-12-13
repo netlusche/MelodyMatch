@@ -1,6 +1,8 @@
 export const normalizeString = (str: string) => {
   if (!str) return "";
-  return str.toLowerCase()
+  // NFC first: Deezer sometimes sends decomposed umlauts ("a" + "¨"), which would
+  // otherwise give a different key than the same text typed normally
+  return str.normalize('NFC').toLowerCase()
     .replace(/\(.*?\)/g, '') // remove anything in parentheses
     .replace(/\[.*?\]/g, '') // remove anything in brackets
     .replace(/\s-.*?$/g, '') // remove anything after a spaced hyphen

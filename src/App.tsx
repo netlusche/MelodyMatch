@@ -15,7 +15,7 @@ import { translations } from './i18n/translations';
 import { audioManager } from './services/audio';
 import { refreshPreviewUrls } from './services/api';
 
-import { X } from 'lucide-react';
+import { X, Gauge } from 'lucide-react';
 
 const MainContent: React.FC = () => {
   const { state } = useGame();
@@ -267,6 +267,10 @@ const MainApp: React.FC = () => {
                   </span>
                 ))}
               </div>
+              <p className="selected-difficulty">
+                <Gauge size={16} aria-hidden="true" />
+                {t.difficulty}: <strong>{t[`difficulty_${state.difficulty ?? 'medium'}` as const]}</strong>
+              </p>
             </div>
           </div>
         </div>

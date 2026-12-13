@@ -168,7 +168,7 @@
     "album": "A Little Less Conversation: Elvis vs JXL",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d967cd9b193020c408dd9edf45bd3acb/500x500-000000-80-0-0.jpg",
     "rank": 488807,
-    "year": 1968
+    "year": 2002
   },
   {
     "id": 714269242,
@@ -1895,7 +1895,7 @@
     "artist": "Benassi Bros.",
     "album": "Hit My Heart (Official Recordings Full Package)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a2280ab9163b0304cff9a64b9b78232/500x500-000000-80-0-0.jpg",
-    "rank": 668933,
+    "rank": 701358,
     "year": 2004
   },
   {
@@ -2457,6 +2457,15 @@
     "year": 2009
   },
   {
+    "id": 884026,
+    "title": "Knowing Me, Knowing You",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 717775,
+    "year": 1976
+  },
+  {
     "id": 1155001,
     "title": "La Camisa Negra",
     "artist": "Juanes",
@@ -2754,6 +2763,16 @@
     "year": 2026
   },
   {
+    "id": 884030,
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 840813,
+    "year": 1975,
+    "gold": true
+  },
+  {
     "id": 3400077541,
     "title": "Manchild",
     "artist": "Sabrina Carpenter",
@@ -2853,6 +2872,15 @@
     "year": 1997
   },
   {
+    "id": 884036,
+    "title": "Money, Money, Money",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 816488,
+    "year": 1976
+  },
+  {
     "id": 1493915862,
     "title": "MONTERO (Call Me By Your Name)",
     "artist": "Lil Nas X",
@@ -2931,7 +2959,7 @@
     "album": "Under the Surface",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0037eece317c11e741a85aafc9ec3c26/500x500-000000-80-0-0.jpg",
     "rank": 408261,
-    "year": 1981
+    "year": 2019
   },
   {
     "id": 7375560,
@@ -4059,6 +4087,16 @@
     "year": 2015
   },
   {
+    "id": 884037,
+    "title": "SOS",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 744505,
+    "year": 1975,
+    "gold": true
+  },
+  {
     "id": 4000406311,
     "title": "source of life",
     "artist": "Tove Lo",
@@ -4185,6 +4223,15 @@
     "year": 1981
   },
   {
+    "id": 884033,
+    "title": "Super Trouper",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 808726,
+    "year": 1980
+  },
+  {
     "id": 4343647762,
     "title": "Survival",
     "artist": "Skye Newman",
@@ -4228,6 +4275,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3cd154b7ee332e7fb0dc3e8bd4085f6b/500x500-000000-80-0-0.jpg",
     "rank": 542388,
     "year": 2012
+  },
+  {
+    "id": 884028,
+    "title": "Take A Chance On Me",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 692579,
+    "year": 1977
   },
   {
     "id": 17347967,
@@ -4345,6 +4401,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e50407841497a26457036110eab49f1b/500x500-000000-80-0-0.jpg",
     "rank": 867139,
     "year": 2024
+  },
+  {
+    "id": 884045,
+    "title": "Thank You For The Music",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 626990,
+    "year": 1977
   },
   {
     "id": 3501645,
@@ -4471,6 +4536,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d6ac0785938a611ced3e620227bdcfc/500x500-000000-80-0-0.jpg",
     "rank": 810161,
     "year": 2010
+  },
+  {
+    "id": 884035,
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 930393,
+    "year": 1980
   },
   {
     "id": 396461832,
@@ -4654,6 +4728,15 @@
     "year": 2008
   },
   {
+    "id": 884040,
+    "title": "Voulez-Vous",
+    "artist": "ABBA",
+    "album": "ABBA Gold",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/500x500-000000-80-0-0.jpg",
+    "rank": 822295,
+    "year": 1979
+  },
+  {
     "id": 15194531,
     "title": "Wake Me Up Before You Go-Go",
     "artist": "Wham!",
@@ -4670,6 +4753,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/acf356efc97ff2fd4bb14af51a822ff3/500x500-000000-80-0-0.jpg",
     "rank": 648096,
     "year": 2026
+  },
+  {
+    "id": 76376889,
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "album": "Abba Gold Anniversary Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36133053035ca8f184eb469901965ac0/500x500-000000-80-0-0.jpg",
+    "rank": 758040,
+    "year": 1974
   },
   {
     "id": 830336922,

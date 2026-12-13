@@ -33,7 +33,7 @@
     "album": "The Madding Crowd",
     "cover": "https://cdn-images.dzcdn.net/images/cover/37dd9d0fff31cfa168d855e1d21ebda5/500x500-000000-80-0-0.jpg",
     "rank": 549052,
-    "year": 1999
+    "year": 2000
   },
   {
     "id": 61289019,
@@ -304,6 +304,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c19266f204f203d06b6defe572b03cdd/500x500-000000-80-0-0.jpg",
     "rank": 709162,
     "year": 2019
+  },
+  {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
+    "rank": 918200,
+    "year": 1980
   },
   {
     "id": 4220012652,
@@ -765,6 +774,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7b71b45bb6df70bdd5d0437ee97a6183/500x500-000000-80-0-0.jpg",
     "rank": 733226,
     "year": 2001
+  },
+  {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+    "rank": 958949,
+    "year": 1975
   },
   {
     "id": 1330701242,
@@ -1712,6 +1730,15 @@
     "year": 1981
   },
   {
+    "id": 4092329741,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "album": "Jazz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg",
+    "rank": 942478,
+    "year": 1978
+  },
+  {
     "id": 3158150,
     "title": "Don't You",
     "artist": "Simple Minds",
@@ -2050,7 +2077,7 @@
     "artist": "Billy the Happy",
     "album": "Good Day Sunshine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a020b3fb517f6c167fe07b637f775e25/500x500-000000-80-0-0.jpg",
-    "rank": 87069,
+    "rank": 165018,
     "year": 2021
   },
   {
@@ -3476,6 +3503,15 @@
     "year": 2021
   },
   {
+    "id": 4092335521,
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "album": "The Works",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/500x500-000000-80-0-0.jpg",
+    "rank": 815586,
+    "year": 1984
+  },
+  {
     "id": 3066160541,
     "title": "I Want You (Fever)",
     "artist": "Momma",
@@ -4157,7 +4193,7 @@
     "album": "Reggatta De Blanc (Remastered 2003)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b11b98eb4bea1c8abcff67eee2a7eeb7/500x500-000000-80-0-0.jpg",
     "rank": 544170,
-    "year": 1980
+    "year": 1979
   },
   {
     "id": 1006099762,
@@ -4309,7 +4345,7 @@
     "artist": "The Rolling Stones",
     "album": "Foreign Tongues",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/500x500-000000-80-0-0.jpg",
-    "rank": 716084,
+    "rank": 684941,
     "year": 2026
   },
   {
@@ -5014,6 +5050,15 @@
     "rank": 66126,
     "year": 1973,
     "gold": true
+  },
+  {
+    "id": 4092326601,
+    "title": "Radio Ga Ga",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 873744,
+    "year": 1984
   },
   {
     "id": 16630488,
@@ -6654,6 +6699,15 @@
     "year": 1975
   },
   {
+    "id": 4092326741,
+    "title": "The Show Must Go On",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 867070,
+    "year": 1991
+  },
+  {
     "id": 3906424861,
     "title": "The Sickness In You & I",
     "artist": "Muse",
@@ -6943,6 +6997,15 @@
     "year": 1987
   },
   {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "album": "Hot Space (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg",
+    "rank": 951938,
+    "year": 1981
+  },
+  {
     "id": 2285516697,
     "title": "Under You",
     "artist": "Foo Fighters",
@@ -7187,6 +7250,15 @@
     "year": 1989
   },
   {
+    "id": 4092339021,
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/500x500-000000-80-0-0.jpg",
+    "rank": 788332,
+    "year": 1977
+  },
+  {
     "id": 602137972,
     "title": "We Built This City",
     "artist": "Starship",
@@ -7277,13 +7349,22 @@
     "year": 1978
   },
   {
+    "id": 4092312801,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+    "rank": 851674,
+    "year": 1977
+  },
+  {
     "id": 1129265,
     "title": "What I Like About You",
     "artist": "The Romantics",
     "album": "The Romantics",
     "cover": "https://cdn-images.dzcdn.net/images/cover/640949e3890fff3a29c12c6f8801115a/500x500-000000-80-0-0.jpg",
     "rank": 365041,
-    "year": 1979
+    "year": 1980
   },
   {
     "id": 676847,
@@ -7403,6 +7484,15 @@
     "year": 1969
   },
   {
+    "id": 4092326671,
+    "title": "Who Wants To Live Forever",
+    "artist": "Queen",
+    "album": "Greatest Hits II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
+    "rank": 743948,
+    "year": 1986
+  },
+  {
     "id": 1661648622,
     "title": "Wild Child",
     "artist": "The Black Keys",
@@ -7418,7 +7508,7 @@
     "album": "From Nowhere",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d9c30038ff82b0b96015e9dd5cda2637/500x500-000000-80-0-0.jpg",
     "rank": 489161,
-    "year": 1976
+    "year": 1966
   },
   {
     "id": 1746709137,

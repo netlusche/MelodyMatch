@@ -141,7 +141,6 @@ Ton Steine Scherben – Keine Macht für Niemand
 Die Toten Hosen – Hier kommt Alex
 Die Ärzte – Westerland
 Westernhagen – Freiheit
-Udo Lindenberg – Sonderzug nach Pankow
 Puhdys – Alt wie ein Baum
 Die Toten Hosen – Bonnie & Clyde
 Die Toten Hosen – Steh auf, wenn du am Boden bist
@@ -197,3 +196,117 @@ Casper – Alles ist erleuchtet
 
 [70s]
 Queen – Don't Stop Me Now
+
+Ike & Tina Turner – Nutbush City Limits
+
+# ABBA & Queen coverage (0.8.3): hits → style genres + decade, fan songs → decade + Für Kenner
+[pop]
+ABBA – Mamma Mia
+ABBA – Waterloo
+ABBA – SOS
+ABBA – Money, Money, Money
+ABBA – Knowing Me, Knowing You
+ABBA – Take A Chance On Me
+ABBA – Super Trouper
+ABBA – The Winner Takes It All
+ABBA – Voulez-Vous
+ABBA – Thank You For The Music
+
+[70s]
+ABBA – Voulez-Vous
+ABBA – Does Your Mother Know
+ABBA – Thank You For The Music
+ABBA – The Name Of The Game
+ABBA – Eagle
+Queen – Bohemian Rhapsody
+Queen – We Will Rock You
+Queen – We Are The Champions
+Queen – You're My Best Friend
+Queen – Bicycle Race
+Queen – Fat Bottomed Girls
+Queen – Crazy Little Thing Called Love
+Queen – Seven Seas Of Rhye
+Queen – Now I'm Here
+Queen – Tie Your Mother Down
+Queen – Spread Your Wings
+Queen – '39
+
+[80s]
+ABBA – Head Over Heels
+ABBA – The Day Before You Came
+ABBA – Under Attack
+Queen – Another One Bites The Dust
+Queen – Under Pressure
+Queen – Radio Ga Ga
+Queen – I Want To Break Free
+Queen – A Kind Of Magic
+Queen – Who Wants To Live Forever
+Queen – One Vision
+Queen – Hammer To Fall
+Queen – Friends Will Be Friends
+Queen – Princes Of The Universe
+Queen – I Want It All
+Queen – Breakthru
+Queen – The Miracle
+Queen – It's A Hard Life
+Queen – Play The Game
+
+[90s]
+Queen – Innuendo
+Queen – The Show Must Go On
+Queen – These Are The Days Of Our Lives
+Queen – Too Much Love Will Kill You
+Queen – Heaven For Everyone
+
+[rock]
+Queen – Bohemian Rhapsody
+Queen – We Will Rock You
+Queen – We Are The Champions
+Queen – Another One Bites The Dust
+Queen – Don't Stop Me Now
+Queen – Radio Ga Ga
+Queen – Under Pressure
+Queen – I Want To Break Free
+Queen – The Show Must Go On
+Queen – Who Wants To Live Forever
+
+[classic rock]
+Queen – Bohemian Rhapsody
+Queen – We Will Rock You
+Queen – We Are The Champions
+Queen – Another One Bites The Dust
+Queen – Don't Stop Me Now
+Queen – Radio Ga Ga
+Queen – Under Pressure
+Queen – I Want To Break Free
+Queen – The Show Must Go On
+Queen – Who Wants To Live Forever
+
+[für kenner]
+ABBA – Eagle
+ABBA – Under Attack
+ABBA – Head Over Heels
+ABBA – The Day Before You Came
+ABBA – Hole In Your Soul
+ABBA – Tropical Loveland
+ABBA – When I Kissed The Teacher
+ABBA – So Long
+ABBA – Rock Me
+ABBA – Move On
+ABBA – Angeleyes
+Queen – Seven Seas Of Rhye
+Queen – Now I'm Here
+Queen – Hammer To Fall
+Queen – One Vision
+Queen – Princes Of The Universe
+Queen – Breakthru
+Queen – The Miracle
+Queen – Friends Will Be Friends
+Queen – Heaven For Everyone
+Queen – It's A Hard Life
+Queen – Play The Game
+Queen – '39
+Queen – Tie Your Mother Down
+Queen – Spread Your Wings
+Queen – Keep Yourself Alive
+Queen – Stone Cold Crazy

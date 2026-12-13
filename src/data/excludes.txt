@@ -74,3 +74,99 @@ Mary J. Blige – Harden My Heart
 
 [k-pop]
 Coco & Clair Clair – Pop Star
+
+# NDW cleanup 0.8.3 (2026-12-13): cover acts everywhere; re-recordings, medleys and pre-NDW Schlager out of NDW
+[*]
+# karaoke-like covers without a karaoke marker (kids / party cover acts)
+Wolkenfänger und Sternenreiter – Ab und los
+Wolkenfänger und Sternenreiter – Computerliebe (Die Module spielen verrückt)
+Wolkenfänger und Sternenreiter – Detlev
+Wolkenfänger und Sternenreiter – Pogo in Togo
+Wolkenfänger und Sternenreiter – Schön sind wir sowieso
+Partysingers - The United Dance People – Kleine Taschenlampe Brenn
+The Dogcatmouse Singers – Fan-Fan-Fantastisch
+The Eight Group – Rock Me Amadeus - 1986
+Deutscher Schlager – Aloha Heja He
+[ndw]
+Rheingold – Das steht Dir gut 2010
+Rheingold – Fluss 2010
+Geier Sturzflug – Hit-Revue: Die pure Lust am Leben / Bruttosozialprodukt / Wolfgang / Hasse ma 'ne Mark / Besuchen Sie Europa
+Extrabreit – Hart wie Marmelade (2012)
+Falco – Jeanny / Coming Home (Falco Symphonic)
+Drafi Deutscher – Marmor, Stein und Eisen bricht
+Daliah Lavi – Willst du mit mir geh'n
+Marianne Rosenberg – Er gehört zu mir
+Nina Hagen – Du hast den Farbfilm vergessen
+Frank Zander – Marlene (Das Original)
+Lollies – Wahnsinn
+Puhdys – Alt wie ein Baum
+Abstürzende Brieftauben – Blaue Augen
+Abstürzende Brieftauben – Goldener Reiter
+Die Anstalt – Schon OK
+
+[ndw]
+# second copy of the same song under another artist credit
+Udo Lindenberg & Das Panikorchester – Sonderzug nach Pankow
+
+# Schlager/Partyhits review 0.8.3 (2026-12-13): weak covers, and the less known of two versions of the same song
+
+[schlager]
+Kerstin Ott – Die immer lacht
+Olaf Henning – Ibiza (feat. Ibo)
+Stereoact – Idiot
+Julia Lindholm – Mamma Mia
+Crystal Rock – Sarà perché ti amo
+Julia Lindholm – Super Trouper
+DJ Herzbeat – Verliebt, Verlobt, Verflixt nochmal
+Francine Jordi – Voyage Voyage
+
+[partyhits]
+Olaf Henning – Ibiza (feat. Ibo)
+Stereoact – Idiot
+Julia Lindholm – Mamma Mia
+DJ Herzbeat – Verliebt, Verlobt, Verflixt nochmal
+
+# Für Kenner is about deep cuts: songs almost everyone in Germany knows are out (0.8.3, 2026-12-13) — they stay in their other genres.
+# Lesser-known singles (late Madonna, Prince, most Smiths singles …) deliberately stay in Für Kenner.
+[für kenner]
+Joy Division – Atmosphere
+David Bowie – Dancing in the Street
+The Smiths – Heaven Knows I'm Miserable Now
+The Smiths – How Soon Is Now?
+The Cure – Just Like Heaven
+The Cure – Lovesong
+Eagles – New Kid in Town
+U2 – One (Songs Of Surrender)
+Eagles – One of These Nights
+The Smiths – Please, Please, Please, Let Me Get What I Want
+U2 – Pride (In The Name Of Love) (Songs Of Surrender)
+New Order – Temptation
+The Smiths – This Charming Man
+Genesis – Turn It on Again
+
+# Duplicates review 0.8.3 (scripts/reports/duplicates.md, 2026-12-13): keep the better-known version
+[schlager]
+Die Draufgänger – Cordula Grün 2020
+[ballermann]
+DJ Ötzi – TIROL 2026
+Isi Glück & Bianca Hill – Die Kinder von Malle
+Almklausi & Specktakel – Mama Laudaaa
+[80s]
+Go-Go's – Head Over Heels
+The Polecats – Make a Circuit with Me
+Jimmy Somerville – Smalltown Boy
+[70s]
+Les Humphries Singers – Mama Loo
+[50s]
+Ray Anthony & His Orchestra – Peter Gunn
+
+# Ballermann cover review 0.8.3 (2026-12-13): generic compilation acts and the lesser-known of two versions — Malle remakes that are hits stay
+[ballermann]
+Apres Ski 2017 – Die immer lacht
+Oktoberfest – Fürstenfeld
+Oktoberfest – Trompetenecho
+Platzhirsch – Fürstenfeld
+Buddy – Der Wellerman Song (Geil Geil Es ist so geil)
+Tobee – Cordula Grün
+Ingo ohne Flamingo – Der Zug hat keine Bremse
+DJ Bash – 7 Sünden

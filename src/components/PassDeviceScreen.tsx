@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useGame } from '../state/GameContext';
 import { translations } from '../i18n/translations';
 import { Smartphone, Play, Loader2 } from 'lucide-react';
-import { normalizeString } from '../utils/stringUtils';
+import { normalizeString, artistsMatch } from '../utils/stringUtils';
 import { audioManager } from '../services/audio';
 import { fetchTrackYear, fetchDeezerReleaseYear, prepareSongForPlayback, isTrackUnavailable } from '../services/api';
 import { Song } from '../types';
@@ -37,7 +37,14 @@ export const PassDeviceScreen: React.FC = () => {
       const songKey = `${normalizeString(s.title)}-${normalizeString(s.artist)}`;
       return !isPlayedId && !playedKeys.has(songKey);
     });
-    const poolToUse = availablePool.length > 0 ? availablePool : usable;
+    // Artist cap: at most 2 songs per artist per game (1 in short games), so superstars
+    // with many songs (Queen, ABBA, The Cure …) don't dominate. Relaxed if nothing else is left.
+    const limit = state.players.length * state.totalRounds <= 10 ? 1 : 2;
+    const playedArtists = state.history.map((h) => h.song.artist);
+    const underCap = availablePool.filter(
+      (s) => playedArtists.filter((a) => artistsMatch(a, s.artist)).length < limit
+    );
+    const poolToUse = underCap.length > 0 ? underCap : availablePool.length > 0 ? availablePool : usable;
     return poolToUse.length > 0 ? poolToUse[Math.floor(Math.random() * poolToUse.length)] : null;
   };
 

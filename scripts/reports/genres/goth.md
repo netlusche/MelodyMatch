@@ -1,6 +1,6 @@
 # goth — 348 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 6 · sorted by Deezer popularity (Rank).
 
@@ -273,40 +273,40 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 263 | Twin Tribes | The Vessel | 2018 | 149k | musicbrainz |  |
 | 264 | Bush Tetras | Too Many Creeps | 1980 | 148k | musicbrainz |  |
 | 265 | The Creatures | Gecko | 1983 | 144k | musicbrainz |  |
-| 266 | Play Dead | The Tenant | 1983 | 142k | musicbrainz |  |
-| 267 | Second Still | Recover | 2017 | 138k | musicbrainz |  |
-| 268 | Children on Stun | Cats or Devils Eyes | 1994 | 135k | musicbrainz |  |
-| 269 | Red Lorry Yellow Lorry | Monkey's on Juice | 1984 | 135k | musicbrainz |  |
-| 270 | Qual | Cupio Dissolvi | 2017 | 130k | musicbrainz |  |
-| 271 | Secret Shame | Who Died in Our Backyard | 2017 | 130k | musicbrainz |  |
-| 272 | O. Children | Chimera | 2012 | 128k | musicbrainz |  |
-| 273 | O. Children | Ruins | 2010 | 125k | musicbrainz |  |
-| 274 | Dead Can Dance | The Ubiquitous Mr Lovegrove | 1990 | 125k | musicbrainz | ⚠️ |
-| 275 | Suzi Sabotage | Nazi Goths, Fuck Off | 2021 | 124k | musicbrainz |  |
-| 276 | Faith and the Muse | Battle Hymn | 2009 | 124k | musicbrainz |  |
-| 277 | Anders Manga | Breathless | 2019 | 123k | musicbrainz |  |
-| 278 | Vision Video | Beautiful Day to Die | 2022 | 123k | musicbrainz |  |
-| 279 | Love and Rockets | Mirror People | 1987 | 123k | musicbrainz |  |
-| 280 | The Sisters of Mercy | Floorshow | 1982 | 120k | musicbrainz |  |
-| 281 | Cinema Strange | Sadist Sagittarius | 2000 | 118k | musicbrainz |  |
-| 282 | Clan of Xymox | Theme I | 1986 | 117k | musicbrainz |  |
-| 283 | The Southern Death Cult | Fatman | 1982 | 117k | musicbrainz |  |
-| 284 | Shad Shadows | Sad Bodies | 2020 | 116k | musicbrainz |  |
-| 285 | Altar De Fey | Demons | 2013 | 114k | musicbrainz | ⚠️ |
-| 286 | Suzi Sabotage | Love At First Bite | 2023 | 113k | musicbrainz |  |
-| 287 | Pretentious, Moi? | Witchhouse | 2008 | 111k | musicbrainz |  |
-| 288 | Rasputina | The New Zero | 1998 | 111k | musicbrainz |  |
-| 289 | Two Witches | Requiem | 1994 | 111k | musicbrainz |  |
-| 290 | Tones On Tail | Christian Says | 1984 | 111k | musicbrainz |  |
-| 291 | Children on Stun | Sidelined | 1994 | 110k | musicbrainz |  |
-| 292 | The Beauty of Gemina | Hunters | 2007 | 107k | musicbrainz |  |
+| 266 | Second Still | Recover | 2017 | 138k | musicbrainz |  |
+| 267 | Children on Stun | Cats or Devils Eyes | 1994 | 135k | musicbrainz |  |
+| 268 | Red Lorry Yellow Lorry | Monkey's on Juice | 1984 | 135k | musicbrainz |  |
+| 269 | Qual | Cupio Dissolvi | 2017 | 130k | musicbrainz |  |
+| 270 | Secret Shame | Who Died in Our Backyard | 2017 | 130k | musicbrainz |  |
+| 271 | O. Children | Chimera | 2012 | 128k | musicbrainz |  |
+| 272 | O. Children | Ruins | 2010 | 125k | musicbrainz |  |
+| 273 | Dead Can Dance | The Ubiquitous Mr Lovegrove | 1990 | 125k | musicbrainz | ⚠️ |
+| 274 | Suzi Sabotage | Nazi Goths, Fuck Off | 2021 | 124k | musicbrainz |  |
+| 275 | Faith and the Muse | Battle Hymn | 2009 | 124k | musicbrainz |  |
+| 276 | Anders Manga | Breathless | 2019 | 123k | musicbrainz |  |
+| 277 | Vision Video | Beautiful Day to Die | 2022 | 123k | musicbrainz |  |
+| 278 | Love and Rockets | Mirror People | 1987 | 123k | musicbrainz |  |
+| 279 | The Sisters of Mercy | Floorshow | 1982 | 120k | musicbrainz |  |
+| 280 | Cinema Strange | Sadist Sagittarius | 2000 | 118k | musicbrainz |  |
+| 281 | Clan of Xymox | Theme I | 1986 | 117k | musicbrainz |  |
+| 282 | The Southern Death Cult | Fatman | 1982 | 117k | musicbrainz |  |
+| 283 | Shad Shadows | Sad Bodies | 2020 | 116k | musicbrainz |  |
+| 284 | Altar De Fey | Demons | 2013 | 114k | musicbrainz | ⚠️ |
+| 285 | Suzi Sabotage | Love At First Bite | 2023 | 113k | musicbrainz |  |
+| 286 | Pretentious, Moi? | Witchhouse | 2008 | 111k | musicbrainz |  |
+| 287 | Rasputina | The New Zero | 1998 | 111k | musicbrainz |  |
+| 288 | Two Witches | Requiem | 1994 | 111k | musicbrainz |  |
+| 289 | Tones On Tail | Christian Says | 1984 | 111k | musicbrainz |  |
+| 290 | Children on Stun | Sidelined | 1994 | 110k | musicbrainz |  |
+| 291 | The Beauty of Gemina | Hunters | 2007 | 107k | musicbrainz |  |
+| 292 | Play Dead | The Tenant | 1983 | 106k | musicbrainz |  |
 | 293 | Samedi | Between Two Hearts | 1987 | 105k | itunes | ⚠️ |
 | 294 | Holygram | Distant Light | 2016 | 105k | musicbrainz |  |
-| 295 | Pretentious, Moi? | Living Dead and Undecided | 2009 | 102k | musicbrainz |  |
-| 296 | Vision Video | In My Side | 2021 | 101k | musicbrainz |  |
-| 297 | The Horrors | Sheena Is A Parasite | 2006 | 101k | musicbrainz |  |
-| 298 | 45 Grave | Partytime | 1983 | 100k | musicbrainz |  |
-| 299 | Eva O Halo Experience | Children Of The Night | 2006 | 98k | musicbrainz |  |
+| 295 | Eva O Halo Experience | Children Of The Night | 2006 | 102k | musicbrainz |  |
+| 296 | Pretentious, Moi? | Living Dead and Undecided | 2009 | 102k | musicbrainz |  |
+| 297 | Vision Video | In My Side | 2021 | 101k | musicbrainz |  |
+| 298 | The Horrors | Sheena Is A Parasite | 2006 | 101k | musicbrainz |  |
+| 299 | 45 Grave | Partytime | 1983 | 100k | musicbrainz |  |
 | 300 | The March Violets | Slow Drip Lizard | 1993 | 96k | musicbrainz |  |
 | 301 | Horror Vacui | I Like It When a Soldier Dies | 2012 | 94k | musicbrainz |  |
 | 302 | Vandal Moon | Wicked World | 2020 | 94k | musicbrainz |  |
@@ -315,19 +315,19 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 305 | Rosetta Stone | Darkside | 1991 | 91k | musicbrainz |  |
 | 306 | Corpus Delicti | Patient | 1994 | 89k | musicbrainz |  |
 | 307 | Hawkestrel | Now I’m Feeling Zombified | 2007 | 85k | musicbrainz |  |
-| 308 | black tape for a blue girl | Remnants of a deeper purity (2004) | 2007 | 82k | musicbrainz |  |
-| 309 | Veil of Light | With Healing Hands | 2016 | 79k | musicbrainz |  |
-| 310 | M!R!M | Seeking Love | 2013 | 78k | musicbrainz |  |
-| 311 | Iggy Pop | The Endless Sea | 1979 | 77k | musicbrainz |  |
-| 312 | Last of the Easy Riders | Freewheelin' | 2018 | 74k | musicbrainz |  |
-| 313 | Fields of the Nephilim | Straight to the Light | 2005 | 73k | musicbrainz |  |
-| 314 | Skeletal Family | Delerium | 2005 | 73k | musicbrainz |  |
-| 315 | Daniel Ash | Coming Down Fast | 1990 | 72k | musicbrainz |  |
-| 316 | Big Electric Cat | Orchid Dreaming | 1993 | 70k | musicbrainz |  |
-| 317 | Pitch After Dark | Bitter Cold | 2020 | 70k | musicbrainz |  |
-| 318 | Echo and the Bunnymen | The Cutter | 1983 | 68k | musicbrainz |  |
-| 319 | Terrortron | Hexed | 2015 | 66k | musicbrainz |  |
-| 320 | Corpus Delicti | …Of All Desperations | 1994 | 63k | musicbrainz |  |
+| 308 | Ex-VoTo | Falling Apart | 1992 | 85k | musicbrainz | ⚠️ |
+| 309 | black tape for a blue girl | Remnants of a deeper purity (2004) | 2007 | 82k | musicbrainz |  |
+| 310 | Veil of Light | With Healing Hands | 2016 | 79k | musicbrainz |  |
+| 311 | M!R!M | Seeking Love | 2013 | 78k | musicbrainz |  |
+| 312 | Iggy Pop | The Endless Sea | 1979 | 77k | musicbrainz |  |
+| 313 | Last of the Easy Riders | Freewheelin' | 2018 | 74k | musicbrainz |  |
+| 314 | Fields of the Nephilim | Straight to the Light | 2005 | 73k | musicbrainz |  |
+| 315 | Skeletal Family | Delerium | 2005 | 73k | musicbrainz |  |
+| 316 | Daniel Ash | Coming Down Fast | 1990 | 72k | musicbrainz |  |
+| 317 | Big Electric Cat | Orchid Dreaming | 1993 | 70k | musicbrainz |  |
+| 318 | Pitch After Dark | Bitter Cold | 2020 | 70k | musicbrainz |  |
+| 319 | Echo and the Bunnymen | The Cutter | 1983 | 68k | musicbrainz |  |
+| 320 | Terrortron | Hexed | 2015 | 66k | musicbrainz |  |
 | 321 | Terrortron | Orgy of the Vampires | 2017 | 61k | musicbrainz |  |
 | 322 | The Creeping Terrors | The Fascist Monster Must Die | 2017 | 58k | musicbrainz |  |
 | 323 | Mephisto Walz | Protecteur (1988) | 2018 | 56k | itunes |  |
@@ -335,18 +335,18 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 325 | The Wake | Nazarene | 1993 | 49k | musicbrainz |  |
 | 326 | Alien Sex Fiend | Echoes | 1995 | 47k | musicbrainz |  |
 | 327 | Theatre of Hate | Propaganda | 1981 | 41k | musicbrainz |  |
-| 328 | Ex-VoTo | Falling Apart | 1992 | 41k | musicbrainz | ⚠️ |
-| 329 | Public Image Limited | I Must Be Dreaming | 2012 | 38k | itunes | ⚠️ |
-| 330 | Cemetery Siren | Nothing Left (Homeless Demo) | 2022 | 37k | itunes |  |
-| 331 | Carmody | Messengers of Love | 2009 | 34k | musicbrainz |  |
-| 332 | The Bolshoi | Waspy | 1986 | 34k | musicbrainz |  |
-| 333 | Gene Loves Jezebel | Maid of Sker | 1986 | 34k | musicbrainz |  |
-| 334 | Suzi Sabotage | I Am The Storm | 2022 | 33k | musicbrainz |  |
-| 335 | Diva Destruction | Tempter | 2002 | 33k | musicbrainz |  |
-| 336 | The Psychedelic Furs | Pretty in Pink | 1981 | 33k | musicbrainz |  |
-| 337 | Bella Morte | The Rain Within Her Hands | 1999 | 32k | musicbrainz |  |
-| 338 | Mephisto Walz | Our Flesh | 2004 | 32k | musicbrainz |  |
-| 339 | Vision Video | Cruelty Commodity | 2022 | 31k | musicbrainz |  |
+| 328 | Public Image Limited | I Must Be Dreaming | 2012 | 38k | itunes | ⚠️ |
+| 329 | Cemetery Siren | Nothing Left (Homeless Demo) | 2022 | 37k | itunes |  |
+| 330 | Carmody | Messengers of Love | 2009 | 34k | musicbrainz |  |
+| 331 | The Bolshoi | Waspy | 1986 | 34k | musicbrainz |  |
+| 332 | Gene Loves Jezebel | Maid of Sker | 1986 | 34k | musicbrainz |  |
+| 333 | Suzi Sabotage | I Am The Storm | 2022 | 33k | musicbrainz |  |
+| 334 | Diva Destruction | Tempter | 2002 | 33k | musicbrainz |  |
+| 335 | The Psychedelic Furs | Pretty in Pink | 1981 | 33k | musicbrainz |  |
+| 336 | Bella Morte | The Rain Within Her Hands | 1999 | 32k | musicbrainz |  |
+| 337 | Mephisto Walz | Our Flesh | 2004 | 32k | musicbrainz |  |
+| 338 | Vision Video | Cruelty Commodity | 2022 | 31k | musicbrainz |  |
+| 339 | Corpus Delicti | …Of All Desperations | 1994 | 31k | musicbrainz |  |
 | 340 | Faith and the Muse | Sparks | 1994 | 31k | musicbrainz |  |
 | 341 | The Damned | Wait For The Blackout | 1980 | 27k | musicbrainz |  |
 | 342 | Bendi Boi | Spinnen Sie | 2022 | 25k | musicbrainz |  |

@@ -1,6 +1,6 @@
 # indie — 392 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 7 · sorted by Deezer popularity (Rank).
 
@@ -203,48 +203,48 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 193 | Tristan! | Life Is A Movie - A COLORS SHOW | 2026 | 441k | itunes |  |
 | 194 | Dutch Interior | Go Fuck Yourself | 2026 | 441k | musicbrainz |  |
 | 195 | Thundercat | Moving at Light Speed | 2026 | 440k | musicbrainz |  |
-| 196 | PinkPantheress | Girl Like Me + Oklou | 2025 | 440k | deezer | ⚠️ |
-| 197 | Belle and Sebastian | If They're Shooting At You | 2022 | 439k | musicbrainz |  |
-| 198 | The Shins | Australia | 2007 | 439k | musicbrainz |  |
-| 199 | WORLD BRAIN | Life in theory | 2026 | 438k | musicbrainz |  |
-| 200 | Alabama Shakes | I Feel Hope Coming | 2026 | 438k | musicbrainz |  |
-| 201 | Foals | Cassius | 2008 | 437k | musicbrainz |  |
-| 202 | Julia Jacklin | Get Away From Me (I Think I'll Love You Soon) | 2026 | 435k | musicbrainz |  |
-| 203 | Whitney | See You Later, I'm Gone | 2026 | 434k | musicbrainz |  |
-| 204 | Sun June | Mixed Bag | 2023 | 434k | musicbrainz |  |
-| 205 | Helena Deland | Spring Bug | 2023 | 433k | musicbrainz |  |
-| 206 | Obongjayar | Sweet Danger | 2025 | 432k | musicbrainz |  |
-| 207 | Shura | World's Worst Girlfriend | 2025 | 431k | musicbrainz |  |
-| 208 | Matt Maltese | Kiss Me | 2024 | 430k | musicbrainz |  |
-| 209 | The Last Dinner Party | Knocking at the Sky | 2026 | 429k | musicbrainz |  |
-| 210 | Toro Y Moi | Millennium | 2022 | 429k | musicbrainz |  |
-| 211 | Real Estate | Water Underground | 2023 | 428k | musicbrainz |  |
-| 212 | Wesley Joseph | Peace Of Mind | 2026 | 428k | musicbrainz |  |
-| 213 | L'Rain | elmyra | 2026 | 428k | musicbrainz |  |
-| 214 | Deb Never | How to Forget | 2025 | 427k | musicbrainz |  |
-| 215 | Bleachers | we should talk | 2026 | 423k | musicbrainz |  |
-| 216 | Bleachers | Blood Brothers | 2026 | 419k | musicbrainz |  |
-| 217 | Bombay Bicycle Club | Shuffle | 2011 | 419k | musicbrainz |  |
-| 218 | Beth Orton | Cigarette Curls | 2026 | 418k | musicbrainz |  |
-| 219 | Pulp | Spike Island | 2025 | 418k | override | ✏️ |
-| 220 | Michelle | MVP | 2025 | 417k | musicbrainz |  |
-| 221 | Cage The Elephant | Ain't No Rest for the Wicked | 2008 | 416k | musicbrainz |  |
-| 222 | Penelope Isles | I Loved You Robert Pattinson | 2026 | 416k | musicbrainz |  |
-| 223 | Lucy Dacus | Planting Tomatoes | 2026 | 416k | musicbrainz |  |
-| 224 | Slow Pulp | Red Car | 2026 | 415k | musicbrainz |  |
-| 225 | Helado Negro | Best For You and Me | 2024 | 412k | musicbrainz |  |
-| 226 | MRCY | California | 2024 | 412k | musicbrainz |  |
-| 227 | Chanel Beads | Tyler Richard | 2026 | 412k | musicbrainz |  |
-| 228 | of Montreal | Already Dreaming | 2026 | 411k | musicbrainz |  |
-| 229 | DJ SUZY | dream | 2026 | 411k | musicbrainz |  |
-| 230 | strongboi | don't wait | 2026 | 407k | musicbrainz |  |
-| 231 | Wasia Project | Letters From The Day | 2025 | 405k | musicbrainz |  |
-| 232 | The Maccabees | Pelican | 2011 | 404k | musicbrainz |  |
-| 233 | Hans Williams | Harding Road | 2026 | 404k | musicbrainz |  |
-| 234 | bôa | Beautiful & Broken | 2024 | 403k | itunes |  |
-| 235 | Eartheater | Fast Asleep | 2026 | 403k | musicbrainz |  |
-| 236 | Future Islands | One Day | 2014 | 400k | musicbrainz |  |
-| 237 | Death Cab for Cutie | Stone Over Water | 2026 | 398k | musicbrainz |  |
+| 196 | Belle and Sebastian | If They're Shooting At You | 2022 | 439k | musicbrainz |  |
+| 197 | The Shins | Australia | 2007 | 439k | musicbrainz |  |
+| 198 | WORLD BRAIN | Life in theory | 2026 | 438k | musicbrainz |  |
+| 199 | Alabama Shakes | I Feel Hope Coming | 2026 | 438k | musicbrainz |  |
+| 200 | Foals | Cassius | 2008 | 437k | musicbrainz |  |
+| 201 | Julia Jacklin | Get Away From Me (I Think I'll Love You Soon) | 2026 | 435k | musicbrainz |  |
+| 202 | Whitney | See You Later, I'm Gone | 2026 | 434k | musicbrainz |  |
+| 203 | Sun June | Mixed Bag | 2023 | 434k | musicbrainz |  |
+| 204 | Helena Deland | Spring Bug | 2023 | 433k | musicbrainz |  |
+| 205 | Obongjayar | Sweet Danger | 2025 | 432k | musicbrainz |  |
+| 206 | Shura | World's Worst Girlfriend | 2025 | 431k | musicbrainz |  |
+| 207 | Matt Maltese | Kiss Me | 2024 | 430k | musicbrainz |  |
+| 208 | The Last Dinner Party | Knocking at the Sky | 2026 | 429k | musicbrainz |  |
+| 209 | Toro Y Moi | Millennium | 2022 | 429k | musicbrainz |  |
+| 210 | Real Estate | Water Underground | 2023 | 428k | musicbrainz |  |
+| 211 | Wesley Joseph | Peace Of Mind | 2026 | 428k | musicbrainz |  |
+| 212 | L'Rain | elmyra | 2026 | 428k | musicbrainz |  |
+| 213 | Deb Never | How to Forget | 2025 | 427k | musicbrainz |  |
+| 214 | Bleachers | we should talk | 2026 | 423k | musicbrainz |  |
+| 215 | Bleachers | Blood Brothers | 2026 | 419k | musicbrainz |  |
+| 216 | Bombay Bicycle Club | Shuffle | 2011 | 419k | musicbrainz |  |
+| 217 | Beth Orton | Cigarette Curls | 2026 | 418k | musicbrainz |  |
+| 218 | Pulp | Spike Island | 2025 | 418k | override | ✏️ |
+| 219 | Michelle | MVP | 2025 | 417k | musicbrainz |  |
+| 220 | Cage The Elephant | Ain't No Rest for the Wicked | 2008 | 416k | musicbrainz |  |
+| 221 | Penelope Isles | I Loved You Robert Pattinson | 2026 | 416k | musicbrainz |  |
+| 222 | Lucy Dacus | Planting Tomatoes | 2026 | 416k | musicbrainz |  |
+| 223 | Slow Pulp | Red Car | 2026 | 415k | musicbrainz |  |
+| 224 | Helado Negro | Best For You and Me | 2024 | 412k | musicbrainz |  |
+| 225 | MRCY | California | 2024 | 412k | musicbrainz |  |
+| 226 | Chanel Beads | Tyler Richard | 2026 | 412k | musicbrainz |  |
+| 227 | of Montreal | Already Dreaming | 2026 | 411k | musicbrainz |  |
+| 228 | DJ SUZY | dream | 2026 | 411k | musicbrainz |  |
+| 229 | strongboi | don't wait | 2026 | 407k | musicbrainz |  |
+| 230 | Wasia Project | Letters From The Day | 2025 | 405k | musicbrainz |  |
+| 231 | The Maccabees | Pelican | 2011 | 404k | musicbrainz |  |
+| 232 | Hans Williams | Harding Road | 2026 | 404k | musicbrainz |  |
+| 233 | bôa | Beautiful & Broken | 2024 | 403k | itunes |  |
+| 234 | Eartheater | Fast Asleep | 2026 | 403k | musicbrainz |  |
+| 235 | Future Islands | One Day | 2014 | 400k | musicbrainz |  |
+| 236 | Death Cab for Cutie | Stone Over Water | 2026 | 398k | musicbrainz |  |
+| 237 | PinkPantheress | Girl Like Me + Oklou | 2025 | 398k | deezer | ⚠️ |
 | 238 | Arooj Aftab | raat ki rani | 2024 | 396k | musicbrainz |  |
 | 239 | Pip Millett | Tomorrow Will Come | 2026 | 395k | itunes |  |
 | 240 | Willow | The Present Moment | 2026 | 395k | musicbrainz |  |
@@ -312,34 +312,34 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 302 | WHATMORE | jackie chan | 2025 | 302k | musicbrainz |  |
 | 303 | Amaia | M.A.P.S. | 2025 | 302k | musicbrainz |  |
 | 304 | Rex Orange County | Grandma Song | 2026 | 300k | musicbrainz |  |
-| 305 | L'Rain | borderline | 2026 | 299k | musicbrainz |  |
-| 306 | Sudan Archives | A BUG'S LIFE | 2025 | 299k | musicbrainz |  |
-| 307 | girlsweetvoiced | downfall of little me | 2026 | 297k | musicbrainz |  |
-| 308 | Magdalena Bay | Human Happens | 2025 | 294k | musicbrainz |  |
-| 309 | Girl Ultra | Mentirasmentiras | 2026 | 294k | musicbrainz |  |
-| 310 | Loaded Honey | Bullet | 2025 | 293k | musicbrainz |  |
-| 311 | Weezer | We Might as Well Be Strangers (ft. Wednesday) | 2026 | 293k | itunes |  |
-| 312 | Nick Hakim | Barii | 2026 | 292k | musicbrainz |  |
-| 313 | Skinshape | Lover | 2026 | 291k | musicbrainz |  |
-| 314 | Hope Tala | Magic or Medicine | 2025 | 290k | musicbrainz |  |
-| 315 | Biig Piig | 9-5 | 2025 | 289k | itunes |  |
-| 316 | Thundercat | I Wish I Didn’t Waste Your Time | 2025 | 289k | musicbrainz |  |
-| 317 | Waterbaby | Memory Be a Blade | 2026 | 289k | musicbrainz |  |
-| 318 | Editors | The Rush | 2026 | 287k | musicbrainz |  |
-| 319 | Sault | I Look for You | 2024 | 286k | musicbrainz |  |
-| 320 | Wet | My Everything | 2009 | 285k | musicbrainz |  |
-| 321 | Wet Leg | davina mccall | 2025 | 283k | musicbrainz |  |
-| 322 | Caroline Rose | Valery (please don’t be mad at me) | 2026 | 280k | musicbrainz |  |
-| 323 | Cautious Clay | Fade Blue (11pm) | 2025 | 279k | musicbrainz |  |
-| 324 | Mac Demarco | Home | 2019 | 278k | musicbrainz | ⚠️ |
-| 325 | Amore | Juvenil | 2025 | 277k | musicbrainz |  |
-| 326 | Erick The Architect | REVIVAL | 2025 | 277k | musicbrainz |  |
-| 327 | John Glacier | Lights | 2026 | 276k | musicbrainz |  |
-| 328 | Jam City | Pure Vice | 2026 | 271k | musicbrainz |  |
-| 329 | Mormor | Ecstasy | 2026 | 271k | musicbrainz |  |
-| 330 | Amore | I Gotta Feeling | 2025 | 270k | musicbrainz |  |
-| 331 | DJ Python | Besos Robados | 2025 | 270k | musicbrainz |  |
-| 332 | Cuco | Dreamin' | 2025 | 268k | musicbrainz |  |
+| 305 | Sudan Archives | A BUG'S LIFE | 2025 | 299k | musicbrainz |  |
+| 306 | girlsweetvoiced | downfall of little me | 2026 | 297k | musicbrainz |  |
+| 307 | Magdalena Bay | Human Happens | 2025 | 294k | musicbrainz |  |
+| 308 | Girl Ultra | Mentirasmentiras | 2026 | 294k | musicbrainz |  |
+| 309 | Loaded Honey | Bullet | 2025 | 293k | musicbrainz |  |
+| 310 | Weezer | We Might as Well Be Strangers (ft. Wednesday) | 2026 | 293k | itunes |  |
+| 311 | Nick Hakim | Barii | 2026 | 292k | musicbrainz |  |
+| 312 | Skinshape | Lover | 2026 | 291k | musicbrainz |  |
+| 313 | Hope Tala | Magic or Medicine | 2025 | 290k | musicbrainz |  |
+| 314 | Biig Piig | 9-5 | 2025 | 289k | itunes |  |
+| 315 | Thundercat | I Wish I Didn’t Waste Your Time | 2025 | 289k | musicbrainz |  |
+| 316 | Waterbaby | Memory Be a Blade | 2026 | 289k | musicbrainz |  |
+| 317 | Editors | The Rush | 2026 | 287k | musicbrainz |  |
+| 318 | Sault | I Look for You | 2024 | 286k | musicbrainz |  |
+| 319 | Wet | My Everything | 2009 | 285k | musicbrainz |  |
+| 320 | Wet Leg | davina mccall | 2025 | 283k | musicbrainz |  |
+| 321 | Caroline Rose | Valery (please don’t be mad at me) | 2026 | 280k | musicbrainz |  |
+| 322 | Cautious Clay | Fade Blue (11pm) | 2025 | 279k | musicbrainz |  |
+| 323 | Mac Demarco | Home | 2019 | 278k | musicbrainz | ⚠️ |
+| 324 | Amore | Juvenil | 2025 | 277k | musicbrainz |  |
+| 325 | Erick The Architect | REVIVAL | 2025 | 277k | musicbrainz |  |
+| 326 | John Glacier | Lights | 2026 | 276k | musicbrainz |  |
+| 327 | Jam City | Pure Vice | 2026 | 271k | musicbrainz |  |
+| 328 | Mormor | Ecstasy | 2026 | 271k | musicbrainz |  |
+| 329 | Amore | I Gotta Feeling | 2025 | 270k | musicbrainz |  |
+| 330 | DJ Python | Besos Robados | 2025 | 270k | musicbrainz |  |
+| 331 | Cuco | Dreamin' | 2025 | 268k | musicbrainz |  |
+| 332 | L'Rain | borderline | 2026 | 263k | musicbrainz |  |
 | 333 | the Revivalists | Heart Stop | 2026 | 263k | musicbrainz |  |
 | 334 | Mei Semones | Howl | 2026 | 263k | musicbrainz |  |
 | 335 | Syd | Any Time (feat. James Fauntleroy) | 2026 | 261k | itunes |  |

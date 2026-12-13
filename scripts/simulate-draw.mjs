@@ -12,7 +12,7 @@
  */
 import fs from 'node:fs';
 import { weightedSample, shuffleArray } from '../src/utils/arrayUtils.ts';
-import { songKey, cleanSongTitle } from '../src/utils/stringUtils.ts';
+import { songKey, cleanSongTitle, artistsMatch } from '../src/utils/stringUtils.ts';
 import { poolSlug } from '../src/data/playlists.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -26,6 +26,18 @@ const UNWEIGHTED = ['für kenner'];
 const args = process.argv.slice(2);
 const genres = JSON.parse(args.find(a => a.startsWith('[')) || '["80s"]');
 const showSample = args.includes('--sample');
+const NO_CAP = args.includes('--no-cap');
+// Like PassDeviceScreen: at most 2 songs per artist per game (1 if ≤ 10 turns), relaxed if nothing else is left
+const pickGame = (songs) => {
+  const limit = TURNS <= 10 ? 1 : 2;
+  const pool = shuffleArray(songs), game = [];
+  while (game.length < TURNS && pool.length) {
+    let i = NO_CAP ? 0 : pool.findIndex(s => game.filter(g => artistsMatch(g.artist, s.artist)).length < limit);
+    if (i < 0) i = 0;
+    game.push(pool.splice(i, 1)[0]);
+  }
+  return game;
+};
 const N = parseInt((args.find(a => a.startsWith('--games=')) || '--games=2000').split('=')[1], 10);
 const PLAYERS = 2, ROUNDS = 10, TURNS = PLAYERS * ROUNDS, COUNT = Math.max(100, TURNS + 10);
 
@@ -76,14 +88,19 @@ function fetchSongs(d) {
 console.log(`\n## ${genres.join(', ')} — ${N} games, ${TURNS} songs each`);
 for (const [name, d] of Object.entries(DIFFICULTY)) {
   const buckets = { '>700k': 0, '500-700k': 0, '300-500k': 0, '100-300k': 0, '<100k': 0 };
-  let goldN = 0, topDecile = 0, overlap = 0, sample, prev;
+  let goldN = 0, topDecile = 0, overlap = 0, sample, prev, artistMax = 0, over2 = 0;
   const pct = new Map();
   for (const { songs } of fetchSongs(d).per) {
     [...songs].sort((a, b) => eff(b) - eff(a)).forEach((s, i, arr) => pct.set(songKey(s.title, s.artist), i / arr.length));
   }
   for (let i = 0; i < N; i++) {
-    const game = shuffleArray(fetchSongs(d).songs).slice(0, TURNS);
+    const game = pickGame(fetchSongs(d).songs);
     if (i === 0) sample = game;
+    const counts = new Map();
+    for (const s of game) counts.set(s.artist, (counts.get(s.artist) || 0) + 1);
+    const mx = Math.max(...counts.values());
+    artistMax += mx;
+    if (mx > 2) over2++;
     const keys = new Set(game.map(s => songKey(s.title, s.artist)));
     if (prev) overlap += [...keys].filter(k => prev.has(k)).length;
     prev = keys;
@@ -96,6 +113,6 @@ for (const [name, d] of Object.entries(DIFFICULTY)) {
   }
   const f = v => (v / N).toFixed(1);
   console.log(`\n### ${name}: ${Object.entries(buckets).map(([k, v]) => k + ' ' + f(v)).join(' · ')}` +
-    ` | top-10% of genre ${f(topDecile)} | Goldstücke ${f(goldN)} | repeats vs previous game ${(overlap / Math.max(1, N - 1)).toFixed(1)}`);
+    ` | most songs by one artist ${f(artistMax)} (games with 3+: ${Math.round(over2 / N * 100)} %) | top-10% of genre ${f(topDecile)} | Goldstücke ${f(goldN)} | repeats vs previous game ${(overlap / Math.max(1, N - 1)).toFixed(1)}`);
   if (showSample) sample.forEach((s, i) => console.log(`  ${i + 1}. ${s.artist} – ${s.title} (${s.year}) [${s.g}, ${Math.round(eff(s) / 1000)}k${s.gold ? ' ⭐' : ''}]`));
 }

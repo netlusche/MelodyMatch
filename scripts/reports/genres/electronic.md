@@ -1,6 +1,6 @@
 # electronic — 424 songs
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 8 · sorted by Deezer popularity (Rank).
 
@@ -97,33 +97,33 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 87 | Rivo | Who Are You Calling For? | 2026 | 709k | override | ✏️ |
 | 88 | Joel Corry | OUT OUT (feat. Charli XCX & Saweetie) | 2021 | 708k | override | ✏️ |
 | 89 | Nico Moreno | Better With You | 2026 | 707k | override | ✏️ |
-| 90 | Jamiroquai | Cosmic Girl | 1996 | 700k | override | ✏️ |
-| 91 | Artbat | Mi Amor | 2026 | 699k | override | ✏️ |
-| 92 | Skrillex | Bangarang (feat. Sirah) | 2011 | 699k | override | ✏️ |
-| 93 | Kettama | Think of You | 2026 | 695k | override | ✏️ |
-| 94 | Morcheeba | The Sea | 1998 | 695k | override | ✏️ |
-| 95 | 2 Brothers on the 4th Floor | Dreams | 1994 | 695k | override | ✏️ |
-| 96 | ANOTR | Out of My Head | 2026 | 694k | override | ✏️ |
-| 97 | Alesso | Fight For Love | 2026 | 693k | override | ✏️ |
-| 98 | Ella Henderson | Alibi (feat. Rudimental) | 2024 | 692k | override | ✏️ |
-| 99 | The Chemical Brothers | Hey Boy Hey Girl | 1999 | 691k | override | ✏️ |
-| 100 | Supermode | Tell Me Why | 2006 | 691k | override | ✏️ |
-| 101 | Benny Benassi | Satisfaction | 2000 | 691k | override | ✏️ |
-| 102 | Da Hool | Meet Her at the Loveparade | 1997 | 689k | override | ✏️ |
-| 103 | SIDEPIECE | Can I Ride | 2026 | 683k | override | ✏️ |
-| 104 | Superfunk | Lucky Star | 2000 | 682k | override | ✏️ |
-| 105 | Darude | Sandstorm | 2000 | 679k | override | ✏️ |
-| 106 | Air | La femme d'argent | 1998 | 677k | override | ✏️ |
-| 107 | Beyoncé | BREAK MY SOUL | 2022 | 676k | override | ✏️ |
-| 108 | Ann Lee | 2 Times (Original) | 1998 | 676k | override | ✏️ |
-| 109 | Meduza | Bad Memories | 2022 | 675k | override | ✏️ |
-| 110 | Tommy Phillips | Sun is Shining (Lovelee Dae) | 2026 | 673k | override | ✏️ |
-| 111 | Dimitri Vegas | Woops | 2024 | 673k | override | ✏️ |
-| 112 | Donna Summer | I Feel Love | 1977 | 671k | override | ✏️ |
-| 113 | Technotronic | Pump Up The Jam | 1989 | 671k | override | ✏️ |
-| 114 | Giorgio Moroder | Chase | 1978 | 670k | override | ✏️ |
-| 115 | Kolter | Rinse & Repeat (Again) | 2026 | 669k | override | ✏️ |
-| 116 | Benassi Bros. | Hit My Heart | 2004 | 669k | override | ✏️ |
+| 90 | Benassi Bros. | Hit My Heart | 2004 | 701k | override | ✏️ |
+| 91 | Jamiroquai | Cosmic Girl | 1996 | 700k | override | ✏️ |
+| 92 | Artbat | Mi Amor | 2026 | 699k | override | ✏️ |
+| 93 | Skrillex | Bangarang (feat. Sirah) | 2011 | 699k | override | ✏️ |
+| 94 | Kettama | Think of You | 2026 | 695k | override | ✏️ |
+| 95 | Morcheeba | The Sea | 1998 | 695k | override | ✏️ |
+| 96 | 2 Brothers on the 4th Floor | Dreams | 1994 | 695k | override | ✏️ |
+| 97 | ANOTR | Out of My Head | 2026 | 694k | override | ✏️ |
+| 98 | Alesso | Fight For Love | 2026 | 693k | override | ✏️ |
+| 99 | Ella Henderson | Alibi (feat. Rudimental) | 2024 | 692k | override | ✏️ |
+| 100 | The Chemical Brothers | Hey Boy Hey Girl | 1999 | 691k | override | ✏️ |
+| 101 | Supermode | Tell Me Why | 2006 | 691k | override | ✏️ |
+| 102 | Benny Benassi | Satisfaction | 2000 | 691k | override | ✏️ |
+| 103 | Da Hool | Meet Her at the Loveparade | 1997 | 689k | override | ✏️ |
+| 104 | SIDEPIECE | Can I Ride | 2026 | 683k | override | ✏️ |
+| 105 | Superfunk | Lucky Star | 2000 | 682k | override | ✏️ |
+| 106 | Darude | Sandstorm | 2000 | 679k | override | ✏️ |
+| 107 | Air | La femme d'argent | 1998 | 677k | override | ✏️ |
+| 108 | Beyoncé | BREAK MY SOUL | 2022 | 676k | override | ✏️ |
+| 109 | Ann Lee | 2 Times (Original) | 1998 | 676k | override | ✏️ |
+| 110 | Meduza | Bad Memories | 2022 | 675k | override | ✏️ |
+| 111 | Tommy Phillips | Sun is Shining (Lovelee Dae) | 2026 | 673k | override | ✏️ |
+| 112 | Dimitri Vegas | Woops | 2024 | 673k | override | ✏️ |
+| 113 | Donna Summer | I Feel Love | 1977 | 671k | override | ✏️ |
+| 114 | Technotronic | Pump Up The Jam | 1989 | 671k | override | ✏️ |
+| 115 | Giorgio Moroder | Chase | 1978 | 670k | override | ✏️ |
+| 116 | Kolter | Rinse & Repeat (Again) | 2026 | 669k | override | ✏️ |
 | 117 | Ace of Base | Beautiful Life | 1995 | 668k | override | ✏️ |
 | 118 | Alan Walker | Darkside | 2018 | 667k | override | ✏️ |
 | 119 | Amelie Lens | run | 2026 | 665k | override | ✏️ 👻 |
@@ -199,64 +199,64 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 189 | MORTEN | Gimme Dat | 2026 | 548k | musicbrainz |  |
 | 190 | Sofi Tukker | TSUNAMI | 2026 | 548k | musicbrainz |  |
 | 191 | Massive Attack | Be Thankful For What You've Got | 1991 | 547k | musicbrainz |  |
-| 192 | Hooverphonic | 2 Wicky | 1997 | 545k | musicbrainz |  |
-| 193 | Mathame | Feel Feels | 2026 | 539k | musicbrainz |  |
-| 194 | Captain Jack | Captain Jack | 1995 | 537k | musicbrainz |  |
-| 195 | Shygirl | Eternal | 2026 | 537k | musicbrainz |  |
-| 196 | Bicep | Gas | 2026 | 537k | musicbrainz | 👻 |
-| 197 | Fatima Yamaha | What's a Girl to Do | 2004 | 533k | override | ✏️ |
-| 198 | Portishead | Strangers | 1994 | 532k | musicbrainz |  |
-| 199 | Josh Baker | Souvenir | 2026 | 531k | musicbrainz |  |
-| 200 | Le Click | Tonight Is The Night | 1994 | 530k | musicbrainz |  |
-| 201 | Bus Stop | Kung Fu Fighting | 1998 | 529k | musicbrainz |  |
-| 202 | Air | Modular Mix | 1999 | 529k | musicbrainz |  |
-| 203 | Grimes | ACCELERANDO | 2026 | 525k | musicbrainz | 👻 |
-| 204 | Miss Monique | 17 | 2026 | 525k | musicbrainz |  |
-| 205 | Depeche Mode | Useless (The Kruder + Dorfmeister Session) | 1997 | 525k | itunes | ⚠️ |
-| 206 | Armand van Helden | The Funk Phenomena | 1995 | 521k | musicbrainz |  |
-| 207 | Armand van Helden | U Don't Know Me | 1999 | 520k | musicbrainz |  |
-| 208 | Massive Attack | Unfinished Sympathy | 1991 | 519k | musicbrainz |  |
-| 209 | Inner City | Big Fun | 1988 | 519k | musicbrainz |  |
-| 210 | Grace | Not Over Yet (Grace, Paul Oakenfold vs. Julian Fijma) | 2026 | 515k | musicbrainz |  |
-| 211 | Moby | In This World | 2002 | 514k | musicbrainz | 👻 |
-| 212 | Adriatique | Palm Of Your Hands | 2026 | 509k | musicbrainz | 👻 |
-| 213 | Metro Area | Miura | 2001 | 507k | musicbrainz |  |
-| 214 | Bob Sinclar | Save Our Soul | 2000 | 507k | musicbrainz |  |
-| 215 | Los Del Río | Macarena | 1993 | 507k | musicbrainz |  |
-| 216 | Massive Attack | Blue Lines | 1991 | 505k | musicbrainz |  |
-| 217 | Emmanuel Top | Acid Phase | 1994 | 502k | musicbrainz |  |
-| 218 | Miss Monique | Undertone | 2026 | 502k | musicbrainz |  |
-| 219 | Eli & Fur | Half Light | 2026 | 500k | itunes |  |
-| 220 | Aphex Twin | Windowlicker | 1999 | 500k | musicbrainz |  |
-| 221 | Alex Gaudino | Watch Out | 2007 | 497k | musicbrainz |  |
-| 222 | Shygirl | Mantra | 2026 | 495k | musicbrainz |  |
-| 223 | Beave | Zoolander | 2026 | 493k | musicbrainz |  |
-| 224 | Ruze | So Fly (feat. Riton) | 2026 | 490k | itunes |  |
-| 225 | Grimes | DEEPSEEK | 2026 | 489k | musicbrainz |  |
-| 226 | Funk Tribu | Voodoo | 2026 | 487k | musicbrainz | 👻 |
-| 227 | Obskür | Speechless | 2026 | 486k | itunes |  |
-| 228 | Boards of Canada | Roygbiv | 1996 | 486k | musicbrainz |  |
-| 229 | Cloonee | Paradise | 2026 | 485k | musicbrainz |  |
-| 230 | Sammy Virji | Repeaty | 2026 | 485k | musicbrainz |  |
-| 231 | Brunello | Clown Shoes | 2026 | 483k | musicbrainz |  |
-| 232 | Dave McCullen | Bitch | 2005 | 483k | musicbrainz | ⚠️ |
-| 233 | L.P. Rhythm | How Ya Feelin’ | 2026 | 481k | musicbrainz |  |
-| 234 | Nightmares on Wax | Les Nuits | 1999 | 481k | musicbrainz |  |
-| 235 | Tricky | Aftermath | 1993 | 479k | musicbrainz |  |
-| 236 | Kraftwerk | The Robots | 1978 | 479k | musicbrainz |  |
-| 237 | Massive Attack | Paradise Circus | 2008 | 474k | musicbrainz |  |
-| 238 | Joris Voorn | Ringo | 2013 | 474k | musicbrainz |  |
-| 239 | Celeste | Love Is Back | 2020 | 470k | musicbrainz |  |
-| 240 | Kid Loco | Relaxin' with cherry | 1997 | 469k | musicbrainz |  |
-| 241 | Cece Peniston | Finally | 1992 | 467k | musicbrainz |  |
-| 242 | Korolova | Paradise | 2026 | 465k | musicbrainz |  |
-| 243 | Danny L Harle | Starlight | 2025 | 464k | musicbrainz |  |
-| 244 | Gat Decor | Passion | 1992 | 464k | musicbrainz |  |
-| 245 | Swimming Paul | Cooking | 2026 | 464k | itunes |  |
-| 246 | Eli Brown | When I Push | 2024 | 463k | musicbrainz |  |
-| 247 | Radiohead | Climbing Up the Walls | 1997 | 463k | musicbrainz |  |
-| 248 | Gusto | Disco's Revenge | 1995 | 461k | musicbrainz |  |
-| 249 | Afro Medusa | Pasilda | 1999 | 460k | itunes | ⚠️ |
+| 192 | Los Del Río | Macarena | 1993 | 546k | musicbrainz |  |
+| 193 | Hooverphonic | 2 Wicky | 1997 | 545k | musicbrainz |  |
+| 194 | Mathame | Feel Feels | 2026 | 539k | musicbrainz |  |
+| 195 | Captain Jack | Captain Jack | 1995 | 537k | override | ✏️ |
+| 196 | Shygirl | Eternal | 2026 | 537k | musicbrainz |  |
+| 197 | Bicep | Gas | 2026 | 537k | musicbrainz | 👻 |
+| 198 | Fatima Yamaha | What's a Girl to Do | 2004 | 533k | override | ✏️ |
+| 199 | Portishead | Strangers | 1994 | 532k | musicbrainz |  |
+| 200 | Josh Baker | Souvenir | 2026 | 531k | musicbrainz |  |
+| 201 | Le Click | Tonight Is The Night | 1994 | 530k | musicbrainz |  |
+| 202 | Bus Stop | Kung Fu Fighting | 1998 | 529k | musicbrainz |  |
+| 203 | Air | Modular Mix | 1999 | 529k | musicbrainz |  |
+| 204 | Grimes | ACCELERANDO | 2026 | 525k | musicbrainz | 👻 |
+| 205 | Miss Monique | 17 | 2026 | 525k | musicbrainz |  |
+| 206 | Depeche Mode | Useless (The Kruder + Dorfmeister Session) | 1997 | 525k | itunes | ⚠️ |
+| 207 | Armand van Helden | The Funk Phenomena | 1995 | 521k | musicbrainz |  |
+| 208 | Armand van Helden | U Don't Know Me | 1999 | 520k | musicbrainz |  |
+| 209 | Massive Attack | Unfinished Sympathy | 1991 | 519k | musicbrainz |  |
+| 210 | Inner City | Big Fun | 1988 | 519k | musicbrainz |  |
+| 211 | Grace | Not Over Yet (Grace, Paul Oakenfold vs. Julian Fijma) | 2026 | 515k | musicbrainz |  |
+| 212 | Moby | In This World | 2002 | 514k | musicbrainz | 👻 |
+| 213 | L.P. Rhythm | How Ya Feelin’ | 2026 | 513k | musicbrainz |  |
+| 214 | Adriatique | Palm Of Your Hands | 2026 | 509k | musicbrainz | 👻 |
+| 215 | Metro Area | Miura | 2001 | 507k | musicbrainz |  |
+| 216 | Bob Sinclar | Save Our Soul | 2000 | 507k | musicbrainz |  |
+| 217 | Massive Attack | Blue Lines | 1991 | 505k | musicbrainz |  |
+| 218 | Emmanuel Top | Acid Phase | 1994 | 502k | musicbrainz |  |
+| 219 | Miss Monique | Undertone | 2026 | 502k | musicbrainz |  |
+| 220 | Eli & Fur | Half Light | 2026 | 500k | itunes |  |
+| 221 | Aphex Twin | Windowlicker | 1999 | 500k | musicbrainz |  |
+| 222 | Alex Gaudino | Watch Out | 2007 | 497k | musicbrainz |  |
+| 223 | Shygirl | Mantra | 2026 | 495k | musicbrainz |  |
+| 224 | Beave | Zoolander | 2026 | 493k | musicbrainz |  |
+| 225 | Afro Medusa | Pasilda | 1999 | 490k | itunes | ⚠️ |
+| 226 | Ruze | So Fly (feat. Riton) | 2026 | 490k | itunes |  |
+| 227 | Grimes | DEEPSEEK | 2026 | 489k | musicbrainz |  |
+| 228 | Funk Tribu | Voodoo | 2026 | 487k | musicbrainz | 👻 |
+| 229 | Obskür | Speechless | 2026 | 486k | itunes |  |
+| 230 | Boards of Canada | Roygbiv | 1996 | 486k | musicbrainz |  |
+| 231 | Cloonee | Paradise | 2026 | 485k | musicbrainz |  |
+| 232 | Sammy Virji | Repeaty | 2026 | 485k | musicbrainz |  |
+| 233 | Brunello | Clown Shoes | 2026 | 483k | musicbrainz |  |
+| 234 | Dave McCullen | Bitch | 2005 | 483k | musicbrainz | ⚠️ |
+| 235 | Nightmares on Wax | Les Nuits | 1999 | 481k | musicbrainz |  |
+| 236 | Tricky | Aftermath | 1993 | 479k | musicbrainz |  |
+| 237 | Kraftwerk | The Robots | 1978 | 479k | musicbrainz |  |
+| 238 | Massive Attack | Paradise Circus | 2008 | 474k | musicbrainz |  |
+| 239 | Joris Voorn | Ringo | 2013 | 474k | musicbrainz |  |
+| 240 | Celeste | Love Is Back | 2020 | 470k | musicbrainz |  |
+| 241 | Kid Loco | Relaxin' with cherry | 1997 | 469k | musicbrainz |  |
+| 242 | Cece Peniston | Finally | 1992 | 467k | musicbrainz |  |
+| 243 | Korolova | Paradise | 2026 | 465k | musicbrainz |  |
+| 244 | Danny L Harle | Starlight | 2025 | 464k | musicbrainz |  |
+| 245 | Gat Decor | Passion | 1992 | 464k | musicbrainz |  |
+| 246 | Swimming Paul | Cooking | 2026 | 464k | itunes |  |
+| 247 | Eli Brown | When I Push | 2024 | 463k | musicbrainz |  |
+| 248 | Radiohead | Climbing Up the Walls | 1997 | 463k | musicbrainz |  |
+| 249 | Gusto | Disco's Revenge | 1995 | 461k | musicbrainz |  |
 | 250 | Duke Dumont | Back 2 Basics (feat. EV) | 2026 | 460k | itunes |  |
 | 251 | Junior Jack | E Samba | 2003 | 458k | musicbrainz |  |
 | 252 | Space 92 | Orion | 2024 | 457k | musicbrainz |  |
@@ -270,35 +270,35 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 260 | Ben Klock | Subzero | 2009 | 450k | musicbrainz |  |
 | 261 | Tohji | W1000 | 2026 | 450k | musicbrainz |  |
 | 262 | Kaskade | Stay For Love | 2026 | 449k | musicbrainz |  |
-| 263 | CAMELPHAT | Love Dub Down | 2026 | 449k | musicbrainz |  |
-| 264 | Tricky | Makes Me Wanna Die | 1996 | 448k | musicbrainz |  |
-| 265 | Saint Etienne | Only Love Can Break Your Heart | 1990 | 446k | musicbrainz |  |
-| 266 | Cajmere | Brighter Days | 1992 | 440k | musicbrainz |  |
-| 267 | Bob Sinclar | My Only Love | 1998 | 440k | musicbrainz |  |
-| 268 | Adam Beyer | Your Mind | 2018 | 439k | musicbrainz |  |
-| 269 | Bonobo | Memory Signal | 2026 | 439k | musicbrainz |  |
-| 270 | Alpha | Somewhere Not Here | 1997 | 438k | musicbrainz |  |
-| 271 | David Morales | David Morales | 2005 | 438k | musicbrainz |  |
-| 272 | Interplanetary Criminal | HOLD DA PHONE | 2026 | 437k | musicbrainz |  |
-| 273 | Lilly Palmer | Hare Ram | 2024 | 436k | musicbrainz |  |
-| 274 | Elderbrook | Lost in the View | 2026 | 434k | musicbrainz | 👻 |
-| 275 | Carlita | Rising Up | 2026 | 428k | musicbrainz |  |
-| 276 | Boards of Canada | Olson | 1998 | 428k | musicbrainz |  |
-| 277 | Argy | Don't Laugh | 2026 | 428k | musicbrainz |  |
-| 278 | Blawan | 993 | 2017 | 425k | musicbrainz |  |
-| 279 | Jay-Jay Johanson | It Hurts Me So | 1996 | 421k | musicbrainz |  |
-| 280 | Shygirl | Lucky[Hymn] | 2026 | 420k | musicbrainz |  |
-| 281 | Max Dean | Not A Problem | 2026 | 419k | musicbrainz |  |
-| 282 | Boris Brejcha | Lost Memory | 2008 | 418k | musicbrainz |  |
-| 283 | The Martinez Brothers | Midnight Drill | 2026 | 418k | itunes |  |
-| 284 | ANNA | Forever Ravers | 2019 | 416k | musicbrainz |  |
-| 285 | Hi_Tack | Say Say Say | 2005 | 414k | musicbrainz |  |
-| 286 | Danny Tenaglia | Music Is The Answer | 1998 | 414k | musicbrainz |  |
-| 287 | The Chemical Brothers | Let Forever Be | 1999 | 414k | musicbrainz |  |
-| 288 | Bomb the Bass | Bug Powder Dust (Kruder & Dorfmeister Session) | 2009 | 413k | deezer | ⚠️ |
-| 289 | Lovage | Anger Management | 2001 | 412k | musicbrainz |  |
-| 290 | Daft Punk | Harder, Better, Faster, Stronger | 2001 | 407k | override | ✏️ |
-| 291 | The Herbaliser | The Sensual Woman | 1999 | 402k | musicbrainz |  |
+| 263 | The Herbaliser | The Sensual Woman | 1999 | 449k | musicbrainz |  |
+| 264 | CAMELPHAT | Love Dub Down | 2026 | 449k | musicbrainz |  |
+| 265 | Tricky | Makes Me Wanna Die | 1996 | 448k | musicbrainz |  |
+| 266 | Saint Etienne | Only Love Can Break Your Heart | 1990 | 446k | musicbrainz |  |
+| 267 | Cajmere | Brighter Days | 1992 | 440k | musicbrainz |  |
+| 268 | Bob Sinclar | My Only Love | 1998 | 440k | musicbrainz |  |
+| 269 | Adam Beyer | Your Mind | 2018 | 439k | musicbrainz |  |
+| 270 | Bonobo | Memory Signal | 2026 | 439k | musicbrainz |  |
+| 271 | Alpha | Somewhere Not Here | 1997 | 438k | musicbrainz |  |
+| 272 | David Morales | David Morales | 2005 | 438k | musicbrainz |  |
+| 273 | Interplanetary Criminal | HOLD DA PHONE | 2026 | 437k | musicbrainz |  |
+| 274 | Lilly Palmer | Hare Ram | 2024 | 436k | musicbrainz |  |
+| 275 | Elderbrook | Lost in the View | 2026 | 434k | musicbrainz | 👻 |
+| 276 | Carlita | Rising Up | 2026 | 428k | musicbrainz |  |
+| 277 | Boards of Canada | Olson | 1998 | 428k | musicbrainz |  |
+| 278 | Argy | Don't Laugh | 2026 | 428k | musicbrainz |  |
+| 279 | Blawan | 993 | 2017 | 425k | musicbrainz |  |
+| 280 | Jay-Jay Johanson | It Hurts Me So | 1996 | 421k | musicbrainz |  |
+| 281 | Shygirl | Lucky[Hymn] | 2026 | 420k | musicbrainz |  |
+| 282 | Max Dean | Not A Problem | 2026 | 419k | musicbrainz |  |
+| 283 | Boris Brejcha | Lost Memory | 2008 | 418k | musicbrainz |  |
+| 284 | The Martinez Brothers | Midnight Drill | 2026 | 418k | itunes |  |
+| 285 | ANNA | Forever Ravers | 2019 | 416k | musicbrainz |  |
+| 286 | Hi_Tack | Say Say Say | 2005 | 414k | musicbrainz |  |
+| 287 | Danny Tenaglia | Music Is The Answer | 1998 | 414k | musicbrainz |  |
+| 288 | The Chemical Brothers | Let Forever Be | 1999 | 414k | musicbrainz |  |
+| 289 | Bomb the Bass | Bug Powder Dust (Kruder & Dorfmeister Session) | 2009 | 413k | deezer | ⚠️ |
+| 290 | Lovage | Anger Management | 2001 | 412k | musicbrainz |  |
+| 291 | Daft Punk | Harder, Better, Faster, Stronger | 2001 | 407k | override | ✏️ |
 | 292 | Beastie Boys | Sabrosa | 1994 | 400k | musicbrainz |  |
 | 293 | Laurent Garnier | The Man With the Red Face | 1998 | 398k | musicbrainz |  |
 | 294 | The Orb | Little Fluffy Clouds | 1990 | 397k | musicbrainz |  |
@@ -407,12 +407,12 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 397 | Aphex Twin | Hangable Auto Bulb | 2005 | 156k | deezer | ⚠️ |
 | 398 | Faze Action | In the Trees | 1996 | 155k | musicbrainz |  |
 | 399 | The Herbaliser | Another Mother | 1997 | 152k | musicbrainz |  |
-| 400 | Roni Size | It's Jazzy | 1997 | 142k | musicbrainz |  |
-| 401 | KI/KI | This One Is For All The Ravers | 2026 | 140k | musicbrainz |  |
-| 402 | Herbert | So Now… | 1998 | 130k | musicbrainz |  |
-| 403 | Biosphere | Novelty Waves | 1994 | 129k | musicbrainz |  |
-| 404 | Roots Manuva | Juggle Tings Proper | 1999 | 128k | musicbrainz |  |
-| 405 | Orbital | Chime | 1989 | 124k | musicbrainz |  |
+| 400 | Roots Manuva | Juggle Tings Proper | 1999 | 147k | musicbrainz |  |
+| 401 | Roni Size | It's Jazzy | 1997 | 142k | musicbrainz |  |
+| 402 | KI/KI | This One Is For All The Ravers | 2026 | 140k | musicbrainz |  |
+| 403 | Herbert | So Now… | 1998 | 130k | musicbrainz |  |
+| 404 | Biosphere | Novelty Waves | 1994 | 129k | musicbrainz |  |
+| 405 | Orbital | Chime | 1990 | 124k | override | ✏️ |
 | 406 | Carl Craig | At Les | 1993 | 121k | musicbrainz | ⚠️ |
 | 407 | Aphex Twin | Analogue Bubblebath | 1993 | 115k | musicbrainz |  |
 | 408 | Mouse on Mars | Frosch | 1994 | 109k | musicbrainz |  |

@@ -1,6 +1,6 @@
 # Held back from decade pools
 
-Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 16:29 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs from the decade playlists whose year lies outside the decade. They are **not** in the decade pool. Most are simply in the wrong playlist — but a popular song here may have a wrong year (e.g. a sampler date): add an override with the original year and it returns to its pool automatically. Songs with an override are not listed.
 
@@ -9,217 +9,40 @@ Songs from the decade playlists whose year lies outside the decade. They are **n
 - Song does not belong → add `Artist – Title` to `src/data/excludes.txt` (under `[*]` for all pools or under `[genre]`).
 - Then run `node scripts/build-pools.mjs --offline` to rewrite pools and reports.
 
-## Likely wrong year (203)
+## Likely wrong year (26)
 
 At least one source (MB / iTunes / Deezer) puts these songs inside the decade — check these first.
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
 | 70s | Anita Ward – Ring My Bell (Re-Record) | **2007** | 2007 | 1979 | 2007 | 592k | `ringmybell-anitaward` |
-| 60s | Percy Sledge – When a Man Loves a Woman | **1981** | 1981 | 1966 | 2009 | 592k | `whenamanlovesawoman-percysledge` |
-| 90s | Sugar Ray – Every Morning | **1900** | 1997 | 1998 | 1900 | 591k | `everymorning-sugarray` |
-| 80s | George Benson – Love X Love | **1991** | 1991 | 1980 | 2009 | 585k | `lovexlove-georgebenson` |
-| 60s | Jimi Hendrix – Hey Joe | **1971** | 1971 | 1966 | 2010 | 583k | `heyjoe-jimihendrix` |
-| 80s | The Cure – A Letter To Elise | **1992** | 1992 | 1984 | 1992 | 576k | `alettertoelise-thecure` |
-| 70s | Dire Straits – So Far Away | **1985** | 1985 | 1978 | 2003 | 562k | `sofaraway-direstraits` |
-| 2000+ | Nine Days – Absolutely | **1999** | 1999 | – | 2000 | 549k | `absolutely-ninedays` |
-| 70s | Electric Light Orchestra – Four Little Diamonds | **1983** | 1983 | 1977 | 2018 | 543k | `fourlittlediamonds-electriclightorchestra` |
-| 90s | EMF – Unbelievable | **1988** | 1988 | 1991 | 2006 | 543k | `unbelievable-emf` |
-| 80s | Moenia – Ni Tú Ni Nadie | **2004** | 2004 | 1984 | 2005 | 533k | `nitninadie-moenia` |
-| 90s | Das EFX – Real Hip-Hop | **1970** | 1995 | 1992 | 1970 | 532k | `realhiphop-dasefx` |
-| 70s | Heart – These Dreams | **1985** | 1985 | 1973 | 2017 | 528k | `thesedreams-heart` |
-| 80s | Jimmy Somerville – To Love Somebody | **1990** | 1990 | 1989 | 2002 | 525k | `tolovesomebody-jimmysomerville` |
-| 50s | Little Richard – Lucille | **1967** | 1967 | 1957 | 2008 | 525k | `lucille-littlerichard` |
-| 70s | Foreigner – Juke Box Hero | **1981** | 1981 | 1978 | 2002 | 520k | `jukeboxhero-foreigner` |
-| 80s | Vangelis – Blade Runner Blues | **1993** | 1993 | 1982 | 1994 | 509k | `bladerunnerblues-vangelis` |
-| 50s | Cliff Richard – Move It | **1967** | 1967 | 1958 | 1989 | 498k | `moveit-cliffrichard` |
-| 2000+ | Elvis Presley – A Little Less Conversation | **1968** | 1968 | 1968 | 2002 | 489k | `alittlelessconversation-elvispresley` |
-| 80s | The Soup Dragons – I'm Free | **1990** | 1990 | 1989 | 2012 | 483k | `imfree-thesoupdragons` |
-| 70s | Electric Light Orchestra – Hold On Tight | **1981** | 1981 | 1977 | 1981 | 478k | `holdontight-electriclightorchestra` |
-| 80s | Peter Gabriel – Biko | **1979** | 1979 | 1980 | 2018 | 466k | `biko-petergabriel` |
-| 60s | Crosby, Stills & Nash – Long Time Gone | **1971** | 1971 | 1969 | 2006 | 464k | `longtimegone-crosbystillsnash` |
-| 60s | Ben E. King – This Magic Moment | **1993** | 1993 | 1960 | 2016 | 448k | `thismagicmoment-beneking` |
-| 60s | The Drifters – Save the Last Dance for Me | **1982** | 1982 | 1960 | 2007 | 446k | `savethelastdanceforme-thedrifters` |
-| 60s | Little Eva – The Locomotion | **1973** | 1973 | 1962 | 2007 | 444k | `thelocomotion-littleeva` |
-| 50s | Elvis Presley – Hound Dog | **1975** | 1975 | 1956 | 2007 | 443k | `hounddog-elvispresley` |
-| 70s | Tina Turner – Nutbush City Limits | **1984** | 1984 | 1973 | 1993 | 441k | `nutbushcitylimits-tinaturner` |
-| 70s | The Disco Boys – For You | **2005** | 2005 | 1973 | 2014 | 436k | `foryou-thediscoboys` |
-| 70s | The Police – Message In A Bottle | **1980** | 1980 | 1979 | 2019 | 428k | `messageinabottle-thepolice` |
-| 90s | Enrique Iglesias – Bailamos (From "Wild Wild West") | **2008** | 2008 | 1999 | 2008 | 423k | `bailamos-enriqueiglesias` |
-| 50s | Elmore James – Dust My Broom | **1965** | 1965 | 1950 | 1995 | 422k | `dustmybroom-elmorejames` |
-| 80s | Orgy – Blue Monday | **1998** | 1998 | 1983 | 2005 | 421k | `bluemonday-orgy` |
-| 70s | Electric Light Orchestra – Twilight | **1981** | 1981 | 1977 | 1981 | 417k | `twilight-electriclightorchestra` |
-| 70s | Shalamar – I Can Make You Feel Good | **1982** | 1982 | 1979 | 2008 | 417k | `icanmakeyoufeelgood-shalamar` |
-| 2000+ | Christopher – My Heart | **1981** | 1981 | 2025 | 2019 | 408k | `myheart-christopher` |
-| 60s | Harry Nilsson – Everybody's Talkin' (From "Midnight Cowboy") | **1998** | 1998 | 1968 | 2010 | 406k | `everybodystalkin-harrynilsson` |
-| 70s | Rod Stewart – Some Guys Have All the Luck | **1984** | 1984 | 1973 | 2008 | 405k | `someguyshavealltheluck-rodstewart` |
-| 90s | Gabrielle – Out Of Reach | **2001** | 2001 | 1999 | 2001 | 402k | `outofreach-gabrielle` |
-| 70s | Bette Midler – Beast of Burden | **1983** | 1983 | 1978 | 2005 | 401k | `beastofburden-bettemidler` |
-| 80s | The Stranglers – Hanging Around | **1977** | 1977 | 1977 | 1989 | 395k | `hangingaround-thestranglers` |
-| 70s | Captain Jack – Captain Jack | **1995** | 1995 | 1973 | 2009 | 381k | `captainjack-captainjack` |
-| 80s | The Romantics – What I Like About You | **1979** | 1979 | 1974 | 1986 | 365k | `whatilikeaboutyou-theromantics` |
-| 50s | Miles Davis – When I Fall In Love | **1961** | 1961 | 1956 | 2026 | 347k | `whenifallinlove-milesdavis` |
-| 80s | Joe Jackson – I'm The Man | **1979** | 1979 | 1979 | 1987 | 345k | `imtheman-joejackson` |
-| 60s | The Shirelles – Dedicated to the One I Love | **1959** | 1959 | 1961 | 1971 | 343k | `dedicatedtotheoneilove-theshirelles` |
-| 80s | Yes – Hearts | **1972** | 1972 | 1983 | 1983 | 336k | `hearts-yes` |
-| 50s | Muddy Waters – Mannish Boy | **1968** | 1968 | 1955 | 2005 | 335k | `mannishboy-muddywaters` |
 | 50s | Sonny Stitt – I Can't Give You Anything But Love | **1991** | 1991 | 1959 | 2008 | 330k | `icantgiveyouanythingbutlove-sonnystitt` |
-| 70s | Shaggy – Oh Carolina | **1992** | 1992 | 1970 | 2008 | 330k | `ohcarolina-shaggy` |
-| 80s | Toto – Pamela | **1977** | 1977 | 1988 | 1988 | 321k | `pamela-toto` |
-| 50s | Duke Ellington – Take the "A" Train | **1960** | 1960 | 1953 | 1991 | 314k | `taketheatrain-dukeellington` |
-| 60s | Jimmy Ruffin – What Becomes Of The Brokenhearted | **1975** | 1975 | 1966 | 2007 | 306k | `whatbecomesofthebrokenhearted-jimmyruffin` |
-| 80s | Peter Gabriel – I Don't Remember | **1979** | 1979 | 1980 | 2018 | 304k | `idontremember-petergabriel` |
-| 80s | Joe Jackson – On Your Radio | **1979** | 1979 | 1979 | 1987 | 304k | `onyourradio-joejackson` |
-| 60s | The Everly Brothers – Bye Bye Love | **1957** | 1973 | 1957 | 1964 | 303k | `byebyelove-theeverlybrothers` |
-| 70s | Roger Waters – Money | **1987** | 1987 | 1973 | 2023 | 303k | `money-rogerwaters` |
-| 80s | The Stranglers – (Get A) Grip [on Yourself] | **1977** | 1977 | 1979 | 1989 | 295k | `grip-thestranglers` |
-| 50s | Guy Mitchell – Heartaches By The Numbers | **1989** | 1989 | 1959 | 2010 | 294k | `heartachesbythenumbers-guymitchell` |
-| 80s | Van Halen – House of Pain | **1979** | 1979 | 1983 | 1984 | 293k | `houseofpain-vanhalen` |
-| 80s | Bobby Brown – On Our Own (From "Ghostbusters II" Soundtrack) | **2017** | 2017 | 1988 | 2020 | 276k | `onourown-bobbybrown` |
-| 60s | The Troggs – Wild Thing | **1976** | 1976 | 1966 | 2019 | 260k | `wildthing-thetroggs` |
-| 80s | Oingo Boingo – Only A Lad | **1979** | 1979 | 1980 | 2018 | 252k | `onlyalad-oingoboingo` |
-| 80s | Magazine 60 – Don Quichotte (No Estan Aqui) (Maxi) | **2011** | 2011 | 1984 | 2011 | 252k | `donquichotte-magazine60` |
-| 70s | Electric Light Orchestra – Secret Messages | **1983** | 1983 | 1977 | 2018 | 251k | `secretmessages-electriclightorchestra` |
-| 70s | Rush – Beneath, Between & Behind | **1981** | 1981 | 1975 | 1997 | 250k | `beneathbetweenbehind-rush` |
-| 50s | Jimmy Reed – Shame, Shame, Shame | **1963** | 1963 | 1953 | 2005 | 246k | `shameshameshame-jimmyreed` |
-| 80s | And One – Smalltown Boy | **2009** | 2009 | 1984 | 2009 | 244k | `smalltownboy-andone` |
-| 70s | Robert Wyatt – A Last Straw | **2005** | 2005 | 1974 | 2008 | 240k | `alaststraw-robertwyatt` |
-| 70s | Hawkwind – Hurry on Sundown | **1969** | 1969 | 1970 | 1970 | 239k | `hurryonsundown-hawkwind` |
-| 70s | Hot Chocolate – Girl Crazy | **1982** | 1982 | 1977 | 1987 | 237k | `girlcrazy-hotchocolate` |
-| 50s | Big Joe Williams – Baby Please Don't Go | **1935** | 1935 | 1958 | 1999 | 229k | `babypleasedontgo-bigjoewilliams` |
-| 60s | Chuck Berry – Johnny B. Good | **1972** | 1972 | 1965 | 2007 | 227k | `johnnybgood-chuckberry` |
-| 70s | Mike Oldfield – Part Three - Charleston | **2007** | 2007 | 1979 | 2012 | 223k | `partthree-mikeoldfield` |
-| 70s | Rush – The Spirit Of Radio | **1980** | 1980 | 1979 | 1990 | 222k | `thespiritofradio-rush` |
-| 80s | Peter Gabriel – Start | **1979** | 1979 | 1980 | 2018 | 221k | `start-petergabriel` |
-| 50s | Willie Dixon – Nervous | **1960** | 1960 | 1958 | 2020 | 220k | `nervous-williedixon` |
-| 70s | Jona Lewie – You'll Always Find Me In The Kitchen At Parties | **1980** | 1980 | 1974 | 2018 | 217k | `youllalwaysfindmeinthekitchenatparties-jonalewie` |
-| 80s | Joe Jackson – Don't Wanna Be Like That | **1979** | 1979 | 1979 | 1987 | 213k | `dontwannabelikethat-joejackson` |
-| 80s | Peter Gabriel – And Through The Wire | **1979** | 1979 | 1980 | 2018 | 211k | `andthroughthewire-petergabriel` |
-| 80s | Stephen Duffy – Kiss Me (1985) | **1998** | 1998 | 1985 | 2008 | 211k | `kissme-stephenduffy` |
-| 70s | Sharon Redd – Can You Handle It | **1980** | 1980 | 1979 | 2014 | 211k | `canyouhandleit-sharonredd` |
-| 80s | Radio Futura – Corazón de Tiza | **1990** | 1990 | 1989 | 1990 | 211k | `corazndetiza-radiofutura` |
-| 80s | The Drums – Forever And Ever Amen | **2010** | 2010 | 1987 | 2010 | 209k | `foreverandeveramen-thedrums` |
-| 50s | Johnny Horton – North to Alaska | **1960** | 1960 | 1959 | 1999 | 207k | `northtoalaska-johnnyhorton` |
-| 80s | Moenia – No Puedo Estar Sin Ti | **1996** | 1996 | 1988 | 2019 | 200k | `nopuedoestarsinti-moenia` |
-| 70s | Jona Lewie – Big Shot Momentarily | **1981** | 1981 | 1978 | 2018 | 193k | `bigshotmomentarily-jonalewie` |
-| 70s | Eagles – Tryin' | **1954** | 1954 | 1972 | 1972 | 191k | `tryin-eagles` |
-| 50s | Paul Anka – Puppy Love | **1960** | 1960 | 1959 | 2000 | 190k | `puppylove-paulanka` |
-| 70s | Electric Light Orchestra – So Serious | **1986** | 1986 | 1972 | 2011 | 187k | `soserious-electriclightorchestra` |
-| 70s | Divine – Native Love (Step By Step) | **1982** | 1982 | 1970 | 2014 | 186k | `nativelove-divine` |
-| 80s | Oingo Boingo – Nothing Bad Ever Happens To Me | **1999** | 1999 | 1983 | 2018 | 186k | `nothingbadeverhappenstome-oingoboingo` |
 | 50s | Big Joe Turner – Well, All Right | **1984** | 1984 | 1958 | 2006 | 184k | `wellallright-bigjoeturner` |
-| 70s | The Specials – Ghost Town | **1981** | 1981 | 1979 | 2016 | 183k | `ghosttown-thespecials` |
-| 50s | Johnny Horton – Sink the Bismark | **1960** | 1960 | 1956 | 2013 | 181k | `sinkthebismark-johnnyhorton` |
-| 70s | Jethro Tull – Broadford Bazaar | **1993** | 1993 | 1978 | 2003 | 178k | `broadfordbazaar-jethrotull` |
-| 50s | Willie Dixon – Good Understanding | **1960** | 1960 | 1959 | 2020 | 168k | `goodunderstanding-williedixon` |
-| 50s | Willie Dixon – That's All I Want Baby | **1960** | 1960 | 1958 | 2020 | 167k | `thatsalliwantbaby-williedixon` |
-| 50s | Neil Sedaka – Stairway to Heaven | **1960** | 1960 | 1959 | 2010 | 161k | `stairwaytoheaven-neilsedaka` |
-| 60s | Elvis Presley – Return To Sender | **1970** | 1970 | 1962 | 2017 | 159k | `returntosender-elvispresley` |
-| 70s | Candi Staton – You Got the Love | **1986** | 1986 | 1976 | 2015 | 157k | `yougotthelove-candistaton` |
-| 80s | Los Violadores – 1-2 Ultraviolento | **1996** | 1996 | 1985 | 2009 | 156k | `12ultraviolento-losvioladores` |
-| 80s | The Neville Brothers – Brother John / Iko Iko | **1999** | 1999 | 1981 | 2008 | 153k | `brotherjohnikoiko-thenevillebrothers` |
-| 50s | Ray Peterson – Tell Laura I Love Her | **1960** | 1960 | 1958 | 1999 | 152k | `telllaurailoveher-raypeterson` |
-| 50s | Big Joe Turner – Shake, Rattle & Roll | **1991** | 1991 | 1954 | 2006 | 151k | `shakerattleroll-bigjoeturner` |
-| 50s | Willie Dixon – That's My Baby | **1960** | 1960 | 1958 | 2006 | 151k | `thatsmybaby-williedixon` |
-| 70s | Blue Öyster Cult – R. U. Ready 2 Rock | **1992** | 1992 | 1977 | 2016 | 145k | `ruready2rock-blueystercult` |
-| 70s | The Spinners – Working My Way Back to You / Forgive Me, Girl | **1999** | 1999 | 1979 | 2007 | 145k | `workingmywaybacktoyouforgivemegirl-thespinners` |
-| 70s | Hawkwind Zoo – Kiss of the Velvet Whip | **1969** | 1969 | 1970 | 1970 | 142k | `kissofthevelvetwhip-hawkwindzoo` |
-| 80s | The Clash – This is Radio Clash (Different Lyrics) | **2013** | 2013 | 1982 | 2022 | 140k | `thisisradioclash-theclash` |
-| 80s | Eloy – Sensations | **1979** | 1979 | 1988 | 1988 | 128k | `sensations-eloy` |
-| 50s | The Fleetwoods – Outside My Window | **1960** | 1960 | 1959 | 1993 | 128k | `outsidemywindow-thefleetwoods` |
-| 90s | Orbital – Chime | **1989** | 1989 | 1989 | 1993 | 124k | `chime-orbital` |
 | 80s | Ennio Morricone – Wait | **1973** | 1973 | 1982 | 2018 | 123k | `wait-enniomorricone` |
-| 60s | Elvis Presley – Kentucky Rain | **1970** | 1970 | 1969 | 1993 | 121k | `kentuckyrain-elvispresley` |
-| 60s | Elvis Presley – Mama Liked the Roses | **1970** | 1970 | 1969 | 1993 | 119k | `mamalikedtheroses-elvispresley` |
-| 80s | Saga – You're Not Alone | **1979** | 1979 | 1988 | 2009 | 117k | `yourenotalone-saga` |
-| 80s | Righeira – No Tengo Dinero (Maxi) | **2012** | 2012 | 1983 | 2017 | 117k | `notengodinero-righeira` |
-| 80s | Moenia – Déjame Entrar | **1996** | 1996 | 1988 | 2019 | 115k | `djameentrar-moenia` |
-| 80s | Orchestral Manoeuvres in the Dark – Almost | **1979** | 1979 | 1980 | 2019 | 112k | `almost-orchestralmanoeuvresinthedark` |
-| 60s | Elvis Presley – Ask Me | **1958** | 1958 | 1968 | 1993 | 111k | `askme-elvispresley` |
-| 60s | The Shangri-Las – Leader Of The Pack | **1974** | 1974 | 1964 | 2008 | 111k | `leaderofthepack-theshangrilas` |
-| 70s | Hawkwind Zoo – Hurry on Sundown | **1969** | 1969 | 1970 | 1970 | 109k | `hurryonsundown-hawkwindzoo` |
-| 80s | Moenia – Estabas Ahí | **1996** | 1996 | 1988 | 2019 | 108k | `estabasah-moenia` |
-| 80s | After The Fire – One Rule For You | **1979** | 1979 | 1982 | 1982 | 107k | `oneruleforyou-afterthefire` |
-| 80s | Moenia – No Importa Que El Sol Se Muera | **1996** | 1996 | 1988 | 2019 | 103k | `noimportaqueelsolsemuera-moenia` |
-| 80s | And One – The Walk | **2009** | 2009 | 1982 | 2009 | 100k | `thewalk-andone` |
-| 50s | Percy Faith & His Orchestra – Theme from "A Summer Place" | **1969** | 1969 | 1959 | 2002 | 96k | `themefromasummerplace-percyfaithhisorchestra` |
-| 70s | Van der Graaf Generator – The Wave | **2005** | 2005 | 1977 | 2005 | 96k | `thewave-vandergraafgenerator` |
 | 80s | Harold Faltermeyer – Logo-Bakersfield | **2020** | 2020 | 1987 | 2020 | 92k | `logobakersfield-haroldfaltermeyer` |
-| 60s | Elvis Presley – If I'm a Fool (For Loving You) | **1970** | 1970 | 1969 | 1993 | 89k | `ifimafool-elvispresley` |
-| 60s | The Edwin Hawkins Singers – Oh Happy Day | **1973** | 1973 | 1968 | 2016 | 88k | `ohhappyday-theedwinhawkinssingers` |
 | 80s | Harold Faltermeyer – Game Show Promo | **2020** | 2020 | 1987 | 2020 | 83k | `gameshowpromo-haroldfaltermeyer` |
-| 70s | The Gap Band – I Don't Believe You Want To Get Up And Dance (Oops, Up Side Your Head) | **2001** | 2001 | 1979 | 2015 | 82k | `idontbelieveyouwanttogetupanddance-thegapband` |
-| 80s | Maldita Vecindad y Los Hijos del 5to Patio – Morenaza | **2015** | 2015 | 1989 | 2015 | 82k | `morenaza-malditavecindadyloshijosdel5topatio` |
-| 50s | Jack Scott – The Way I Walk | **1978** | 1978 | 1958 | 2009 | 77k | `thewayiwalk-jackscott` |
-| 70s | Robert Fripp – Water Music I | **1985** | 1985 | 1979 | 2019 | 76k | `watermusici-robertfripp` |
-| 70s | Jethro Tull – A Small Cigar | **1993** | 1993 | 1976 | 2002 | 74k | `asmallcigar-jethrotull` |
 | 80s | Harold Faltermeyer – Fireball-Amber | **2020** | 2020 | 1987 | 2020 | 73k | `fireballamber-haroldfaltermeyer` |
-| 70s | Styx – Unfinished Song | **2005** | 2005 | 1974 | 2012 | 72k | `unfinishedsong-styx` |
 | 80s | Harold Faltermeyer – Network | **2020** | 2020 | 1987 | 2020 | 71k | `network-haroldfaltermeyer` |
 | 80s | Harold Faltermeyer – Richards' Apt. Sneak | **2020** | 2020 | 1987 | 2020 | 70k | `richardsaptsneak-haroldfaltermeyer` |
-| 70s | Jethro Tull – Strip Cartoon | **1988** | 1988 | 1976 | 2002 | 70k | `stripcartoon-jethrotull` |
-| 60s | The Troggs – Love Is All Around | **1978** | 1978 | 1967 | 2010 | 68k | `loveisallaround-thetroggs` |
-| 70s | Robert Fripp – First Inaugural Address To The I.A.C.E. Sherborne House | **2006** | 2006 | 1979 | 2019 | 67k | `firstinauguraladdresstotheiacesherbornehouse-robertfripp` |
-| 80s | Ranking Roger – Mirror in the Bathroom | **1992** | 1992 | 1982 | 2014 | 65k | `mirrorinthebathroom-rankingroger` |
-| 50s | The Drifters – (If You Cry) True Love, True Love | **1963** | 1963 | 1959 | 2006 | 64k | `truelovetruelove-thedrifters` |
-| 50s | Neil Sedaka – Calendar Girl | **1961** | 1961 | 1959 | 1996 | 64k | `calendargirl-neilsedaka` |
-| 60s | Elvis Presley – Mine | **1956** | 1956 | 1968 | 1993 | 64k | `mine-elvispresley` |
-| 80s | The Human League – Human | **1979** | 1979 | 1986 | 2005 | 63k | `human-thehumanleague` |
-| 80s | Bobby Brown – We're Back (From "Ghostbusters II" Soundtrack) | **2017** | 2017 | 1988 | 2020 | 61k | `wereback-bobbybrown` |
-| 50s | Fats Domino – I'm Gonna Be A Wheel Someday | **1965** | 1965 | 1959 | 2004 | 55k | `imgonnabeawheelsomeday-fatsdomino` |
 | 80s | Uriah Heep – Angel | **1978** | 1978 | 1983 | 1985 | 49k | `angel-uriahheep` |
-| 80s | Danza Invisible – La estanquera del puerto | **1993** | 1993 | 1987 | 1993 | 49k | `laestanqueradelpuerto-danzainvisible` |
 | 80s | Harold Faltermeyer – Weiss Finds Uplink | **2020** | 2020 | 1987 | 2020 | 47k | `weissfindsuplink-haroldfaltermeyer` |
-| 50s | Frankie Avalon – Venus | **1960** | 1960 | 1959 | 2010 | 44k | `venus-frankieavalon` |
 | 80s | R.E.M. – The Passenger | **2015** | 2015 | 1987 | 2025 | 43k | `thepassenger-rem` |
-| 50s | Dinah Washington – Unforgettable | **1960** | 1960 | 1959 | 2011 | 43k | `unforgettable-dinahwashington` |
 | 80s | Harold Faltermeyer – Count's Aria Marriage Of Figaro | **2020** | 2020 | 1987 | 2020 | 41k | `countsariamarriageoffigaro-haroldfaltermeyer` |
-| 60s | The Equals – Baby, Come Back | **1977** | 1977 | 1968 | 2010 | 40k | `babycomeback-theequals` |
-| 70s | The Korgis – Everybody's Got To Learn Sometime | **1980** | 1980 | 1974 | 2010 | 40k | `everybodysgottolearnsometime-thekorgis` |
-| 50s | The Drifters – There Goes My Baby | **1963** | 1963 | 1956 | 2008 | 40k | `theregoesmybaby-thedrifters` |
-| 50s | Dodie Stevens – Pink Shoe Laces | **1993** | 1993 | 1959 | 2011 | 38k | `pinkshoelaces-dodiestevens` |
-| 80s | It Bites – The Old Man And The Angel | **1995** | 1995 | 1988 | 2005 | 38k | `theoldmanandtheangel-itbites` |
-| 80s | The Romantics – When I Look In Your Eyes | **1979** | 1979 | 1980 | 1986 | 38k | `whenilookinyoureyes-theromantics` |
-| 80s | After The Fire – Joy | **1979** | 1979 | 1982 | 1982 | 37k | `joy-afterthefire` |
 | 80s | Harold Faltermeyer – Killian Is Launched | **2020** | 2020 | 1987 | 2020 | 36k | `killianislaunched-haroldfaltermeyer` |
-| 70s | Tavares – Heaven Must Be Missing An Angel (Pt. 1) | **2019** | 2019 | 1976 | 2019 | 36k | `heavenmustbemissinganangel-tavares` |
 | 50s | Frank Sinatra – How Are Ya' Fixed For Love? | **1987** | 1987 | 1959 | 1995 | 34k | `howareyafixedforlove-franksinatra` |
-| 80s | Sex Beat – Sex Beat | **2006** | 2006 | 1983 | 2011 | 33k | `sexbeat-sexbeat` |
-| 80s | John Carpenter – Dragon Eyes | **2009** | 2009 | 1986 | 2020 | 32k | `dragoneyes-johncarpenter` |
 | 80s | Harold Faltermeyer – Airport Chase | **2020** | 2020 | 1987 | 2020 | 32k | `airportchase-haroldfaltermeyer` |
 | 50s | Debbie Reynolds – Am I That Easy To Forget? | **1991** | 1991 | 1959 | 2011 | 27k | `amithateasytoforget-debbiereynolds` |
-| 80s | Alan Vega – Wipeout Beat | **1992** | 1992 | 1983 | 2018 | 27k | `wipeoutbeat-alanvega` |
-| 50s | The Platters – Harbor Lights | **1960** | 1960 | 1959 | 2017 | 27k | `harborlights-theplatters` |
-| 50s | The Everly Brothers – When Will I Be Loved? | **1960** | 1960 | 1958 | 2008 | 27k | `whenwillibeloved-theeverlybrothers` |
 | 80s | Harold Faltermeyer – Death March | **2020** | 2020 | 1987 | 2020 | 27k | `deathmarch-haroldfaltermeyer` |
-| 50s | The Ventures – Perfidia | **1960** | 1960 | 1959 | 2017 | 26k | `perfidia-theventures` |
-| 50s | Dinah Washington – A Rockin' Good Way (To Mess Around and Fall In Love) | **1960** | 1960 | 1959 | 2011 | 26k | `arockingoodway-dinahwashington` |
 | 50s | Joni James – There Must Be A Way | **1961** | 1961 | 1959 | 2010 | 25k | `theremustbeaway-jonijames` |
 | 80s | Metal y Ca. – Datos | **1996** | 1996 | 1982 | 1996 | 25k | `datos-metalyca` |
-| 50s | Les Paul – Put a Ring On My Finger | **1992** | 1992 | 1958 | 2011 | 25k | `putaringonmyfinger-lespaul` |
-| 80s | John Carpenter – Goodbye Jack | **2009** | 2009 | 1986 | 2020 | 25k | `goodbyejack-johncarpenter` |
 | 80s | Berlin – Matter Of Time | **1979** | 1979 | 1988 | 1988 | 23k | `matteroftime-berlin` |
 | 80s | Big Audio Dynamite – Looking For A Song | **1993** | 1993 | 1985 | 1995 | 23k | `lookingforasong-bigaudiodynamite` |
-| 50s | Elvis Presley – A Mess Of Blues | **1960** | 1960 | 1958 | 2017 | 22k | `amessofblues-elvispresley` |
 | 80s | Harold Faltermeyer – Richards' Intro | **2020** | 2020 | 1987 | 2020 | 22k | `richardsintro-haroldfaltermeyer` |
 | 60s | Billy Joe Royal – How Sweet It Is (To Be Loved by You) | **2010** | 2010 | 1965 | 2010 | 22k | `howsweetitis-billyjoeroyal` |
-| 80s | Stanley Turrentine – Speedball (with Milt Jackson) | **1972** | – | 1972 | 1989 | 21k | `speedball-stanleyturrentine` |
-| 80s | The Polecats – Make a Circuit with Me | **1996** | 1996 | 1982 | 2007 | 18k | `makeacircuitwithme-thepolecats` |
-| 50s | Neil Sedaka – Run Samson Run | **1960** | 1960 | 1959 | 2001 | 16k | `runsamsonrun-neilsedaka` |
-| 80s | Ramones – Do You Remember Rock and Roll Radio | **1991** | 1991 | 1980 | 2017 | 16k | `doyourememberrockandrollradio-ramones` |
 | 80s | Harold Faltermeyer – Fake Death | **2020** | 2020 | 1987 | 2020 | 16k | `fakedeath-haroldfaltermeyer` |
-| 50s | Dean Martin – Volare (Nel Blu Di Pinto Di Blu) | **2000** | 2000 | 1958 | 2011 | 12k | `volare-deanmartin` |
-| 70s | Geordie – Treat Her Like a Lady | **1990** | 1990 | 1974 | 2015 | 10k | `treatherlikealady-geordie` |
-| 50s | Wilbert Harrison – Kansas City | **1965** | 1965 | 1957 | 2017 | 9k | `kansascity-wilbertharrison` |
 | 80s | John Carpenter – Call the Police | **1998** | 1998 | 1986 | 2020 | 8k | `callthepolice-johncarpenter` |
-| 50s | The Big Bopper – Chantilly Lace | **1973** | 1973 | 1958 | 2016 | 7k | `chantillylace-thebigbopper` |
-| 50s | Jerry Wallace – How The Time Flies | **1969** | 1969 | 1958 | 2009 | 7k | `howthetimeflies-jerrywallace` |
-| 80s | The Caves – Just Like Heaven | **1999** | 1999 | 1987 | 1999 | 7k | `justlikeheaven-thecaves` |
-| 80s | After The Fire – Laser Love | **1979** | 1979 | 1982 | 1982 | 6k | `laserlove-afterthefire` |
-| 50s | Fabian – Tiger | **1960** | 1960 | 1959 | 2009 | 4k | `tiger-fabian` |
-| 80s | Gene Loves Jezebel – Jealous | **1990** | 1990 | 1983 | 1990 | 2k | `jealous-genelovesjezebel` |
 
-## 50s — all sources agree it's outside the decade (156)
+## 50s — all sources agree it's outside the decade (155)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -293,7 +116,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 50s | Bobby Rydell – Ding-A-Ling | **1960** | 1960 | 1963 | 2012 | 31k | `dingaling-bobbyrydell` |
 | 50s | Frank Sinatra – Talk to Me | **1961** | 1961 | 1996 | 2016 | 31k | `talktome-franksinatra` |
 | 50s | Hollywood Argyles – Alley Oop | **1960** | 1960 | 1960 | 2008 | 31k | `alleyoop-hollywoodargyles` |
-| 50s | Ameritz Karaoke Entertainment – Tallahassee Lassie (In the Style of Freddie Cannon) | **2014** | – | 2014 | 2014 | 30k | `tallahasseelassie-ameritzkaraokeentertainment` |
 | 50s | The Platters – To each his own | **1968** | 1968 | 1991 | 2011 | 27k | `toeachhisown-theplatters` |
 | 50s | Cozy Cole – Topsy Part 2 (Original Hit) | **2000** | – | 2000 | 2003 | 27k | `topsypart2-cozycole` |
 | 50s | The Platters – Red Sails In The Sunset | **1960** | 1960 | 1960 | 2007 | 27k | `redsailsinthesunset-theplatters` |
@@ -380,7 +202,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 50s | Bob Luman – Let's Think About Living | **1960** | 1960 | 1960 | 2010 | 0k | `letsthinkaboutliving-bobluman` |
 | 50s | Dodie Stevens – To Know Him Is to Love Him | **1961** | 1961 | 1960 | 2015 | 0k | `toknowhimistolovehim-dodiestevens` |
 
-## 60s — all sources agree it's outside the decade (104)
+## 60s — all sources agree it's outside the decade (103)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -456,13 +278,12 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 60s | Robin Lamont – Day by Day | **1971** | 1971 | 1971 | 1995 | 144k | `daybyday-robinlamont` |
 | 60s | The Runaways – I Love Playin' With Fire | **1977** | 1977 | 1977 | 2010 | 138k | `iloveplayinwithfire-therunaways` |
 | 60s | Chuck Berry – Roll Over Beethoven | **1956** | 1956 | 1956 | 2010 | 137k | `rolloverbeethoven-chuckberry` |
+| 60s | Middle of the Road – Chirpy Chirpy Cheep Cheep | **1971** | 1971 | 1970 | 2004 | 135k | `chirpychirpycheepcheep-middleoftheroad` |
 | 60s | The Runaways – Queens Of Noise | **1977** | 1977 | 1977 | 2010 | 126k | `queensofnoise-therunaways` |
 | 60s | Chuck Berry – Johnny Be Good | **2002** | 2002 | 2001 | 2010 | 125k | `johnnybegood-chuckberry` |
 | 60s | Teddy Pendergrass – Come Go with Me | **1979** | 1979 | 1956 | 1979 | 113k | `comegowithme-teddypendergrass` |
 | 60s | Elvis Presley – (It's A) Long Lonely Highway (Digitally Remastered) | **1992** | – | 1992 | 1993 | 111k | `longlonelyhighway-elvispresley` |
-| 60s | The Big Bopper – Chantilly Lace | **1973** | 1973 | 1958 | 2016 | 109k | `chantillylace-thebigbopper` |
 | 60s | Elvis Presley – Hey Jude | **1972** | 1972 | 1972 | 1993 | 103k | `heyjude-elvispresley` |
-| 60s | Middle of the Road – Chirpy Chirpy Cheep Cheep | **1971** | 1971 | 1970 | 2004 | 102k | `chirpychirpycheepcheep-middleoftheroad` |
 | 60s | The Drifters – Stand by me | **1987** | 1987 | 2006 | 2008 | 100k | `standbyme-thedrifters` |
 | 60s | Ruth Brown – Wild Wild Young Men | **1953** | 1953 | 1953 | 2005 | 97k | `wildwildyoungmen-ruthbrown` |
 | 60s | Elvis Presley – Beyond The Reef | **1980** | 1980 | 2016 | 1993 | 94k | `beyondthereef-elvispresley` |
@@ -587,7 +408,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | UB40 – Don't Break My Heart | **1985** | 1985 | 1985 | 2003 | 491k | `dontbreakmyheart-ub40` |
 | 70s | The Stranglers – Strange Little Girl | **1982** | 1982 | 1981 | 1989 | 491k | `strangelittlegirl-thestranglers` |
 | 70s | Lola Young – Walk On By | **2024** | 2024 | 2024 | 2024 | 489k | `walkonby-lolayoung` |
-| 70s | Touch – The Sweetest Victory (From "Rocky IV" Soundtrack) | **2006** | 2006 | – | 2006 | 487k | `thesweetestvictory-touch` |
 | 70s | Roger Hodgson – In Jeopardy | **1984** | 1984 | 1984 | 2006 | 485k | `injeopardy-rogerhodgson` |
 | 70s | Sash! – Adelante | **1998** | 1998 | 1998 | 2016 | 483k | `adelante-sash` |
 | 70s | Culture Club – Time (Clock Of The Heart) | **1982** | 1982 | 1982 | 2003 | 482k | `time-cultureclub` |
@@ -625,6 +445,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Chicago – 25 Or 6 To 4 (Broadcast 1977) | **2018** | – | – | 2018 | 454k | `25or6to4-chicago` |
 | 70s | Electric Light Orchestra – Ticket to the Moon | **1981** | 2004 | 1981 | 1981 | 452k | `tickettothemoon-electriclightorchestra` |
 | 70s | Sade – Paradise | **1988** | 1988 | 1988 | 2011 | 451k | `paradise-sade` |
+| 70s | Touch – The Sweetest Victory (From "Rocky IV" Soundtrack) | **2006** | 2006 | – | 2006 | 451k | `thesweetestvictory-touch` |
 | 70s | Stevie Nicks – Stand Back | **1983** | 1983 | 1983 | 2007 | 449k | `standback-stevienicks` |
 | 70s | Depeche Mode – Lie to Me | **1984** | 1984 | 1984 | 1984 | 447k | `lietome-depechemode` |
 | 70s | Depeche Mode – Blasphemous Rumours | **1984** | 1984 | 1984 | 1984 | 446k | `blasphemousrumours-depechemode` |
@@ -820,6 +641,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Simply Red – Infidelity | **1987** | 1987 | 1987 | 2008 | 288k | `infidelity-simplyred` |
 | 70s | Genesis – Behind the Lines | **1980** | 1980 | 1980 | 2005 | 286k | `behindthelines-genesis` |
 | 70s | Twenty 4 Seven – Is It Love | **1993** | 1993 | 1993 | 2010 | 285k | `isitlove-twenty4seven` |
+| 70s | Usher – What's Your Name (feat. will.i.am) | **2008** | – | 2008 | 2008 | 285k | `whatsyourname-usher` |
 | 70s | Doja Cat – Fancy | **2018** | 2018 | 2018 | 2019 | 285k | `fancy-dojacat` |
 | 70s | Disturbed – The Brave and the Bold | **2015** | 2015 | – | 2015 | 283k | `thebraveandthebold-disturbed` |
 | 70s | Ryan Paris – Dolce Vita | **1983** | 1983 | 1983 | 2010 | 282k | `dolcevita-ryanparis` |
@@ -861,7 +683,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Juanes – No Siento Penas | **2004** | 2004 | 2004 | 2006 | 252k | `nosientopenas-juanes` |
 | 70s | Colonel Abrams – Trapped | **1985** | 1985 | 1985 | 2020 | 251k | `trapped-colonelabrams` |
 | 70s | Dj Skizoh Bw – Tsiri Tsiri (feat. DJ Kap) | **2025** | – | 2025 | 2025 | 250k | `tsiritsiri-djskizohbw` |
-| 70s | Usher – What's Your Name (feat. will.i.am) | **2008** | – | 2008 | 2008 | 250k | `whatsyourname-usher` |
 | 70s | Rod Stewart – Tonight I'm Yours (Don't Hurt Me) | **1981** | – | 1981 | 2008 | 250k | `tonightimyours-rodstewart` |
 | 70s | Sean Paul – Never Gonna Be the Same | **2005** | 2005 | 2005 | 2005 | 248k | `nevergonnabethesame-seanpaul` |
 | 70s | Fleetwood Mac – Can't Go Back | **1982** | 1982 | 1982 | 2016 | 248k | `cantgoback-fleetwoodmac` |
@@ -955,7 +776,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Mike Oldfield – Magic Touch | **1987** | 1987 | – | 2012 | 171k | `magictouch-mikeoldfield` |
 | 70s | Nelly Furtado – Showstopper | **2024** | 2024 | 2024 | 2024 | 171k | `showstopper-nellyfurtado` |
 | 70s | Eloy – Le Réveil Du Soleil / The Dawn | **2019** | – | – | 2019 | 169k | `lerveildusoleilthedawn-eloy` |
-| 70s | Status Quo – A Reason For Living | **2015** | – | – | 2015 | 168k | `areasonforliving-statusquo` |
 | 70s | Sugababes – Too Lost In You | **2003** | 2003 | 2003 | 2006 | 168k | `toolostinyou-sugababes` |
 | 70s | Lime – Angel Eyes | **1983** | 1983 | 1983 | 1983 | 168k | `angeleyes-lime` |
 | 70s | Twenty 4 Seven – Take Me Away | **1993** | 1993 | 1993 | 2010 | 168k | `takemeaway-twenty4seven` |
@@ -998,6 +818,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Secret Service – Ye Si Ca | **1980** | 1980 | 1980 | 2021 | 139k | `yesica-secretservice` |
 | 70s | Status Quo – Bad Company | **2001** | 2001 | – | 2005 | 139k | `badcompany-statusquo` |
 | 70s | The Human League – Life On Your Own | **1984** | 1984 | 1984 | 2005 | 138k | `lifeonyourown-thehumanleague` |
+| 70s | Status Quo – A Reason For Living | **2015** | – | – | 2015 | 138k | `areasonforliving-statusquo` |
 | 70s | Mick Jagger – 1/2 A Loaf | **1985** | – | 1985 | 2019 | 138k | `12aloaf-mickjagger` |
 | 70s | Soft Cell – Tainted Love / Where Did Our Love Go? | **1989** | 1989 | 1981 | 2010 | 137k | `taintedlovewheredidourlovego-softcell` |
 | 70s | Eloy – The Midnight-Fight / The Victory Of Mental Force | **2003** | – | 2003 | 2019 | 137k | `themidnightfightthevictoryofmentalforce-eloy` |
@@ -1020,8 +841,10 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Eddie Murphy – Party All the Time | **1985** | 1985 | 1985 | 2013 | 112k | `partyallthetime-eddiemurphy` |
 | 70s | Kissing The Pink – Never Too Late to Love You | **1986** | 1986 | 1986 | 2012 | 112k | `nevertoolatetoloveyou-kissingthepink` |
 | 70s | XXL – It's Cool Man | **1994** | 1994 | – | 1995 | 111k | `itscoolman-xxl` |
+| 70s | BA Robertson – Kool in the Kaftan | **1980** | – | – | 1980 | 110k | `koolinthekaftan-barobertson` |
 | 70s | The James Hunter Six – Carina | **2019** | 2019 | 2008 | 2022 | 110k | `carina-thejameshuntersix` |
 | 70s | Daddy Yankee – Mas Que Un Amigo | **2012** | 2012 | – | 2012 | 108k | `masqueunamigo-daddyyankee` |
+| 70s | Jethro Tull – Kelpie | **1988** | 1988 | – | 2004 | 108k | `kelpie-jethrotull` |
 | 70s | Mike Oldfield – The Bell | **1992** | 1992 | 1992 | 2014 | 107k | `thebell-mikeoldfield` |
 | 70s | Vangelis – Nucleogenesis, Pt. 2 | **1997** | – | – | 1997 | 106k | `nucleogenesispt2-vangelis` |
 | 70s | Shaggy – Love Me Now | **2019** | 2019 | – | 2019 | 104k | `lovemenow-shaggy` |
@@ -1036,11 +859,9 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Simply Red – Love Fire | **1987** | 1987 | 1987 | 2008 | 98k | `lovefire-simplyred` |
 | 70s | Magma – Lirik Necronomicus Kant | **2006** | – | – | 2006 | 97k | `liriknecronomicuskant-magma` |
 | 70s | The Blow Monkeys – It Doesn't Have to Be This Way | **1987** | 1987 | 1987 | 1999 | 97k | `itdoesnthavetobethisway-theblowmonkeys` |
-| 70s | The Human League – Seconds | **1981** | 1981 | 1981 | 2003 | 97k | `seconds-thehumanleague` |
 | 70s | Salvatore Adamo – Es geht eine träne auf reisen | **1988** | – | 1988 | 2003 | 93k | `esgehteinetrneaufreisen-salvatoreadamo` |
 | 70s | Odyssey – Use It Up and Wear It Out | **1980** | 1980 | 1980 | 2011 | 93k | `useitupandwearitout-odyssey` |
 | 70s | Iggy Pop – Sea of Love | **1981** | 1981 | 1981 | 2000 | 93k | `seaoflove-iggypop` |
-| 70s | Michael Bolton – Steel Bars | **1991** | 1991 | 1991 | 2016 | 92k | `steelbars-michaelbolton` |
 | 70s | Captain Jack – Vamos a la Playa | **2003** | 2003 | 1990 | 2016 | 91k | `vamosalaplaya-captainjack` |
 | 70s | Lisa Marie – Something's Jumpin' in Your Shirt (with Malcolm McLaren & The Bootzilla Orchestra) | **1989** | – | 1989 | 1989 | 91k | `somethingsjumpininyourshirt-lisamarie` |
 | 70s | Magma – Maaht | **2006** | – | – | 2006 | 91k | `maaht-magma` |
@@ -1072,10 +893,12 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Altered Images – Happy Birthday | **1981** | 1981 | 1981 | 2007 | 68k | `happybirthday-alteredimages` |
 | 70s | Sandy Wagner – Joanna träumt | **2008** | 2008 | 2008 | 2013 | 67k | `joannatrumt-sandywagner` |
 | 70s | Paso Doble – Herz an Herz | **1985** | 1985 | 2021 | 2006 | 66k | `herzanherz-pasodoble` |
+| 70s | The Human League – Seconds | **1981** | 1981 | 1981 | 2003 | 66k | `seconds-thehumanleague` |
 | 70s | Grace Jones – Pull Up To The Bumper | **1981** | 1981 | 1981 | 2010 | 65k | `pulluptothebumper-gracejones` |
 | 70s | ZZ Top – Gimme All Your Lovin' | **1983** | 1983 | 1983 | 2019 | 65k | `gimmeallyourlovin-zztop` |
 | 70s | Daryl Hall & John Oates – One On One | **1982** | – | 1982 | 2006 | 64k | `oneonone-darylhalljohnoates` |
 | 70s | Sean Tyla – Breakfast In Marin (From 'Just Popped Out') | **1980** | – | 1980 | 2007 | 62k | `breakfastinmarin-seantyla` |
+| 70s | Michael Bolton – Steel Bars | **1991** | 1991 | 1991 | 2016 | 61k | `steelbars-michaelbolton` |
 | 70s | Naaz – Words | **2017** | 2017 | 2017 | 2018 | 58k | `words-naaz` |
 | 70s | Return to Forever – Celebration Suite, Pt. 2 | **2008** | – | – | 2008 | 57k | `celebrationsuitept2-returntoforever` |
 | 70s | The Chordettes – Lollipop | **1950** | 1950 | 1958 | 2008 | 56k | `lollipop-thechordettes` |
@@ -1088,7 +911,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | Steve Arrington – Feel so Real | **1985** | 1985 | 1985 | 2019 | 49k | `feelsoreal-stevearrington` |
 | 70s | Level 42 – The Chant Has Begun | **1984** | 1984 | 1983 | 2002 | 49k | `thechanthasbegun-level42` |
 | 70s | Spike – Wake Up | **1999** | 1999 | 1999 | 2022 | 49k | `wakeup-spike` |
-| 70s | Jethro Tull – Kelpie | **1988** | 1988 | – | 2004 | 48k | `kelpie-jethrotull` |
 | 70s | Enigma – Return To Innocence | **1993** | 1993 | 1993 | 2023 | 47k | `returntoinnocence-enigma` |
 | 70s | Southside Johnny & The Asbury Jukes – Vertigo | **2021** | – | – | 2021 | 45k | `vertigo-southsidejohnnytheasburyjukes` |
 | 70s | Eric B. & Rakim – Paid In Full | **1987** | – | 1987 | 2006 | 44k | `paidinfull-ericbrakim` |
@@ -1114,7 +936,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 70s | The Blow Monkeys – The Higher Ground | **1999** | 1999 | 1999 | 1999 | 30k | `thehigherground-theblowmonkeys` |
 | 70s | Len Barry – 1-2-3 | **1989** | 1989 | 1965 | 2012 | 30k | `123-lenbarry` |
 | 70s | Ziggy Marley & The Melody Makers – Tomorrow People | **1988** | – | 1988 | 2011 | 30k | `tomorrowpeople-ziggymarleythemelodymakers` |
-| 70s | BA Robertson – Kool in the Kaftan | **1980** | – | – | 1980 | 28k | `koolinthekaftan-barobertson` |
 | 70s | Red Box – Lean on Me (Ah-li-ayo) | **1985** | 1985 | 1985 | 2019 | 27k | `leanonme-redbox` |
 | 70s | Sophia Loren – Bing! Bang! Bong! | **1955** | 1955 | 1957 | 2021 | 27k | `bingbangbong-sophialoren` |
 | 70s | Marillion – Kayleigh | **1985** | 1985 | 1984 | 2020 | 26k | `kayleigh-marillion` |
@@ -1291,7 +1112,6 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Culture Club – It's A Miracle/Miss Me Blind | **1991** | – | 1991 | 2011 | 180k | `itsamiraclemissmeblind-cultureclub` |
 | 80s | The Shamen – Move Any Mountain | **1991** | 1991 | 1990 | 2008 | 179k | `moveanymountain-theshamen` |
 | 80s | Maldita Vecindad y Los Hijos del 5to Patio – Toño | **1991** | – | 1991 | 1991 | 177k | `too-malditavecindadyloshijosdel5topatio` |
-| 80s | Moenia – Quisiera Adivinar | **1999** | 1999 | 1999 | 2005 | 172k | `quisieraadivinar-moenia` |
 | 80s | Coldcut – Stop This Crazy Thing (feat. Junior Reid) | **2004** | – | – | 2004 | 172k | `stopthiscrazything-coldcut` |
 | 80s | Moenia – Me Equivoqué | **2006** | 2006 | 2006 | 2006 | 171k | `meequivoqu-moenia` |
 | 80s | Electro Potato – Video Game | **2020** | – | 2020 | 2020 | 170k | `videogame-electropotato` |
@@ -1321,6 +1141,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Estados Alterados – Muevete | **1991** | 1991 | 2001 | 2001 | 152k | `muevete-estadosalterados` |
 | 80s | Solar Fake – All the Things You Say | **2015** | 2015 | 2015 | 2015 | 152k | `allthethingsyousay-solarfake` |
 | 80s | De/Vision – Try to forget | **1990** | 1990 | 1993 | 2007 | 151k | `trytoforget-devision` |
+| 80s | Jan Hammer – Little Havana | **2018** | 2018 | – | 2018 | 149k | `littlehavana-janhammer` |
 | 80s | Saga – (You've Got) Too Much To Lose (Chapter Seven) | **1997** | 1997 | – | 2009 | 149k | `toomuchtolose-saga` |
 | 80s | The Human League – Fascination | **2005** | – | – | 2005 | 149k | `fascination-thehumanleague` |
 | 80s | Fobia – Brincas | **1992** | 1992 | 1991 | 2012 | 149k | `brincas-fobia` |
@@ -1345,6 +1166,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Fobia – La Búsqueda | **2012** | 2012 | 2012 | 2019 | 137k | `labsqueda-fobia` |
 | 80s | Fobia – Regrésame a Júpiter | **1993** | 1993 | 1993 | 1993 | 137k | `regrsameajpiter-fobia` |
 | 80s | Matisyahu – Message In a Bottle | **2006** | 2006 | 2006 | 2006 | 134k | `messageinabottle-matisyahu` |
+| 80s | Moenia – Quisiera Adivinar | **1999** | 1999 | 1999 | 2005 | 133k | `quisieraadivinar-moenia` |
 | 80s | T. Ark – How Old Are You : How Old Are You | **2016** | – | – | 2016 | 132k | `howoldareyouhowoldareyou-tark` |
 | 80s | Moenia – Lado Animal | **2000** | 2000 | 2000 | 2019 | 130k | `ladoanimal-moenia` |
 | 80s | Michael Been AKA The Call – I Still Believe | **2005** | – | – | 2005 | 130k | `istillbelieve-michaelbeenakathecall` |
@@ -1357,8 +1179,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Peter Gabriel – Powerhouse At The Foot Of The Moutain | **2018** | – | – | 2018 | 123k | `powerhouseatthefootofthemoutain-petergabriel` |
 | 80s | Jan Hammer – Shadow in the Dark | **2002** | 2002 | 2002 | 2018 | 123k | `shadowinthedark-janhammer` |
 | 80s | Trans-X – Go Go Yellow Screen | **2018** | – | 2018 | 2018 | 122k | `gogoyellowscreen-transx` |
-| 80s | Telex – Moskow Diskow | **1979** | 1979 | 1979 | 2021 | 121k | `moskowdiskow-telex` |
-| 80s | Los Amantes De Lola – Mamá | **1990** | 1990 | 1990 | 2016 | 119k | `mam-losamantesdelola` |
+| 80s | Hammer – I Wanna Be Like You | **2000** | – | 2000 | 2023 | 121k | `iwannabelikeyou-hammer` |
 | 80s | Saga – Take It Or Leave It | **1979** | 1979 | 1966 | 2009 | 118k | `takeitorleaveit-saga` |
 | 80s | The Cars – You're All I've Got Tonight | **1978** | 1978 | 1978 | 1999 | 115k | `youreallivegottonight-thecars` |
 | 80s | Moenia – Amante Bandido | **2023** | 2023 | 2022 | 2023 | 115k | `amantebandido-moenia` |
@@ -1397,6 +1218,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Club Candy – Viernes | **2021** | – | – | 2021 | 91k | `viernes-clubcandy` |
 | 80s | Jan Hammer – The Kick | **2018** | 2018 | – | 2018 | 91k | `thekick-janhammer` |
 | 80s | Anything Box – Living In Oblivion (The Extended Apocalypse) | **1990** | – | 1990 | 2025 | 90k | `livinginoblivion-anythingbox` |
+| 80s | Telex – Moskow Diskow | **1979** | 1979 | 1979 | 2021 | 90k | `moskowdiskow-telex` |
 | 80s | Tall Paul – Precious Heart | **2000** | 2000 | 2001 | 2001 | 90k | `preciousheart-tallpaul` |
 | 80s | Death In Rome – Love Will Tear Us Apart | **2021** | 2021 | 2022 | 2022 | 90k | `lovewilltearusapart-deathinrome` |
 | 80s | Moenia – Justo a Tiempo | **2012** | 2012 | 2012 | 2012 | 89k | `justoatiempo-moenia` |
@@ -1407,6 +1229,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Jan Hammer – Runaround | **2002** | 2002 | 1970 | 2018 | 87k | `runaround-janhammer` |
 | 80s | Ric Ocasek – Come Back | **1990** | 1990 | 1990 | 2009 | 87k | `comeback-ricocasek` |
 | 80s | The Shamen – Destination Eschaton ("Beatmasters 7""") | **1995** | 1995 | 1995 | 2017 | 86k | `destinationeschaton-theshamen` |
+| 80s | Los Amantes De Lola – Mamá | **1990** | 1990 | 1990 | 2016 | 85k | `mam-losamantesdelola` |
 | 80s | Jan Hammer – Turning Point | **2002** | 2002 | 2002 | 2018 | 85k | `turningpoint-janhammer` |
 | 80s | Falco – Rock Me Amadeus Extended Canadian/American 2022 Re-Edit | **2022** | 2022 | – | 2022 | 84k | `rockmeamadeusextendedcanadianamerican2022reedit-falco` |
 | 80s | The Shamen – Comin' On Strong | **1992** | – | 1992 | 2008 | 83k | `cominonstrong-theshamen` |
@@ -1415,9 +1238,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Genitorturers – Sin City | **1998** | 1998 | 1998 | 2015 | 77k | `sincity-genitorturers` |
 | 80s | Celtas Cortos – Lucha de gigantes | **2010** | 2010 | 2010 | 2010 | 77k | `luchadegigantes-celtascortos` |
 | 80s | OBK – Yo sé que no | **2000** | 2000 | 2010 | 2010 | 76k | `yosqueno-obk` |
-| 80s | Jan Hammer – Little Havana | **2018** | 2018 | – | 2018 | 76k | `littlehavana-janhammer` |
 | 80s | Calaverx – Acércate | **2025** | 2025 | 2025 | 2025 | 76k | `acrcate-calaverx` |
-| 80s | 80s80s Allstars – Calling | **2023** | 2023 | – | 2023 | 75k | `calling-80s80sallstars` |
 | 80s | Calaverx – Tenochtitlan | **2022** | 2022 | 2022 | 2023 | 72k | `tenochtitlan-calaverx` |
 | 80s | New Order – Confusion '87 (2023 Digital Master) | **2023** | – | 2023 | 2023 | 72k | `confusion87-neworder` |
 | 80s | B-Movie – Crowds | **2025** | 2025 | 2025 | 2025 | 72k | `crowds-bmovie` |
@@ -1489,8 +1310,8 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Moenia – Hoy No Es | **2006** | 2006 | 2006 | 2006 | 47k | `hoynoes-moenia` |
 | 80s | The Selecter – On My Radio | **1979** | 1979 | 1979 | 2021 | 47k | `onmyradio-theselecter` |
 | 80s | Victimas Del Doctor Cerebro – Alucinaciones | **2014** | 2014 | 2014 | 2014 | 47k | `alucinaciones-victimasdeldoctorcerebro` |
-| 80s | Couleur Trois – Dreams Of Leaving | **2010** | 2010 | 2010 | 2010 | 45k | `dreamsofleaving-couleurtrois` |
 | 80s | Righeira – La mujer que tu quieres | **2007** | 2007 | 2007 | 2007 | 45k | `lamujerquetuquieres-righeira` |
+| 80s | 80s80s Allstars – Calling | **2023** | 2023 | – | 2023 | 44k | `calling-80s80sallstars` |
 | 80s | Zedna – No Sé Tú | **2012** | – | 2012 | 2012 | 44k | `nost-zedna` |
 | 80s | De/Vision – Sweet life | **1996** | 1996 | 1998 | 2007 | 44k | `sweetlife-devision` |
 | 80s | Moenia – Espirales | **2003** | 2003 | 1999 | 2003 | 44k | `espirales-moenia` |
@@ -1528,12 +1349,11 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Atelier Folie – Leave Me Alone | **2014** | 2021 | 2014 | 2014 | 32k | `leavemealone-atelierfolie` |
 | 80s | Moenia – Sin Etiquetas | **2019** | 2019 | 2018 | 2022 | 32k | `sinetiquetas-moenia` |
 | 80s | Victimas Del Doctor Cerebro – Cosmogonia | **2014** | 2014 | 2014 | 2014 | 32k | `cosmogonia-victimasdeldoctorcerebro` |
-| 80s | Hammer – I Wanna Be Like You | **2000** | – | 2000 | 2023 | 32k | `iwannabelikeyou-hammer` |
 | 80s | I Can Fly – Solar | **2021** | – | 2021 | 2021 | 32k | `solar-icanfly` |
 | 80s | Los Prisioneros – Mentalidad Televisiva (Versión 1984) | **2024** | – | 2024 | 2024 | 32k | `mentalidadtelevisiva-losprisioneros` |
 | 80s | Cetu Javu – Una Mujer | **1992** | 1992 | 1992 | 1992 | 31k | `unamujer-cetujavu` |
 | 80s | Barbie & The Kens – Just a Gigolo | **1995** | – | 1995 | 2018 | 31k | `justagigolo-barbiethekens` |
-| 80s | Cetu Javu – Por Qué? | **1991** | 1991 | 1993 | 1993 | 31k | `porque-cetujavu` |
+| 80s | Cetu Javu – Por Qué? | **1991** | 1991 | 1993 | 1993 | 31k | `porqu-cetujavu` |
 | 80s | Ric Ocasek – They Tried | **1990** | 1990 | 1990 | 2009 | 31k | `theytried-ricocasek` |
 | 80s | Moenia – Una Hora Más | **2019** | 2019 | 2018 | 2022 | 31k | `unahorams-moenia` |
 | 80s | Ric Ocasek – She's On | **1993** | 1993 | 1993 | 2009 | 31k | `sheson-ricocasek` |
@@ -1673,6 +1493,7 @@ At least one source (MB / iTunes / Deezer) puts these songs inside the decade �
 | 80s | Nórdika – Tus Manos Sobre Mi | **2012** | 2012 | 2010 | 2016 | 15k | `tusmanossobremi-nrdika` |
 | 80s | Kronovox – Corazón Digital | **2025** | – | – | 2025 | 15k | `corazndigital-kronovox` |
 | 80s | Jalex – Corrosión | **2023** | 2025 | – | 2023 | 15k | `corrosin-jalex` |
+| 80s | Couleur Trois – Dreams Of Leaving | **2010** | 2010 | 2010 | 2010 | 14k | `dreamsofleaving-couleurtrois` |
 | 80s | Nancys Rubias – Los Amantes | **2019** | 2019 | 2019 | 2019 | 14k | `losamantes-nancysrubias` |
 | 80s | No Lo Soporto – Energía | **2012** | – | 2012 | 2014 | 14k | `energa-nolosoporto` |
 | 80s | I Can Fly – Nada Que Decir | **2003** | – | 2003 | 2023 | 14k | `nadaquedecir-icanfly` |
