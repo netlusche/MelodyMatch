@@ -500,7 +500,7 @@
     "artist": "Brand X",
     "album": "Product",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4c4b3b4b1af88d383ff519c109e348c3/500x500-000000-80-0-0.jpg",
-    "rank": 156777,
+    "rank": 117163,
     "year": 1979
   },
   {
@@ -1529,7 +1529,7 @@
     "artist": "Bruford",
     "album": "Feels Good to Me",
     "cover": "https://cdn-images.dzcdn.net/images/cover/24c54bb3615aa71be63997aacb04688b/500x500-000000-80-0-0.jpg",
-    "rank": 152332,
+    "rank": 113181,
     "year": 1978
   },
   {
@@ -3564,7 +3564,7 @@
     "artist": "Brand X",
     "album": "Masques",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1a948917e5bc5836a6f95752ba3ceaf7/500x500-000000-80-0-0.jpg",
-    "rank": 120407,
+    "rank": 89461,
     "year": 1978
   },
   {
@@ -3676,6 +3676,15 @@
     "year": 1973
   },
   {
+    "id": 859001,
+    "title": "Diamonds and Rust",
+    "artist": "Judas Priest",
+    "album": "Sin After Sin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d5476c1a128ea315dd9cce5bf246462/500x500-000000-80-0-0.jpg",
+    "rank": 373319,
+    "year": 1977
+  },
+  {
     "id": 957274,
     "title": "Die kleine Kneipe",
     "artist": "Peter Alexander",
@@ -3699,7 +3708,7 @@
     "artist": "Triumvirat",
     "album": "Illusions On A Double Dimple",
     "cover": "https://cdn-images.dzcdn.net/images/cover/700dc08c2c0c0860fccda9a4b2703dfa/500x500-000000-80-0-0.jpg",
-    "rank": 56624,
+    "rank": 103669,
     "year": 1973
   },
   {
@@ -4203,7 +4212,7 @@
     "artist": "Camel",
     "album": "The Snow Goose",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8eee7ae39991084a19276fc6e3641088/500x500-000000-80-0-0.jpg",
-    "rank": 168155,
+    "rank": 136524,
     "year": 1975
   },
   {
@@ -4698,8 +4707,17 @@
     "artist": "Return to Forever",
     "album": "No Mystery",
     "cover": "https://cdn-images.dzcdn.net/images/cover/732a19c6addbdade70eba8cf525f1f36/500x500-000000-80-0-0.jpg",
-    "rank": 96972,
+    "rank": 104595,
     "year": 1975
+  },
+  {
+    "id": 863123,
+    "title": "Exciter",
+    "artist": "Judas Priest",
+    "album": "Stained Class",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fee73ad56c4a59befad6741a9f659b1c/500x500-000000-80-0-0.jpg",
+    "rank": 296132,
+    "year": 1978
   },
   {
     "id": 586566162,
@@ -4923,7 +4941,7 @@
     "artist": "Steve Hillage",
     "album": "Fish Rising",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dee19c362b092af6b3f6b2c550709a59/500x500-000000-80-0-0.jpg",
-    "rank": 120258,
+    "rank": 89350,
     "year": 1975
   },
   {
@@ -6205,12 +6223,21 @@
     "year": 1978
   },
   {
+    "id": 867550,
+    "title": "Hell Bent for Leather",
+    "artist": "Judas Priest",
+    "album": "Killing Machine",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dac65271197f1b6cd55198fb19e5c69d/500x500-000000-80-0-0.jpg",
+    "rank": 340779,
+    "year": 1978
+  },
+  {
     "id": 3807022202,
     "title": "Hell Cat",
     "artist": "Scorpions",
     "album": "Virgin Killer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f94f4a48f3fd315c783bbe26a26bce48/500x500-000000-80-0-0.jpg",
-    "rank": 236256,
+    "rank": 193808,
     "year": 1976
   },
   {
@@ -7182,7 +7209,7 @@
     "artist": "Tina Charles",
     "album": "DISCO - 100 Hit's - Dance floor fillers from the 70s and 80s inc. The Jacksons, Boney M & Earth Wind & Fire",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6033d76cdc6c1c2ebe48754c6a719b69/500x500-000000-80-0-0.jpg",
-    "rank": 322740,
+    "rank": 342638,
     "year": 1976
   },
   {
@@ -7560,7 +7587,7 @@
     "artist": "Scorpions",
     "album": "Virgin Killer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f94f4a48f3fd315c783bbe26a26bce48/500x500-000000-80-0-0.jpg",
-    "rank": 251103,
+    "rank": 282719,
     "year": 1976
   },
   {
@@ -8101,7 +8128,7 @@
     "artist": "Strawbs",
     "album": "Hero And Heroine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2d3e01625a89262e1940059f38853097/500x500-000000-80-0-0.jpg",
-    "rank": 120195,
+    "rank": 89303,
     "year": 1974
   },
   {
@@ -8164,7 +8191,7 @@
     "artist": "Gryphon",
     "album": "Gryphon",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f78da2862cba5987c73723145f3e7c49/500x500-000000-80-0-0.jpg",
-    "rank": 162730,
+    "rank": 124993,
     "year": 1973
   },
   {
@@ -8911,7 +8938,7 @@
     "artist": "Steve Hillage",
     "album": "Motivation Radio",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cdce89b994de0fc0596ec23f56d078f/500x500-000000-80-0-0.jpg",
-    "rank": 76680,
+    "rank": 42328,
     "year": 1977
   },
   {
@@ -9355,6 +9382,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b069f363abf32df7bfff3bde95f7c9f0/500x500-000000-80-0-0.jpg",
     "rank": 257950,
     "year": 1972
+  },
+  {
+    "id": 3802717102,
+    "title": "Louie Louie",
+    "artist": "Motörhead",
+    "album": "The 70s Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86433cb9436a382b5d4cbaa76b37aabf/500x500-000000-80-0-0.jpg",
+    "rank": 381052,
+    "year": 1978
   },
   {
     "id": 92723002,
@@ -10101,7 +10137,7 @@
     "artist": "Van der Graaf Generator",
     "album": "World Record",
     "cover": "https://cdn-images.dzcdn.net/images/cover/19b7da6a92145c9cf724e44a7017936d/500x500-000000-80-0-0.jpg",
-    "rank": 25549,
+    "rank": 80256,
     "year": 1976
   },
   {
@@ -10483,6 +10519,15 @@
     "year": 1975
   },
   {
+    "id": 1733948227,
+    "title": "Motörhead",
+    "artist": "Motörhead",
+    "album": "Motorhead",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e613aee3ffb021ea06a43aa86433ac76/500x500-000000-80-0-0.jpg",
+    "rank": 356544,
+    "year": 1977
+  },
+  {
     "id": 909708812,
     "title": "(Żywiec) Mountain Melody",
     "artist": "SBB",
@@ -10767,7 +10812,7 @@
     "artist": "SBB",
     "album": "Nowy horyzont",
     "cover": "https://cdn-images.dzcdn.net/images/cover/72468f66e469860d2596a5bd21072a32/500x500-000000-80-0-0.jpg",
-    "rank": 64963,
+    "rank": 33771,
     "year": 1975
   },
   {
@@ -11030,6 +11075,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/19b318cd87d55fbe2c97113b919b1758/500x500-000000-80-0-0.jpg",
     "rank": 278087,
     "year": 1977
+  },
+  {
+    "id": 3771860692,
+    "title": "No Class",
+    "artist": "Motörhead",
+    "album": "Overkill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f68d386748830749d7b581b7bfd2a38/500x500-000000-80-0-0.jpg",
+    "rank": 317078,
+    "year": 1979
   },
   {
     "id": 3152638,
@@ -11713,6 +11767,15 @@
     "album": "The Wall",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2bea643b92a8fc6b19a23756f718cbd4/500x500-000000-80-0-0.jpg",
     "rank": 497526,
+    "year": 1979
+  },
+  {
+    "id": 3771860642,
+    "title": "Overkill",
+    "artist": "Motörhead",
+    "album": "Overkill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f68d386748830749d7b581b7bfd2a38/500x500-000000-80-0-0.jpg",
+    "rank": 508227,
     "year": 1979
   },
   {
@@ -14380,7 +14443,7 @@
     "artist": "Magma",
     "album": "Udu Wudu",
     "cover": "https://cdn-images.dzcdn.net/images/cover/85de89b8b6b984a118ead778580a0580/500x500-000000-80-0-0.jpg",
-    "rank": 96417,
+    "rank": 152075,
     "year": 1978
   },
   {
@@ -14578,7 +14641,7 @@
     "artist": "Kansas",
     "album": "Song For America (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/69384ac1f15f2aad67a3d4d2abb447fe/500x500-000000-80-0-0.jpg",
-    "rank": 277339,
+    "rank": 309793,
     "year": 1975
   },
   {
@@ -15574,6 +15637,15 @@
     "year": 1971
   },
   {
+    "id": 867551,
+    "title": "Take on the World",
+    "artist": "Judas Priest",
+    "album": "Killing Machine",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dac65271197f1b6cd55198fb19e5c69d/500x500-000000-80-0-0.jpg",
+    "rank": 195344,
+    "year": 1978
+  },
+  {
     "id": 68098792,
     "title": "Take the Devil",
     "artist": "Eagles",
@@ -16236,7 +16308,7 @@
     "artist": "Return to Forever",
     "album": "Hymn Of The Seventh Galaxy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/17bc7e555447869acfb80eda61347c5e/500x500-000000-80-0-0.jpg",
-    "rank": 15784,
+    "rank": 76764,
     "year": 1973
   },
   {
@@ -17948,7 +18020,7 @@
     "artist": "Meat Loaf",
     "album": "Heaven & Hell",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9bc5fa03c897154eded3719e512567cc/500x500-000000-80-0-0.jpg",
-    "rank": 314338,
+    "rank": 257862,
     "year": 1977
   },
   {
@@ -17975,7 +18047,7 @@
     "artist": "Steve Hillage",
     "album": "Green",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4099c594d0368060c896be7910c831b1/500x500-000000-80-0-0.jpg",
-    "rank": 41636,
+    "rank": 89703,
     "year": 1978
   },
   {
@@ -18213,6 +18285,15 @@
     "year": 1972
   },
   {
+    "id": 3151670491,
+    "title": "Victim of Changes",
+    "artist": "Judas Priest",
+    "album": "Sad Wings of Destiny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dd40c1a5cac1fb4a35f780c87426e2be/500x500-000000-80-0-0.jpg",
+    "rank": 290958,
+    "year": 1976
+  },
+  {
     "id": 68097792,
     "title": "Victim of Love",
     "artist": "Eagles",
@@ -18264,7 +18345,7 @@
     "artist": "Scorpions",
     "album": "Virgin Killer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f94f4a48f3fd315c783bbe26a26bce48/500x500-000000-80-0-0.jpg",
-    "rank": 243705,
+    "rank": 205829,
     "year": 1976
   },
   {
@@ -19246,7 +19327,7 @@
     "artist": "Van der Graaf Generator",
     "album": "World Record",
     "cover": "https://cdn-images.dzcdn.net/images/cover/19b7da6a92145c9cf724e44a7017936d/500x500-000000-80-0-0.jpg",
-    "rank": 38497,
+    "rank": 91745,
     "year": 1976
   },
   {

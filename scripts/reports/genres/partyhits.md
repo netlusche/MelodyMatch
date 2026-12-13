@@ -1,6 +1,6 @@
 # partyhits — 534 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 6 · sorted by Deezer popularity (Rank).
 
@@ -334,51 +334,51 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 324 | Lorenz Büffel | Immer viel trinken | 2026 | 380k | musicbrainz |  |
 | 325 | Tobee | Mozart (Ciao Niveau) | 2024 | 380k | musicbrainz |  |
 | 326 | Alle Farben | Call My Name (feat. Sofiloud) | 2024 | 378k | itunes |  |
-| 327 | Andrea Berg | Unendlich | 2009 | 377k | musicbrainz | ⚠️ |
-| 328 | Helene Fischer | Marathon | 2013 | 375k | musicbrainz |  |
-| 329 | Jamie xx | Life | 2024 | 375k | musicbrainz |  |
-| 330 | Southstar | Wild Ones | 2023 | 375k | musicbrainz |  |
-| 331 | Alle Farben | Love Hurt Repeat (feat. Mae Muller) | 2024 | 373k | itunes |  |
-| 332 | DJ Malle | Helikopter 117 (Mach' den Hub Hub Hub) | 2018 | 370k | musicbrainz |  |
-| 333 | Maite Kelly | Ich brauch einen Mann | 2023 | 370k | musicbrainz |  |
-| 334 | Jürgen Drews | Ein Bett im Kornfeld | 1976 | 369k | musicbrainz | ⚠️ |
-| 335 | Beatrice Egli | Volles Risiko | 2022 | 369k | musicbrainz |  |
-| 336 | Thomas Anders | Sie sagte doch sie liebt mich (feat. Florian Silbereisen) | 2017 | 368k | itunes | ⚠️ |
-| 337 | Buddy Poke | Major Tom | 2024 | 368k | deezer | ⚠️ |
-| 338 | Elley Duhe | MONEY ON THE DASH | 2023 | 364k | musicbrainz |  |
-| 339 | Luca-Dante Spadafora | KALTE ZELLE POLIZEIREVIER | 2026 | 364k | itunes |  |
-| 340 | Maite Kelly | Einfach Hello | 2021 | 363k | musicbrainz |  |
-| 341 | Fergie | A Little Party Never Killed Nobody | 2013 | 360k | musicbrainz |  |
-| 342 | Ben Zucker | Mein Berlin | 2019 | 358k | musicbrainz |  |
-| 343 | Michelle | Falsch dich zu lieben | 2023 | 358k | musicbrainz |  |
-| 344 | Costa Cordalis | Anita | 1976 | 357k | musicbrainz |  |
-| 345 | Beatrice Egli | Das wissen nur wir | 2023 | 357k | musicbrainz |  |
-| 346 | Calvin Kleinen | Bauhaus | 2026 | 357k | musicbrainz |  |
-| 347 | Maite Kelly | Das tut sich doch keiner freiwillig an | 2023 | 356k | musicbrainz |  |
-| 348 | Michelle | VORBEI VORBEI | 2020 | 354k | musicbrainz |  |
-| 349 | Kerstin Ott | Einfach nein | 2022 | 353k | musicbrainz |  |
-| 350 | Mickie Krause | Bock auf Bier | 2024 | 353k | musicbrainz |  |
-| 351 | Beatrice Egli | Verliebt, verlobt, verflixt nochmal | 2018 | 353k | musicbrainz |  |
-| 352 | Vanessa Mai | Nie wieder | 2017 | 351k | musicbrainz |  |
-| 353 | Marina Marx | One Night Stand | 2019 | 350k | musicbrainz |  |
-| 354 | Matthias Reim | Blaulicht | 1990 | 350k | musicbrainz | ⚠️ |
-| 355 | Marina Marx | Steh auf und leb | 2024 | 349k | musicbrainz |  |
-| 356 | Malle Anja | SO VOLL | 2026 | 349k | itunes |  |
-| 357 | David Puentez | Superstar | 2020 | 348k | musicbrainz |  |
-| 358 | Mia Julia | Bonnie und Clyde | 2026 | 346k | musicbrainz |  |
-| 359 | Peter Wackel | I Love Malle | 2018 | 346k | musicbrainz |  |
-| 360 | Mia Julia | Schnapsidee | 2023 | 344k | musicbrainz |  |
-| 361 | Charli xcx | Guess featuring billie eilish | 2024 | 343k | override | ✏️ |
-| 362 | Helene Fischer | Atemlos durch die Nacht | 2013 | 343k | musicbrainz |  |
-| 363 | YouNotUs | All In | 2024 | 343k | musicbrainz |  |
-| 364 | LUNAX | Forever Fighting | 2025 | 343k | musicbrainz |  |
-| 365 | Kerstin Ott | An diesen Tagen | 2023 | 343k | musicbrainz |  |
-| 366 | DJ Herzbeat | Weekend | 2019 | 342k | musicbrainz |  |
-| 367 | DJ Herzbeat | Maybe | 2020 | 342k | musicbrainz |  |
-| 368 | Julian Sommer | Arielle | 2023 | 342k | musicbrainz |  |
-| 369 | Benny | Amigo Charly Brown | 2006 | 342k | musicbrainz |  |
-| 370 | Tiësto | Free Your Mind | 2024 | 340k | musicbrainz |  |
-| 371 | Peter Wackel | Inselfieber | 2023 | 340k | musicbrainz |  |
+| 327 | DJ Redblack | Sarà Perché Ti Amo | 2022 | 377k | musicbrainz |  |
+| 328 | Andrea Berg | Unendlich | 2009 | 377k | musicbrainz | ⚠️ |
+| 329 | Peter Wackel | Inselfieber | 2023 | 376k | musicbrainz |  |
+| 330 | Helene Fischer | Marathon | 2013 | 375k | musicbrainz |  |
+| 331 | Jamie xx | Life | 2024 | 375k | musicbrainz |  |
+| 332 | Southstar | Wild Ones | 2023 | 375k | musicbrainz |  |
+| 333 | Alle Farben | Love Hurt Repeat (feat. Mae Muller) | 2024 | 373k | itunes |  |
+| 334 | DJ Malle | Helikopter 117 (Mach' den Hub Hub Hub) | 2018 | 370k | musicbrainz |  |
+| 335 | Maite Kelly | Ich brauch einen Mann | 2023 | 370k | musicbrainz |  |
+| 336 | Jürgen Drews | Ein Bett im Kornfeld | 1976 | 369k | musicbrainz | ⚠️ |
+| 337 | Beatrice Egli | Volles Risiko | 2022 | 369k | musicbrainz |  |
+| 338 | Thomas Anders | Sie sagte doch sie liebt mich (feat. Florian Silbereisen) | 2017 | 368k | itunes | ⚠️ |
+| 339 | Buddy Poke | Major Tom | 2024 | 368k | deezer | ⚠️ |
+| 340 | Elley Duhe | MONEY ON THE DASH | 2023 | 364k | musicbrainz |  |
+| 341 | Luca-Dante Spadafora | KALTE ZELLE POLIZEIREVIER | 2026 | 364k | itunes |  |
+| 342 | Maite Kelly | Einfach Hello | 2021 | 363k | musicbrainz |  |
+| 343 | Fergie | A Little Party Never Killed Nobody | 2013 | 360k | musicbrainz |  |
+| 344 | Ben Zucker | Mein Berlin | 2019 | 358k | musicbrainz |  |
+| 345 | Michelle | Falsch dich zu lieben | 2023 | 358k | musicbrainz |  |
+| 346 | Costa Cordalis | Anita | 1976 | 357k | musicbrainz |  |
+| 347 | Beatrice Egli | Das wissen nur wir | 2023 | 357k | musicbrainz |  |
+| 348 | Calvin Kleinen | Bauhaus | 2026 | 357k | musicbrainz |  |
+| 349 | Maite Kelly | Das tut sich doch keiner freiwillig an | 2023 | 356k | musicbrainz |  |
+| 350 | Michelle | VORBEI VORBEI | 2020 | 354k | musicbrainz |  |
+| 351 | Kerstin Ott | Einfach nein | 2022 | 353k | musicbrainz |  |
+| 352 | Mickie Krause | Bock auf Bier | 2024 | 353k | musicbrainz |  |
+| 353 | Beatrice Egli | Verliebt, verlobt, verflixt nochmal | 2018 | 353k | musicbrainz |  |
+| 354 | Marina Marx | One Night Stand | 2019 | 350k | musicbrainz |  |
+| 355 | Matthias Reim | Blaulicht | 1990 | 350k | musicbrainz | ⚠️ |
+| 356 | Marina Marx | Steh auf und leb | 2024 | 349k | musicbrainz |  |
+| 357 | Malle Anja | SO VOLL | 2026 | 349k | itunes |  |
+| 358 | David Puentez | Superstar | 2020 | 348k | musicbrainz |  |
+| 359 | Mia Julia | Bonnie und Clyde | 2026 | 346k | musicbrainz |  |
+| 360 | Peter Wackel | I Love Malle | 2018 | 346k | musicbrainz |  |
+| 361 | Mia Julia | Schnapsidee | 2023 | 344k | musicbrainz |  |
+| 362 | Charli xcx | Guess featuring billie eilish | 2024 | 343k | override | ✏️ |
+| 363 | Helene Fischer | Atemlos durch die Nacht | 2013 | 343k | musicbrainz |  |
+| 364 | YouNotUs | All In | 2024 | 343k | musicbrainz |  |
+| 365 | LUNAX | Forever Fighting | 2025 | 343k | musicbrainz |  |
+| 366 | Kerstin Ott | An diesen Tagen | 2023 | 343k | musicbrainz |  |
+| 367 | DJ Herzbeat | Weekend | 2019 | 342k | musicbrainz |  |
+| 368 | DJ Herzbeat | Maybe | 2020 | 342k | musicbrainz |  |
+| 369 | Julian Sommer | Arielle | 2023 | 342k | musicbrainz |  |
+| 370 | Benny | Amigo Charly Brown | 2006 | 342k | musicbrainz |  |
+| 371 | Tiësto | Free Your Mind | 2024 | 340k | musicbrainz |  |
 | 372 | PS1 | Fake Friends (feat. Alex Hosking) | 2020 | 339k | itunes |  |
 | 373 | Rihanna | S&M (Dave Aude Radio) | 2011 | 339k | itunes |  |
 | 374 | Ben Zucker | Was ich will, bist du (Ohne dich) | 2022 | 334k | musicbrainz |  |
@@ -399,9 +399,9 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 389 | LUNAX | Break My Rules | 2024 | 321k | musicbrainz |  |
 | 390 | DJ Ötzi | Für immer jung | 2017 | 319k | musicbrainz |  |
 | 391 | Helene Fischer | Wenn alles durchdreht | 2021 | 318k | musicbrainz |  |
-| 392 | Howard Carpendale | Du bist das Letzte... | 2003 | 318k | musicbrainz | ⚠️ |
-| 393 | KLUBBB3 | Du schaffst das schon | 2016 | 315k | musicbrainz |  |
-| 394 | DJ Redblack | Sarà Perché Ti Amo | 2022 | 313k | musicbrainz |  |
+| 392 | Vanessa Mai | Nie wieder | 2017 | 318k | musicbrainz |  |
+| 393 | Howard Carpendale | Du bist das Letzte... | 2003 | 318k | musicbrainz | ⚠️ |
+| 394 | KLUBBB3 | Du schaffst das schon | 2016 | 315k | musicbrainz |  |
 | 395 | DJ Herzbeat | Immer wieder wenn die Sonne scheint | 2021 | 313k | musicbrainz |  |
 | 396 | Lichtblick | Leuchten | 2018 | 313k | musicbrainz |  |
 | 397 | Melissa Naschenweng | Kompliment | 2022 | 311k | musicbrainz |  |
@@ -481,7 +481,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 471 | Kreisligalegende | Malle Lebt | 2025 | 249k | itunes |  |
 | 472 | Franziska Wiese | Märchen | 2017 | 248k | musicbrainz |  |
 | 473 | Francine Jordi | Ich gehe durch die Hölle für dich | 2018 | 248k | musicbrainz |  |
-| 474 | Tim Peters | Du allein ?? | 2026 | 243k | musicbrainz |  |
+| 474 | Tim Peters | Du allein ?? | 2026 | 246k | musicbrainz |  |
 | 475 | Carolina | Du trinkst noch nicht genug (Ex-Bier) | 2026 | 241k | deezer | ⚠️ |
 | 476 | Vincent Gross | Bier | 2025 | 240k | musicbrainz |  |
 | 477 | Schürze | Sommernächte | 2026 | 240k | deezer | ⚠️ |

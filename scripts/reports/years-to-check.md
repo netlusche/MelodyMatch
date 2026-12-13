@@ -1,6 +1,6 @@
 # Years to check
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 **How to resolve an entry**
 - Year correct or corrected → add `Artist – Title = Year` to `src/data/year-corrections.txt` (also marks it as reviewed).
@@ -200,6 +200,7 @@ _None._
 | alternative | Ice Nine Kills – Assault & Batteries | **2021** | – | 2024 | 2021 | 395k | `assaultbatteries-iceninekills` |
 | 70s | Bob Marley & The Wailers – All Day All Night | **1973** | – | 1973 | 2001 | 394k | `alldayallnight-bobmarleythewailers` |
 | r&b | Babyface – This Is for the Lover In You (feat. LL Cool J, Howard Hewett, Jody Watley & Jeffrey Daniels) | **2003** | – | – | 2003 | 394k | `thisisfortheloverinyou-babyface` |
+| 70s | Jennifer Rush – Ring of Ice (DAS ORIGINAL) | **1984** | – | 1984 | 2010 | 392k | `ringofice-jenniferrush` |
 | 2000+ | Westlife – When You Tell Me That You Love Me (with Diana Ross) | **2005** | – | 2005 | 2011 | 391k | `whenyoutellmethatyouloveme-westlife` |
 | r&b | Anfa Rose – GLOBE HOPPER | **2025** | – | – | 2025 | 390k | `globehopper-anfarose` |
 | ballermann | Calvin Kleinen – Ex on the Beach | **2025** | – | – | 2025 | 390k | `exonthebeach-calvinkleinen` |
@@ -245,7 +246,6 @@ _None._
 | 60s | Jr. Walker & The All Stars – Shotgun | **1965** | – | 1965 | 2006 | 361k | `shotgun-jrwalkertheallstars` |
 | alternative | Mouth Culture – Dying To Stay | **2026** | – | – | 2026 | 360k | `dyingtostay-mouthculture` |
 | ndw | Klaus & Klaus – An Der Nordseeküste | **1984** | – | 1984 | 2007 | 359k | `andernordseekste-klausklaus` |
-| 70s | Jennifer Rush – Ring of Ice (DAS ORIGINAL) | **1984** | – | 1984 | 2010 | 359k | `ringofice-jenniferrush` |
 | indie | Jeshi – STUCK ON LOOP (feat. LEILAH) | **2025** | – | – | 2025 | 359k | `stuckonloop-jeshi` |
 | 50s | Johnny & The Hurricanes – Red River Rock | **1959** | – | 1959 | 2014 | 358k | `redriverrock-johnnythehurricanes` |
 | schlager | SONIA LIEBING – Karnevalsmaus | **2025** | – | – | 2025 | 358k | `karnevalsmaus-sonialiebing` |
@@ -364,6 +364,7 @@ _None._
 | pop | Gym Class Heroes – Ass Back Home (feat. Neon Hitch) | **2012** | – | – | 2012 | 269k | `assbackhome-gymclassheroes` |
 | goth | The Fall – Rowche Rumble (Bonus Track) | **1979** | – | 1979 | 2016 | 269k | `rowcherumble-thefall` |
 | heavy metal | Arankai – Sick & Sweet | **2026** | – | – | 2026 | 268k | `sicksweet-arankai` |
+| 70s | Flash & The Pan – Early Morning Wake Up Call | **1980** | – | 1980 | 2010 | 268k | `earlymorningwakeupcall-flashthepan` |
 | ballermann | Schürze – Kleine Fee | **2024** | – | – | 2024 | 267k | `kleinefee-schrze` |
 | schlager | Big Tim – Endlich wieder Sommer | **2007** | – | 2007 | 2026 | 267k | `endlichwiedersommer-bigtim` |
 | xmas | Kontrollverlust – Weihnachtsmann & Co. Kg Intro Song (TV-Theme) | **2021** | – | 2021 | 2022 | 266k | `weihnachtsmanncokgintrosong-kontrollverlust` |
@@ -402,6 +403,7 @@ _None._
 | 70s | The Alan Parsons Project – The Fall Of The House Of Usher: Intermezzo | **1976** | – | 1976 | 2018 | 242k | `thefallofthehouseofusherintermezzo-thealanparsonsproject` |
 | k-pop | Davichi, T-ara – Funky Town - We were in love | **2012** | – | – | 2012 | 242k | `funkytown-davichitara` |
 | für kenner | Rotting Christ – Κατά τον Δαίμονα του Ἐαυτοὗ (Kata Ton Demona Eaftou) | **2006** | – | 2006 | 2013 | 242k | `-rottingchrist` |
+| 80s | Art of Noise – Nothing Was Going to Stop Them, Anyway | **1987** | – | – | 1987 | 242k | `nothingwasgoingtostopthemanyway-artofnoise` |
 | heavy metal | Scene Queen – METALICIOUS (feat. Left to Suffer) | **2026** | – | – | 2026 | 241k | `metalicious-scenequeen` |
 | ballermann | Carolina – Du trinkst noch nicht genug (Ex-Bier) | **2026** | – | – | 2026 | 241k | `dutrinkstnochnichtgenug-carolina` |
 | goth | Christian Death – Spiritual Cramp (1) | **2012** | – | – | 2012 | 241k | `spiritualcramp-christiandeath` |
@@ -415,7 +417,6 @@ _None._
 | 70s | King Crimson – Lizard (Prince Rupert Awakes/Bolero/The Battle of Glass Tears/Big Top) | **1970** | – | – | 1970 | 237k | `lizard-kingcrimson` |
 | 70s | Blue Öyster Cult – The Red & the Black | **1973** | – | 2024 | 1973 | 237k | `theredtheblack-blueystercult` |
 | für kenner | The Go-Go's – This Town | **1981** | – | 1981 | 1999 | 237k | `thistown-thegogos` |
-| 70s | Flash & The Pan – Early Morning Wake Up Call | **1980** | – | 1980 | 2010 | 236k | `earlymorningwakeupcall-flashthepan` |
 | 70s | Bob Marley & The Wailers – Johnny Was | **1976** | – | 1976 | 2002 | 236k | `johnnywas-bobmarleythewailers` |
 | 70s | Bob Marley & The Wailers – Crazy Baldhead | **1976** | – | 1976 | 2002 | 236k | `crazybaldhead-bobmarleythewailers` |
 | 70s | The Alan Parsons Project – The Fall Of The House Of Usher: Fall | **1976** | – | 1976 | 2018 | 234k | `thefallofthehouseofusherfall-thealanparsonsproject` |
@@ -441,7 +442,6 @@ _None._
 | classic rock | Stray Cats – (She's) Sexy + 17 (Single Edit/24 Bit Remastered 99/Digital Remaster/1999) | **1999** | – | – | 1999 | 218k | `sexy17-straycats` |
 | 70s | Adam & The Ants – Stand and Deliver | **1981** | – | 1981 | 2010 | 216k | `standanddeliver-adamtheants` |
 | r&b | Next – What U Want (feat. Beanie Sigel) | **2000** | – | – | 2000 | 216k | `whatuwant-next` |
-| 80s | Art of Noise – Nothing Was Going to Stop Them, Anyway | **1987** | – | – | 1987 | 216k | `nothingwasgoingtostopthemanyway-artofnoise` |
 | deutscher rap | Kollegah – Kuck auf die Goldkette | **2005** | – | – | 2005 | 215k | `kuckaufdiegoldkette-kollegah` |
 | alternative | Alter Bridge – Pawns & Kings | **2012** | – | 2012 | 2022 | 215k | `pawnskings-alterbridge` |
 | 70s | Emerson, Lake & Palmer – The Endless Enigma, Pt. 1 | **1972** | – | 1972 | 2026 | 215k | `theendlessenigmapt1-emersonlakepalmer` |
@@ -512,7 +512,6 @@ _None._
 | alternative | SETYØURSAILS – Ghosts (feat. Rudi Schwarzer) | **2022** | – | – | 2022 | 173k | `ghosts-setyursails` |
 | 80s | Coldcut – Stop This Crazy Thing (feat. Junior Reid) | **2004** | – | – | 2004 | 172k | `stopthiscrazything-coldcut` |
 | für kenner | Prince – Xtralovable | **2015** | – | 2015 | 2018 | 170k | `xtralovable-prince` |
-| für kenner | Electric Wizard – Night Child | **2010** | – | 2010 | 2013 | 170k | `nightchild-electricwizard` |
 | 70s | Eloy – Le Réveil Du Soleil / The Dawn | **2019** | – | – | 2019 | 169k | `lerveildusoleilthedawn-eloy` |
 | 70s | Strawbs – Autumn: Heroine's Theme/Deep Summer's Sleep/The Winter Long | **1974** | – | 1974 | 2011 | 169k | `autumnheroinesthemedeepsummerssleepthewinterlong-strawbs` |
 | für kenner | Dexys Midnight Runners – The Celtic Soul Brothers (More, Please, Thank You) | **1982** | – | 1982 | 2019 | 168k | `thecelticsoulbrothers-dexysmidnightrunners` |
@@ -524,6 +523,7 @@ _None._
 | 80s | King Crimson – Larks' Tongues In Aspic, Pt. III | **1984** | – | 1998 | 1984 | 166k | `larkstonguesinaspicptiii-kingcrimson` |
 | für kenner | Knoc-Turn'Al – Str8 Westcoast | **2002** | – | – | 2002 | 166k | `str8westcoast-knocturnal` |
 | für kenner | E-40 – Da Bumble | **1995** | – | – | 1995 | 165k | `dabumble-e40` |
+| 70s | Peter Maffay – Mein Kind Digitally Remastered | **1980** | – | – | 1980 | 164k | `meinkinddigitallyremastered-petermaffay` |
 | alternative | Grey Daze – What's In The Eye | **1994** | – | 1994 | 2020 | 164k | `whatsintheeye-greydaze` |
 | ballermann | Noisetime – Wir geben alles | **2023** | – | – | 2023 | 162k | `wirgebenalles-noisetime` |
 | deutscher rap | Eko Fresh – König von Deutschland (feat. Kool Savas & Valezka) Remix | **2003** | – | – | 2003 | 160k | `knigvondeutschlandremix-ekofresh` |
@@ -537,6 +537,7 @@ _None._
 | 70s | The Congos – Sodom & Gomorrow | **1977** | – | 1977 | 1993 | 154k | `sodomgomorrow-thecongos` |
 | 70s | Jethro Tull – One White Duck / 0" = Nothing at All | **2002** | – | – | 2002 | 154k | `onewhiteduck0nothingatall-jethrotull` |
 | new wave | Theatre of Hate – Do You Believe In The Westworld - Original | **2006** | – | – | 2006 | 153k | `doyoubelieveinthewestworld-theatreofhate` |
+| 70s | Magma – Soleil D'ork (Ork'sun) - Original | **1978** | – | 1978 | 2006 | 152k | `soleildork-magma` |
 | alternative | The Record Company – I Wanna Get High | **2021** | – | – | 2021 | 152k | `iwannagethigh-therecordcompany` |
 | deutscher rap | Fischmob – Checkt Den Flavour | **2003** | – | – | 2003 | 151k | `checktdenflavour-fischmob` |
 | 70s | Stars On 45 – No Reply / I'll Be Back / Drive My Car / Do You Want to Know a Secret / We Can Work It Out / I Should Have Known Better Nowhere Ma | **2014** | – | – | 2014 | 150k | `noreplyillbebackdrivemycardoyouwanttoknowasecretwecanworkitoutishouldhaveknownbetternowherema-starson45` |
@@ -545,7 +546,6 @@ _None._
 | classic rock | Huey Lewis & The News – I Want A New Drug | **1983** | – | 1983 | 2013 | 149k | `iwantanewdrug-hueylewisthenews` |
 | 70s | Van der Graaf Generator – Darkness (11/11) | **1970** | – | 1970 | 2005 | 148k | `darkness-vandergraafgenerator` |
 | 50s | Dion & The Belmonts – When You Wish Upon A Star | **1960** | – | 1960 | 2005 | 146k | `whenyouwishuponastar-dionthebelmonts` |
-| 50s | Mitch Miller & His Orchestra – Medley: The River Kwai March / Colonel Bogey March | **1957** | – | 1957 | 1995 | 146k | `medleytheriverkwaimarchcolonelbogeymarch-mitchmillerhisorchestra` |
 | für kenner | Delaney & Bonnie – Piece Of My Heart | **1969** | – | 1969 | 2006 | 145k | `pieceofmyheart-delaneybonnie` |
 | 80s | Falco – Vienna Calling The New '86 Edit/Mix | **2016** | – | – | 2016 | 145k | `viennacallingthenew86editmix-falco` |
 | 70s | Yes – Dance of the Dawn (Previously Unissued) | **2008** | – | – | 2008 | 145k | `danceofthedawn-yes` |
@@ -558,6 +558,7 @@ _None._
 | für kenner | John Mellencamp – Small Paradise | **1979** | – | 1979 | 1987 | 142k | `smallparadise-johnmellencamp` |
 | schlager | Ikke Hüftgold – Handy, Schlüssel, Portemonnaie | **2024** | – | – | 2024 | 142k | `handyschlsselportemonnaie-ikkehftgold` |
 | k-pop | Jaurim – Magic carpet ride | **2000** | – | 2000 | 2010 | 140k | `magiccarpetride-jaurim` |
+| für kenner | Electric Wizard – Night Child | **2010** | – | 2010 | 2013 | 140k | `nightchild-electricwizard` |
 | 80s | Ritmo Cósmico – Los Fantasmas Del Pasado | **2023** | – | 2023 | 2024 | 140k | `losfantasmasdelpasado-ritmocsmico` |
 | 50s | Big Joe Turner – S.K. Blues, Pt. 1 | **1951** | – | 1951 | 2018 | 139k | `skbluespt1-bigjoeturner` |
 | ballermann | Ina Colada – Bambusmann | **2023** | – | – | 2023 | 138k | `bambusmann-inacolada` |
@@ -594,7 +595,6 @@ _None._
 | schlager | Madlen Rausch – Sommerregen | **2025** | – | – | 2025 | 117k | `sommerregen-madlenrausch` |
 | für kenner | Sonic's Rendezvous Band – City Slang (The Best Stuff You Havent Heard) | **2006** | – | 2006 | 2010 | 117k | `cityslang-sonicsrendezvousband` |
 | rock | Billy the Happy – Sweet Dreams | **2021** | – | 2024 | 2021 | 115k | `sweetdreams-billythehappy` |
-| 80s | Makoto Matsushita – The Bridge | **1982** | – | – | 1982 | 113k | `thebridge-makotomatsushita` |
 | 70s | Return to Forever – Celebration Suite, Pt. 1 | **2008** | – | – | 2008 | 113k | `celebrationsuitept1-returntoforever` |
 | 80s | Robert Hazard & The Heroes – Escalator Of Life | **2016** | – | 2016 | 2018 | 113k | `escalatoroflife-roberthazardtheheroes` |
 | k-pop | Kim Kyung Ho – Forbidden Love | **1997** | – | 1997 | 2014 | 113k | `forbiddenlove-kimkyungho` |
@@ -606,6 +606,7 @@ _None._
 | 80s | Harold Faltermeyer – Laughlin's Collar / Richards' Collar | **1987** | – | 1987 | 2020 | 110k | `laughlinscollarrichardscollar-haroldfaltermeyer` |
 | 70s | BA Robertson – Kool in the Kaftan | **1980** | – | – | 1980 | 110k | `koolinthekaftan-barobertson` |
 | ndw | Hans-A-Plast – Rock'n Roll Freitag | **1978** | – | 1978 | 2023 | 109k | `rocknrollfreitag-hansaplast` |
+| 50s | Mitch Miller & His Orchestra – Medley: The River Kwai March / Colonel Bogey March | **1957** | – | 1957 | 1995 | 108k | `medleytheriverkwaimarchcolonelbogeymarch-mitchmillerhisorchestra` |
 | r&b | Afrodiziac – Toi + moi | **2001** | – | – | 2001 | 108k | `toimoi-afrodiziac` |
 | 80s | Van-Zant – 2+2 | **1985** | – | 1985 | 2014 | 108k | `22-vanzant` |
 | 80s | Oingo Boingo – Violent Love (10" EP) | **2009** | – | – | 2009 | 108k | `violentlove-oingoboingo` |
@@ -625,9 +626,7 @@ _None._
 | deutschrock | Strada – Fühl Nichts Mehr | **2024** | – | – | 2024 | 102k | `fhlnichtsmehr-strada` |
 | heavy metal | In Other Climes – Inferno | **2026** | – | – | 2026 | 100k | `inferno-inotherclimes` |
 | deutscher rap | Cora E. – Hip-Hop gibt mir 'n Titel | **1998** | – | – | 1998 | 97k | `hiphopgibtmirntitel-corae` |
-| 70s | Magma – Lirik Necronomicus Kant | **2006** | – | – | 2006 | 97k | `liriknecronomicuskant-magma` |
 | 80s | George Clinton – R&B Skeletons (In The Closet) | **1986** | – | 1986 | 2014 | 97k | `rbskeletons-georgeclinton` |
-| 70s | Magma – Soleil D'ork (Ork'sun) - Original | **1978** | – | 1978 | 2006 | 96k | `soleildork-magma` |
 | schlager | Kai Becker – Im roten Cabriolet | **2024** | – | – | 2024 | 96k | `imrotencabriolet-kaibecker` |
 | 70s | Van der Graaf Generator – The Habit Of The Broken Heart | **1977** | – | 1977 | 2005 | 96k | `thehabitofthebrokenheart-vandergraafgenerator` |
 | für kenner | Adam & The Ants – Zerøx | **1980** | – | 1980 | 2006 | 96k | `zerx-adamtheants` |
@@ -647,7 +646,6 @@ _None._
 | 60s | Mickey & Sylvia – Love Is Strange | **1955** | – | 1955 | 2012 | 90k | `loveisstrange-mickeysylvia` |
 | 70s | Gladys Knight & The Pips – Midnight Train to Georgia | **1964** | – | 1964 | 2010 | 90k | `midnighttraintogeorgia-gladysknightthepips` |
 | 70s | Van der Graaf Generator – The Siren Song | **1977** | – | 1977 | 2005 | 90k | `thesirensong-vandergraafgenerator` |
-| 70s | Peter Maffay – Mein Kind Digitally Remastered | **1980** | – | – | 1980 | 89k | `meinkinddigitallyremastered-petermaffay` |
 | 80s | Michael Been AKA The Call – Everywhere I Go | **2005** | – | – | 2005 | 88k | `everywhereigo-michaelbeenakathecall` |
 | 70s | Bob Marley & The Wailers – No Woman, No Cry | **1974** | – | 1974 | 2020 | 88k | `nowomannocry-bobmarleythewailers` |
 | 80s | Renegade Soundwave – Biting My Nails (II) | **1989** | – | – | 1989 | 86k | `bitingmynails-renegadesoundwave` |
@@ -664,6 +662,7 @@ _None._
 | 70s | Egg – Symphony No. 2 (Movement 1, Movement 2, Blane, Movement 4) | **1970** | – | 1970 | 2018 | 78k | `symphonyno2-egg` |
 | 70s | Triumvirat – E Minor 5/9 Minor 5 | **2003** | – | – | 2003 | 78k | `eminor59minor5-triumvirat` |
 | 50s | Dion & The Belmonts – No One Knows | **1959** | – | 1959 | 2005 | 78k | `nooneknows-dionthebelmonts` |
+| 80s | Makoto Matsushita – The Bridge | **1982** | – | – | 1982 | 76k | `thebridge-makotomatsushita` |
 | 80s | Ozric Tentacles – Disolution (The Clouds Disperse) | **1989** | – | 1989 | 2003 | 76k | `disolution-ozrictentacles` |
 | 80s | Tangerine Dream – The Challenger’s Arrival (From 'The Keep' Original Motion Picture Soundtrack) | **1983** | – | 1983 | 2020 | 76k | `thechallengersarrival-tangerinedream` |
 | classic rock | Daryl Hall & John Oates – You've Lost That Lovin' Feeling | **1980** | – | 1980 | 2011 | 76k | `youvelostthatlovinfeeling-darylhalljohnoates` |
@@ -686,6 +685,7 @@ _None._
 | 70s | Southside Johnny & The Asbury Jukes – All I Want Is Everything | **1979** | – | 1979 | 2021 | 70k | `alliwantiseverything-southsidejohnnytheasburyjukes` |
 | 80s | Makoto Matsushita – Cage of Dreams | **1983** | – | – | 1983 | 69k | `cageofdreams-makotomatsushita` |
 | für kenner | Ultravox – The Wild, The Beautiful & The Damned | **1977** | – | 1977 | 2009 | 69k | `thewildthebeautifulthedamned-ultravox` |
+| 70s | Magma – Lirik Necronomicus Kant | **2006** | – | – | 2006 | 67k | `liriknecronomicuskant-magma` |
 | 80s | Andy Summers – Lakeland/Aquarelle | **1982** | – | 1982 | 2021 | 67k | `lakelandaquarelle-andysummers` |
 | 50s | Thomas Wayne – Tragedy - Original | **2006** | – | – | 2006 | 66k | `tragedy-thomaswayne` |
 | für kenner | Mayhem – Fall of Serephs | **1997** | – | 1997 | 2019 | 66k | `fallofserephs-mayhem` |
@@ -1020,7 +1020,6 @@ _None._
 | 70s | Kazumi Watanabe – Inner Wind | **1977** | 1979 | 1977 | 1977 | 125k | `innerwind-kazumiwatanabe` |
 | 80s | King Crimson – Industrial Zone B | **1984** | 2001 | – | 1984 | 124k | `industrialzoneb-kingcrimson` |
 | 70s | Bruford – Seems Like a Lifetime Ago (Pt.1) | **1978** | 2009 | 1978 | 1978 | 120k | `seemslikealifetimeago-bruford` |
-| classic rock | Utopia – The Very Last Time | **1979** | 1980 | 1979 | 1979 | 119k | `theverylasttime-utopia` |
 | 70s | Dave Brock – Bring It on Home | **1970** | 1983 | – | 1970 | 117k | `bringitonhome-davebrock` |
 | 80s | Haircut 100 – Favourite Shirts (Boy Meets Girl) | **1981** | 2009 | 1981 | 1992 | 116k | `favouriteshirts-haircut100` |
 | 80s | John Carpenter – Opening Credits | **1987** | 2008 | 1987 | 1988 | 112k | `openingcredits-johncarpenter` |
@@ -1037,6 +1036,7 @@ _None._
 | classic rock | Matthew Sweet – Evangeline | **1990** | 1991 | 1991 | 1990 | 99k | `evangeline-matthewsweet` |
 | 70s | Van der Graaf Generator – The Sphinx In The Face | **1977** | 2015 | 1977 | 2005 | 96k | `thesphinxintheface-vandergraafgenerator` |
 | 70s | Bruford – Manacles | **1979** | 2005 | 1979 | 1979 | 93k | `manacles-bruford` |
+| classic rock | Utopia – The Very Last Time | **1979** | 1980 | 1979 | 1979 | 89k | `theverylasttime-utopia` |
 | 80s | Madness – Mad House | **1982** | 1983 | 2017 | 1982 | 84k | `madhouse-madness` |
 | 80s | John Carpenter – Will No One Tell Us | **1987** | 2008 | 1987 | 1988 | 81k | `willnoonetellus-johncarpenter` |
 | 80s | John Carpenter – Cross Bar | **1987** | 2008 | 1987 | 1988 | 78k | `crossbar-johncarpenter` |

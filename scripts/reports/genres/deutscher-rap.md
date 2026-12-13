@@ -1,6 +1,6 @@
 # deutscher rap — 299 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -160,51 +160,51 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 150 | Casper | Im Ascheregen | 2013 | 435k | override | ✏️ |
 | 151 | Casper | So perfekt | 2011 | 435k | musicbrainz |  |
 | 152 | Marteria | OMG! | 2014 | 432k | override | ✏️ |
-| 153 | Aymo | Rücken an Rücken | 2025 | 430k | musicbrainz |  |
-| 154 | Shirin David | Be a Hoe/Break a Hoe | 2021 | 429k | musicbrainz |  |
-| 155 | Fourty | WEISSER RAUCH | 2020 | 429k | musicbrainz |  |
-| 156 | Apache 207 | Gesegnet | 2025 | 428k | musicbrainz |  |
-| 157 | Juju | Hi Babe | 2019 | 428k | musicbrainz |  |
-| 158 | Summer Cem | MURAKAMI | 2024 | 427k | musicbrainz |  |
-| 159 | Apache 207 | Wieso tust Du dir das an? | 2019 | 427k | musicbrainz |  |
-| 160 | LACAZETTE | XXX | 2026 | 423k | musicbrainz |  |
-| 161 | Yc | Head n' Shoulders | 2024 | 422k | musicbrainz |  |
-| 162 | RIN | 1994 | 2024 | 422k | musicbrainz |  |
-| 163 | Celo & Abdi | So So Def | 2024 | 419k | deezer | ⚠️ |
-| 164 | BILLA JOE | UPPER CLASS | 2026 | 419k | musicbrainz |  |
-| 165 | Symba | Irgendwas Irgendwann (feat. Pashanim) | 2024 | 417k | itunes |  |
-| 166 | Bonez MC | Fuckst mich nur ab | 2020 | 415k | musicbrainz |  |
-| 167 | Azet | Syt | 2025 | 414k | musicbrainz |  |
-| 168 | Samra | Zu Ende | 2020 | 412k | musicbrainz |  |
-| 169 | Capital Bra | Melodien | 2018 | 411k | musicbrainz |  |
-| 170 | Amo | Dunya | 2025 | 408k | musicbrainz |  |
-| 171 | CRO | BLESSED | 2021 | 407k | musicbrainz |  |
-| 172 | MERO | Bullet | 2024 | 407k | musicbrainz |  |
-| 173 | badchieff | NÜCHTERN | 2024 | 406k | musicbrainz |  |
-| 174 | Kalazh44 | Lichtblick | 2024 | 401k | musicbrainz |  |
-| 175 | Kardo | WIR SIND NICHT (WIE DU) | 2024 | 401k | musicbrainz |  |
-| 176 | Marteria | Verstrahlt | 2010 | 400k | override | ✏️ |
-| 177 | Summer Cem | G.Ö.T. | 2024 | 399k | deezer | ⚠️ |
-| 178 | Bausa | Vagabund | 2018 | 398k | musicbrainz |  |
-| 179 | Azad | Prison Break Anthem | 2007 | 397k | override | ✏️ |
-| 180 | Loredana | SONNENBRILLE | 2018 | 397k | musicbrainz |  |
-| 181 | Jan Delay | Klar | 2006 | 396k | musicbrainz |  |
-| 182 | Bausa | 2012 | 2020 | 396k | musicbrainz |  |
-| 183 | Deichkind | Arbeit nervt | 2008 | 394k | musicbrainz |  |
-| 184 | Eno | GUNSHOT | 2024 | 393k | musicbrainz |  |
-| 185 | Sabrina Setlur | Du liebst mich nicht | 1997 | 392k | musicbrainz |  |
-| 186 | Beginner | Füchse | 1998 | 391k | musicbrainz |  |
-| 187 | Bushido | Sonnenbank Flavour | 2006 | 391k | musicbrainz |  |
-| 188 | RAF Camora | Gotham City | 2017 | 391k | musicbrainz |  |
-| 189 | LACAZETTE | LKW | 2025 | 389k | musicbrainz |  |
-| 190 | Capital Bra | Rolex | 2019 | 389k | musicbrainz |  |
-| 191 | Loredana | Bonnie & clyde | 2018 | 388k | deezer | ⚠️ |
-| 192 | DJ Tomekk | Kimnotyze | 2002 | 388k | override | ✏️ |
-| 193 | Afrob | Reimemonster (feat. Ferris MC) Album Version | 1999 | 387k | override | ✏️ |
-| 194 | reezy | PRETTY LIL SHAWTY | 2024 | 386k | deezer | ⚠️ |
-| 195 | UFO361 | PRIVATE | 2025 | 384k | musicbrainz |  |
-| 196 | Die Fantastischen Vier | Ernten was wir säen | 2007 | 383k | override | ✏️ |
-| 197 | Beginner | Liebes Lied | 1998 | 383k | override | ✏️ |
+| 153 | Beginner | Füchse | 1998 | 432k | musicbrainz |  |
+| 154 | Aymo | Rücken an Rücken | 2025 | 430k | musicbrainz |  |
+| 155 | Shirin David | Be a Hoe/Break a Hoe | 2021 | 429k | musicbrainz |  |
+| 156 | Fourty | WEISSER RAUCH | 2020 | 429k | musicbrainz |  |
+| 157 | Apache 207 | Gesegnet | 2025 | 428k | musicbrainz |  |
+| 158 | Juju | Hi Babe | 2019 | 428k | musicbrainz |  |
+| 159 | Summer Cem | MURAKAMI | 2024 | 427k | musicbrainz |  |
+| 160 | Apache 207 | Wieso tust Du dir das an? | 2019 | 427k | musicbrainz |  |
+| 161 | LACAZETTE | XXX | 2026 | 423k | musicbrainz |  |
+| 162 | Yc | Head n' Shoulders | 2024 | 422k | musicbrainz |  |
+| 163 | RIN | 1994 | 2024 | 422k | musicbrainz |  |
+| 164 | Celo & Abdi | So So Def | 2024 | 419k | deezer | ⚠️ |
+| 165 | BILLA JOE | UPPER CLASS | 2026 | 419k | musicbrainz |  |
+| 166 | Beginner | Liebes Lied | 1998 | 418k | override | ✏️ |
+| 167 | Symba | Irgendwas Irgendwann (feat. Pashanim) | 2024 | 417k | itunes |  |
+| 168 | Bonez MC | Fuckst mich nur ab | 2020 | 415k | musicbrainz |  |
+| 169 | Azet | Syt | 2025 | 414k | musicbrainz |  |
+| 170 | Samra | Zu Ende | 2020 | 412k | musicbrainz |  |
+| 171 | Capital Bra | Melodien | 2018 | 411k | musicbrainz |  |
+| 172 | Amo | Dunya | 2025 | 408k | musicbrainz |  |
+| 173 | CRO | BLESSED | 2021 | 407k | musicbrainz |  |
+| 174 | MERO | Bullet | 2024 | 407k | musicbrainz |  |
+| 175 | badchieff | NÜCHTERN | 2024 | 406k | musicbrainz |  |
+| 176 | Kalazh44 | Lichtblick | 2024 | 401k | musicbrainz |  |
+| 177 | Kardo | WIR SIND NICHT (WIE DU) | 2024 | 401k | musicbrainz |  |
+| 178 | Marteria | Verstrahlt | 2010 | 400k | override | ✏️ |
+| 179 | Summer Cem | G.Ö.T. | 2024 | 399k | deezer | ⚠️ |
+| 180 | Bausa | Vagabund | 2018 | 398k | musicbrainz |  |
+| 181 | Azad | Prison Break Anthem | 2007 | 397k | override | ✏️ |
+| 182 | Loredana | SONNENBRILLE | 2018 | 397k | musicbrainz |  |
+| 183 | Jan Delay | Klar | 2006 | 396k | musicbrainz |  |
+| 184 | Bausa | 2012 | 2020 | 396k | musicbrainz |  |
+| 185 | Deichkind | Arbeit nervt | 2008 | 394k | musicbrainz |  |
+| 186 | Eno | GUNSHOT | 2024 | 393k | musicbrainz |  |
+| 187 | Sabrina Setlur | Du liebst mich nicht | 1997 | 392k | musicbrainz |  |
+| 188 | Bushido | Sonnenbank Flavour | 2006 | 391k | musicbrainz |  |
+| 189 | RAF Camora | Gotham City | 2017 | 391k | musicbrainz |  |
+| 190 | LACAZETTE | LKW | 2025 | 389k | musicbrainz |  |
+| 191 | Capital Bra | Rolex | 2019 | 389k | musicbrainz |  |
+| 192 | Loredana | Bonnie & clyde | 2018 | 388k | deezer | ⚠️ |
+| 193 | DJ Tomekk | Kimnotyze | 2002 | 388k | override | ✏️ |
+| 194 | Afrob | Reimemonster (feat. Ferris MC) Album Version | 1999 | 387k | override | ✏️ |
+| 195 | reezy | PRETTY LIL SHAWTY | 2024 | 386k | deezer | ⚠️ |
+| 196 | UFO361 | PRIVATE | 2025 | 384k | musicbrainz |  |
+| 197 | Die Fantastischen Vier | Ernten was wir säen | 2007 | 383k | override | ✏️ |
 | 198 | Kalim | BIG STEPPER | 2024 | 382k | musicbrainz |  |
 | 199 | Nimo | KEIN SCHLAF | 2019 | 382k | musicbrainz |  |
 | 200 | Casper | Hinterland | 2013 | 381k | override | ✏️ |
@@ -227,24 +227,24 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 217 | Ferris MC | Zur Erinnerung | 2003 | 355k | musicbrainz |  |
 | 218 | Bazzazian | Kaum Vertrauen | 2024 | 355k | musicbrainz |  |
 | 219 | HK | Nb4 (From "4 Blocks") | 2017 | 355k | deezer | ⚠️ |
-| 220 | Kollegah | King | 2006 | 353k | musicbrainz |  |
-| 221 | Casper | Auf und davon | 2011 | 353k | musicbrainz |  |
-| 222 | Mucco | Many Men | 2025 | 352k | musicbrainz |  |
-| 223 | Rap La Rue | Lamine Yamal | 2024 | 351k | itunes |  |
-| 224 | Thomas D | Liebesbrief | 1999 | 348k | musicbrainz |  |
-| 225 | Fünf Sterne Deluxe | Dein Herz schlägt schneller | 1998 | 348k | musicbrainz |  |
-| 226 | Amo | Blutbad | 2024 | 347k | itunes |  |
-| 227 | Beginner | Gustav Gans | 2003 | 346k | musicbrainz |  |
-| 228 | Kool Savas | Der beste Tag meines Lebens (feat. Valezka) | 2002 | 342k | itunes |  |
-| 229 | Schwesta Ewa | Frei | 2018 | 342k | musicbrainz |  |
-| 230 | Fero47 | NENENE | 2019 | 341k | musicbrainz |  |
-| 231 | Eno | WER MACHT PARA 3 | 2025 | 338k | musicbrainz |  |
-| 232 | K.I.Z | Halbstark | 2009 | 337k | musicbrainz |  |
-| 233 | UFO361 | Balenciaga | 2018 | 336k | musicbrainz |  |
-| 234 | Ibra | ex und so (sped up) | 2024 | 333k | itunes |  |
-| 235 | Capital Bra | Nummer 1 | 2019 | 324k | musicbrainz |  |
-| 236 | Shindy | Sport & Diät | 2025 | 323k | deezer | ⚠️ |
-| 237 | Fünf Sterne Deluxe | Die Leude | 2000 | 323k | musicbrainz |  |
+| 220 | Casper | Auf und davon | 2011 | 353k | musicbrainz |  |
+| 221 | Mucco | Many Men | 2025 | 352k | musicbrainz |  |
+| 222 | Rap La Rue | Lamine Yamal | 2024 | 351k | itunes |  |
+| 223 | Thomas D | Liebesbrief | 1999 | 348k | musicbrainz |  |
+| 224 | Fünf Sterne Deluxe | Dein Herz schlägt schneller | 1998 | 348k | musicbrainz |  |
+| 225 | Amo | Blutbad | 2024 | 347k | itunes |  |
+| 226 | Beginner | Gustav Gans | 2003 | 346k | musicbrainz |  |
+| 227 | Kool Savas | Der beste Tag meines Lebens (feat. Valezka) | 2002 | 342k | itunes |  |
+| 228 | Schwesta Ewa | Frei | 2018 | 342k | musicbrainz |  |
+| 229 | Fero47 | NENENE | 2019 | 341k | musicbrainz |  |
+| 230 | Eno | WER MACHT PARA 3 | 2025 | 338k | musicbrainz |  |
+| 231 | K.I.Z | Halbstark | 2009 | 337k | musicbrainz |  |
+| 232 | UFO361 | Balenciaga | 2018 | 336k | musicbrainz |  |
+| 233 | Ibra | ex und so (sped up) | 2024 | 333k | itunes |  |
+| 234 | Capital Bra | Nummer 1 | 2019 | 324k | musicbrainz |  |
+| 235 | Shindy | Sport & Diät | 2025 | 323k | deezer | ⚠️ |
+| 236 | Fünf Sterne Deluxe | Die Leude | 2000 | 323k | musicbrainz |  |
+| 237 | Kollegah | King | 2006 | 322k | musicbrainz |  |
 | 238 | ASD | Sneak Preview | 2003 | 322k | musicbrainz |  |
 | 239 | Die Orsons | Ventilator | 2015 | 320k | musicbrainz |  |
 | 240 | Olexesh | Bandog 2 | 2024 | 319k | musicbrainz |  |

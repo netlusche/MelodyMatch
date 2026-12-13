@@ -1,6 +1,6 @@
 # k-pop — 342 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -121,65 +121,65 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 111 | NMIXX | Birthday Wish | 2026 | 504k | musicbrainz |  |
 | 112 | AND2BLE | French Kissing | 2026 | 497k | musicbrainz |  |
 | 113 | aespa | Serenade (KARINA & WINTER) | 2026 | 493k | itunes |  |
-| 114 | NMIXX | DASH | 2024 | 491k | musicbrainz |  |
-| 115 | TOMORROW X TOGETHER | Blue Hour | 2020 | 490k | override | ✏️ |
-| 116 | Momoland | BBoom BBoom | 2018 | 488k | musicbrainz |  |
-| 117 | DAYOUNG | FLIRTY | 2026 | 485k | musicbrainz |  |
-| 118 | Red Velvet | Bad Boy | 2018 | 484k | musicbrainz |  |
-| 119 | Red Velvet | Surfin' Boy | 2026 | 484k | musicbrainz |  |
-| 120 | BTS | Spring Day | 2017 | 484k | override | ✏️ |
-| 121 | TEN | STUNNER | 2025 | 481k | musicbrainz |  |
-| 122 | ITZY | DALLA DALLA | 2021 | 481k | musicbrainz |  |
-| 123 | SHINee | Sherlock·셜록 (Clue + Note) | 2012 | 480k | itunes | ⚠️ |
-| 124 | SHINee | Ring Ding Dong | 2009 | 479k | musicbrainz |  |
-| 125 | SEVENTEEN | VERY NICE | 2016 | 476k | itunes |  |
-| 126 | aespa | Girls | 2022 | 476k | musicbrainz |  |
-| 127 | JESSI | ZOOM | 2022 | 473k | musicbrainz |  |
-| 128 | Red Velvet | 피카부 Peek-A-Boo | 2017 | 471k | override | ✏️ |
-| 129 | EXO | CALL ME BABY | 2015 | 469k | override | ✏️ |
-| 130 | WAYF BOYS | WAYF BOYS DO | 2026 | 467k | musicbrainz |  |
-| 131 | Block B | 난리나 | 2012 | 467k | musicbrainz |  |
-| 132 | KARD | Back To Life | 2026 | 462k | musicbrainz |  |
-| 133 | KiiiKiii | DANCING ALONE | 2025 | 462k | musicbrainz |  |
-| 134 | Red Velvet | 빨간 맛 Red Flavor | 2017 | 461k | musicbrainz |  |
-| 135 | TWICE | Like Ooh-Ahh | 2015 | 460k | musicbrainz |  |
-| 136 | ifeye | r u ok? | 2025 | 460k | override | ✏️ |
-| 137 | Stray Kids | GIANT (Korean Ver.) | 2025 | 459k | musicbrainz |  |
-| 138 | BTS | Blood Sweat & Tears | 2006 | 458k | itunes | ⚠️ |
-| 139 | Hearts2Hearts | Moonride | 2026 | 458k | musicbrainz |  |
-| 140 | Red Velvet | Dumb Dumb | 2015 | 457k | musicbrainz |  |
-| 141 | BTS | Dynamite | 2020 | 456k | override | ✏️ |
-| 142 | BSS | CBZ (Prime time) | 2025 | 454k | itunes |  |
-| 143 | Alesso | Going Dumb (with Stray Kids) | 2021 | 453k | override | ✏️ |
-| 144 | BTS | DNA | 2017 | 452k | musicbrainz |  |
-| 145 | Xdinary Heroes | Voyager | 2026 | 451k | musicbrainz |  |
-| 146 | ITZY | GOLD | 2024 | 451k | musicbrainz |  |
-| 147 | JUSTB | Party time | 2026 | 451k | musicbrainz |  |
-| 148 | AOA | Like a Cat | 2014 | 450k | itunes | ⚠️ |
-| 149 | EXO | 으르렁 Growl | 2013 | 449k | musicbrainz |  |
-| 150 | TVXQ! | 주문-MIROTIC | 2008 | 448k | itunes | ⚠️ |
-| 151 | Yves | Polaroid | 2026 | 445k | musicbrainz |  |
-| 152 | Younha | WINTER FLOWER(Feat.RM) | 2020 | 444k | itunes |  |
-| 153 | TWICE | ONE SPARK | 2024 | 444k | musicbrainz |  |
-| 154 | GOT7 | You Calling My Name | 2019 | 444k | itunes | ⚠️ |
-| 155 | STAYC | BEBE | 2025 | 443k | musicbrainz |  |
-| 156 | ITZY | Cheshire | 2022 | 440k | override | ✏️ |
-| 157 | Yves | LOOP (feat. Lil Cherry) | 2024 | 439k | override | ✏️ |
-| 158 | IU | eight(Prod.&Feat. SUGA of BTS) | 2020 | 438k | override | ✏️ |
-| 159 | SHINee | Lucifer | 2010 | 438k | musicbrainz |  |
-| 160 | TWICE | MORE & MORE | 2020 | 438k | override | ✏️ |
-| 161 | SEULGI | Baby, Not Baby | 2025 | 437k | musicbrainz |  |
-| 162 | BIGBANG | Bad Boy | 2012 | 437k | override | ✏️ |
-| 163 | Yves | DIM | 2024 | 436k | musicbrainz |  |
-| 164 | SUPER JUNIOR | 쏘리 쏘리 Sorry, Sorry | 2009 | 435k | itunes |  |
-| 165 | IVE | All Night | 2009 | 435k | musicbrainz | ⚠️ |
-| 166 | BTS | FAKE LOVE | 2018 | 435k | musicbrainz |  |
-| 167 | Girls' Generation | 다시 만난 세계 Into the New World | 2007 | 435k | musicbrainz |  |
-| 168 | PENTAGON | Shine | 2018 | 434k | musicbrainz |  |
-| 169 | Minho | Make it hot | 2026 | 434k | musicbrainz |  |
-| 170 | MAMAMOO | AYA | 2020 | 432k | override | ✏️ |
-| 171 | Zico | Any song | 2020 | 432k | override | ✏️ |
-| 172 | 2NE1 | I Am the Best (내가 제일 잘 나가) | 2011 | 431k | itunes | ⚠️ |
+| 114 | TOMORROW X TOGETHER | Blue Hour | 2020 | 490k | override | ✏️ |
+| 115 | Momoland | BBoom BBoom | 2018 | 488k | musicbrainz |  |
+| 116 | DAYOUNG | FLIRTY | 2026 | 485k | musicbrainz |  |
+| 117 | Red Velvet | Bad Boy | 2018 | 484k | musicbrainz |  |
+| 118 | Red Velvet | Surfin' Boy | 2026 | 484k | musicbrainz |  |
+| 119 | BTS | Spring Day | 2017 | 484k | override | ✏️ |
+| 120 | TEN | STUNNER | 2025 | 481k | musicbrainz |  |
+| 121 | ITZY | DALLA DALLA | 2021 | 481k | musicbrainz |  |
+| 122 | SHINee | Sherlock·셜록 (Clue + Note) | 2012 | 480k | itunes | ⚠️ |
+| 123 | SHINee | Ring Ding Dong | 2009 | 479k | musicbrainz |  |
+| 124 | SEVENTEEN | VERY NICE | 2016 | 476k | itunes |  |
+| 125 | aespa | Girls | 2022 | 476k | musicbrainz |  |
+| 126 | JESSI | ZOOM | 2022 | 473k | musicbrainz |  |
+| 127 | Red Velvet | 피카부 Peek-A-Boo | 2017 | 471k | override | ✏️ |
+| 128 | EXO | CALL ME BABY | 2015 | 469k | override | ✏️ |
+| 129 | WAYF BOYS | WAYF BOYS DO | 2026 | 467k | musicbrainz |  |
+| 130 | KARD | Back To Life | 2026 | 462k | musicbrainz |  |
+| 131 | KiiiKiii | DANCING ALONE | 2025 | 462k | musicbrainz |  |
+| 132 | Red Velvet | 빨간 맛 Red Flavor | 2017 | 461k | musicbrainz |  |
+| 133 | TWICE | Like Ooh-Ahh | 2015 | 460k | musicbrainz |  |
+| 134 | ifeye | r u ok? | 2025 | 460k | override | ✏️ |
+| 135 | Stray Kids | GIANT (Korean Ver.) | 2025 | 459k | musicbrainz |  |
+| 136 | BTS | Blood Sweat & Tears | 2006 | 458k | itunes | ⚠️ |
+| 137 | Hearts2Hearts | Moonride | 2026 | 458k | musicbrainz |  |
+| 138 | Red Velvet | Dumb Dumb | 2015 | 457k | musicbrainz |  |
+| 139 | BTS | Dynamite | 2020 | 456k | override | ✏️ |
+| 140 | NMIXX | DASH | 2024 | 454k | musicbrainz |  |
+| 141 | BSS | CBZ (Prime time) | 2025 | 454k | itunes |  |
+| 142 | Alesso | Going Dumb (with Stray Kids) | 2021 | 453k | override | ✏️ |
+| 143 | BTS | DNA | 2017 | 452k | musicbrainz |  |
+| 144 | Xdinary Heroes | Voyager | 2026 | 451k | musicbrainz |  |
+| 145 | ITZY | GOLD | 2024 | 451k | musicbrainz |  |
+| 146 | JUSTB | Party time | 2026 | 451k | musicbrainz |  |
+| 147 | AOA | Like a Cat | 2014 | 450k | itunes | ⚠️ |
+| 148 | EXO | 으르렁 Growl | 2013 | 449k | musicbrainz |  |
+| 149 | TVXQ! | 주문-MIROTIC | 2008 | 448k | itunes | ⚠️ |
+| 150 | Yves | Polaroid | 2026 | 445k | musicbrainz |  |
+| 151 | Younha | WINTER FLOWER(Feat.RM) | 2020 | 444k | itunes |  |
+| 152 | TWICE | ONE SPARK | 2024 | 444k | musicbrainz |  |
+| 153 | GOT7 | You Calling My Name | 2019 | 444k | itunes | ⚠️ |
+| 154 | STAYC | BEBE | 2025 | 443k | musicbrainz |  |
+| 155 | ITZY | Cheshire | 2022 | 440k | override | ✏️ |
+| 156 | Yves | LOOP (feat. Lil Cherry) | 2024 | 439k | override | ✏️ |
+| 157 | IU | eight(Prod.&Feat. SUGA of BTS) | 2020 | 438k | override | ✏️ |
+| 158 | SHINee | Lucifer | 2010 | 438k | musicbrainz |  |
+| 159 | TWICE | MORE & MORE | 2020 | 438k | override | ✏️ |
+| 160 | SEULGI | Baby, Not Baby | 2025 | 437k | musicbrainz |  |
+| 161 | BIGBANG | Bad Boy | 2012 | 437k | override | ✏️ |
+| 162 | Yves | DIM | 2024 | 436k | musicbrainz |  |
+| 163 | SUPER JUNIOR | 쏘리 쏘리 Sorry, Sorry | 2009 | 435k | itunes |  |
+| 164 | IVE | All Night | 2009 | 435k | musicbrainz | ⚠️ |
+| 165 | BTS | FAKE LOVE | 2018 | 435k | musicbrainz |  |
+| 166 | Girls' Generation | 다시 만난 세계 Into the New World | 2007 | 435k | musicbrainz |  |
+| 167 | PENTAGON | Shine | 2018 | 434k | musicbrainz |  |
+| 168 | Minho | Make it hot | 2026 | 434k | musicbrainz |  |
+| 169 | MAMAMOO | AYA | 2020 | 432k | override | ✏️ |
+| 170 | Zico | Any song | 2020 | 432k | override | ✏️ |
+| 171 | 2NE1 | I Am the Best (내가 제일 잘 나가) | 2011 | 431k | itunes | ⚠️ |
+| 172 | Block B | 난리나 | 2012 | 430k | musicbrainz |  |
 | 173 | Monsta X | Love Killa | 2020 | 429k | musicbrainz |  |
 | 174 | SEVENTEEN | CLAP | 2017 | 428k | itunes |  |
 | 175 | Jackson Wang | GBAD | 2025 | 423k | musicbrainz |  |

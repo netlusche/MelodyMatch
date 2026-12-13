@@ -1,6 +1,6 @@
 # ndw — 198 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 7 · sorted by Deezer popularity (Rank).
 
@@ -45,12 +45,12 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 35 | Ina Deter | Neue Männer braucht das Land | 1982 | 417k | musicbrainz | ⚠️ |
 | 36 | Kraftwerk | Das Model | 1978 | 409k | musicbrainz | ⚠️ |
 | 37 | Nickerbocker | Hallo Klaus | 1982 | 399k | musicbrainz |  |
-| 38 | Nino De Angelo | Jenseits von Eden | 1983 | 393k | musicbrainz | ⚠️ |
-| 39 | Karat | Jede Stunde | 1982 | 392k | musicbrainz |  |
-| 40 | Hubert Kah | Engel 07 | 1984 | 384k | musicbrainz |  |
-| 41 | Ideal | Blaue Augen | 1980 | 377k | musicbrainz |  |
-| 42 | Hubert Kah | Rosemarie | 1982 | 368k | musicbrainz | ⚠️ |
-| 43 | Extrabreit | Flieger, grüß mir die Sonne | 1980 | 365k | musicbrainz |  |
+| 38 | Extrabreit | Flieger, grüß mir die Sonne | 1980 | 398k | musicbrainz |  |
+| 39 | Nino De Angelo | Jenseits von Eden | 1983 | 393k | musicbrainz | ⚠️ |
+| 40 | Karat | Jede Stunde | 1982 | 392k | musicbrainz |  |
+| 41 | Hubert Kah | Engel 07 | 1984 | 384k | musicbrainz |  |
+| 42 | Ideal | Blaue Augen | 1980 | 377k | musicbrainz |  |
+| 43 | Hubert Kah | Rosemarie | 1982 | 368k | musicbrainz | ⚠️ |
 | 44 | Stephan Remmler | Vogel der Nacht | 1986 | 360k | musicbrainz |  |
 | 45 | Klaus & Klaus | An Der Nordseeküste | 1984 | 359k | itunes | ⚠️ |
 | 46 | Fehlfarben | Ein Jahr (Es geht voran) | 1980 | 351k | musicbrainz |  |

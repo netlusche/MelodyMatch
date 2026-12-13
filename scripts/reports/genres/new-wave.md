@@ -1,6 +1,6 @@
 # new wave — 357 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -54,19 +54,19 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 44 | U2 | New Year's Day | 1983 | 767k | override | ✏️ |
 | 45 | The Clash | Rock the Casbah | 1982 | 767k | override | ✏️ |
 | 46 | Visage | Fade To Grey | 1980 | 765k | override | ✏️ |
-| 47 | The Smiths | This Charming Man | 1983 | 754k | override | ✏️ |
-| 48 | Étienne Daho | Week-end à Rome | 1984 | 753k | override | ✏️ |
-| 49 | Bananarama | Cruel Summer | 1983 | 750k | override | ✏️ |
-| 50 | The Cure | Just Like Heaven | 1987 | 742k | override | ✏️ |
-| 51 | Paul Young | Every Time You Go Away | 1985 | 741k | override | ✏️ |
-| 52 | The Smiths | Heaven Knows I'm Miserable Now | 1984 | 739k | override | ✏️ |
-| 53 | Roxy Music | More Than This | 1982 | 739k | override | ✏️ |
-| 54 | Murray Head | One Night In Bangkok | 1984 | 736k | override | ✏️ |
-| 55 | Sandra | Maria Magdalena | 1985 | 736k | override | ⭐ ✏️ |
-| 56 | Steve Miller Band | The Joker | 1973 | 734k | override | ✏️ |
-| 57 | Mr. Mister | Broken Wings | 1985 | 731k | override | ✏️ |
-| 58 | Niagara | Pendant que les champs brûlent | 1990 | 727k | override | ✏️ |
-| 59 | Black | Wonderful Life | 1987 | 727k | override | ✏️ |
+| 47 | Black | Wonderful Life | 1987 | 758k | override | ✏️ |
+| 48 | The Smiths | This Charming Man | 1983 | 754k | override | ✏️ |
+| 49 | Étienne Daho | Week-end à Rome | 1984 | 753k | override | ✏️ |
+| 50 | Bananarama | Cruel Summer | 1983 | 750k | override | ✏️ |
+| 51 | The Cure | Just Like Heaven | 1987 | 742k | override | ✏️ |
+| 52 | Paul Young | Every Time You Go Away | 1985 | 741k | override | ✏️ |
+| 53 | The Smiths | Heaven Knows I'm Miserable Now | 1984 | 739k | override | ✏️ |
+| 54 | Roxy Music | More Than This | 1982 | 739k | override | ✏️ |
+| 55 | Murray Head | One Night In Bangkok | 1984 | 736k | override | ✏️ |
+| 56 | Sandra | Maria Magdalena | 1985 | 736k | override | ⭐ ✏️ |
+| 57 | Steve Miller Band | The Joker | 1973 | 734k | override | ✏️ |
+| 58 | Mr. Mister | Broken Wings | 1985 | 731k | override | ✏️ |
+| 59 | Niagara | Pendant que les champs brûlent | 1990 | 727k | override | ✏️ |
 | 60 | The Smiths | How Soon Is Now? | 1984 | 724k | override | ⭐ ✏️ |
 | 61 | Depeche Mode | Shake the Disease | 1985 | 722k | override | ✏️ |
 | 62 | David Bowie | China Girl | 1983 | 718k | override | ⭐ ✏️ |
@@ -154,7 +154,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 144 | Laurent Wolf | Another Brick | 2005 | 572k | musicbrainz |  |
 | 145 | a-ha | Cry Wolf | 1986 | 572k | musicbrainz |  |
 | 146 | ABC | The Look Of Love, Pt.1 | 1982 | 570k | itunes | ⚠️ |
-| 147 | Pixies | Monkey Gone to Heaven | 1989 | 569k | musicbrainz |  |
+| 147 | Pixies | Monkey Gone to Heaven | 1989 | 569k | override | ✏️ |
 | 148 | Sparks | This Town Ain't Big Enough For Both Of Us | 1974 | 565k | override | ✏️ |
 | 149 | The Romantics | Talking in Your Sleep | 1983 | 561k | override | ✏️ |
 | 150 | Grauzone | Eisbär | 1981 | 559k | override | ✏️ |

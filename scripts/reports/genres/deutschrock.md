@@ -1,6 +1,6 @@
 # deutschrock — 292 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 3 · sorted by Deezer popularity (Rank).
 
@@ -166,46 +166,46 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 156 | Ost+Front | Hans guck in die Luft | 2018 | 225k | musicbrainz |  |
 | 157 | OOMPH! | Beim ersten Mal tut's immer weh | 2008 | 224k | musicbrainz |  |
 | 158 | Focus. | Lebenslang für immer | 2023 | 224k | musicbrainz |  |
-| 159 | Ost+Front | Sex, Schnaps und Gewalt | 2020 | 219k | musicbrainz |  |
-| 160 | Eight Balls | Menschenhasser | 2010 | 219k | musicbrainz |  |
-| 161 | Artefuckt | Du bist das Licht | 2020 | 213k | musicbrainz |  |
-| 162 | Black Messiah | Soeldnerschwein | 2009 | 213k | deezer | ⚠️ |
-| 163 | Artefuckt | Egal! | 2019 | 213k | musicbrainz |  |
-| 164 | Ost+Front | Sonne, Mond und Sterne | 2014 | 212k | musicbrainz |  |
-| 165 | Udo Lindenberg | Cello | 1973 | 211k | override | ✏️ |
-| 166 | Mutabor | Liebe | 1997 | 211k | musicbrainz |  |
-| 167 | Eizbrand | Wir tanzen nicht, wir pogen! | 2019 | 210k | musicbrainz |  |
-| 168 | Tomte | Schreit den Namen meiner Mutter | 2003 | 207k | musicbrainz |  |
-| 169 | Silbermond | Das Beste Single Version | 2006 | 205k | deezer | ⚠️ |
-| 170 | Monsters of Liedermaching | Frösche weinen nie | 2006 | 203k | musicbrainz |  |
-| 171 | Turbostaat | Meisengeige | 2020 | 201k | musicbrainz |  |
-| 172 | Selig | Sie hat geschrien | 1994 | 200k | override | ✏️ |
-| 173 | Unherz | Narben im Herz | 2018 | 199k | musicbrainz |  |
-| 174 | ASP | Die Ballade von der Erweckung | 2007 | 196k | musicbrainz |  |
-| 175 | Jack Pott | Am Ende meiner Leitung | 2022 | 195k | musicbrainz |  |
-| 176 | Goitzsche Front | Hafen & Herz | 2016 | 194k | deezer | ⚠️ |
-| 177 | Bosse | Kraft | 2004 | 194k | musicbrainz |  |
-| 178 | Störte.Priester | Leb dein Leben! | 2015 | 192k | musicbrainz |  |
-| 179 | Haudegen | Blut Schweiß und Tränen | 2017 | 191k | musicbrainz |  |
-| 180 | Unantastbar | Ich bin bei Dir | 2016 | 190k | musicbrainz |  |
-| 181 | Frei.Wild | Alles, alles was mir fehlt | 2020 | 190k | musicbrainz |  |
-| 182 | Doppelbock | König vom Getränkemarkt | 2024 | 188k | itunes |  |
-| 183 | Goitzsche Front | Ein ganz normaler Irrer | 2020 | 188k | musicbrainz |  |
-| 184 | Artefuckt | Stigma | 2019 | 188k | musicbrainz |  |
-| 185 | Rockwasser | Viva Barca! | 2018 | 187k | musicbrainz |  |
-| 186 | Rockwasser | In der Hand | 2015 | 187k | musicbrainz |  |
-| 187 | Artefuckt | Unser Tag (Bonus Tracks) | 2019 | 187k | itunes |  |
-| 188 | Heldmaschine | Übermensch | 2023 | 184k | itunes |  |
-| 189 | Ost+Front | Was einmal war | 2020 | 184k | musicbrainz |  |
-| 190 | Ost+Front | Zaubertrank | 2020 | 184k | musicbrainz |  |
-| 191 | Alles Mit Stil | Keine Zeit | 2019 | 181k | musicbrainz |  |
-| 192 | Focus. | Kein Platz | 2021 | 180k | musicbrainz |  |
-| 193 | Rockwasser | Was ich nicht weiß | 2015 | 174k | musicbrainz |  |
-| 194 | Tocotronic | Kapitulation | 2007 | 171k | override | ✏️ |
-| 195 | Jennifer Rostock | Diadem | 2008 | 169k | musicbrainz |  |
-| 196 | Artefuckt | Die Welt wartet nicht | 2017 | 168k | musicbrainz |  |
-| 197 | Frei.Wild | Volle Pulle in die Fresse dieser Zeit | 2018 | 166k | musicbrainz |  |
-| 198 | Rockwasser | Leinen los, Feuer frei! | 2018 | 166k | musicbrainz |  |
+| 159 | Rockwasser | Leinen los, Feuer frei! | 2018 | 220k | musicbrainz |  |
+| 160 | Ost+Front | Sex, Schnaps und Gewalt | 2020 | 219k | musicbrainz |  |
+| 161 | Eight Balls | Menschenhasser | 2010 | 219k | musicbrainz |  |
+| 162 | Artefuckt | Du bist das Licht | 2020 | 213k | musicbrainz |  |
+| 163 | Black Messiah | Soeldnerschwein | 2009 | 213k | deezer | ⚠️ |
+| 164 | Artefuckt | Egal! | 2019 | 213k | musicbrainz |  |
+| 165 | Ost+Front | Sonne, Mond und Sterne | 2014 | 212k | musicbrainz |  |
+| 166 | Udo Lindenberg | Cello | 1973 | 211k | override | ✏️ |
+| 167 | Mutabor | Liebe | 1997 | 211k | musicbrainz |  |
+| 168 | Eizbrand | Wir tanzen nicht, wir pogen! | 2019 | 210k | musicbrainz |  |
+| 169 | Tomte | Schreit den Namen meiner Mutter | 2003 | 207k | musicbrainz |  |
+| 170 | Silbermond | Das Beste Single Version | 2006 | 205k | deezer | ⚠️ |
+| 171 | Monsters of Liedermaching | Frösche weinen nie | 2006 | 203k | musicbrainz |  |
+| 172 | Turbostaat | Meisengeige | 2020 | 201k | musicbrainz |  |
+| 173 | Selig | Sie hat geschrien | 1994 | 200k | override | ✏️ |
+| 174 | Unherz | Narben im Herz | 2018 | 199k | musicbrainz |  |
+| 175 | ASP | Die Ballade von der Erweckung | 2007 | 196k | musicbrainz |  |
+| 176 | Jack Pott | Am Ende meiner Leitung | 2022 | 195k | musicbrainz |  |
+| 177 | Goitzsche Front | Hafen & Herz | 2016 | 194k | deezer | ⚠️ |
+| 178 | Bosse | Kraft | 2004 | 194k | musicbrainz |  |
+| 179 | Störte.Priester | Leb dein Leben! | 2015 | 192k | musicbrainz |  |
+| 180 | Haudegen | Blut Schweiß und Tränen | 2017 | 191k | musicbrainz |  |
+| 181 | Unantastbar | Ich bin bei Dir | 2016 | 190k | musicbrainz |  |
+| 182 | Frei.Wild | Alles, alles was mir fehlt | 2020 | 190k | musicbrainz |  |
+| 183 | Doppelbock | König vom Getränkemarkt | 2024 | 188k | itunes |  |
+| 184 | Goitzsche Front | Ein ganz normaler Irrer | 2020 | 188k | musicbrainz |  |
+| 185 | Artefuckt | Stigma | 2019 | 188k | musicbrainz |  |
+| 186 | Rockwasser | Viva Barca! | 2018 | 187k | musicbrainz |  |
+| 187 | Rockwasser | In der Hand | 2015 | 187k | musicbrainz |  |
+| 188 | Artefuckt | Unser Tag (Bonus Tracks) | 2019 | 187k | itunes |  |
+| 189 | Heldmaschine | Übermensch | 2023 | 184k | itunes |  |
+| 190 | Ost+Front | Was einmal war | 2020 | 184k | musicbrainz |  |
+| 191 | Ost+Front | Zaubertrank | 2020 | 184k | musicbrainz |  |
+| 192 | Alles Mit Stil | Keine Zeit | 2019 | 181k | musicbrainz |  |
+| 193 | Focus. | Kein Platz | 2021 | 180k | musicbrainz |  |
+| 194 | Rockwasser | Was ich nicht weiß | 2015 | 174k | musicbrainz |  |
+| 195 | Tocotronic | Kapitulation | 2007 | 171k | override | ✏️ |
+| 196 | Jennifer Rostock | Diadem | 2008 | 169k | musicbrainz |  |
+| 197 | Artefuckt | Die Welt wartet nicht | 2017 | 168k | musicbrainz |  |
+| 198 | Frei.Wild | Volle Pulle in die Fresse dieser Zeit | 2018 | 166k | musicbrainz |  |
 | 199 | ElbRebellen | Moin Moin | 2018 | 165k | musicbrainz |  |
 | 200 | Goitzsche Front | Die Goitzsche brennt | 2020 | 162k | musicbrainz |  |
 | 201 | Rockwasser | Narben dieser Zeit | 2015 | 159k | musicbrainz |  |
@@ -223,48 +223,48 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 213 | Artefuckt | Alles vergeht, alles zerfällt | 2019 | 142k | musicbrainz |  |
 | 214 | Artefuckt | Deine Zeit, dein Leben | 2019 | 141k | musicbrainz |  |
 | 215 | Artefuckt | Adrenalin | 2020 | 138k | musicbrainz |  |
-| 216 | King Kongs Deoroller | Unfickbar | 2016 | 136k | musicbrainz |  |
-| 217 | Local Bastards | Steh auf | 2021 | 126k | musicbrainz |  |
-| 218 | ElbRebellen | Live Fast, Die Young | 2015 | 125k | musicbrainz |  |
-| 219 | Goitzsche Front | Schweinepriester | 2015 | 124k | musicbrainz |  |
-| 220 | Frei.Wild | Niemand | 2009 | 124k | musicbrainz |  |
-| 221 | Rockwasser | Sekunden | 2018 | 123k | musicbrainz |  |
-| 222 | Local Bastards | Die Fäuste hoch | 2018 | 120k | musicbrainz |  |
-| 223 | Rockwasser | Heute Nacht | 2022 | 120k | musicbrainz |  |
-| 224 | Rockwasser | Nicht einer von Millionen | 2022 | 118k | musicbrainz |  |
-| 225 | Ost+Front | Fick Dich | 2016 | 116k | musicbrainz |  |
-| 226 | Toxpack | An der Zeit | 2019 | 116k | musicbrainz |  |
-| 227 | Artefuckt | Was wir säen | 2019 | 116k | musicbrainz |  |
-| 228 | Angelika Express | Menschen brauchen Alkohol | 2016 | 114k | musicbrainz |  |
-| 229 | Kneipenterroristen | Ring um die Eier | 2009 | 111k | deezer | ⚠️ |
-| 230 | Rockwasser | Segen oder Fluch | 2018 | 107k | musicbrainz |  |
-| 231 | Rockwasser | Alles was bleibt | 2018 | 107k | musicbrainz |  |
-| 232 | Nordlust | Ich bin dieser böse alte Mann | 2024 | 103k | itunes |  |
-| 233 | Störte.Priester | Deutschrock ist meine Religion | 2014 | 103k | musicbrainz |  |
-| 234 | Torfrock | Karola Petersen | 1977 | 102k | musicbrainz |  |
-| 235 | Strada | Fühl Nichts Mehr | 2024 | 102k | deezer | ⚠️ |
-| 236 | Toxpack | Liebe ist tödlich | 2019 | 98k | musicbrainz |  |
-| 237 | 4 Promille | Träume sterben | 2001 | 97k | musicbrainz |  |
-| 238 | Artefuckt | Seid ihr dabei? | 2020 | 96k | musicbrainz |  |
-| 239 | Sondaschule | Weit, weit weg | 2025 | 93k | musicbrainz |  |
-| 240 | Focus. | In Vino Veritas | 2022 | 92k | itunes |  |
-| 241 | Rockwasser | Wir werden alles geben | 2018 | 89k | musicbrainz |  |
-| 242 | Rockwasser | Alte Lieder | 2022 | 88k | musicbrainz |  |
+| 216 | Local Bastards | Steh auf | 2021 | 126k | musicbrainz |  |
+| 217 | ElbRebellen | Live Fast, Die Young | 2015 | 125k | musicbrainz |  |
+| 218 | Goitzsche Front | Schweinepriester | 2015 | 124k | musicbrainz |  |
+| 219 | Frei.Wild | Niemand | 2009 | 124k | musicbrainz |  |
+| 220 | Local Bastards | Die Fäuste hoch | 2018 | 120k | musicbrainz |  |
+| 221 | Rockwasser | Heute Nacht | 2022 | 120k | musicbrainz |  |
+| 222 | Rockwasser | Nicht einer von Millionen | 2022 | 118k | musicbrainz |  |
+| 223 | Ost+Front | Fick Dich | 2016 | 116k | musicbrainz |  |
+| 224 | Toxpack | An der Zeit | 2019 | 116k | musicbrainz |  |
+| 225 | Artefuckt | Was wir säen | 2019 | 116k | musicbrainz |  |
+| 226 | Angelika Express | Menschen brauchen Alkohol | 2016 | 114k | musicbrainz |  |
+| 227 | Kneipenterroristen | Ring um die Eier | 2009 | 111k | deezer | ⚠️ |
+| 228 | Rockwasser | Segen oder Fluch | 2018 | 107k | musicbrainz |  |
+| 229 | Rockwasser | Alles was bleibt | 2018 | 107k | musicbrainz |  |
+| 230 | Nordlust | Ich bin dieser böse alte Mann | 2024 | 103k | itunes |  |
+| 231 | Störte.Priester | Deutschrock ist meine Religion | 2014 | 103k | musicbrainz |  |
+| 232 | Torfrock | Karola Petersen | 1977 | 102k | musicbrainz |  |
+| 233 | Strada | Fühl Nichts Mehr | 2024 | 102k | deezer | ⚠️ |
+| 234 | King Kongs Deoroller | Unfickbar | 2016 | 101k | musicbrainz |  |
+| 235 | Toxpack | Liebe ist tödlich | 2019 | 98k | musicbrainz |  |
+| 236 | 4 Promille | Träume sterben | 2001 | 97k | musicbrainz |  |
+| 237 | Artefuckt | Seid ihr dabei? | 2020 | 96k | musicbrainz |  |
+| 238 | Focus. | In Vino Veritas | 2022 | 92k | itunes |  |
+| 239 | Rockwasser | Sekunden | 2018 | 92k | musicbrainz |  |
+| 240 | Rockwasser | Wir werden alles geben | 2018 | 89k | musicbrainz |  |
+| 241 | Rockwasser | Alte Lieder | 2022 | 88k | musicbrainz |  |
+| 242 | Artefuckt | Schwerelos | 2020 | 83k | musicbrainz |  |
 | 243 | Rockwasser | 10 Tode | 2015 | 79k | musicbrainz |  |
 | 244 | Artefuckt | Schachmatt | 2020 | 77k | musicbrainz |  |
 | 245 | Simson Gang | Mit meiner Simson | 2017 | 71k | itunes |  |
 | 246 | Alles Mit Stil | Freier Fall | 2019 | 65k | musicbrainz |  |
-| 247 | Heldmaschine | Flächenbrand | 2023 | 62k | itunes |  |
-| 248 | J.B.O. | Girls Girls Girls | 1987 | 61k | itunes | ⚠️ |
-| 249 | Rockwasser | Bis ans Ende dieser Welt | 2022 | 61k | musicbrainz |  |
-| 250 | Mantus | Der Elfenbeinturm | 2014 | 60k | musicbrainz |  |
-| 251 | Kneipenterroristen | Das dreckige Dutzend | 2011 | 60k | musicbrainz |  |
-| 252 | Schmutzki | Saufbuddy | 2023 | 54k | musicbrainz |  |
-| 253 | Kneipenterroristen | Schneller Lauter Härter | 2017 | 53k | musicbrainz |  |
-| 254 | Local Bastards | Scheiß auf Dich | 2021 | 50k | musicbrainz |  |
-| 255 | L'âme Immortelle | Stumme Schreie | 2004 | 48k | musicbrainz |  |
-| 256 | Feuerschwanz | Schubsetanz | 2018 | 45k | musicbrainz |  |
-| 257 | Artefuckt | Schwerelos | 2020 | 39k | musicbrainz |  |
+| 247 | Sondaschule | Weit, weit weg | 2025 | 63k | musicbrainz |  |
+| 248 | Heldmaschine | Flächenbrand | 2023 | 62k | itunes |  |
+| 249 | J.B.O. | Girls Girls Girls | 1987 | 61k | itunes | ⚠️ |
+| 250 | Rockwasser | Bis ans Ende dieser Welt | 2022 | 61k | musicbrainz |  |
+| 251 | Mantus | Der Elfenbeinturm | 2014 | 60k | musicbrainz |  |
+| 252 | Kneipenterroristen | Das dreckige Dutzend | 2011 | 60k | musicbrainz |  |
+| 253 | Schmutzki | Saufbuddy | 2023 | 54k | musicbrainz |  |
+| 254 | Kneipenterroristen | Schneller Lauter Härter | 2017 | 53k | musicbrainz |  |
+| 255 | Local Bastards | Scheiß auf Dich | 2021 | 50k | musicbrainz |  |
+| 256 | L'âme Immortelle | Stumme Schreie | 2004 | 48k | musicbrainz |  |
+| 257 | Feuerschwanz | Schubsetanz | 2018 | 45k | musicbrainz |  |
 | 258 | Local Bastards | Local Bastards | 2016 | 38k | musicbrainz |  |
 | 259 | Artefuckt | Du bist der Held | 2021 | 37k | musicbrainz |  |
 | 260 | Rockwasser | Was wir waren, was wir sind | 2015 | 34k | deezer | ⚠️ |

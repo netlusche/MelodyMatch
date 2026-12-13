@@ -1,6 +1,6 @@
 # goth — 348 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 6 · sorted by Deezer popularity (Rank).
 
@@ -239,98 +239,98 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 229 | Pink Turns Blue | That was you (+) | 1987 | 179k | musicbrainz |  |
 | 230 | Chrome | Meet You in the Subway (Bonus Track) | 1982 | 178k | itunes | ⚠️ |
 | 231 | Ex-VoTo | I'll Wait Forever | 1998 | 178k | musicbrainz | ⚠️ |
-| 232 | Fields of the Nephilim | Hollow Doll | 2002 | 176k | musicbrainz |  |
-| 233 | Second Still | The Future | 2019 | 176k | musicbrainz |  |
-| 234 | Project Pitchfork | Akkretion | 2018 | 174k | musicbrainz |  |
-| 235 | Ash Code | Nite Rite | 2015 | 174k | musicbrainz |  |
-| 236 | Ritual Howls | My Friends | 2014 | 172k | musicbrainz |  |
-| 237 | Tones On Tail | Performance | 1984 | 172k | musicbrainz |  |
-| 238 | Jenny Hval | Female Vampire | 2016 | 171k | musicbrainz |  |
-| 239 | Wolfsheim | Heroin, She Said | 1998 | 171k | musicbrainz |  |
-| 240 | Fad Gadget | Ricky's Hand | 1980 | 169k | musicbrainz | ⚠️ |
-| 241 | Jah PHNX | Bloodlust ♰ | 2022 | 169k | musicbrainz |  |
-| 242 | Xmal Deutschland | Qual | 1983 | 169k | musicbrainz |  |
-| 243 | The Beauty of Gemina | Suicide landscape | 2007 | 169k | musicbrainz |  |
-| 244 | Them Are Us Too | Eudaemonia | 2015 | 166k | musicbrainz |  |
-| 245 | Rosetta Stone | Tomorrow for Us | 2019 | 166k | musicbrainz |  |
-| 246 | London After Midnight | America's a Fucking Disease | 2007 | 166k | musicbrainz |  |
-| 247 | The Alarm | Strength | 1985 | 166k | musicbrainz |  |
-| 248 | Beborn Beton | Another World | 1997 | 166k | musicbrainz |  |
-| 249 | Fields of the Nephilim | Power | 1985 | 163k | musicbrainz |  |
-| 250 | Ritual Howls | Scatter the Scars | 2016 | 162k | musicbrainz |  |
-| 251 | Mephisto Walz | Painted Black | 1992 | 160k | musicbrainz |  |
-| 252 | Void Vision | Hidden Hand | 2014 | 160k | musicbrainz |  |
-| 253 | Christian Death | Between Youth | 1986 | 159k | musicbrainz | ⚠️ |
-| 254 | Ritual Howls | This Is Transcendence | 2017 | 159k | musicbrainz |  |
-| 255 | Specimen | Hex | 1983 | 159k | musicbrainz | ⚠️ |
-| 256 | Broncho | Weekend | 2018 | 159k | musicbrainz |  |
-| 257 | Ritual Howls | Nervous Hands | 2016 | 158k | musicbrainz |  |
-| 258 | Switchblade Symphony | Gutter Glitter | 1995 | 158k | musicbrainz |  |
-| 259 | Plastique Noir | Creep Show | 2006 | 156k | musicbrainz |  |
-| 260 | Plastique Noir | Empty Streets | 2008 | 156k | musicbrainz |  |
-| 261 | Concrete Blonde | Bloodletting | 1990 | 154k | musicbrainz |  |
+| 232 | Second Still | The Future | 2019 | 176k | musicbrainz |  |
+| 233 | Project Pitchfork | Akkretion | 2018 | 174k | musicbrainz |  |
+| 234 | Ash Code | Nite Rite | 2015 | 174k | musicbrainz |  |
+| 235 | Ritual Howls | My Friends | 2014 | 172k | musicbrainz |  |
+| 236 | Tones On Tail | Performance | 1984 | 172k | musicbrainz |  |
+| 237 | Jenny Hval | Female Vampire | 2016 | 171k | musicbrainz |  |
+| 238 | Wolfsheim | Heroin, She Said | 1998 | 171k | musicbrainz |  |
+| 239 | Fad Gadget | Ricky's Hand | 1980 | 169k | musicbrainz | ⚠️ |
+| 240 | Jah PHNX | Bloodlust ♰ | 2022 | 169k | musicbrainz |  |
+| 241 | Xmal Deutschland | Qual | 1983 | 169k | musicbrainz |  |
+| 242 | The Beauty of Gemina | Suicide landscape | 2007 | 169k | musicbrainz |  |
+| 243 | Them Are Us Too | Eudaemonia | 2015 | 166k | musicbrainz |  |
+| 244 | Rosetta Stone | Tomorrow for Us | 2019 | 166k | musicbrainz |  |
+| 245 | London After Midnight | America's a Fucking Disease | 2007 | 166k | musicbrainz |  |
+| 246 | The Alarm | Strength | 1985 | 166k | musicbrainz |  |
+| 247 | Beborn Beton | Another World | 1997 | 166k | musicbrainz |  |
+| 248 | Fields of the Nephilim | Power | 1985 | 163k | musicbrainz |  |
+| 249 | Ritual Howls | Scatter the Scars | 2016 | 162k | musicbrainz |  |
+| 250 | Mephisto Walz | Painted Black | 1992 | 160k | musicbrainz |  |
+| 251 | Void Vision | Hidden Hand | 2014 | 160k | musicbrainz |  |
+| 252 | Christian Death | Between Youth | 1986 | 159k | musicbrainz | ⚠️ |
+| 253 | Ritual Howls | This Is Transcendence | 2017 | 159k | musicbrainz |  |
+| 254 | Specimen | Hex | 1983 | 159k | musicbrainz | ⚠️ |
+| 255 | Broncho | Weekend | 2018 | 159k | musicbrainz |  |
+| 256 | Ritual Howls | Nervous Hands | 2016 | 158k | musicbrainz |  |
+| 257 | Switchblade Symphony | Gutter Glitter | 1995 | 158k | musicbrainz |  |
+| 258 | Plastique Noir | Creep Show | 2006 | 156k | musicbrainz |  |
+| 259 | Plastique Noir | Empty Streets | 2008 | 156k | musicbrainz |  |
+| 260 | Concrete Blonde | Bloodletting | 1990 | 154k | musicbrainz |  |
+| 261 | Corpus Delicti | Patient | 1994 | 153k | musicbrainz |  |
 | 262 | Switchblade Symphony | Witches | 1997 | 152k | musicbrainz |  |
 | 263 | Twin Tribes | The Vessel | 2018 | 149k | musicbrainz |  |
 | 264 | Bush Tetras | Too Many Creeps | 1980 | 148k | musicbrainz |  |
-| 265 | The Creatures | Gecko | 1983 | 144k | musicbrainz |  |
-| 266 | Second Still | Recover | 2017 | 138k | musicbrainz |  |
-| 267 | Children on Stun | Cats or Devils Eyes | 1994 | 135k | musicbrainz |  |
-| 268 | Red Lorry Yellow Lorry | Monkey's on Juice | 1984 | 135k | musicbrainz |  |
-| 269 | Skeletal Family | Delerium | 2005 | 132k | musicbrainz |  |
-| 270 | Qual | Cupio Dissolvi | 2017 | 130k | musicbrainz |  |
-| 271 | Secret Shame | Who Died in Our Backyard | 2017 | 130k | musicbrainz |  |
-| 272 | O. Children | Chimera | 2012 | 128k | musicbrainz |  |
-| 273 | O. Children | Ruins | 2010 | 125k | musicbrainz |  |
-| 274 | Dead Can Dance | The Ubiquitous Mr Lovegrove | 1990 | 125k | musicbrainz | ⚠️ |
-| 275 | Suzi Sabotage | Nazi Goths, Fuck Off | 2021 | 124k | musicbrainz |  |
-| 276 | Faith and the Muse | Battle Hymn | 2009 | 124k | musicbrainz |  |
-| 277 | Anders Manga | Breathless | 2019 | 123k | musicbrainz |  |
-| 278 | Vision Video | Beautiful Day to Die | 2022 | 123k | musicbrainz |  |
-| 279 | Love and Rockets | Mirror People | 1987 | 123k | musicbrainz |  |
-| 280 | The Sisters of Mercy | Floorshow | 1982 | 120k | musicbrainz |  |
-| 281 | Cinema Strange | Sadist Sagittarius | 2000 | 118k | musicbrainz |  |
-| 282 | Clan of Xymox | Theme I | 1986 | 117k | musicbrainz |  |
-| 283 | The Southern Death Cult | Fatman | 1982 | 117k | musicbrainz |  |
-| 284 | Shad Shadows | Sad Bodies | 2020 | 116k | musicbrainz |  |
-| 285 | Altar De Fey | Demons | 2013 | 114k | musicbrainz | ⚠️ |
-| 286 | Suzi Sabotage | Love At First Bite | 2023 | 113k | musicbrainz |  |
-| 287 | Diva Destruction | Tempter | 2002 | 113k | musicbrainz |  |
-| 288 | Rasputina | The New Zero | 1998 | 111k | musicbrainz |  |
-| 289 | Two Witches | Requiem | 1994 | 111k | musicbrainz |  |
-| 290 | Tones On Tail | Christian Says | 1984 | 111k | musicbrainz |  |
-| 291 | Children on Stun | Sidelined | 1994 | 110k | musicbrainz |  |
-| 292 | The Beauty of Gemina | Hunters | 2007 | 107k | musicbrainz |  |
-| 293 | Play Dead | The Tenant | 1983 | 106k | musicbrainz |  |
-| 294 | Samedi | Between Two Hearts | 1987 | 105k | itunes | ⚠️ |
-| 295 | Holygram | Distant Light | 2016 | 105k | musicbrainz |  |
-| 296 | Eva O Halo Experience | Children Of The Night | 2006 | 102k | musicbrainz |  |
-| 297 | Pretentious, Moi? | Living Dead and Undecided | 2009 | 102k | musicbrainz |  |
-| 298 | Vision Video | In My Side | 2021 | 101k | musicbrainz |  |
-| 299 | The Horrors | Sheena Is A Parasite | 2006 | 101k | musicbrainz |  |
-| 300 | 45 Grave | Partytime | 1983 | 100k | musicbrainz |  |
-| 301 | The March Violets | Slow Drip Lizard | 1993 | 96k | musicbrainz |  |
-| 302 | Horror Vacui | I Like It When a Soldier Dies | 2012 | 94k | musicbrainz |  |
-| 303 | Vandal Moon | Wicked World | 2020 | 94k | musicbrainz |  |
-| 304 | Hapax | Cave | 2016 | 94k | musicbrainz |  |
-| 305 | Play Dead | Company of Justice | 1985 | 92k | musicbrainz |  |
-| 306 | Rosetta Stone | Darkside | 1991 | 91k | musicbrainz |  |
-| 307 | Corpus Delicti | Patient | 1994 | 89k | musicbrainz |  |
-| 308 | Hawkestrel | Now I’m Feeling Zombified | 2007 | 85k | musicbrainz |  |
-| 309 | Ex-VoTo | Falling Apart | 1992 | 85k | musicbrainz | ⚠️ |
-| 310 | black tape for a blue girl | Remnants of a deeper purity (2004) | 2007 | 82k | musicbrainz |  |
-| 311 | Veil of Light | With Healing Hands | 2016 | 79k | musicbrainz |  |
-| 312 | M!R!M | Seeking Love | 2013 | 78k | musicbrainz |  |
-| 313 | Iggy Pop | The Endless Sea | 1979 | 77k | musicbrainz |  |
-| 314 | Pretentious, Moi? | Witchhouse | 2008 | 75k | musicbrainz |  |
-| 315 | Last of the Easy Riders | Freewheelin' | 2018 | 74k | musicbrainz |  |
-| 316 | Fields of the Nephilim | Straight to the Light | 2005 | 73k | musicbrainz |  |
-| 317 | Daniel Ash | Coming Down Fast | 1990 | 72k | musicbrainz |  |
-| 318 | Big Electric Cat | Orchid Dreaming | 1993 | 70k | musicbrainz |  |
-| 319 | Pitch After Dark | Bitter Cold | 2020 | 70k | musicbrainz |  |
-| 320 | Terrortron | Hexed | 2015 | 66k | musicbrainz |  |
-| 321 | Terrortron | Orgy of the Vampires | 2017 | 61k | musicbrainz |  |
-| 322 | The Creeping Terrors | The Fascist Monster Must Die | 2017 | 58k | musicbrainz |  |
-| 323 | Mephisto Walz | Protecteur (1988) | 2018 | 56k | itunes |  |
+| 265 | Fields of the Nephilim | Hollow Doll | 2002 | 145k | musicbrainz |  |
+| 266 | The Creatures | Gecko | 1983 | 144k | musicbrainz |  |
+| 267 | Second Still | Recover | 2017 | 138k | musicbrainz |  |
+| 268 | Children on Stun | Cats or Devils Eyes | 1994 | 135k | musicbrainz |  |
+| 269 | Red Lorry Yellow Lorry | Monkey's on Juice | 1984 | 135k | musicbrainz |  |
+| 270 | Skeletal Family | Delerium | 2005 | 132k | musicbrainz |  |
+| 271 | Qual | Cupio Dissolvi | 2017 | 130k | musicbrainz |  |
+| 272 | Secret Shame | Who Died in Our Backyard | 2017 | 130k | musicbrainz |  |
+| 273 | O. Children | Chimera | 2012 | 128k | musicbrainz |  |
+| 274 | O. Children | Ruins | 2010 | 125k | musicbrainz |  |
+| 275 | Dead Can Dance | The Ubiquitous Mr Lovegrove | 1990 | 125k | musicbrainz | ⚠️ |
+| 276 | Suzi Sabotage | Nazi Goths, Fuck Off | 2021 | 124k | musicbrainz |  |
+| 277 | Faith and the Muse | Battle Hymn | 2009 | 124k | musicbrainz |  |
+| 278 | Anders Manga | Breathless | 2019 | 123k | musicbrainz |  |
+| 279 | Vision Video | Beautiful Day to Die | 2022 | 123k | musicbrainz |  |
+| 280 | Love and Rockets | Mirror People | 1987 | 123k | musicbrainz |  |
+| 281 | The Sisters of Mercy | Floorshow | 1982 | 120k | musicbrainz |  |
+| 282 | Cinema Strange | Sadist Sagittarius | 2000 | 118k | musicbrainz |  |
+| 283 | Clan of Xymox | Theme I | 1986 | 117k | musicbrainz |  |
+| 284 | The Southern Death Cult | Fatman | 1982 | 117k | musicbrainz |  |
+| 285 | Shad Shadows | Sad Bodies | 2020 | 116k | musicbrainz |  |
+| 286 | Altar De Fey | Demons | 2013 | 114k | musicbrainz | ⚠️ |
+| 287 | Suzi Sabotage | Love At First Bite | 2023 | 113k | musicbrainz |  |
+| 288 | Diva Destruction | Tempter | 2002 | 113k | musicbrainz |  |
+| 289 | Rasputina | The New Zero | 1998 | 111k | musicbrainz |  |
+| 290 | Two Witches | Requiem | 1994 | 111k | musicbrainz |  |
+| 291 | Tones On Tail | Christian Says | 1984 | 111k | musicbrainz |  |
+| 292 | Children on Stun | Sidelined | 1994 | 110k | musicbrainz |  |
+| 293 | The Beauty of Gemina | Hunters | 2007 | 107k | musicbrainz |  |
+| 294 | Play Dead | The Tenant | 1983 | 106k | musicbrainz |  |
+| 295 | Samedi | Between Two Hearts | 1987 | 105k | itunes | ⚠️ |
+| 296 | Holygram | Distant Light | 2016 | 105k | musicbrainz |  |
+| 297 | Eva O Halo Experience | Children Of The Night | 2006 | 102k | musicbrainz |  |
+| 298 | Pretentious, Moi? | Living Dead and Undecided | 2009 | 102k | musicbrainz |  |
+| 299 | Vision Video | In My Side | 2021 | 101k | musicbrainz |  |
+| 300 | The Horrors | Sheena Is A Parasite | 2006 | 101k | musicbrainz |  |
+| 301 | 45 Grave | Partytime | 1983 | 100k | musicbrainz |  |
+| 302 | Mephisto Walz | Protecteur (1988) | 2018 | 97k | itunes |  |
+| 303 | The March Violets | Slow Drip Lizard | 1993 | 96k | musicbrainz |  |
+| 304 | Horror Vacui | I Like It When a Soldier Dies | 2012 | 94k | musicbrainz |  |
+| 305 | Vandal Moon | Wicked World | 2020 | 94k | musicbrainz |  |
+| 306 | Hapax | Cave | 2016 | 94k | musicbrainz |  |
+| 307 | Play Dead | Company of Justice | 1985 | 92k | musicbrainz |  |
+| 308 | Rosetta Stone | Darkside | 1991 | 91k | musicbrainz |  |
+| 309 | Hawkestrel | Now I’m Feeling Zombified | 2007 | 85k | musicbrainz |  |
+| 310 | Ex-VoTo | Falling Apart | 1992 | 85k | musicbrainz | ⚠️ |
+| 311 | black tape for a blue girl | Remnants of a deeper purity (2004) | 2007 | 82k | musicbrainz |  |
+| 312 | Veil of Light | With Healing Hands | 2016 | 79k | musicbrainz |  |
+| 313 | M!R!M | Seeking Love | 2013 | 78k | musicbrainz |  |
+| 314 | Iggy Pop | The Endless Sea | 1979 | 77k | musicbrainz |  |
+| 315 | Pretentious, Moi? | Witchhouse | 2008 | 75k | musicbrainz |  |
+| 316 | Last of the Easy Riders | Freewheelin' | 2018 | 74k | musicbrainz |  |
+| 317 | Fields of the Nephilim | Straight to the Light | 2005 | 73k | musicbrainz |  |
+| 318 | Daniel Ash | Coming Down Fast | 1990 | 72k | musicbrainz |  |
+| 319 | Big Electric Cat | Orchid Dreaming | 1993 | 70k | musicbrainz |  |
+| 320 | Pitch After Dark | Bitter Cold | 2020 | 70k | musicbrainz |  |
+| 321 | Terrortron | Hexed | 2015 | 66k | musicbrainz |  |
+| 322 | Terrortron | Orgy of the Vampires | 2017 | 61k | musicbrainz |  |
+| 323 | The Creeping Terrors | The Fascist Monster Must Die | 2017 | 58k | musicbrainz |  |
 | 324 | Astari Nite | Dearly Beloved | 2019 | 52k | musicbrainz |  |
 | 325 | The Wake | Nazarene | 1993 | 49k | musicbrainz |  |
 | 326 | Alien Sex Fiend | Echoes | 1995 | 47k | musicbrainz |  |

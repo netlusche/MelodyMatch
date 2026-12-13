@@ -884,3 +884,949 @@ Whitney Houston – I Will Always Love You
 Whitney Houston – I'm Your Baby Tonight
 Whitney Houston – Saving All My Love for You
 Tina Turner – What's Love Got to Do with It
+
+# Block 0.8.5 — Alternative/Indie/Grunge + Metal (2026-12-13): hits → style genres + decade; fan songs → decade + Für Kenner
+
+[90s]
+Radiohead – Karma Police
+Radiohead – High and Dry
+Radiohead – Fake Plastic Trees
+Radiohead – Street Spirit (Fade Out)
+Radiohead – Just
+Radiohead – Let Down
+The Smashing Pumpkins – Tonight, Tonight
+The Smashing Pumpkins – Today
+The Smashing Pumpkins – Disarm
+The Smashing Pumpkins – Zero
+The Smashing Pumpkins – Cherub Rock
+The Smashing Pumpkins – Ava Adore
+The Smashing Pumpkins – Thirty-Three
+Pearl Jam – Alive
+Pearl Jam – Even Flow
+Pearl Jam – Jeremy
+Pearl Jam – Daughter
+Pearl Jam – Better Man
+Pearl Jam – Last Kiss
+Pearl Jam – Elderly Woman Behind the Counter in a Small Town
+Soundgarden – Spoonman
+Soundgarden – Fell On Black Days
+Soundgarden – Outshined
+Soundgarden – Rusty Cage
+Soundgarden – Burden In My Hand
+Soundgarden – Pretty Noose
+Soundgarden – Blow Up The Outside World
+Alice in Chains – Man in the Box
+Alice in Chains – Would?
+Alice in Chains – Rooster
+Alice in Chains – Them Bones
+Alice in Chains – Down in a Hole
+Alice in Chains – Nutshell
+Alice in Chains – No Excuses
+Alice in Chains – Heaven Beside You
+R.E.M. – Man On The Moon
+R.E.M. – Drive
+R.E.M. – Nightswimming
+R.E.M. – What's The Frequency, Kenneth?
+R.E.M. – Bang And Blame
+R.E.M. – Electrolite
+R.E.M. – Daysleeper
+Pixies – Velouria
+Pixies – Dig for Fire
+Pixies – Alec Eiffel
+Pixies – Planet of Sound
+Foo Fighters – This Is a Call
+Foo Fighters – Big Me
+Foo Fighters – Monkey Wrench
+Muse – Muscle Museum
+Placebo – Pure Morning
+Placebo – Every You Every Me
+Placebo – Nancy Boy
+Placebo – Bruise Pristine
+Placebo – You Don't Care About Us
+Placebo – Without You I'm Nothing
+Beck – Where It's At
+Beck – Devils Haircut
+Beck – The New Pollution
+Beck – Sexx Laws
+Weezer – Buddy Holly
+Weezer – Say It Ain't So
+Weezer – Undone - The Sweater Song
+Weezer – El Scorcho
+Weezer – The Good Life
+Green Day – Longview
+Green Day – Welcome to Paradise
+Green Day – Brain Stew
+Green Day – Hitchin' a Ride
+Green Day – She
+The Offspring – Gone Away
+The Offspring – All I Want
+The Offspring – Come Out and Play
+The Offspring – The Meaning of Life
+Björk – Big Time Sensuality
+Björk – Army of Me
+Björk – It's Oh So Quiet
+Björk – Hyperballad
+Björk – Human Behaviour
+Björk – Jóga
+Björk – Bachelorette
+Björk – Isobel
+PJ Harvey – Sheela-Na-Gig
+PJ Harvey – 50ft Queenie
+PJ Harvey – To Bring You My Love
+PJ Harvey – C'mon Billy
+PJ Harvey – Rid of Me
+Massive Attack – Risingson
+Massive Attack – Inertia Creeps
+Massive Attack – Dissolved Girl
+Portishead – Only You
+Portishead – All Mine
+Portishead – Over
+Portishead – Cowboys
+Iron Maiden – Be Quick or Be Dead
+Iron Maiden – Bring Your Daughter... to the Slaughter
+Iron Maiden – Afraid to Shoot Strangers
+Iron Maiden – Man on the Edge
+Judas Priest – Painkiller
+Judas Priest – A Touch of Evil
+Judas Priest – Night Crawler
+Motörhead – 1916
+Motörhead – Going to Brazil
+Metallica – Enter Sandman
+Metallica – Nothing Else Matters
+Metallica – The Unforgiven
+Metallica – Wherever I May Roam
+Metallica – Sad But True
+Metallica – Until It Sleeps
+Metallica – Fuel
+Metallica – The Memory Remains
+Metallica – Turn The Page
+Metallica – Whiskey In The Jar
+Metallica – King Nothing
+Metallica – Hero Of The Day
+Metallica – No Leaf Clover
+Slayer – Seasons in the Abyss
+Slayer – War Ensemble
+Slayer – Dead Skin Mask
+Megadeth – Hangar 18
+Megadeth – Holy Wars...The Punishment Due
+Megadeth – Sweating Bullets
+Megadeth – Tornado Of Souls
+Megadeth – Trust
+Megadeth – Train Of Consequences
+System of a Down – Sugar
+System of a Down – Spiders
+KoЯn – Blind
+KoЯn – Shoots and Ladders
+KoЯn – A.D.I.D.A.S.
+KoЯn – Falling Away from Me
+Slipknot – Spit It Out
+Slipknot – Surfacing
+Rage Against the Machine – Bombtrack
+Rage Against the Machine – Freedom
+Rage Against the Machine – Know Your Enemy
+Rage Against the Machine – Wake Up
+Rage Against the Machine – People Of The Sun
+Rage Against the Machine – Guerrilla Radio
+Rage Against the Machine – Sleep Now In the Fire
+Rage Against the Machine – Testify
+Rage Against the Machine – Calm Like a Bomb
+
+[80s]
+Pixies – Where Is My Mind?
+Pixies – Monkey Gone to Heaven
+Pixies – Debaser
+Pixies – Here Comes Your Man
+Pixies – Wave of Mutilation
+Pixies – Caribou
+Black Sabbath – Heaven and Hell
+Black Sabbath – Neon Knights
+Black Sabbath – Die Young
+Black Sabbath – The Mob Rules
+Black Sabbath – Turn Up the Night
+Iron Maiden – Run to the Hills
+Iron Maiden – The Number of the Beast
+Iron Maiden – Hallowed Be Thy Name
+Iron Maiden – The Trooper
+Iron Maiden – Aces High
+Iron Maiden – 2 Minutes to Midnight
+Iron Maiden – Wasted Years
+Iron Maiden – Can I Play with Madness
+Iron Maiden – The Evil That Men Do
+Iron Maiden – Flight of Icarus
+Iron Maiden – Powerslave
+Iron Maiden – Stranger in a Strange Land
+Iron Maiden – Running Free
+Iron Maiden – Phantom of the Opera
+Iron Maiden – Iron Maiden
+Judas Priest – Breaking the Law
+Judas Priest – Living After Midnight
+Judas Priest – Electric Eye
+Judas Priest – You've Got Another Thing Comin'
+Judas Priest – Turbo Lover
+Judas Priest – Freewheel Burning
+Judas Priest – Metal Gods
+Judas Priest – Heading Out to the Highway
+Motörhead – Ace of Spades
+Motörhead – Killed by Death
+Motörhead – Iron Fist
+Motörhead – (We Are) The Road Crew
+Motörhead – Please Don't Touch
+Motörhead – Eat the Rich
+Motörhead – Orgasmatron
+Metallica – Fade To Black
+Metallica – Creeping Death
+Metallica – One
+Metallica – Harvester Of Sorrow
+Metallica – Battery
+Metallica – Welcome Home (Sanitarium)
+Metallica – Ride The Lightning
+Metallica – Fight Fire With Fire
+Metallica – Master Of Puppets
+Metallica – For Whom The Bell Tolls
+Metallica – Seek & Destroy
+Slayer – Angel of Death
+Slayer – Raining Blood
+Slayer – South of Heaven
+Slayer – Postmortem
+Slayer – Mandatory Suicide
+Slayer – Hell Awaits
+Slayer – Black Magic
+Megadeth – Peace Sells
+Megadeth – Wake Up Dead
+Megadeth – In My Darkest Hour
+
+[70s]
+Judas Priest – Diamonds and Rust
+Judas Priest – Victim of Changes
+Judas Priest – Exciter
+Judas Priest – Take on the World
+Judas Priest – Hell Bent for Leather
+Motörhead – Overkill
+Motörhead – No Class
+Motörhead – Motörhead
+Motörhead – Louie Louie
+
+[2000+]
+Radiohead – There There
+Radiohead – Idioteque
+Radiohead – Pyramid Song
+Radiohead – Reckoner
+Radiohead – Nude
+Radiohead – 15 Step
+Radiohead – Burn the Witch
+Radiohead – Daydreaming
+Radiohead – Everything In Its Right Place
+R.E.M. – Imitation Of Life
+R.E.M. – The Great Beyond
+R.E.M. – Bad Day
+Pixies – Bagboy
+Foo Fighters – All My Life
+Foo Fighters – Best of You
+Foo Fighters – Long Road to Ruin
+Foo Fighters – Something from Nothing
+Muse – Plug In Baby
+Muse – Starlight
+Muse – Knights Of Cydonia
+Muse – Uprising
+Muse – Time Is Running Out
+Muse – Resistance
+Muse – Madness
+Muse – Psycho
+Muse – Map Of The Problematique
+Muse – Feeling Good
+Placebo – Special K
+Placebo – Special Needs
+Placebo – Meds
+Placebo – Song to Say Goodbye
+Placebo – Running Up That Hill
+Placebo – Infra-Red
+Placebo – For What It's Worth
+The Strokes – Hard To Explain
+The Strokes – 12:51
+The Strokes – Juicebox
+The Strokes – You Only Live Once
+The Strokes – Is This It
+The Strokes – The Modern Age
+Franz Ferdinand – Do You Want To
+Franz Ferdinand – The Dark of the Matinée
+Franz Ferdinand – This Fire
+Franz Ferdinand – No You Girls
+Franz Ferdinand – Ulysses
+Franz Ferdinand – Michael
+Franz Ferdinand – Walk Away
+Beck – E-Pro
+Beck – Girl
+Beck – Wow
+Beck – Lost Cause
+Weezer – Beverly Hills
+Weezer – Perfect Situation
+Weezer – Pork and Beans
+Weezer – Africa
+Green Day – Holiday
+Green Day – Jesus of Suburbia
+Green Day – Know Your Enemy
+Green Day – Minority
+Green Day – Warning
+The Offspring – Want You Bad
+The Offspring – Hit That
+The Offspring – Hammerhead
+The Offspring – You're Gonna Go Far, Kid
+Kings of Leon – Use Somebody
+Kings of Leon – Notion
+Kings of Leon – Closer
+Kings of Leon – Crawl
+Kings of Leon – Radioactive
+Kings of Leon – Pyro
+Kings of Leon – Supersoaker
+Kings of Leon – Waste a Moment
+Kings of Leon – Molly's Chambers
+The White Stripes – Fell in Love with a Girl
+The White Stripes – Icky Thump
+The White Stripes – Blue Orchid
+The White Stripes – The Hardest Button to Button
+The White Stripes – My Doorbell
+The White Stripes – Dead Leaves and the Dirty Ground
+The White Stripes – I Just Don't Know What to Do with Myself
+The White Stripes – We're Going to Be Friends
+Interpol – Evil
+Interpol – Slow Hands
+Interpol – C'mere
+Interpol – The Heinrich Maneuver
+Interpol – Untitled
+Interpol – NYC
+Interpol – PDA
+Editors – Blood
+Editors – An End Has a Start
+Editors – Smokers Outside the Hospital Doors
+Editors – Papillon
+Editors – Bullets
+Editors – All Sparks
+Editors – The Racing Rats
+Björk – Hidden Place
+Björk – Pagan Poetry
+Björk – Declare Independence
+Björk – Earth Intruders
+PJ Harvey – Good Fortune
+PJ Harvey – This Is Love
+PJ Harvey – The Words That Maketh Murder
+PJ Harvey – Let England Shake
+PJ Harvey – The Wheel
+Massive Attack – Special Cases
+Massive Attack – Butterfly Caught
+Massive Attack – Splitting the Atom
+Portishead – Machine Gun
+Portishead – The Rip
+Iron Maiden – The Wicker Man
+Iron Maiden – Brave New World
+Iron Maiden – Wildest Dreams
+Iron Maiden – Different World
+Iron Maiden – El Dorado
+Metallica – I Disappear
+Metallica – All Nightmare Long
+Metallica – Moth Into Flame
+Metallica – Hardwired
+Metallica – Cyanide
+Slayer – Disciple
+Slayer – Repentless
+Slayer – World Painted Blood
+System of a Down – Hypnotize
+System of a Down – Question!
+System of a Down – Prison Song
+System of a Down – Needles
+System of a Down – Psycho
+System of a Down – Radio/Video
+KoЯn – Coming Undone
+KoЯn – Twisted Transistor
+KoЯn – Did My Time
+KoЯn – Y'All Want a Single
+KoЯn – Word Up!
+KoЯn – Here to Stay
+Slipknot – Psychosocial
+Slipknot – Before I Forget
+Slipknot – Vermilion
+Slipknot – Snuff
+Slipknot – The Devil in I
+Slipknot – My Plague
+Slipknot – Dead Memories
+Slipknot – Sulfur
+Slipknot – All Out Life
+Rage Against the Machine – Renegades Of Funk
+Rage Against the Machine – How I Could Just Kill a Man
+Linkin Park – Faint
+Linkin Park – Crawling
+Linkin Park – Somewhere I Belong
+Linkin Park – Bleed It Out
+Linkin Park – Shadow of the Day
+Linkin Park – Given Up
+Linkin Park – Leave Out All the Rest
+Linkin Park – Iridescent
+Linkin Park – Castle of Glass
+Linkin Park – Waiting for the End
+Linkin Park – Points of Authority
+Linkin Park – Runaway
+Linkin Park – From the Inside
+Linkin Park – Lying from You
+
+[alternative]
+Radiohead – Karma Police
+Radiohead – High and Dry
+Radiohead – Fake Plastic Trees
+Radiohead – Street Spirit (Fade Out)
+Radiohead – Just
+Radiohead – There There
+The Smashing Pumpkins – Tonight, Tonight
+The Smashing Pumpkins – Today
+The Smashing Pumpkins – Disarm
+The Smashing Pumpkins – Zero
+The Smashing Pumpkins – Cherub Rock
+The Smashing Pumpkins – Ava Adore
+Pearl Jam – Daughter
+Pearl Jam – Better Man
+Pearl Jam – Black
+Pearl Jam – Even Flow
+Soundgarden – Spoonman
+Soundgarden – Rusty Cage
+Soundgarden – Fell On Black Days
+Soundgarden – Burden In My Hand
+Alice in Chains – Rooster
+Alice in Chains – Them Bones
+Alice in Chains – Down in a Hole
+Alice in Chains – Nutshell
+R.E.M. – Losing My Religion
+R.E.M. – Everybody Hurts
+R.E.M. – Man On The Moon
+R.E.M. – Imitation Of Life
+R.E.M. – Nightswimming
+R.E.M. – What's The Frequency, Kenneth?
+Pixies – Debaser
+Pixies – Monkey Gone to Heaven
+Pixies – Velouria
+Pixies – Hey
+Foo Fighters – All My Life
+Foo Fighters – Everlong
+Foo Fighters – Monkey Wrench
+Foo Fighters – My Hero
+Muse – Plug In Baby
+Muse – Uprising
+Muse – Knights Of Cydonia
+Muse – Time Is Running Out
+Muse – Madness
+Muse – Feeling Good
+Placebo – Pure Morning
+Placebo – Every You Every Me
+Placebo – Special K
+Placebo – Meds
+Placebo – Running Up That Hill
+Placebo – Nancy Boy
+Beck – Where It's At
+Beck – Devils Haircut
+Beck – E-Pro
+Weezer – Buddy Holly
+Weezer – Say It Ain't So
+Weezer – Beverly Hills
+Weezer – Undone - The Sweater Song
+Green Day – Basket Case
+Green Day – Longview
+Green Day – Holiday
+Green Day – Wake Me up When September Ends
+Green Day – Minority
+The Offspring – Self Esteem
+The Offspring – Gone Away
+The Offspring – Want You Bad
+The Offspring – You're Gonna Go Far, Kid
+Kings of Leon – Use Somebody
+Kings of Leon – Notion
+Kings of Leon – Pyro
+Kings of Leon – Closer
+The White Stripes – Fell in Love with a Girl
+The White Stripes – Icky Thump
+The White Stripes – Blue Orchid
+Björk – Army of Me
+Björk – It's Oh So Quiet
+Björk – Human Behaviour
+Björk – Jóga
+Björk – Hyperballad
+PJ Harvey – To Bring You My Love
+PJ Harvey – This Is Love
+PJ Harvey – Good Fortune
+PJ Harvey – 50ft Queenie
+PJ Harvey – Sheela-Na-Gig
+Massive Attack – Teardrop
+Massive Attack – Angel
+Rage Against the Machine – Killing In The Name
+Rage Against the Machine – Bulls On Parade
+Rage Against the Machine – Guerrilla Radio
+Rage Against the Machine – Sleep Now In the Fire
+Rage Against the Machine – Wake Up
+Linkin Park – Faint
+Linkin Park – Crawling
+Linkin Park – Somewhere I Belong
+Linkin Park – Bleed It Out
+
+[indie]
+Radiohead – Karma Police
+Radiohead – Fake Plastic Trees
+Pixies – Debaser
+Pixies – Here Comes Your Man
+The Strokes – Hard To Explain
+The Strokes – 12:51
+The Strokes – Juicebox
+The Strokes – You Only Live Once
+The Strokes – Last Nite
+Franz Ferdinand – Do You Want To
+Franz Ferdinand – The Dark of the Matinée
+Franz Ferdinand – No You Girls
+Franz Ferdinand – Ulysses
+Franz Ferdinand – This Fire
+Beck – Loser
+Beck – Where It's At
+Weezer – Buddy Holly
+Kings of Leon – Use Somebody
+Kings of Leon – Molly's Chambers
+The White Stripes – Seven Nation Army
+The White Stripes – Fell in Love with a Girl
+The White Stripes – Icky Thump
+The White Stripes – Blue Orchid
+Interpol – Evil
+Interpol – Slow Hands
+Interpol – The Heinrich Maneuver
+Interpol – C'mere
+Editors – Papillon
+Editors – Smokers Outside the Hospital Doors
+Editors – An End Has a Start
+Editors – Blood
+Björk – It's Oh So Quiet
+Björk – Army of Me
+PJ Harvey – Down By The Water
+PJ Harvey – This Is Love
+
+[rock]
+Radiohead – Karma Police
+Radiohead – High and Dry
+The Smashing Pumpkins – Today
+The Smashing Pumpkins – Cherub Rock
+The Smashing Pumpkins – Tonight, Tonight
+Pearl Jam – Jeremy
+Pearl Jam – Black
+Pearl Jam – Better Man
+Soundgarden – Spoonman
+Soundgarden – Outshined
+Soundgarden – Black Hole Sun
+Alice in Chains – Rooster
+Alice in Chains – Them Bones
+Alice in Chains – Man in the Box
+R.E.M. – Everybody Hurts
+R.E.M. – Man On The Moon
+R.E.M. – Imitation Of Life
+Foo Fighters – All My Life
+Foo Fighters – Monkey Wrench
+Foo Fighters – My Hero
+Muse – Uprising
+Muse – Knights Of Cydonia
+Muse – Plug In Baby
+Muse – Time Is Running Out
+Placebo – Every You Every Me
+Placebo – Special K
+Placebo – Pure Morning
+Weezer – Buddy Holly
+Weezer – Beverly Hills
+Weezer – Say It Ain't So
+Green Day – Basket Case
+Green Day – Holiday
+Green Day – Longview
+Green Day – Minority
+The Offspring – Pretty Fly (For A White Guy)
+The Offspring – Gone Away
+The Offspring – Want You Bad
+The Offspring – You're Gonna Go Far, Kid
+Kings of Leon – Notion
+Kings of Leon – Pyro
+Kings of Leon – Closer
+Kings of Leon – Radioactive
+The White Stripes – Fell in Love with a Girl
+The White Stripes – Icky Thump
+The White Stripes – Blue Orchid
+The White Stripes – The Hardest Button to Button
+Iron Maiden – Fear of the Dark
+Iron Maiden – The Number of the Beast
+Iron Maiden – Aces High
+Black Sabbath – Paranoid
+Black Sabbath – Iron Man
+Black Sabbath – War Pigs
+Judas Priest – Living After Midnight
+Motörhead – Ace of Spades
+Motörhead – Overkill
+Metallica – Nothing Else Matters
+Metallica – One
+Metallica – The Unforgiven
+Metallica – Sad But True
+Metallica – Whiskey In The Jar
+Metallica – Enter Sandman
+System of a Down – Sugar
+System of a Down – Question!
+System of a Down – Hypnotize
+Slipknot – Duality
+Slipknot – Psychosocial
+Slipknot – Before I Forget
+Rage Against the Machine – Bulls On Parade
+Rage Against the Machine – Guerrilla Radio
+Rage Against the Machine – Sleep Now In the Fire
+Linkin Park – Faint
+Linkin Park – Crawling
+Linkin Park – Somewhere I Belong
+Linkin Park – Bleed It Out
+Linkin Park – Given Up
+
+[classic rock]
+Pearl Jam – Jeremy
+Pearl Jam – Black
+Alice in Chains – Rooster
+R.E.M. – Everybody Hurts
+R.E.M. – Man On The Moon
+Iron Maiden – The Trooper
+Iron Maiden – Run to the Hills
+Iron Maiden – Fear of the Dark
+Iron Maiden – The Number of the Beast
+Black Sabbath – Paranoid
+Black Sabbath – Iron Man
+Black Sabbath – War Pigs
+Judas Priest – Breaking the Law
+Judas Priest – Living After Midnight
+Motörhead – Ace of Spades
+Motörhead – Overkill
+Metallica – Nothing Else Matters
+Metallica – One
+Metallica – The Unforgiven
+Metallica – Sad But True
+Metallica – Master Of Puppets
+
+[heavy metal]
+Soundgarden – Rusty Cage
+Soundgarden – Jesus Christ Pose
+Alice in Chains – Rooster
+Alice in Chains – Them Bones
+Alice in Chains – Man in the Box
+Iron Maiden – Aces High
+Iron Maiden – 2 Minutes to Midnight
+Iron Maiden – Wasted Years
+Iron Maiden – Can I Play with Madness
+Iron Maiden – The Evil That Men Do
+Iron Maiden – Powerslave
+Iron Maiden – Phantom of the Opera
+Iron Maiden – Iron Maiden
+Iron Maiden – Be Quick or Be Dead
+Iron Maiden – The Wicker Man
+Black Sabbath – Paranoid
+Black Sabbath – Iron Man
+Black Sabbath – War Pigs
+Black Sabbath – N.I.B.
+Black Sabbath – Children of the Grave
+Black Sabbath – Heaven and Hell
+Black Sabbath – Neon Knights
+Black Sabbath – Sabbath Bloody Sabbath
+Judas Priest – Breaking the Law
+Judas Priest – Living After Midnight
+Judas Priest – You've Got Another Thing Comin'
+Judas Priest – Turbo Lover
+Judas Priest – Hell Bent for Leather
+Judas Priest – Metal Gods
+Judas Priest – Freewheel Burning
+Motörhead – Ace of Spades
+Motörhead – Overkill
+Motörhead – Killed by Death
+Motörhead – Iron Fist
+Motörhead – Bomber
+Motörhead – Orgasmatron
+Motörhead – Motörhead
+Metallica – One
+Metallica – Nothing Else Matters
+Metallica – Sad But True
+Metallica – Enter Sandman
+Metallica – The Unforgiven
+Metallica – Fade To Black
+Metallica – Battery
+Metallica – Creeping Death
+Metallica – Fuel
+Metallica – Whiskey In The Jar
+Slayer – Angel of Death
+Slayer – Seasons in the Abyss
+Slayer – War Ensemble
+Slayer – Dead Skin Mask
+Slayer – Disciple
+Slayer – Repentless
+Slayer – Mandatory Suicide
+Slayer – Postmortem
+Megadeth – Sweating Bullets
+Megadeth – Tornado Of Souls
+Megadeth – Trust
+Megadeth – Wake Up Dead
+Megadeth – In My Darkest Hour
+System of a Down – Sugar
+System of a Down – Question!
+System of a Down – Hypnotize
+System of a Down – Prison Song
+System of a Down – Chop Suey!
+System of a Down – B.Y.O.B.
+KoЯn – Coming Undone
+KoЯn – Twisted Transistor
+KoЯn – Did My Time
+KoЯn – Shoots and Ladders
+KoЯn – A.D.I.D.A.S.
+KoЯn – Word Up!
+Slipknot – Before I Forget
+Slipknot – Snuff
+Slipknot – The Devil in I
+Slipknot – Vermilion
+Slipknot – Spit It Out
+Slipknot – Surfacing
+Rage Against the Machine – Guerrilla Radio
+Rage Against the Machine – Sleep Now In the Fire
+Rage Against the Machine – Bombtrack
+Rage Against the Machine – Wake Up
+Rage Against the Machine – Testify
+Linkin Park – Faint
+Linkin Park – Crawling
+Linkin Park – Somewhere I Belong
+Linkin Park – Bleed It Out
+Linkin Park – Points of Authority
+Linkin Park – Given Up
+
+[electronic]
+Björk – Hyperballad
+Björk – Big Time Sensuality
+Björk – Jóga
+Massive Attack – Risingson
+Massive Attack – Inertia Creeps
+Massive Attack – Dissolved Girl
+Portishead – Only You
+Portishead – All Mine
+Portishead – Machine Gun
+
+[pop]
+Björk – It's Oh So Quiet
+Linkin Park – Shadow of the Day
+
+[für kenner]
+Radiohead – Pyramid Song
+Radiohead – Reckoner
+Radiohead – Nude
+Radiohead – Idioteque
+Radiohead – Daydreaming
+Radiohead – Lucky
+Radiohead – Exit Music (For a Film)
+Radiohead – Weird Fishes/Arpeggi
+Radiohead – The National Anthem
+Radiohead – How to Disappear Completely
+The Smashing Pumpkins – Thirty-Three
+The Smashing Pumpkins – Rocket
+The Smashing Pumpkins – Stand Inside Your Love
+The Smashing Pumpkins – Perfect
+The Smashing Pumpkins – Muzzle
+The Smashing Pumpkins – Drown
+Pearl Jam – Elderly Woman Behind the Counter in a Small Town
+Pearl Jam – Corduroy
+Pearl Jam – Yellow Ledbetter
+Pearl Jam – Animal
+Pearl Jam – Spin the Black Circle
+Pearl Jam – Nothingman
+Soundgarden – Pretty Noose
+Soundgarden – Blow Up The Outside World
+Soundgarden – Jesus Christ Pose
+Soundgarden – Hunted Down
+Alice in Chains – Angry Chair
+Alice in Chains – Heaven Beside You
+Alice in Chains – Got Me Wrong
+Alice in Chains – Sea of Sorrow
+Alice in Chains – Again
+Pixies – Hey
+Pixies – Caribou
+Pixies – Dig for Fire
+Pixies – Velouria
+Pixies – Alec Eiffel
+Pixies – Planet of Sound
+Pixies – Bone Machine
+Pixies – Cactus
+Foo Fighters – Big Me
+Foo Fighters – Breakout
+Foo Fighters – Generator
+Foo Fighters – Aurora
+Foo Fighters – Stacked Actors
+Muse – Bliss
+Muse – Unintended
+Muse – New Born
+Muse – Butterflies and Hurricanes
+Muse – Stockholm Syndrome
+Muse – Invincible
+Placebo – Without You I'm Nothing
+Placebo – Taste in Men
+Placebo – Twenty Years
+Placebo – Protège-Moi
+Placebo – Slave to the Wage
+Placebo – Song to Say Goodbye
+The Strokes – Is This It
+The Strokes – The Modern Age
+The Strokes – Barely Legal
+The Strokes – Heart in a Cage
+The Strokes – What Ever Happened?
+Franz Ferdinand – Michael
+Franz Ferdinand – Walk Away
+Franz Ferdinand – Eleanor Put Your Boots On
+Franz Ferdinand – Jacqueline
+Franz Ferdinand – Right Action
+Franz Ferdinand – Lucid Dreams
+Beck – Jack-Ass
+Beck – The New Pollution
+Beck – Sexx Laws
+Beck – Lost Cause
+Beck – Debra
+Beck – Nobody's Fault but My Own
+Weezer – El Scorcho
+Weezer – The Good Life
+Weezer – Perfect Situation
+Weezer – Pork and Beans
+Weezer – Only in Dreams
+Weezer – Across the Sea
+Green Day – Hitchin' a Ride
+Green Day – Geek Stink Breath
+Green Day – Nice Guys Finish Last
+Green Day – Warning
+Green Day – She
+Green Day – Welcome to Paradise
+Green Day – Jesus of Suburbia
+The Offspring – All I Want
+The Offspring – Gotta Get Away
+The Offspring – Hit That
+The Offspring – Hammerhead
+The Offspring – Defy You
+The Offspring – Million Miles Away
+Kings of Leon – Four Kicks
+Kings of Leon – Fans
+Kings of Leon – Crawl
+Kings of Leon – Supersoaker
+Kings of Leon – Waste a Moment
+Kings of Leon – Charmer
+The White Stripes – Dead Leaves and the Dirty Ground
+The White Stripes – My Doorbell
+The White Stripes – We're Going to Be Friends
+The White Stripes – Hotel Yorba
+The White Stripes – Ball and Biscuit
+The White Stripes – I Just Don't Know What to Do with Myself
+Interpol – NYC
+Interpol – PDA
+Interpol – Untitled
+Interpol – Rest My Chemistry
+Interpol – Narc
+Interpol – Pioneer to the Falls
+Editors – Bullets
+Editors – All Sparks
+Editors – The Racing Rats
+Editors – Ocean of Night
+Editors – Bricks and Mortar
+Björk – Isobel
+Björk – Bachelorette
+Björk – Pagan Poetry
+Björk – Hidden Place
+Björk – Cosmogony
+Björk – Venus as a Boy
+Björk – All Is Full of Love
+PJ Harvey – Rid of Me
+PJ Harvey – C'mon Billy
+PJ Harvey – The Wheel
+PJ Harvey – Let England Shake
+PJ Harvey – The Words That Maketh Murder
+PJ Harvey – Dress
+Massive Attack – Hymn of the Big Wheel
+Massive Attack – Special Cases
+Massive Attack – Butterfly Caught
+Massive Attack – Splitting the Atom
+Massive Attack – Dissolved Girl
+Massive Attack – Group Four
+Portishead – Cowboys
+Portishead – Biscuit
+Portishead – It Could Be Sweet
+Portishead – The Rip
+Portishead – Machine Gun
+Portishead – Over
+Portishead – Undenied
+Iron Maiden – Afraid to Shoot Strangers
+Iron Maiden – Stranger in a Strange Land
+Iron Maiden – Flight of Icarus
+Iron Maiden – Wildest Dreams
+Iron Maiden – Different World
+Iron Maiden – Man on the Edge
+Black Sabbath – Sweet Leaf
+Black Sabbath – Into the Void
+Black Sabbath – Snowblind
+Black Sabbath – Fairies Wear Boots
+Black Sabbath – Hole in the Sky
+Black Sabbath – Symptom of the Universe
+Judas Priest – Victim of Changes
+Judas Priest – Exciter
+Judas Priest – Night Crawler
+Judas Priest – Sinner
+Judas Priest – Heading Out to the Highway
+Motörhead – (We Are) The Road Crew
+Motörhead – No Class
+Motörhead – Iron Fist
+Motörhead – 1916
+Motörhead – Going to Brazil
+Motörhead – Eat the Rich
+Metallica – Harvester Of Sorrow
+Metallica – Welcome Home (Sanitarium)
+Metallica – Ride The Lightning
+Metallica – Fight Fire With Fire
+Metallica – King Nothing
+Metallica – Hero Of The Day
+Metallica – The Unforgiven II
+Metallica – Cyanide
+Metallica – Moth Into Flame
+Metallica – Hardwired
+Metallica – All Nightmare Long
+Metallica – Turn The Page
+Slayer – Hell Awaits
+Slayer – Black Magic
+Slayer – World Painted Blood
+Slayer – Eyes of the Insane
+Slayer – Chemical Warfare
+Slayer – Jesus Saves
+Megadeth – Train Of Consequences
+Megadeth – Skin O' My Teeth
+Megadeth – Angry Again
+Megadeth – Rattlehead
+Megadeth – Mechanix
+System of a Down – Spiders
+System of a Down – Needles
+System of a Down – Psycho
+System of a Down – Radio/Video
+System of a Down – Cigaro
+System of a Down – Forest
+System of a Down – ATWA
+KoЯn – Shoots and Ladders
+KoЯn – A.D.I.D.A.S.
+KoЯn – Thoughtless
+KoЯn – Y'All Want a Single
+KoЯn – Clown
+KoЯn – Dead Bodies Everywhere
+Slipknot – Surfacing
+Slipknot – My Plague
+Slipknot – Dead Memories
+Slipknot – Sulfur
+Slipknot – All Out Life
+Slipknot – People = Shit
+Rage Against the Machine – Freedom
+Rage Against the Machine – People Of The Sun
+Rage Against the Machine – Calm Like a Bomb
+Rage Against the Machine – Renegades Of Funk
+Rage Against the Machine – Vietnow
+Rage Against the Machine – Down Rodeo
+Rage Against the Machine – Bullet In the Head
+Linkin Park – Points of Authority
+Linkin Park – Runaway
+Linkin Park – From the Inside
+Linkin Park – Lying from You
+Linkin Park – Hands Held High
+Linkin Park – Iridescent
+Linkin Park – Castle of Glass
+Linkin Park – Leave Out All the Rest
+Linkin Park – With You
+Linkin Park – Cure for the Itch

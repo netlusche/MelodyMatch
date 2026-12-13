@@ -1,6 +1,6 @@
 # Song pool review
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs`. Do not edit — re-run the script instead.
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs`. Do not edit — re-run the script instead.
 
 ## This run
 
@@ -11,11 +11,11 @@ Generated 2026-12-13 18:54 by `scripts/build-pools.mjs`. Do not edit — re-run 
 
 ## Reports
 
-- [Possible duplicates](reports/duplicates.md) — 293 titles twice in one genre (1 with a shared artist)
-- [Genre outliers](reports/genre-outliers.md) — 389 songs whose artist mostly appears in other genres
+- [Possible duplicates](reports/duplicates.md) — 313 titles twice in one genre (1 with a shared artist)
+- [Genre outliers](reports/genre-outliers.md) — 428 songs whose artist mostly appears in other genres
 - [Songs added in the last online run](reports/added-songs.md) — 0 (2026-12-13), check their years before a release
 - [Years to check](reports/years-to-check.md) — 1653 open (no-year: 0, no-mb: 869, mb-after-deezer: 217, mb-too-early: 564, pre-1950: 3)
-- [Held back from decade pools](reports/held-back.md) — 1541, of which 26 likely have a wrong year
+- [Held back from decade pools](reports/held-back.md) — 1538, of which 26 likely have a wrong year
 - [Gone from playlists](reports/gone-from-playlists.md) — 45
 - [Removed songs](reports/removed-songs.md) — 165 in total
 
@@ -837,19 +837,939 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | r&b | Whitney Houston – I'm Your Baby Tonight | Whitney Houston – I'm Your Baby Tonight (id 2795617) | The Ultimate Collection | 489k |
 | r&b | Whitney Houston – Saving All My Love for You | Whitney Houston – Saving All My Love for You (id 1131191) | Whitney Houston | 640k |
 | r&b | Tina Turner – What's Love Got to Do with It | Tina Turner – What's Love Got to Do with It (id 3120266) | All the Best - the Hits | 770k |
+| 90s | Radiohead – Karma Police | Radiohead – Karma Police (id 138539981) | OK Computer | 899k |
+| 90s | Radiohead – High and Dry | Radiohead – High and Dry (id 138544261) | The Bends | 776k |
+| 90s | Radiohead – Fake Plastic Trees | Radiohead – Fake Plastic Trees (id 138544263) | The Bends | 822k |
+| 90s | Radiohead – Street Spirit (Fade Out) | Radiohead – Street Spirit (Fade Out) (id 138544279) | The Bends | 770k |
+| 90s | Radiohead – Just | Radiohead – Just (id 138544269) | The Bends | 685k |
+| 90s | Radiohead – Let Down | Radiohead – Let Down (id 138539979) | OK Computer | 897k |
+| 90s | The Smashing Pumpkins – Tonight, Tonight | The Smashing Pumpkins – Tonight, Tonight (Remastered 2012) (id 62791734) | Mellon Collie And The Infinite Sadness (Deluxe Edition) | 693k |
+| 90s | The Smashing Pumpkins – Today | The Smashing Pumpkins – Today (2011 Remaster) (id 14738294) | Siamese Dream (2011 - Remaster) | 676k |
+| 90s | The Smashing Pumpkins – Disarm | The Smashing Pumpkins – Disarm (2011 Remaster) (id 14738297) | Siamese Dream (2011 - Remaster) | 640k |
+| 90s | The Smashing Pumpkins – Zero | The Smashing Pumpkins – Zero (Remastered 2012) (id 62791736) | Mellon Collie And The Infinite Sadness (Deluxe Edition) | 625k |
+| 90s | The Smashing Pumpkins – Cherub Rock | The Smashing Pumpkins – Cherub Rock (2011 Remaster) (id 14738292) | Siamese Dream (2011 - Remaster) | 589k |
+| 90s | The Smashing Pumpkins – Ava Adore | The Smashing Pumpkins – Ava Adore (id 84842023) | Adore (Super Deluxe) | 558k |
+| 90s | The Smashing Pumpkins – Thirty-Three | The Smashing Pumpkins – Thirty-Three (Remastered 2012) (id 62738625) | Mellon Collie And The Infinite Sadness (Remastered) | 444k |
+| 90s | Pearl Jam – Alive | Pearl Jam – Alive (id 7675130) | Ten | 782k |
+| 90s | Pearl Jam – Even Flow | Pearl Jam – Even Flow (id 7675129) | Ten | 792k |
+| 90s | Pearl Jam – Jeremy | Pearl Jam – Jeremy (id 7675133) | Ten | 751k |
+| 90s | Pearl Jam – Daughter | Pearl Jam – Daughter (Remastered) (id 10273980) | Vs. | 696k |
+| 90s | Pearl Jam – Better Man | Pearl Jam – Better Man (id 10244863) | Vitalogy | 636k |
+| 90s | Pearl Jam – Last Kiss | Pearl Jam – Last Kiss (id 7675332) | Lost Dogs | 737k |
+| 90s | Pearl Jam – Elderly Woman Behind the Counter in a Small Town | Pearl Jam – Elderly Woman Behind the Counter in a Small Town (Remastered) (id 10273987) | Vs. | 502k |
+| 90s | Soundgarden – Spoonman | Soundgarden – Spoonman (id 78690536) | Superunknown (Deluxe Edition) | 589k |
+| 90s | Soundgarden – Fell On Black Days | Soundgarden – Fell On Black Days (id 7087587) | Telephantasm | 664k |
+| 90s | Soundgarden – Outshined | Soundgarden – Outshined (Remastered 2016) (id 136340402) | Badmotorfinger (25th Anniversary Remaster) | 553k |
+| 90s | Soundgarden – Rusty Cage | Soundgarden – Rusty Cage (Remastered 2016) (id 136340400) | Badmotorfinger (25th Anniversary Remaster) | 486k |
+| 90s | Soundgarden – Burden In My Hand | Soundgarden – Burden In My Hand (id 1124309) | Down On The Upside | 488k |
+| 90s | Soundgarden – Pretty Noose | Soundgarden – Pretty Noose (id 1124303) | Down On The Upside | 423k |
+| 90s | Soundgarden – Blow Up The Outside World | Soundgarden – Blow Up The Outside World (id 1124308) | Down On The Upside | 449k |
+| 90s | Alice in Chains – Man in the Box | Alice in Chains – Man in the Box (id 15523335) | Facelift | 687k |
+| 90s | Alice in Chains – Would? | Alice in Chains – Would? (2022 Remaster) (id 15178233) | Dirt (2022 Remaster) | 746k |
+| 90s | Alice in Chains – Rooster | Alice in Chains – Rooster (id 15178364) | Greatest Hits | 669k |
+| 90s | Alice in Chains – Them Bones | Alice in Chains – Them Bones (2022 Remaster) (id 15178296) | Dirt (2022 Remaster) | 627k |
+| 90s | Alice in Chains – Down in a Hole | Alice in Chains – Down In A Hole (2022 Remaster) (id 15178637) | Dirt (2022 Remaster) | 648k |
+| 90s | Alice in Chains – Nutshell | Alice in Chains – Nutshell (id 1038552) | Jar Of Flies | 745k |
+| 90s | Alice in Chains – No Excuses | Alice in Chains – No Excuses (id 1038556) | Jar Of Flies | 601k |
+| 90s | Alice in Chains – Heaven Beside You | Alice in Chains – Heaven Beside You (id 70857285) | Alice In Chains | 521k |
+| 90s | R.E.M. – Man On The Moon | R.E.M. – Man On The Moon (id 121921384) | Automatic For The People | 656k |
+| 90s | R.E.M. – Drive | R.E.M. – Drive (id 121921366) | Automatic For The People | 650k |
+| 90s | R.E.M. – Nightswimming | R.E.M. – Nightswimming (id 121921386) | Automatic For The People | 539k |
+| 90s | R.E.M. – What's The Frequency, Kenneth? | R.E.M. – What’s The Frequency, Kenneth? (Remastered 2013) (id 788658422) | Monster (Remastered) | 535k |
+| 90s | R.E.M. – Bang And Blame | R.E.M. – Bang And Blame (Remastered) (id 788658492) | Monster (Remastered) | 393k |
+| 90s | R.E.M. – Electrolite | R.E.M. – Electrolite (id 121922430) | In Time: The Best Of R.E.M. 1988-2003 | 294k |
+| 90s | R.E.M. – Daysleeper | R.E.M. – Daysleeper (id 121922412) | In Time: The Best Of R.E.M. 1988-2003 | 475k |
+| 90s | Pixies – Velouria | Pixies – Velouria (id 936902) | Death to the Pixies | 388k |
+| 90s | Pixies – Dig for Fire | Pixies – Dig for Fire (Albini Version) (id 4344685152) | Go Man Go / Dig for Fire (Albini Version) | 371k |
+| 90s | Pixies – Alec Eiffel | Pixies – Alec Eiffel (id 654310962) | Trompe le Monde | 409k |
+| 90s | Pixies – Planet of Sound | Pixies – Planet of Sound (id 654310952) | Trompe le Monde | 308k |
+| 90s | Foo Fighters – This Is a Call | Foo Fighters – This Is a Call (id 629776) | Foo Fighters | 569k |
+| 90s | Foo Fighters – Big Me | Foo Fighters – Big Me (id 4311602) | Greatest Hits | 557k |
+| 90s | Foo Fighters – Monkey Wrench | Foo Fighters – Monkey Wrench (id 4311601) | Greatest Hits | 591k |
+| 90s | Muse – Muscle Museum | Muse – Muscle Museum (id 3599735) | Showbiz | 703k |
+| 90s | Placebo – Pure Morning | Placebo – Pure Morning (id 1895560227) | Without You I'm Nothing | 716k |
+| 90s | Placebo – Every You Every Me | Placebo – Every You Every Me (id 1895560297) | Without You I'm Nothing | 809k |
+| 90s | Placebo – Nancy Boy | Placebo – Nancy Boy (id 1895558227) | Placebo | 551k |
+| 90s | Placebo – Bruise Pristine | Placebo – Bruise Pristine (RE:CREATED VERSION) (id 3896626501) | Bruise Pristine (RE:CREATED VERSION) | 396k |
+| 90s | Placebo – You Don't Care About Us | Placebo – You Don't Care About Us (id 1895560247) | Without You I'm Nothing | 573k |
+| 90s | Placebo – Without You I'm Nothing | Placebo – Without You I'm Nothing (id 1895560267) | Without You I'm Nothing | 600k |
+| 90s | Beck – Where It's At | Beck – Where It's At (Album Version W/ Intro) (id 1158915) | Odelay | 428k |
+| 90s | Beck – Devils Haircut | Beck – Devils Haircut (id 1158908) | Odelay | 422k |
+| 90s | Beck – The New Pollution | Beck – The New Pollution (id 971422862) | Odelay | 259k |
+| 90s | Beck – Sexx Laws | Beck – Sexx Laws (id 102654684) | Midnite Vultures | 487k |
+| 90s | Weezer – Buddy Holly | Weezer – Buddy Holly (id 2542117) | Weezer (Blue Album) | 640k |
+| 90s | Weezer – Say It Ain't So | Weezer – Say It Ain't So (Original Mix) (id 2542120) | Weezer (Blue Album) | 663k |
+| 90s | Weezer – Undone - The Sweater Song | Weezer – Undone - The Sweater Song (id 2542118) | Weezer (Blue Album) | 653k |
+| 90s | Weezer – El Scorcho | Weezer – El Scorcho (id 2960598) | Pinkerton | 406k |
+| 90s | Weezer – The Good Life | Weezer – The Good Life (id 2960597) | Pinkerton | 405k |
+| 90s | Green Day – Longview | Green Day – Longview (id 678038) | Dookie | 572k |
+| 90s | Green Day – Welcome to Paradise | Green Day – Welcome to Paradise (id 678040) | Dookie | 633k |
+| 90s | Green Day – Brain Stew | Green Day – Brain Stew (id 3599697) | Insomniac | 691k |
+| 90s | Green Day – Hitchin' a Ride | Green Day – Hitchin' a Ride (id 778346) | Nimrod | 517k |
+| 90s | Green Day – She | Green Day – She (id 678045) | Dookie | 610k |
+| 90s | The Offspring – Gone Away | The Offspring – Gone Away (1997) (id 137234160) | Ixnay On The Hombre | 647k |
+| 90s | The Offspring – All I Want | The Offspring – All I Want (id 137234166) | Ixnay On The Hombre | 587k |
+| 90s | The Offspring – Come Out and Play | The Offspring – Come Out and Play (2008 Remaster) (id 378299591) | Smash (2008 Remaster) | 850k |
+| 90s | The Offspring – The Meaning of Life | The Offspring – The Meaning Of Life (id 137234150) | Ixnay On The Hombre | 496k |
+| 90s | Björk – Big Time Sensuality | Björk – Big Time Sensuality (id 2629693232) | Debut | 507k |
+| 90s | Björk – Army of Me | Björk – Army Of Me (id 2629694162) | Post | 627k |
+| 90s | Björk – It's Oh So Quiet | Björk – It's Oh So Quiet (id 2629694192) | Post | 683k |
+| 90s | Björk – Hyperballad | Björk – Hyper-ballad (id 2629694172) | Post | 517k |
+| 90s | Björk – Human Behaviour | Björk – Human Behaviour (id 2629697122) | Greatest Hits | 505k |
+| 90s | Björk – Jóga | Björk – Jóga (id 2629693852) | Homogenic | 642k |
+| 90s | Björk – Bachelorette | Björk – Bachelorette (id 2629697142) | Greatest Hits | 645k |
+| 90s | Björk – Isobel | Björk – Isobel (id 2629694222) | Post | 456k |
+| 90s | PJ Harvey – Sheela-Na-Gig | PJ Harvey – Sheela-na-gig (id 620493072) | Dry | 332k |
+| 90s | PJ Harvey – 50ft Queenie | PJ Harvey – 50ft Queenie (id 1161116) | Rid Of Me | 361k |
+| 90s | PJ Harvey – To Bring You My Love | PJ Harvey – To Bring You My Love (id 1169904) | To Bring You My Love | 493k |
+| 90s | PJ Harvey – C'mon Billy | PJ Harvey – C'mon Billy (id 1169907) | To Bring You My Love | 439k |
+| 90s | PJ Harvey – Rid of Me | PJ Harvey – Rid Of Me (id 1161109) | Rid Of Me | 376k |
+| 90s | Massive Attack – Risingson | Massive Attack – Risingson (id 3129747) | Mezzanine | 607k |
+| 90s | Massive Attack – Inertia Creeps | Massive Attack – Inertia Creeps (id 3129749) | Mezzanine | 597k |
+| 90s | Massive Attack – Dissolved Girl | Massive Attack – Dissolved Girl (id 3129751) | Mezzanine | 633k |
+| 90s | Portishead – Only You | Portishead – Only You (id 984289) | Portishead | 582k |
+| 90s | Portishead – All Mine | Portishead – All Mine (id 984278) | Portishead | 546k |
+| 90s | Portishead – Over | Portishead – Over (id 984283) | Portishead | 431k |
+| 90s | Portishead – Cowboys | Portishead – Cowboys (id 984277) | Portishead | 452k |
+| 90s | Iron Maiden – Be Quick or Be Dead | Iron Maiden – Be Quick or Be Dead (2015 Remaster) (id 585608762) | Fear of the Dark (2015 Remaster) | 549k |
+| 90s | Iron Maiden – Bring Your Daughter... to the Slaughter | Iron Maiden – Bring Your Daughter... to the Slaughter (2015 Remaster) (id 585863912) | No Prayer for the Dying (2015 Remaster) | 430k |
+| 90s | Iron Maiden – Afraid to Shoot Strangers | Iron Maiden – Afraid to Shoot Strangers (2015 Remaster) (id 585608782) | Fear of the Dark (2015 Remaster) | 583k |
+| 90s | Iron Maiden – Man on the Edge | Iron Maiden – Man on the Edge (2015 Remaster) (id 585629572) | The X Factor (2015 Remaster) | 395k |
+| 90s | Judas Priest – Painkiller | Judas Priest – Painkiller (id 864761) | Painkiller | 651k |
+| 90s | Judas Priest – A Touch of Evil | Judas Priest – A Touch of Evil (id 864768) | Painkiller | 481k |
+| 90s | Judas Priest – Night Crawler | Judas Priest – Night Crawler (id 864766) | Painkiller | 478k |
+| 90s | Motörhead – 1916 | Motörhead – 1916 (Album Version) (id 1065124) | 1916 | 368k |
+| 90s | Motörhead – Going to Brazil | Motörhead – Going To Brazil (Album Version) (id 1065116) | 1916 | 406k |
+| 90s | Metallica – Enter Sandman | Metallica – Enter Sandman (Remastered 2021) (id 1483825212) | Metallica (Remastered 2021) | 930k |
+| 90s | Metallica – Nothing Else Matters | Metallica – Nothing Else Matters (Remastered 2021) (id 1483825282) | Metallica (Remastered 2021) | 949k |
+| 90s | Metallica – The Unforgiven | Metallica – The Unforgiven (Remastered 2021) (id 1483825242) | Metallica (Remastered 2021) | 850k |
+| 90s | Metallica – Wherever I May Roam | Metallica – Wherever I May Roam (Remastered 2021) (id 1483825252) | Metallica (Remastered 2021) | 739k |
+| 90s | Metallica – Sad But True | Metallica – Sad But True (Remastered 2021) (id 1483825222) | Metallica (Remastered 2021) | 746k |
+| 90s | Metallica – Until It Sleeps | Metallica – Until It Sleeps (Remastered) (id 3407660531) | Load (Remastered Deluxe Box Set) | 591k |
+| 90s | Metallica – Fuel | Metallica – Fuel (id 2114514) | Reload | 741k |
+| 90s | Metallica – The Memory Remains | Metallica – The Memory Remains (id 2114515) | Reload | 637k |
+| 90s | Metallica – Turn The Page | Metallica – Turn The Page (id 2114565) | Garage Inc. | 648k |
+| 90s | Metallica – Whiskey In The Jar | Metallica – Whiskey In The Jar (id 2114570) | Garage Inc. | 731k |
+| 90s | Metallica – King Nothing | Metallica – King Nothing (Remastered) (id 3407660541) | Load (Remastered Deluxe Box Set) | 472k |
+| 90s | Metallica – Hero Of The Day | Metallica – Hero of the Day (Remastered) (id 3354176721) | Hero of the Day (Remastered) | 532k |
+| 90s | Metallica – No Leaf Clover | **not found** |  | – |
+| 90s | Slayer – Seasons in the Abyss | Slayer – Seasons In The Abyss (id 65707342) | Seasons In The Abyss | 559k |
+| 90s | Slayer – War Ensemble | Slayer – War Ensemble (id 65707333) | Seasons In The Abyss | 494k |
+| 90s | Slayer – Dead Skin Mask | Slayer – Dead Skin Mask (id 65707337) | Seasons In The Abyss | 519k |
+| 90s | Megadeth – Hangar 18 | Megadeth – Hangar 18 (id 3339545) | Rust In Peace | 433k |
+| 90s | Megadeth – Holy Wars...The Punishment Due | Megadeth – Holy Wars...The Punishment Due (id 3339544) | Rust In Peace | 461k |
+| 90s | Megadeth – Sweating Bullets | Megadeth – Sweating Bullets (Remastered 2004) (id 3089037) | Countdown To Extinction (Expanded Edition - Remastered) | 496k |
+| 90s | Megadeth – Tornado Of Souls | Megadeth – Tornado Of Souls (id 3339550) | Rust In Peace | 506k |
+| 90s | Megadeth – Trust | Megadeth – Trust (id 3121523) | Greatest Hits: Back To The Start | 500k |
+| 90s | Megadeth – Train Of Consequences | Megadeth – Train Of Consequences (Remastered 2004) (id 3088982) | Youthanasia (Expanded Edition - Remastered) | 391k |
+| 90s | System of a Down – Sugar | System of a Down – Sugar (id 70996746) | System Of A Down | 749k |
+| 90s | System of a Down – Spiders | System of a Down – Spiders (id 70996748) | System Of A Down | 736k |
+| 90s | KoЯn – Blind | KoЯn – Blind (id 13378870) | Korn | 762k |
+| 90s | KoЯn – Shoots and Ladders | KoЯn – Shoots and Ladders (id 13378876) | Korn | 601k |
+| 90s | KoЯn – A.D.I.D.A.S. | KoЯn – A.D.I.D.A.S. (id 95292468) | Life Is Peachy | 647k |
+| 90s | KoЯn – Falling Away from Me | KoЯn – Falling Away from Me (id 15175502) | Issues | 747k |
+| 90s | Slipknot – Spit It Out | Slipknot – Spit It Out (id 4197813) | Slipknot (10th Anniversary Edition) | 618k |
+| 90s | Slipknot – Surfacing | Slipknot – Surfacing (id 4197812) | Slipknot (10th Anniversary Edition) | 521k |
+| 90s | Rage Against the Machine – Bombtrack | Rage Against the Machine – Bombtrack (id 62082828) | Rage Against The Machine - XX (20th Anniversary Special Edition) | 669k |
+| 90s | Rage Against the Machine – Freedom | Rage Against the Machine – Freedom (id 15176785) | Rage Against The Machine | 565k |
+| 90s | Rage Against the Machine – Know Your Enemy | Rage Against the Machine – Know Your Enemy (id 15177228) | Rage Against The Machine | 652k |
+| 90s | Rage Against the Machine – Wake Up | Rage Against the Machine – Wake Up (id 15177271) | Rage Against The Machine | 732k |
+| 90s | Rage Against the Machine – People Of The Sun | Rage Against the Machine – People of the Sun (id 7675195) | Evil Empire | 527k |
+| 90s | Rage Against the Machine – Guerrilla Radio | Rage Against the Machine – Guerrilla Radio (id 15178643) | The Battle Of Los Angeles | 691k |
+| 90s | Rage Against the Machine – Sleep Now In the Fire | Rage Against the Machine – Sleep Now In the Fire (id 15176223) | The Battle Of Los Angeles | 619k |
+| 90s | Rage Against the Machine – Testify | Rage Against the Machine – Testify (id 15178447) | The Battle Of Los Angeles | 564k |
+| 90s | Rage Against the Machine – Calm Like a Bomb | Rage Against the Machine – Calm Like a Bomb (id 15177593) | The Battle Of Los Angeles | 507k |
+| 80s | Pixies – Where Is My Mind? | Pixies – Where Is My Mind? (id 936899) | Death to the Pixies | 936k |
+| 80s | Pixies – Monkey Gone to Heaven | Pixies – Monkey Gone to Heaven (id 936906) | Death to the Pixies | 569k |
+| 80s | Pixies – Debaser | Pixies – Debaser (id 945378) | Doolittle | 570k |
+| 80s | Pixies – Here Comes Your Man | Pixies – Here Comes Your Man (id 945389) | Doolittle | 685k |
+| 80s | Pixies – Wave of Mutilation | Pixies – Wave of Mutilation (id 945382) | Doolittle | 541k |
+| 80s | Pixies – Caribou | Pixies – Caribou (id 936887) | Death to the Pixies | 423k |
+| 80s | Black Sabbath – Heaven and Hell | Black Sabbath – Heaven and Hell (id 3783164742) | Heaven & Hell | 622k |
+| 80s | Black Sabbath – Neon Knights | Black Sabbath – Neon Knights (id 3807050942) | Heaven & Hell (Deluxe Edition) | 433k |
+| 80s | Black Sabbath – Die Young | Black Sabbath – Die Young (id 3807050992) | Heaven & Hell (Deluxe Edition) | 480k |
+| 80s | Black Sabbath – The Mob Rules | Black Sabbath – The Mob Rules (Remastered 2021) (id 3788329182) | Mob Rules (Remastered and Expanded Version) | 321k |
+| 80s | Black Sabbath – Turn Up the Night | Black Sabbath – Turn Up the Night (id 3783102772) | Mob Rules | 331k |
+| 80s | Iron Maiden – Run to the Hills | Iron Maiden – Run to the Hills (1998 Remaster) (id 3158433) | Somewhere Back in Time (The Best of 1980 - 1989) | 723k |
+| 80s | Iron Maiden – The Number of the Beast | Iron Maiden – The Number of the Beast (2015 Remaster) (id 585704632) | The Number of the Beast (2015 Remaster) | 667k |
+| 80s | Iron Maiden – Hallowed Be Thy Name | Iron Maiden – Hallowed Be Thy Name (2015 Remaster) (id 585704662) | The Number of the Beast (2015 Remaster) | 728k |
+| 80s | Iron Maiden – The Trooper | Iron Maiden – The Trooper (1998 Remaster) (id 3155089) | Ed Hunter | 751k |
+| 80s | Iron Maiden – Aces High | Iron Maiden – Aces High (2015 Remaster) (id 585594592) | Powerslave (2015 Remaster) | 645k |
+| 80s | Iron Maiden – 2 Minutes to Midnight | Iron Maiden – 2 Minutes to Midnight (2015 Remaster) (id 585594602) | Powerslave (2015 Remaster) | 642k |
+| 80s | Iron Maiden – Wasted Years | Iron Maiden – Wasted Years (2015 Remaster) (id 585864292) | Somewhere in Time (2015 Remaster) | 707k |
+| 80s | Iron Maiden – Can I Play with Madness | Iron Maiden – Can I Play with Madness (2015 Remaster) (id 585875352) | Seventh Son of a Seventh Son (2015 Remaster) | 555k |
+| 80s | Iron Maiden – The Evil That Men Do | Iron Maiden – The Evil That Men Do (2015 Remaster) (id 585875362) | Seventh Son of a Seventh Son (2015 Remaster) | 567k |
+| 80s | Iron Maiden – Flight of Icarus | Iron Maiden – Flight of Icarus (2015 Remaster) (id 585704522) | Piece of Mind (2015 Remaster) | 550k |
+| 80s | Iron Maiden – Powerslave | Iron Maiden – Powerslave (2015 Remaster) (id 585594652) | Powerslave (2015 Remaster) | 547k |
+| 80s | Iron Maiden – Stranger in a Strange Land | Iron Maiden – Stranger in a Strange Land (2015 Remaster) (id 585864342) | Somewhere in Time (2015 Remaster) | 504k |
+| 80s | Iron Maiden – Running Free | Iron Maiden – Running Free (2015 Remaster) (id 585604462) | Iron Maiden (2015 Remaster) | 483k |
+| 80s | Iron Maiden – Phantom of the Opera | Iron Maiden – Phantom of the Opera (2015 Remaster) (id 585604472) | Iron Maiden (2015 Remaster) | 630k |
+| 80s | Iron Maiden – Iron Maiden | Iron Maiden – Iron Maiden (2015 Remaster) (id 585604512) | Iron Maiden (2015 Remaster) | 457k |
+| 80s | Judas Priest – Breaking the Law | Judas Priest – Breaking the Law (id 557625) | Metal Works '73-'93 | 653k |
+| 80s | Judas Priest – Living After Midnight | Judas Priest – Living After Midnight (id 557641) | Metal Works '73-'93 | 542k |
+| 80s | Judas Priest – Electric Eye | Judas Priest – Electric Eye (id 870936) | Screaming For Vengeance | 577k |
+| 80s | Judas Priest – You've Got Another Thing Comin' | Judas Priest – You've Got Another Thing Comin' (id 870942) | Screaming For Vengeance | 546k |
+| 80s | Judas Priest – Turbo Lover | Judas Priest – Turbo Lover (Remastered) (id 141335425) | Turbo 30 (Remastered 30th Anniversary Deluxe Edition) | 524k |
+| 80s | Judas Priest – Freewheel Burning | Judas Priest – Freewheel Burning (id 870947) | Defenders Of The Faith | 375k |
+| 80s | Judas Priest – Metal Gods | Judas Priest – Metal Gods (id 860703) | British Steel | 409k |
+| 80s | Judas Priest – Heading Out to the Highway | Judas Priest – Heading Out to the Highway (id 860187) | Point Of Entry | 332k |
+| 80s | Motörhead – Ace of Spades | Motörhead – Ace of Spades (id 5169799) | The Ultimate Workout Collection: Blood Sweat And Tears | 672k |
+| 80s | Motörhead – Killed by Death | Motörhead – Killed by Death (id 3783038562) | All the Aces | 507k |
+| 80s | Motörhead – Iron Fist | Motörhead – Iron Fist (id 3801681692) | Iron Fist | 355k |
+| 80s | Motörhead – (We Are) The Road Crew | Motörhead – (We Are) The Road Crew (id 3806124542) | Ace of Spades | 320k |
+| 80s | Motörhead – Please Don't Touch | Motörhead – Please Don't Touch (id 3803071392) | The Best of Motörhead | 320k |
+| 80s | Motörhead – Eat the Rich | Motörhead – Eat the Rich (id 3786463902) | The 80s Hits | 318k |
+| 80s | Motörhead – Orgasmatron | Motörhead – Orgasmatron (id 3801318672) | Lawn Killers | 394k |
+| 80s | Metallica – Fade To Black | Metallica – Fade To Black (Remastered) (id 136338506) | Ride The Lightning (Remastered) | 766k |
+| 80s | Metallica – Creeping Death | Metallica – Creeping Death (Remastered) (id 136338512) | Ride The Lightning (Remastered) | 634k |
+| 80s | Metallica – One | Metallica – One (id 575867572) | …And Justice for All (Remastered) | 811k |
+| 80s | Metallica – Harvester Of Sorrow | Metallica – Harvester of Sorrow (id 575867592) | …And Justice for All (Remastered) | 546k |
+| 80s | Metallica – Battery | Metallica – Battery (id 424565222) | Master Of Puppets (Remastered) | 646k |
+| 80s | Metallica – Welcome Home (Sanitarium) | Metallica – Welcome Home (Sanitarium) (id 424565252) | Master Of Puppets (Remastered) | 635k |
+| 80s | Metallica – Ride The Lightning | Metallica – Ride The Lightning (Remastered) (id 136338502) | Ride The Lightning (Remastered) | 623k |
+| 80s | Metallica – Fight Fire With Fire | Metallica – Fight Fire With Fire (Remastered) (id 136338498) | Ride The Lightning (Remastered) | 552k |
+| 80s | Metallica – Master Of Puppets | Metallica – Master Of Puppets (Remastered) (id 424562692) | Master Of Puppets (Deluxe Box Set / Remastered) | 781k |
+| 80s | Metallica – For Whom The Bell Tolls | Metallica – For Whom The Bell Tolls (Remastered) (id 136338504) | Ride The Lightning (Remastered) | 757k |
+| 80s | Metallica – Seek & Destroy | Metallica – Seek & Destroy (Remastered) (id 136332702) | Kill 'Em All (Remastered) | 710k |
+| 80s | Slayer – Angel of Death | Slayer – Angel Of Death (id 65690440) | Reign In Blood (Expanded) | 610k |
+| 80s | Slayer – Raining Blood | Slayer – Raining Blood (id 65690449) | Reign In Blood (Expanded) | 682k |
+| 80s | Slayer – South of Heaven | Slayer – South Of Heaven (id 65724647) | South Of Heaven | 622k |
+| 80s | Slayer – Postmortem | Slayer – Postmortem (id 65690448) | Reign In Blood (Expanded) | 486k |
+| 80s | Slayer – Mandatory Suicide | Slayer – Mandatory Suicide (Album Version) (id 65724651) | South Of Heaven | 469k |
+| 80s | Slayer – Hell Awaits | Slayer – Hell Awaits (id 88909399) | Hell Awaits | 435k |
+| 80s | Slayer – Black Magic | Slayer – Black Magic (id 88951447) | Show No Mercy | 449k |
+| 80s | Megadeth – Peace Sells | Megadeth – Peace Sells (Remastered) (id 12565751) | Peace Sells...But Who's Buying (Deluxe Edition - Remastered) | 563k |
+| 80s | Megadeth – Wake Up Dead | Megadeth – Wake Up Dead (2004 Remaster) (id 3088969) | Peace Sells...But Who's Buying? (Expanded Edition - Remastered) | 410k |
+| 80s | Megadeth – In My Darkest Hour | Megadeth – In My Darkest Hour (Remastered 2004) (id 3088946) | So Far, So Good...So What! (Expanded Edition - Remastered) | 415k |
+| 70s | Judas Priest – Diamonds and Rust | Judas Priest – Diamonds and Rust (id 859001) | Sin After Sin | 373k |
+| 70s | Judas Priest – Victim of Changes | Judas Priest – Victim of Changes (id 3151670491) | Sad Wings of Destiny | 291k |
+| 70s | Judas Priest – Exciter | Judas Priest – Exciter (id 863123) | Stained Class | 296k |
+| 70s | Judas Priest – Take on the World | Judas Priest – Take on the World (id 867551) | Killing Machine | 195k |
+| 70s | Judas Priest – Hell Bent for Leather | Judas Priest – Hell Bent for Leather (id 867550) | Killing Machine | 341k |
+| 70s | Motörhead – Overkill | Motörhead – Overkill (id 3771860642) | Overkill | 508k |
+| 70s | Motörhead – No Class | Motörhead – No Class (id 3771860692) | Overkill | 317k |
+| 70s | Motörhead – Motörhead | Motörhead – Motörhead (id 1733948227) | Motorhead | 357k |
+| 70s | Motörhead – Louie Louie | Motörhead – Louie Louie (id 3802717102) | The 70s Hits | 381k |
+| 2000+ | Radiohead – There There | Radiohead – There, There (id 138540291) | Hail To the Thief | 618k |
+| 2000+ | Radiohead – Idioteque | Radiohead – Idioteque (id 138547601) | Kid A | 611k |
+| 2000+ | Radiohead – Pyramid Song | Radiohead – Pyramid Song (id 138540337) | Amnesiac | 687k |
+| 2000+ | Radiohead – Reckoner | Radiohead – Reckoner (id 138546815) | In Rainbows | 752k |
+| 2000+ | Radiohead – Nude | Radiohead – Nude (id 138546807) | In Rainbows | 770k |
+| 2000+ | Radiohead – 15 Step | Radiohead – 15 Step (id 138546803) | In Rainbows | 696k |
+| 2000+ | Radiohead – Burn the Witch | Radiohead – Burn the Witch (id 138540791) | A Moon Shaped Pool | 580k |
+| 2000+ | Radiohead – Daydreaming | Radiohead – Daydreaming (id 138540793) | A Moon Shaped Pool | 597k |
+| 2000+ | Radiohead – Everything In Its Right Place | Radiohead – Everything In Its Right Place (id 138547587) | Kid A | 826k |
+| 2000+ | R.E.M. – Imitation Of Life | R.E.M. – Imitation Of Life (id 136341488) | Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011 | 625k |
+| 2000+ | R.E.M. – The Great Beyond | R.E.M. – The Great Beyond (id 121922378) | In Time: The Best Of R.E.M. 1988-2003 | 443k |
+| 2000+ | R.E.M. – Bad Day | R.E.M. – Bad Day (id 121922382) | In Time: The Best Of R.E.M. 1988-2003 | 456k |
+| 2000+ | Pixies – Bagboy | Pixies – Bagboy (id 1929772977) | Indie Cindy | 348k |
+| 2000+ | Foo Fighters – All My Life | Foo Fighters – All My Life (id 4311594) | Greatest Hits | 697k |
+| 2000+ | Foo Fighters – Best of You | Foo Fighters – Best of You (id 4311595) | Greatest Hits | 768k |
+| 2000+ | Foo Fighters – Long Road to Ruin | Foo Fighters – Long Road To Ruin (id 4311604) | Greatest Hits | 459k |
+| 2000+ | Foo Fighters – Something from Nothing | Foo Fighters – Something from Nothing (id 89355889) | Sonic Highways | 471k |
+| 2000+ | Muse – Plug In Baby | Muse – Plug in Baby (id 13636688) | Origin of Symmetry | 832k |
+| 2000+ | Muse – Starlight | Muse – Starlight (id 3590185) | Black Holes and Revelations | 926k |
+| 2000+ | Muse – Knights Of Cydonia | Muse – Knights of Cydonia (id 3590194) | Black Holes and Revelations | 784k |
+| 2000+ | Muse – Uprising | Muse – Uprising (id 4195713) | The Resistance | 943k |
+| 2000+ | Muse – Time Is Running Out | Muse – Time is Running Out (id 3590214) | Time Is Running Out | 837k |
+| 2000+ | Muse – Resistance | Muse – Resistance (id 4195714) | The Resistance | 783k |
+| 2000+ | Muse – Madness | Muse – Madness (id 60946207) | The 2nd Law | 802k |
+| 2000+ | Muse – Psycho | Muse – Psycho (id 101215846) | Drones | 777k |
+| 2000+ | Muse – Map Of The Problematique | Muse – Map of the Problematique (id 3590187) | Black Holes and Revelations | 703k |
+| 2000+ | Muse – Feeling Good | Muse – Feeling Good (id 3824093) | Feeling Good / Hyper Music | 795k |
+| 2000+ | Placebo – Special K | Placebo – Special K (id 1895381717) | Black Market Music | 651k |
+| 2000+ | Placebo – Special Needs | Placebo – Special Needs (id 1892440877) | Sleeping With Ghosts | 609k |
+| 2000+ | Placebo – Meds | Placebo – Meds (id 1895402107) | Meds | 600k |
+| 2000+ | Placebo – Song to Say Goodbye | Placebo – Song to Say Goodbye (id 1895402227) | Meds | 685k |
+| 2000+ | Placebo – Running Up That Hill | Placebo – Running Up That Hill (id 3642076) | Best Of The Bands | 648k |
+| 2000+ | Placebo – Infra-Red | Placebo – Infra-Red (id 1895402117) | Meds | 582k |
+| 2000+ | Placebo – For What It's Worth | Placebo – For What It's Worth (id 1899943957) | Battle for the Sun | 538k |
+| 2000+ | The Strokes – Hard To Explain | The Strokes – Hard To Explain (id 958111) | Is This It | 672k |
+| 2000+ | The Strokes – 12:51 | The Strokes – 12:51 (id 14880827) | Room On Fire | 602k |
+| 2000+ | The Strokes – Juicebox | The Strokes – Juicebox (id 15529735) | First Impressions Of Earth | 549k |
+| 2000+ | The Strokes – You Only Live Once | The Strokes – You Only Live Once (id 15529734) | First Impressions Of Earth | 454k |
+| 2000+ | The Strokes – Is This It | The Strokes – Is This It (id 958106) | Is This It | 622k |
+| 2000+ | The Strokes – The Modern Age | The Strokes – The Modern Age (id 957756) | Is This It | 604k |
+| 2000+ | Franz Ferdinand – Do You Want To | Franz Ferdinand – Do You Want To (id 4315297) | You Could Have It So Much Better | 634k |
+| 2000+ | Franz Ferdinand – The Dark of the Matinée | Franz Ferdinand – The Dark Of The Matinée (id 4315685) | Franz Ferdinand | 641k |
+| 2000+ | Franz Ferdinand – This Fire | Franz Ferdinand – This Fire (id 4315688) | Franz Ferdinand | 599k |
+| 2000+ | Franz Ferdinand – No You Girls | Franz Ferdinand – No You Girls (id 4315492) | Tonight | 644k |
+| 2000+ | Franz Ferdinand – Ulysses | Franz Ferdinand – Ulysses (id 4315490) | Tonight | 515k |
+| 2000+ | Franz Ferdinand – Michael | Franz Ferdinand – Michael (id 4315690) | Franz Ferdinand | 466k |
+| 2000+ | Franz Ferdinand – Walk Away | Franz Ferdinand – Walk Away (id 4315299) | You Could Have It So Much Better | 563k |
+| 2000+ | Beck – E-Pro | Beck – E-Pro (id 2300683) | Guero | 446k |
+| 2000+ | Beck – Girl | Beck – Girl (id 2300686) | Guero | 291k |
+| 2000+ | Beck – Wow | Beck – Wow (id 414880952) | Colors | 398k |
+| 2000+ | Beck – Lost Cause | Beck – Lost Cause (id 916537) | Sea Change | 462k |
+| 2000+ | Weezer – Beverly Hills | Weezer – Beverly Hills (id 79779228) | Make Believe | 595k |
+| 2000+ | Weezer – Perfect Situation | Weezer – Perfect Situation (id 79779230) | Make Believe | 400k |
+| 2000+ | Weezer – Pork and Beans | Weezer – Pork And Beans (id 914636) | Weezer (Red Album International Version) | 493k |
+| 2000+ | Weezer – Africa | Weezer – Africa (id 622474462) | Weezer (Teal Album) | 406k |
+| 2000+ | Green Day – Holiday | Green Day – Holiday (id 715954) | Holiday | 833k |
+| 2000+ | Green Day – Jesus of Suburbia | Green Day – Jesus of Suburbia (id 773379) | American Idiot (Deluxe) | 665k |
+| 2000+ | Green Day – Know Your Enemy | Green Day – Know Your Enemy (id 3087228) | 21st Century Breakdown | 663k |
+| 2000+ | Green Day – Minority | Green Day – Minority (id 2657779) | Warning | 509k |
+| 2000+ | Green Day – Warning | Green Day – Warning (id 2657769) | Warning | 500k |
+| 2000+ | The Offspring – Want You Bad | The Offspring – Want You Bad (id 137234110) | Greatest Hits | 679k |
+| 2000+ | The Offspring – Hit That | The Offspring – Hit That (id 137204110) | Splinter | 711k |
+| 2000+ | The Offspring – Hammerhead | The Offspring – Hammerhead (id 137234206) | Rise And Fall, Rage And Grace | 437k |
+| 2000+ | The Offspring – You're Gonna Go Far, Kid | The Offspring – You're Gonna Go Far, Kid (id 137234202) | Rise And Fall, Rage And Grace | 838k |
+| 2000+ | Kings of Leon – Use Somebody | Kings of Leon – Use Somebody (id 2924841) | Use Somebody | 826k |
+| 2000+ | Kings of Leon – Notion | Kings of Leon – Notion (id 15531175) | Only By The Night | 501k |
+| 2000+ | Kings of Leon – Closer | Kings of Leon – Closer (id 15531168) | Only By The Night | 660k |
+| 2000+ | Kings of Leon – Crawl | Kings of Leon – Crawl (id 15531169) | Only By The Night | 423k |
+| 2000+ | Kings of Leon – Radioactive | Kings of Leon – Radioactive (id 7330117) | Come Around Sundown (Expanded Edition) | 533k |
+| 2000+ | Kings of Leon – Pyro | Kings of Leon – Pyro (id 7330118) | Come Around Sundown (Expanded Edition) | 638k |
+| 2000+ | Kings of Leon – Supersoaker | Kings of Leon – Supersoaker (id 70584818) | Mechanical Bull (Expanded Edition) | 557k |
+| 2000+ | Kings of Leon – Waste a Moment | Kings of Leon – Waste A Moment (id 134024948) | WALLS | 630k |
+| 2000+ | Kings of Leon – Molly's Chambers | Kings of Leon – Molly's Chambers (id 552795632) | Youth And Young Manhood | 535k |
+| 2000+ | The White Stripes – Fell in Love with a Girl | The White Stripes – Fell In Love With a Girl (id 1409714902) | White Blood Cells (Deluxe) | 615k |
+| 2000+ | The White Stripes – Icky Thump | The White Stripes – Icky Thump (id 1092292672) | Icky Thump | 592k |
+| 2000+ | The White Stripes – Blue Orchid | The White Stripes – Blue Orchid (id 1092293132) | Get Behind Me Satan | 633k |
+| 2000+ | The White Stripes – The Hardest Button to Button | The White Stripes – The Hardest Button to Button (id 2210446317) | Elephant (Deluxe) | 636k |
+| 2000+ | The White Stripes – My Doorbell | The White Stripes – My Doorbell (id 1153182262) | The White Stripes Greatest Hits | 448k |
+| 2000+ | The White Stripes – Dead Leaves and the Dirty Ground | The White Stripes – Dead Leaves and the Dirty Ground (id 1092292972) | White Blood Cells | 440k |
+| 2000+ | The White Stripes – I Just Don't Know What to Do with Myself | The White Stripes – I Just Don't Know What to Do With Myself (id 1164723022) | I Just Don't Know What To Do With Myself | 534k |
+| 2000+ | The White Stripes – We're Going to Be Friends | The White Stripes – We're Going to Be Friends (id 1092293052) | White Blood Cells | 527k |
+| 2000+ | Interpol – Evil | Interpol – Evil (id 1108606082) | Antics (The Special Edition) | 617k |
+| 2000+ | Interpol – Slow Hands | Interpol – Slow Hands (id 1108606322) | Antics | 461k |
+| 2000+ | Interpol – C'mere | Interpol – C'mere (id 1108606352) | Antics | 399k |
+| 2000+ | Interpol – The Heinrich Maneuver | Interpol – The Heinrich Maneuver (id 1912817417) | Our Love To Admire | 519k |
+| 2000+ | Interpol – Untitled | Interpol – Untitled (id 1108605962) | Turn On The Bright Lights | 554k |
+| 2000+ | Interpol – NYC | Interpol – NYC (id 1108605982) | Turn On The Bright Lights | 450k |
+| 2000+ | Interpol – PDA | Interpol – PDA (id 1108605992) | Turn On The Bright Lights | 456k |
+| 2000+ | Editors – Blood | Editors – Blood (id 3755948) | The Back Room | 294k |
+| 2000+ | Editors – An End Has a Start | Editors – An End Has a Start (id 3837641) | An End Has a Start | 472k |
+| 2000+ | Editors – Smokers Outside the Hospital Doors | Editors – Smokers Outside The Hospital Doors (id 3837640) | An End Has a Start | 408k |
+| 2000+ | Editors – Papillon | Editors – Papillon (id 4217719) | In This Light and on This Evening | 513k |
+| 2000+ | Editors – Bullets | Editors – Bullets (id 494470292) | The Back Room | 211k |
+| 2000+ | Editors – All Sparks | Editors – All Sparks (id 3755950) | The Back Room | 300k |
+| 2000+ | Editors – The Racing Rats | Editors – The Racing Rats (id 3837645) | An End Has a Start | 472k |
+| 2000+ | Björk – Hidden Place | Björk – Hidden Place (id 2629696662) | Vespertine | 488k |
+| 2000+ | Björk – Pagan Poetry | Björk – Pagan Poetry (id 2629696702) | Vespertine | 499k |
+| 2000+ | Björk – Declare Independence | Björk – Declare Independence (id 2629578202) | Volta | 304k |
+| 2000+ | Björk – Earth Intruders | Björk – Earth Intruders (id 2629578122) | Volta | 318k |
+| 2000+ | PJ Harvey – Good Fortune | PJ Harvey – Good Fortune (id 1172878) | Stories From The City, Stories From The Sea | 506k |
+| 2000+ | PJ Harvey – This Is Love | PJ Harvey – This Is Love (id 1172886) | Stories From The City, Stories From The Sea | 530k |
+| 2000+ | PJ Harvey – The Words That Maketh Murder | PJ Harvey – The Words That Maketh Murder (id 8141454) | Let England Shake | 381k |
+| 2000+ | PJ Harvey – Let England Shake | PJ Harvey – Let England Shake (id 8141451) | Let England Shake | 396k |
+| 2000+ | PJ Harvey – The Wheel | PJ Harvey – The Wheel (id 122885578) | The Hope Six Demolition Project | 313k |
+| 2000+ | Massive Attack – Special Cases | Massive Attack – Special Cases (id 3092630) | 100th Window | 398k |
+| 2000+ | Massive Attack – Butterfly Caught | Massive Attack – Butterfly Caught (id 3092631) | 100th Window | 363k |
+| 2000+ | Massive Attack – Splitting the Atom | Massive Attack – Splitting The Atom (id 5317033) | Heligoland | 495k |
+| 2000+ | Portishead – Machine Gun | Portishead – Machine Gun (id 4967856) | Third | 459k |
+| 2000+ | Portishead – The Rip | Portishead – The Rip (id 4967852) | Third | 580k |
+| 2000+ | Iron Maiden – The Wicker Man | Iron Maiden – The Wicker Man (2015 Remaster) (id 585584932) | Brave New World (2015 Remaster) | 579k |
+| 2000+ | Iron Maiden – Brave New World | Iron Maiden – Brave New World (2015 Remaster) (id 585584952) | Brave New World (2015 Remaster) | 525k |
+| 2000+ | Iron Maiden – Wildest Dreams | Iron Maiden – Wildest Dreams (2015 Remaster) (id 585588542) | Dance of Death (2015 Remaster) | 338k |
+| 2000+ | Iron Maiden – Different World | Iron Maiden – Different World (2015 Remaster) (id 585864572) | A Matter of Life and Death (2015 Remaster) | 421k |
+| 2000+ | Iron Maiden – El Dorado | Iron Maiden – El Dorado (2015 Remaster) (id 585653922) | The Final Frontier (2015 Remaster) | 332k |
+| 2000+ | Metallica – I Disappear | Metallica – I Disappear (id 2114357) | I Disappear | 543k |
+| 2000+ | Metallica – All Nightmare Long | Metallica – All Nightmare Long (id 2114257) | Death Magnetic | 544k |
+| 2000+ | Metallica – Moth Into Flame | Metallica – Moth Into Flame (id 136332802) | Hardwired…To Self-Destruct (Deluxe) | 545k |
+| 2000+ | Metallica – Hardwired | Metallica – Hardwired (id 136332796) | Hardwired…To Self-Destruct (Deluxe) | 574k |
+| 2000+ | Metallica – Cyanide | Metallica – Cyanide (id 2114258) | Death Magnetic | 429k |
+| 2000+ | Slayer – Disciple | Slayer – Disciple (id 65690428) | God Hates Us All | 496k |
+| 2000+ | Slayer – Repentless | Slayer – Repentless (id 651520622) | Repentless | 527k |
+| 2000+ | Slayer – World Painted Blood | Slayer – World Painted Blood (id 76391265) | World Painted Blood | 442k |
+| 2000+ | System of a Down – Hypnotize | System of a Down – Hypnotize (id 561753) | Hypnotize | 786k |
+| 2000+ | System of a Down – Question! | System of a Down – Question! (id 559727) | Mezmerize | 703k |
+| 2000+ | System of a Down – Prison Song | System of a Down – Prison Song (id 15523769) | Toxicity | 716k |
+| 2000+ | System of a Down – Needles | System of a Down – Needles (id 15523770) | Toxicity | 655k |
+| 2000+ | System of a Down – Psycho | System of a Down – Psycho (id 15523796) | Toxicity | 670k |
+| 2000+ | System of a Down – Radio/Video | System of a Down – Radio/Video (id 559728) | Mezmerize | 788k |
+| 2000+ | KoЯn – Coming Undone | KoЯn – Coming Undone (id 1549660202) | See You On the Other Side | 758k |
+| 2000+ | KoЯn – Twisted Transistor | KoЯn – Twisted Transistor (id 1549660122) | See You On the Other Side | 698k |
+| 2000+ | KoЯn – Did My Time | KoЯn – Did My Time (id 82700690) | Take A Look In The Mirror | 643k |
+| 2000+ | KoЯn – Y'All Want a Single | KoЯn – Y'all Want a Single (id 82700702) | Take A Look In The Mirror | 704k |
+| 2000+ | KoЯn – Word Up! | KoЯn – Word Up! (id 15375876) | Greatest Hits, Vol. 1 | 779k |
+| 2000+ | KoЯn – Here to Stay | KoЯn – Here to Stay (id 15489767) | Untouchables | 670k |
+| 2000+ | Slipknot – Psychosocial | Slipknot – Psychosocial (id 1195560) | All Hope Is Gone | 837k |
+| 2000+ | Slipknot – Before I Forget | Slipknot – Before I Forget (id 3819914) | Vol. 3: The Subliminal Verses (Special Edition) | 797k |
+| 2000+ | Slipknot – Vermilion | Slipknot – Vermilion (id 3819912) | Vol. 3: The Subliminal Verses (Special Edition) | 653k |
+| 2000+ | Slipknot – Snuff | Slipknot – Snuff (id 1195567) | All Hope Is Gone | 805k |
+| 2000+ | Slipknot – The Devil in I | Slipknot – The Devil in I (id 87536143) | .5: The Gray Chapter | 557k |
+| 2000+ | Slipknot – My Plague | Slipknot – My Plague (id 14499429) | Iowa (10th Anniversary Edition) | 591k |
+| 2000+ | Slipknot – Dead Memories | Slipknot – Dead Memories (id 1195561) | All Hope Is Gone | 612k |
+| 2000+ | Slipknot – Sulfur | Slipknot – Sulfur (id 1195559) | All Hope Is Gone | 556k |
+| 2000+ | Slipknot – All Out Life | Slipknot – All Out Life (id 577855462) | All Out Life | 535k |
+| 2000+ | Rage Against the Machine – Renegades Of Funk | Rage Against the Machine – Renegades Of Funk (id 15217246) | Renegades | 615k |
+| 2000+ | Rage Against the Machine – How I Could Just Kill a Man | Rage Against the Machine – How I Could Just Kill a Man (id 15218379) | Renegades | 522k |
+| 2000+ | Linkin Park – Faint | Linkin Park – Faint (id 14628999) | Meteora | 941k |
+| 2000+ | Linkin Park – Crawling | Linkin Park – Crawling (id 676171) | Hybrid Theory (Bonus Edition) | 891k |
+| 2000+ | Linkin Park – Somewhere I Belong | Linkin Park – Somewhere I Belong (id 14628995) | Meteora | 921k |
+| 2000+ | Linkin Park – Bleed It Out | Linkin Park – Bleed It Out (id 676840) | Minutes to Midnight | 858k |
+| 2000+ | Linkin Park – Shadow of the Day | Linkin Park – Shadow of the Day (id 676844) | Minutes to Midnight | 862k |
+| 2000+ | Linkin Park – Given Up | Linkin Park – Given Up (id 676836) | Minutes to Midnight | 886k |
+| 2000+ | Linkin Park – Leave Out All the Rest | Linkin Park – Leave Out All The Rest (id 676838) | Minutes to Midnight | 807k |
+| 2000+ | Linkin Park – Iridescent | Linkin Park – Iridescent (id 7084416) | A Thousand Suns | 617k |
+| 2000+ | Linkin Park – Castle of Glass | Linkin Park – CASTLE OF GLASS (id 37734441) | LIVING THINGS | 807k |
+| 2000+ | Linkin Park – Waiting for the End | Linkin Park – Waiting for the End (id 7084412) | A Thousand Suns | 700k |
+| 2000+ | Linkin Park – Points of Authority | Linkin Park – Points of Authority (id 676168) | Hybrid Theory (Bonus Edition) | 709k |
+| 2000+ | Linkin Park – Runaway | Linkin Park – Runaway (id 676175) | Hybrid Theory (Bonus Edition) | 744k |
+| 2000+ | Linkin Park – From the Inside | Linkin Park – From the Inside (id 14629002) | Meteora | 774k |
+| 2000+ | Linkin Park – Lying from You | Linkin Park – Lying from You (id 14628996) | Meteora | 822k |
+| alternative | Radiohead – Karma Police | Radiohead – Karma Police (id 138539981) | OK Computer | 899k |
+| alternative | Radiohead – High and Dry | Radiohead – High and Dry (id 138544261) | The Bends | 776k |
+| alternative | Radiohead – Fake Plastic Trees | Radiohead – Fake Plastic Trees (id 138544263) | The Bends | 822k |
+| alternative | Radiohead – Street Spirit (Fade Out) | Radiohead – Street Spirit (Fade Out) (id 138544279) | The Bends | 770k |
+| alternative | Radiohead – Just | Radiohead – Just (id 138544269) | The Bends | 685k |
+| alternative | Radiohead – There There | Radiohead – There, There (id 138540291) | Hail To the Thief | 618k |
+| alternative | The Smashing Pumpkins – Tonight, Tonight | The Smashing Pumpkins – Tonight, Tonight (Remastered 2012) (id 62791734) | Mellon Collie And The Infinite Sadness (Deluxe Edition) | 693k |
+| alternative | The Smashing Pumpkins – Today | The Smashing Pumpkins – Today (2011 Remaster) (id 14738294) | Siamese Dream (2011 - Remaster) | 676k |
+| alternative | The Smashing Pumpkins – Disarm | The Smashing Pumpkins – Disarm (2011 Remaster) (id 14738297) | Siamese Dream (2011 - Remaster) | 640k |
+| alternative | The Smashing Pumpkins – Zero | The Smashing Pumpkins – Zero (Remastered 2012) (id 62791736) | Mellon Collie And The Infinite Sadness (Deluxe Edition) | 625k |
+| alternative | The Smashing Pumpkins – Cherub Rock | The Smashing Pumpkins – Cherub Rock (2011 Remaster) (id 14738292) | Siamese Dream (2011 - Remaster) | 589k |
+| alternative | The Smashing Pumpkins – Ava Adore | The Smashing Pumpkins – Ava Adore (id 84842023) | Adore (Super Deluxe) | 558k |
+| alternative | Pearl Jam – Daughter | Pearl Jam – Daughter (Remastered) (id 10273980) | Vs. | 696k |
+| alternative | Pearl Jam – Better Man | Pearl Jam – Better Man (id 10244863) | Vitalogy | 636k |
+| alternative | Pearl Jam – Black | Pearl Jam – Black (id 7675132) | Ten | 837k |
+| alternative | Pearl Jam – Even Flow | Pearl Jam – Even Flow (id 7675129) | Ten | 792k |
+| alternative | Soundgarden – Spoonman | Soundgarden – Spoonman (id 78690536) | Superunknown (Deluxe Edition) | 589k |
+| alternative | Soundgarden – Rusty Cage | Soundgarden – Rusty Cage (Remastered 2016) (id 136340400) | Badmotorfinger (25th Anniversary Remaster) | 486k |
+| alternative | Soundgarden – Fell On Black Days | Soundgarden – Fell On Black Days (id 7087587) | Telephantasm | 664k |
+| alternative | Soundgarden – Burden In My Hand | Soundgarden – Burden In My Hand (id 1124309) | Down On The Upside | 488k |
+| alternative | Alice in Chains – Rooster | Alice in Chains – Rooster (id 15178364) | Greatest Hits | 669k |
+| alternative | Alice in Chains – Them Bones | Alice in Chains – Them Bones (2022 Remaster) (id 15178296) | Dirt (2022 Remaster) | 627k |
+| alternative | Alice in Chains – Down in a Hole | Alice in Chains – Down In A Hole (2022 Remaster) (id 15178637) | Dirt (2022 Remaster) | 648k |
+| alternative | Alice in Chains – Nutshell | Alice in Chains – Nutshell (id 1038552) | Jar Of Flies | 745k |
+| alternative | R.E.M. – Losing My Religion | R.E.M. – Losing My Religion (id 136334560) | Out Of Time | 973k |
+| alternative | R.E.M. – Everybody Hurts | R.E.M. – Everybody Hurts (id 121921372) | Automatic For The People | 832k |
+| alternative | R.E.M. – Man On The Moon | R.E.M. – Man On The Moon (id 121921384) | Automatic For The People | 656k |
+| alternative | R.E.M. – Imitation Of Life | R.E.M. – Imitation Of Life (id 136341488) | Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011 | 625k |
+| alternative | R.E.M. – Nightswimming | R.E.M. – Nightswimming (id 121921386) | Automatic For The People | 539k |
+| alternative | R.E.M. – What's The Frequency, Kenneth? | R.E.M. – What’s The Frequency, Kenneth? (Remastered 2013) (id 788658422) | Monster (Remastered) | 535k |
+| alternative | Pixies – Debaser | Pixies – Debaser (id 945378) | Doolittle | 570k |
+| alternative | Pixies – Monkey Gone to Heaven | Pixies – Monkey Gone to Heaven (id 936906) | Death to the Pixies | 569k |
+| alternative | Pixies – Velouria | Pixies – Velouria (id 936902) | Death to the Pixies | 388k |
+| alternative | Pixies – Hey | Pixies – Hey (id 945411) | Doolittle | 687k |
+| alternative | Foo Fighters – All My Life | Foo Fighters – All My Life (id 4311594) | Greatest Hits | 697k |
+| alternative | Foo Fighters – Everlong | Foo Fighters – Everlong (id 4762041) | Greatest Hits | 853k |
+| alternative | Foo Fighters – Monkey Wrench | Foo Fighters – Monkey Wrench (id 4311601) | Greatest Hits | 591k |
+| alternative | Foo Fighters – My Hero | Foo Fighters – My Hero (id 4311598) | Greatest Hits | 713k |
+| alternative | Muse – Plug In Baby | Muse – Plug in Baby (id 13636688) | Origin of Symmetry | 832k |
+| alternative | Muse – Uprising | Muse – Uprising (id 4195713) | The Resistance | 943k |
+| alternative | Muse – Knights Of Cydonia | Muse – Knights of Cydonia (id 3590194) | Black Holes and Revelations | 784k |
+| alternative | Muse – Time Is Running Out | Muse – Time is Running Out (id 3590214) | Time Is Running Out | 837k |
+| alternative | Muse – Madness | Muse – Madness (id 60946207) | The 2nd Law | 802k |
+| alternative | Muse – Feeling Good | Muse – Feeling Good (id 3824093) | Feeling Good / Hyper Music | 795k |
+| alternative | Placebo – Pure Morning | Placebo – Pure Morning (id 1895560227) | Without You I'm Nothing | 716k |
+| alternative | Placebo – Every You Every Me | Placebo – Every You Every Me (id 1895560297) | Without You I'm Nothing | 809k |
+| alternative | Placebo – Special K | Placebo – Special K (id 1895381717) | Black Market Music | 651k |
+| alternative | Placebo – Meds | Placebo – Meds (id 1895402107) | Meds | 600k |
+| alternative | Placebo – Running Up That Hill | Placebo – Running Up That Hill (id 3642076) | Best Of The Bands | 648k |
+| alternative | Placebo – Nancy Boy | Placebo – Nancy Boy (id 1895558227) | Placebo | 551k |
+| alternative | Beck – Where It's At | Beck – Where It's At (Album Version W/ Intro) (id 1158915) | Odelay | 428k |
+| alternative | Beck – Devils Haircut | Beck – Devils Haircut (id 1158908) | Odelay | 422k |
+| alternative | Beck – E-Pro | Beck – E-Pro (id 2300683) | Guero | 446k |
+| alternative | Weezer – Buddy Holly | Weezer – Buddy Holly (id 2542117) | Weezer (Blue Album) | 640k |
+| alternative | Weezer – Say It Ain't So | Weezer – Say It Ain't So (Original Mix) (id 2542120) | Weezer (Blue Album) | 663k |
+| alternative | Weezer – Beverly Hills | Weezer – Beverly Hills (id 79779228) | Make Believe | 595k |
+| alternative | Weezer – Undone - The Sweater Song | Weezer – Undone - The Sweater Song (id 2542118) | Weezer (Blue Album) | 653k |
+| alternative | Green Day – Basket Case | Green Day – Basket Case (id 678044) | Dookie | 883k |
+| alternative | Green Day – Longview | Green Day – Longview (id 678038) | Dookie | 572k |
+| alternative | Green Day – Holiday | Green Day – Holiday (id 715954) | Holiday | 833k |
+| alternative | Green Day – Wake Me up When September Ends | Green Day – Wake Me up When September Ends (id 773430) | American Idiot (Deluxe) | 836k |
+| alternative | Green Day – Minority | Green Day – Minority (id 2657779) | Warning | 509k |
+| alternative | The Offspring – Self Esteem | The Offspring – Self Esteem (2008 Remaster) (id 378299601) | Smash (2008 Remaster) | 852k |
+| alternative | The Offspring – Gone Away | The Offspring – Gone Away (1997) (id 137234160) | Ixnay On The Hombre | 647k |
+| alternative | The Offspring – Want You Bad | The Offspring – Want You Bad (id 137234110) | Greatest Hits | 679k |
+| alternative | The Offspring – You're Gonna Go Far, Kid | The Offspring – You're Gonna Go Far, Kid (id 137234202) | Rise And Fall, Rage And Grace | 838k |
+| alternative | Kings of Leon – Use Somebody | Kings of Leon – Use Somebody (id 2924841) | Use Somebody | 826k |
+| alternative | Kings of Leon – Notion | Kings of Leon – Notion (id 15531175) | Only By The Night | 501k |
+| alternative | Kings of Leon – Pyro | Kings of Leon – Pyro (id 7330118) | Come Around Sundown (Expanded Edition) | 638k |
+| alternative | Kings of Leon – Closer | Kings of Leon – Closer (id 15531168) | Only By The Night | 660k |
+| alternative | The White Stripes – Fell in Love with a Girl | The White Stripes – Fell In Love With a Girl (id 1409714902) | White Blood Cells (Deluxe) | 615k |
+| alternative | The White Stripes – Icky Thump | The White Stripes – Icky Thump (id 1092292672) | Icky Thump | 592k |
+| alternative | The White Stripes – Blue Orchid | The White Stripes – Blue Orchid (id 1092293132) | Get Behind Me Satan | 633k |
+| alternative | Björk – Army of Me | Björk – Army Of Me (id 2629694162) | Post | 627k |
+| alternative | Björk – It's Oh So Quiet | Björk – It's Oh So Quiet (id 2629694192) | Post | 683k |
+| alternative | Björk – Human Behaviour | Björk – Human Behaviour (id 2629697122) | Greatest Hits | 505k |
+| alternative | Björk – Jóga | Björk – Jóga (id 2629693852) | Homogenic | 642k |
+| alternative | Björk – Hyperballad | Björk – Hyper-ballad (id 2629694172) | Post | 517k |
+| alternative | PJ Harvey – To Bring You My Love | PJ Harvey – To Bring You My Love (id 1169904) | To Bring You My Love | 493k |
+| alternative | PJ Harvey – This Is Love | PJ Harvey – This Is Love (id 1172886) | Stories From The City, Stories From The Sea | 530k |
+| alternative | PJ Harvey – Good Fortune | PJ Harvey – Good Fortune (id 1172878) | Stories From The City, Stories From The Sea | 506k |
+| alternative | PJ Harvey – 50ft Queenie | PJ Harvey – 50ft Queenie (id 1161116) | Rid Of Me | 361k |
+| alternative | PJ Harvey – Sheela-Na-Gig | PJ Harvey – Sheela-na-gig (id 620493072) | Dry | 332k |
+| alternative | Massive Attack – Teardrop | Massive Attack – Teardrop (id 3129748) | Mezzanine | 840k |
+| alternative | Massive Attack – Angel | Massive Attack – Angel (id 3129746) | Mezzanine | 844k |
+| alternative | Rage Against the Machine – Killing In The Name | Rage Against the Machine – Killing In The Name (id 62082829) | Rage Against The Machine - XX (20th Anniversary Special Edition) | 904k |
+| alternative | Rage Against the Machine – Bulls On Parade | Rage Against the Machine – Bulls On Parade (id 7675196) | Evil Empire | 701k |
+| alternative | Rage Against the Machine – Guerrilla Radio | Rage Against the Machine – Guerrilla Radio (id 15178643) | The Battle Of Los Angeles | 691k |
+| alternative | Rage Against the Machine – Sleep Now In the Fire | Rage Against the Machine – Sleep Now In the Fire (id 15176223) | The Battle Of Los Angeles | 619k |
+| alternative | Rage Against the Machine – Wake Up | Rage Against the Machine – Wake Up (id 15177271) | Rage Against The Machine | 732k |
+| alternative | Linkin Park – Faint | Linkin Park – Faint (id 14628999) | Meteora | 941k |
+| alternative | Linkin Park – Crawling | Linkin Park – Crawling (id 676171) | Hybrid Theory (Bonus Edition) | 891k |
+| alternative | Linkin Park – Somewhere I Belong | Linkin Park – Somewhere I Belong (id 14628995) | Meteora | 921k |
+| alternative | Linkin Park – Bleed It Out | Linkin Park – Bleed It Out (id 676840) | Minutes to Midnight | 858k |
+| indie | Radiohead – Karma Police | Radiohead – Karma Police (id 138539981) | OK Computer | 899k |
+| indie | Radiohead – Fake Plastic Trees | Radiohead – Fake Plastic Trees (id 138544263) | The Bends | 822k |
+| indie | Pixies – Debaser | Pixies – Debaser (id 945378) | Doolittle | 570k |
+| indie | Pixies – Here Comes Your Man | Pixies – Here Comes Your Man (id 945389) | Doolittle | 685k |
+| indie | The Strokes – Hard To Explain | The Strokes – Hard To Explain (id 958111) | Is This It | 672k |
+| indie | The Strokes – 12:51 | The Strokes – 12:51 (id 14880827) | Room On Fire | 602k |
+| indie | The Strokes – Juicebox | The Strokes – Juicebox (id 15529735) | First Impressions Of Earth | 549k |
+| indie | The Strokes – You Only Live Once | The Strokes – You Only Live Once (id 15529734) | First Impressions Of Earth | 454k |
+| indie | The Strokes – Last Nite | The Strokes – Last Nite (id 958109) | Is This It | 796k |
+| indie | Franz Ferdinand – Do You Want To | Franz Ferdinand – Do You Want To (id 4315297) | You Could Have It So Much Better | 634k |
+| indie | Franz Ferdinand – The Dark of the Matinée | Franz Ferdinand – The Dark Of The Matinée (id 4315685) | Franz Ferdinand | 641k |
+| indie | Franz Ferdinand – No You Girls | Franz Ferdinand – No You Girls (id 4315492) | Tonight | 644k |
+| indie | Franz Ferdinand – Ulysses | Franz Ferdinand – Ulysses (id 4315490) | Tonight | 515k |
+| indie | Franz Ferdinand – This Fire | Franz Ferdinand – This Fire (id 4315688) | Franz Ferdinand | 599k |
+| indie | Beck – Loser | Beck – Loser (id 422033092) | Mellow Gold | 734k |
+| indie | Beck – Where It's At | Beck – Where It's At (Album Version W/ Intro) (id 1158915) | Odelay | 428k |
+| indie | Weezer – Buddy Holly | Weezer – Buddy Holly (id 2542117) | Weezer (Blue Album) | 640k |
+| indie | Kings of Leon – Use Somebody | Kings of Leon – Use Somebody (id 2924841) | Use Somebody | 826k |
+| indie | Kings of Leon – Molly's Chambers | Kings of Leon – Molly's Chambers (id 552795632) | Youth And Young Manhood | 535k |
+| indie | The White Stripes – Seven Nation Army | The White Stripes – Seven Nation Army (id 1153182282) | The White Stripes Greatest Hits | 922k |
+| indie | The White Stripes – Fell in Love with a Girl | The White Stripes – Fell In Love With a Girl (id 1409714902) | White Blood Cells (Deluxe) | 615k |
+| indie | The White Stripes – Icky Thump | The White Stripes – Icky Thump (id 1092292672) | Icky Thump | 592k |
+| indie | The White Stripes – Blue Orchid | The White Stripes – Blue Orchid (id 1092293132) | Get Behind Me Satan | 633k |
+| indie | Interpol – Evil | Interpol – Evil (id 1108606082) | Antics (The Special Edition) | 617k |
+| indie | Interpol – Slow Hands | Interpol – Slow Hands (id 1108606322) | Antics | 461k |
+| indie | Interpol – The Heinrich Maneuver | Interpol – The Heinrich Maneuver (id 1912817417) | Our Love To Admire | 519k |
+| indie | Interpol – C'mere | Interpol – C'mere (id 1108606352) | Antics | 399k |
+| indie | Editors – Papillon | Editors – Papillon (id 4217719) | In This Light and on This Evening | 513k |
+| indie | Editors – Smokers Outside the Hospital Doors | Editors – Smokers Outside The Hospital Doors (id 3837640) | An End Has a Start | 408k |
+| indie | Editors – An End Has a Start | Editors – An End Has a Start (id 3837641) | An End Has a Start | 472k |
+| indie | Editors – Blood | Editors – Blood (id 3755948) | The Back Room | 294k |
+| indie | Björk – It's Oh So Quiet | Björk – It's Oh So Quiet (id 2629694192) | Post | 683k |
+| indie | Björk – Army of Me | Björk – Army Of Me (id 2629694162) | Post | 627k |
+| indie | PJ Harvey – Down By The Water | PJ Harvey – Down By The Water (id 1169910) | To Bring You My Love | 628k |
+| indie | PJ Harvey – This Is Love | PJ Harvey – This Is Love (id 1172886) | Stories From The City, Stories From The Sea | 530k |
+| rock | Radiohead – Karma Police | Radiohead – Karma Police (id 138539981) | OK Computer | 899k |
+| rock | Radiohead – High and Dry | Radiohead – High and Dry (id 138544261) | The Bends | 776k |
+| rock | The Smashing Pumpkins – Today | The Smashing Pumpkins – Today (2011 Remaster) (id 14738294) | Siamese Dream (2011 - Remaster) | 676k |
+| rock | The Smashing Pumpkins – Cherub Rock | The Smashing Pumpkins – Cherub Rock (2011 Remaster) (id 14738292) | Siamese Dream (2011 - Remaster) | 589k |
+| rock | The Smashing Pumpkins – Tonight, Tonight | The Smashing Pumpkins – Tonight, Tonight (Remastered 2012) (id 62791734) | Mellon Collie And The Infinite Sadness (Deluxe Edition) | 693k |
+| rock | Pearl Jam – Jeremy | Pearl Jam – Jeremy (id 7675133) | Ten | 751k |
+| rock | Pearl Jam – Black | Pearl Jam – Black (id 7675132) | Ten | 837k |
+| rock | Pearl Jam – Better Man | Pearl Jam – Better Man (id 10244863) | Vitalogy | 636k |
+| rock | Soundgarden – Spoonman | Soundgarden – Spoonman (id 78690536) | Superunknown (Deluxe Edition) | 589k |
+| rock | Soundgarden – Outshined | Soundgarden – Outshined (Remastered 2016) (id 136340402) | Badmotorfinger (25th Anniversary Remaster) | 553k |
+| rock | Soundgarden – Black Hole Sun | Soundgarden – Black Hole Sun (id 78631539) | Superunknown (Super Deluxe) | 870k |
+| rock | Alice in Chains – Rooster | Alice in Chains – Rooster (id 15178364) | Greatest Hits | 669k |
+| rock | Alice in Chains – Them Bones | Alice in Chains – Them Bones (2022 Remaster) (id 15178296) | Dirt (2022 Remaster) | 627k |
+| rock | Alice in Chains – Man in the Box | Alice in Chains – Man in the Box (id 15523335) | Facelift | 687k |
+| rock | R.E.M. – Everybody Hurts | R.E.M. – Everybody Hurts (id 121921372) | Automatic For The People | 832k |
+| rock | R.E.M. – Man On The Moon | R.E.M. – Man On The Moon (id 121921384) | Automatic For The People | 656k |
+| rock | R.E.M. – Imitation Of Life | R.E.M. – Imitation Of Life (id 136341488) | Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011 | 625k |
+| rock | Foo Fighters – All My Life | Foo Fighters – All My Life (id 4311594) | Greatest Hits | 697k |
+| rock | Foo Fighters – Monkey Wrench | Foo Fighters – Monkey Wrench (id 4311601) | Greatest Hits | 591k |
+| rock | Foo Fighters – My Hero | Foo Fighters – My Hero (id 4311598) | Greatest Hits | 713k |
+| rock | Muse – Uprising | Muse – Uprising (id 4195713) | The Resistance | 943k |
+| rock | Muse – Knights Of Cydonia | Muse – Knights of Cydonia (id 3590194) | Black Holes and Revelations | 784k |
+| rock | Muse – Plug In Baby | Muse – Plug in Baby (id 13636688) | Origin of Symmetry | 832k |
+| rock | Muse – Time Is Running Out | Muse – Time is Running Out (id 3590214) | Time Is Running Out | 837k |
+| rock | Placebo – Every You Every Me | Placebo – Every You Every Me (id 1895560297) | Without You I'm Nothing | 809k |
+| rock | Placebo – Special K | Placebo – Special K (id 1895381717) | Black Market Music | 651k |
+| rock | Placebo – Pure Morning | Placebo – Pure Morning (id 1895560227) | Without You I'm Nothing | 716k |
+| rock | Weezer – Buddy Holly | Weezer – Buddy Holly (id 2542117) | Weezer (Blue Album) | 640k |
+| rock | Weezer – Beverly Hills | Weezer – Beverly Hills (id 79779228) | Make Believe | 595k |
+| rock | Weezer – Say It Ain't So | Weezer – Say It Ain't So (Original Mix) (id 2542120) | Weezer (Blue Album) | 663k |
+| rock | Green Day – Basket Case | Green Day – Basket Case (id 678044) | Dookie | 883k |
+| rock | Green Day – Holiday | Green Day – Holiday (id 715954) | Holiday | 833k |
+| rock | Green Day – Longview | Green Day – Longview (id 678038) | Dookie | 572k |
+| rock | Green Day – Minority | Green Day – Minority (id 2657779) | Warning | 509k |
+| rock | The Offspring – Pretty Fly (For A White Guy) | The Offspring – Pretty Fly (For A White Guy) (id 137233982) | Americana | 861k |
+| rock | The Offspring – Gone Away | The Offspring – Gone Away (1997) (id 137234160) | Ixnay On The Hombre | 647k |
+| rock | The Offspring – Want You Bad | The Offspring – Want You Bad (id 137234110) | Greatest Hits | 679k |
+| rock | The Offspring – You're Gonna Go Far, Kid | The Offspring – You're Gonna Go Far, Kid (id 137234202) | Rise And Fall, Rage And Grace | 838k |
+| rock | Kings of Leon – Notion | Kings of Leon – Notion (id 15531175) | Only By The Night | 501k |
+| rock | Kings of Leon – Pyro | Kings of Leon – Pyro (id 7330118) | Come Around Sundown (Expanded Edition) | 638k |
+| rock | Kings of Leon – Closer | Kings of Leon – Closer (id 15531168) | Only By The Night | 660k |
+| rock | Kings of Leon – Radioactive | Kings of Leon – Radioactive (id 7330117) | Come Around Sundown (Expanded Edition) | 533k |
+| rock | The White Stripes – Fell in Love with a Girl | The White Stripes – Fell In Love With a Girl (id 1409714902) | White Blood Cells (Deluxe) | 615k |
+| rock | The White Stripes – Icky Thump | The White Stripes – Icky Thump (id 1092292672) | Icky Thump | 592k |
+| rock | The White Stripes – Blue Orchid | The White Stripes – Blue Orchid (id 1092293132) | Get Behind Me Satan | 633k |
+| rock | The White Stripes – The Hardest Button to Button | The White Stripes – The Hardest Button to Button (id 2210446317) | Elephant (Deluxe) | 636k |
+| rock | Iron Maiden – Fear of the Dark | Iron Maiden – Fear of the Dark (2015 Remaster) (id 585608872) | Fear of the Dark (2015 Remaster) | 774k |
+| rock | Iron Maiden – The Number of the Beast | Iron Maiden – The Number of the Beast (2015 Remaster) (id 585704632) | The Number of the Beast (2015 Remaster) | 667k |
+| rock | Iron Maiden – Aces High | Iron Maiden – Aces High (2015 Remaster) (id 585594592) | Powerslave (2015 Remaster) | 645k |
+| rock | Black Sabbath – Paranoid | Black Sabbath – Paranoid (Remastered 2009) (id 3788156052) | Paranoid | 862k |
+| rock | Black Sabbath – Iron Man | Black Sabbath – Iron Man (Remastered 2009) (id 3788156072) | Paranoid | 757k |
+| rock | Black Sabbath – War Pigs | Black Sabbath – War Pigs (Remastered 2009) (id 3788156042) | Paranoid | 752k |
+| rock | Judas Priest – Living After Midnight | Judas Priest – Living After Midnight (id 557641) | Metal Works '73-'93 | 542k |
+| rock | Motörhead – Ace of Spades | Motörhead – Ace of Spades (id 5169799) | The Ultimate Workout Collection: Blood Sweat And Tears | 672k |
+| rock | Motörhead – Overkill | Motörhead – Overkill (id 3771860642) | Overkill | 508k |
+| rock | Metallica – Nothing Else Matters | Metallica – Nothing Else Matters (Remastered 2021) (id 1483825282) | Metallica (Remastered 2021) | 949k |
+| rock | Metallica – One | Metallica – One (id 575867572) | …And Justice for All (Remastered) | 811k |
+| rock | Metallica – The Unforgiven | Metallica – The Unforgiven (Remastered 2021) (id 1483825242) | Metallica (Remastered 2021) | 850k |
+| rock | Metallica – Sad But True | Metallica – Sad But True (Remastered 2021) (id 1483825222) | Metallica (Remastered 2021) | 746k |
+| rock | Metallica – Whiskey In The Jar | Metallica – Whiskey In The Jar (id 2114570) | Garage Inc. | 731k |
+| rock | Metallica – Enter Sandman | Metallica – Enter Sandman (Remastered 2021) (id 1483825212) | Metallica (Remastered 2021) | 930k |
+| rock | System of a Down – Sugar | System of a Down – Sugar (id 70996746) | System Of A Down | 749k |
+| rock | System of a Down – Question! | System of a Down – Question! (id 559727) | Mezmerize | 703k |
+| rock | System of a Down – Hypnotize | System of a Down – Hypnotize (id 561753) | Hypnotize | 786k |
+| rock | Slipknot – Duality | Slipknot – Duality (id 3819908) | Vol. 3: The Subliminal Verses (Special Edition) | 870k |
+| rock | Slipknot – Psychosocial | Slipknot – Psychosocial (id 1195560) | All Hope Is Gone | 837k |
+| rock | Slipknot – Before I Forget | Slipknot – Before I Forget (id 3819914) | Vol. 3: The Subliminal Verses (Special Edition) | 797k |
+| rock | Rage Against the Machine – Bulls On Parade | Rage Against the Machine – Bulls On Parade (id 7675196) | Evil Empire | 701k |
+| rock | Rage Against the Machine – Guerrilla Radio | Rage Against the Machine – Guerrilla Radio (id 15178643) | The Battle Of Los Angeles | 691k |
+| rock | Rage Against the Machine – Sleep Now In the Fire | Rage Against the Machine – Sleep Now In the Fire (id 15176223) | The Battle Of Los Angeles | 619k |
+| rock | Linkin Park – Faint | Linkin Park – Faint (id 14628999) | Meteora | 941k |
+| rock | Linkin Park – Crawling | Linkin Park – Crawling (id 676171) | Hybrid Theory (Bonus Edition) | 891k |
+| rock | Linkin Park – Somewhere I Belong | Linkin Park – Somewhere I Belong (id 14628995) | Meteora | 921k |
+| rock | Linkin Park – Bleed It Out | Linkin Park – Bleed It Out (id 676840) | Minutes to Midnight | 858k |
+| rock | Linkin Park – Given Up | Linkin Park – Given Up (id 676836) | Minutes to Midnight | 886k |
+| classic rock | Pearl Jam – Jeremy | Pearl Jam – Jeremy (id 7675133) | Ten | 751k |
+| classic rock | Pearl Jam – Black | Pearl Jam – Black (id 7675132) | Ten | 837k |
+| classic rock | Alice in Chains – Rooster | Alice in Chains – Rooster (id 15178364) | Greatest Hits | 669k |
+| classic rock | R.E.M. – Everybody Hurts | R.E.M. – Everybody Hurts (id 121921372) | Automatic For The People | 832k |
+| classic rock | R.E.M. – Man On The Moon | R.E.M. – Man On The Moon (id 121921384) | Automatic For The People | 656k |
+| classic rock | Iron Maiden – The Trooper | Iron Maiden – The Trooper (1998 Remaster) (id 3155089) | Ed Hunter | 751k |
+| classic rock | Iron Maiden – Run to the Hills | Iron Maiden – Run to the Hills (1998 Remaster) (id 3158433) | Somewhere Back in Time (The Best of 1980 - 1989) | 723k |
+| classic rock | Iron Maiden – Fear of the Dark | Iron Maiden – Fear of the Dark (2015 Remaster) (id 585608872) | Fear of the Dark (2015 Remaster) | 774k |
+| classic rock | Iron Maiden – The Number of the Beast | Iron Maiden – The Number of the Beast (2015 Remaster) (id 585704632) | The Number of the Beast (2015 Remaster) | 667k |
+| classic rock | Black Sabbath – Paranoid | Black Sabbath – Paranoid (Remastered 2009) (id 3788156052) | Paranoid | 862k |
+| classic rock | Black Sabbath – Iron Man | Black Sabbath – Iron Man (Remastered 2009) (id 3788156072) | Paranoid | 757k |
+| classic rock | Black Sabbath – War Pigs | Black Sabbath – War Pigs (Remastered 2009) (id 3788156042) | Paranoid | 752k |
+| classic rock | Judas Priest – Breaking the Law | Judas Priest – Breaking the Law (id 557625) | Metal Works '73-'93 | 653k |
+| classic rock | Judas Priest – Living After Midnight | Judas Priest – Living After Midnight (id 557641) | Metal Works '73-'93 | 542k |
+| classic rock | Motörhead – Ace of Spades | Motörhead – Ace of Spades (id 5169799) | The Ultimate Workout Collection: Blood Sweat And Tears | 672k |
+| classic rock | Motörhead – Overkill | Motörhead – Overkill (id 3771860642) | Overkill | 508k |
+| classic rock | Metallica – Nothing Else Matters | Metallica – Nothing Else Matters (Remastered 2021) (id 1483825282) | Metallica (Remastered 2021) | 949k |
+| classic rock | Metallica – One | Metallica – One (id 575867572) | …And Justice for All (Remastered) | 811k |
+| classic rock | Metallica – The Unforgiven | Metallica – The Unforgiven (Remastered 2021) (id 1483825242) | Metallica (Remastered 2021) | 850k |
+| classic rock | Metallica – Sad But True | Metallica – Sad But True (Remastered 2021) (id 1483825222) | Metallica (Remastered 2021) | 746k |
+| classic rock | Metallica – Master Of Puppets | Metallica – Master Of Puppets (Remastered) (id 424562692) | Master Of Puppets (Deluxe Box Set / Remastered) | 781k |
+| heavy metal | Soundgarden – Rusty Cage | Soundgarden – Rusty Cage (Remastered 2016) (id 136340400) | Badmotorfinger (25th Anniversary Remaster) | 486k |
+| heavy metal | Soundgarden – Jesus Christ Pose | Soundgarden – Jesus Christ Pose (Remastered 2016) (id 136340406) | Badmotorfinger (25th Anniversary Remaster) | 417k |
+| heavy metal | Alice in Chains – Rooster | Alice in Chains – Rooster (id 15178364) | Greatest Hits | 669k |
+| heavy metal | Alice in Chains – Them Bones | Alice in Chains – Them Bones (2022 Remaster) (id 15178296) | Dirt (2022 Remaster) | 627k |
+| heavy metal | Alice in Chains – Man in the Box | Alice in Chains – Man in the Box (id 15523335) | Facelift | 687k |
+| heavy metal | Iron Maiden – Aces High | Iron Maiden – Aces High (2015 Remaster) (id 585594592) | Powerslave (2015 Remaster) | 645k |
+| heavy metal | Iron Maiden – 2 Minutes to Midnight | Iron Maiden – 2 Minutes to Midnight (2015 Remaster) (id 585594602) | Powerslave (2015 Remaster) | 642k |
+| heavy metal | Iron Maiden – Wasted Years | Iron Maiden – Wasted Years (2015 Remaster) (id 585864292) | Somewhere in Time (2015 Remaster) | 707k |
+| heavy metal | Iron Maiden – Can I Play with Madness | Iron Maiden – Can I Play with Madness (2015 Remaster) (id 585875352) | Seventh Son of a Seventh Son (2015 Remaster) | 555k |
+| heavy metal | Iron Maiden – The Evil That Men Do | Iron Maiden – The Evil That Men Do (2015 Remaster) (id 585875362) | Seventh Son of a Seventh Son (2015 Remaster) | 567k |
+| heavy metal | Iron Maiden – Powerslave | Iron Maiden – Powerslave (2015 Remaster) (id 585594652) | Powerslave (2015 Remaster) | 547k |
+| heavy metal | Iron Maiden – Phantom of the Opera | Iron Maiden – Phantom of the Opera (2015 Remaster) (id 585604472) | Iron Maiden (2015 Remaster) | 630k |
+| heavy metal | Iron Maiden – Iron Maiden | Iron Maiden – Iron Maiden (2015 Remaster) (id 585604512) | Iron Maiden (2015 Remaster) | 457k |
+| heavy metal | Iron Maiden – Be Quick or Be Dead | Iron Maiden – Be Quick or Be Dead (2015 Remaster) (id 585608762) | Fear of the Dark (2015 Remaster) | 549k |
+| heavy metal | Iron Maiden – The Wicker Man | Iron Maiden – The Wicker Man (2015 Remaster) (id 585584932) | Brave New World (2015 Remaster) | 579k |
+| heavy metal | Black Sabbath – Paranoid | Black Sabbath – Paranoid (Remastered 2009) (id 3788156052) | Paranoid | 862k |
+| heavy metal | Black Sabbath – Iron Man | Black Sabbath – Iron Man (Remastered 2009) (id 3788156072) | Paranoid | 757k |
+| heavy metal | Black Sabbath – War Pigs | Black Sabbath – War Pigs (Remastered 2009) (id 3788156042) | Paranoid | 752k |
+| heavy metal | Black Sabbath – N.I.B. | Black Sabbath – N.I.B. (Remastered 2009) (id 3783101552) | Black Sabbath | 618k |
+| heavy metal | Black Sabbath – Children of the Grave | Black Sabbath – Children of the Grave (Remastered 2009) (id 3783164482) | Master of Reality | 594k |
+| heavy metal | Black Sabbath – Heaven and Hell | Black Sabbath – Heaven and Hell (id 3783164742) | Heaven & Hell | 622k |
+| heavy metal | Black Sabbath – Neon Knights | Black Sabbath – Neon Knights (id 3807050942) | Heaven & Hell (Deluxe Edition) | 433k |
+| heavy metal | Black Sabbath – Sabbath Bloody Sabbath | Black Sabbath – Sabbath Bloody Sabbath (Remastered 2009) (id 3783100792) | Sabbath Bloody Sabbath | 489k |
+| heavy metal | Judas Priest – Breaking the Law | Judas Priest – Breaking the Law (id 557625) | Metal Works '73-'93 | 653k |
+| heavy metal | Judas Priest – Living After Midnight | Judas Priest – Living After Midnight (id 557641) | Metal Works '73-'93 | 542k |
+| heavy metal | Judas Priest – You've Got Another Thing Comin' | Judas Priest – You've Got Another Thing Comin' (id 870942) | Screaming For Vengeance | 546k |
+| heavy metal | Judas Priest – Turbo Lover | Judas Priest – Turbo Lover (Remastered) (id 141335425) | Turbo 30 (Remastered 30th Anniversary Deluxe Edition) | 524k |
+| heavy metal | Judas Priest – Hell Bent for Leather | Judas Priest – Hell Bent for Leather (id 867550) | Killing Machine | 341k |
+| heavy metal | Judas Priest – Metal Gods | Judas Priest – Metal Gods (id 860703) | British Steel | 409k |
+| heavy metal | Judas Priest – Freewheel Burning | Judas Priest – Freewheel Burning (id 870947) | Defenders Of The Faith | 375k |
+| heavy metal | Motörhead – Ace of Spades | Motörhead – Ace of Spades (id 5169799) | The Ultimate Workout Collection: Blood Sweat And Tears | 672k |
+| heavy metal | Motörhead – Overkill | Motörhead – Overkill (id 3771860642) | Overkill | 508k |
+| heavy metal | Motörhead – Killed by Death | Motörhead – Killed by Death (id 3783038562) | All the Aces | 507k |
+| heavy metal | Motörhead – Iron Fist | Motörhead – Iron Fist (id 3801681692) | Iron Fist | 355k |
+| heavy metal | Motörhead – Bomber | Motörhead – Bomber (id 3801681472) | Bomber | 346k |
+| heavy metal | Motörhead – Orgasmatron | Motörhead – Orgasmatron (id 3801318672) | Lawn Killers | 394k |
+| heavy metal | Motörhead – Motörhead | Motörhead – Motörhead (id 1733948227) | Motorhead | 357k |
+| heavy metal | Metallica – One | Metallica – One (id 575867572) | …And Justice for All (Remastered) | 811k |
+| heavy metal | Metallica – Nothing Else Matters | Metallica – Nothing Else Matters (Remastered 2021) (id 1483825282) | Metallica (Remastered 2021) | 949k |
+| heavy metal | Metallica – Sad But True | Metallica – Sad But True (Remastered 2021) (id 1483825222) | Metallica (Remastered 2021) | 746k |
+| heavy metal | Metallica – Enter Sandman | Metallica – Enter Sandman (Remastered 2021) (id 1483825212) | Metallica (Remastered 2021) | 930k |
+| heavy metal | Metallica – The Unforgiven | Metallica – The Unforgiven (Remastered 2021) (id 1483825242) | Metallica (Remastered 2021) | 850k |
+| heavy metal | Metallica – Fade To Black | Metallica – Fade To Black (Remastered) (id 136338506) | Ride The Lightning (Remastered) | 766k |
+| heavy metal | Metallica – Battery | Metallica – Battery (id 424565222) | Master Of Puppets (Remastered) | 646k |
+| heavy metal | Metallica – Creeping Death | Metallica – Creeping Death (Remastered) (id 136338512) | Ride The Lightning (Remastered) | 634k |
+| heavy metal | Metallica – Fuel | Metallica – Fuel (id 2114514) | Reload | 741k |
+| heavy metal | Metallica – Whiskey In The Jar | Metallica – Whiskey In The Jar (id 2114570) | Garage Inc. | 731k |
+| heavy metal | Slayer – Angel of Death | Slayer – Angel Of Death (id 65690440) | Reign In Blood (Expanded) | 610k |
+| heavy metal | Slayer – Seasons in the Abyss | Slayer – Seasons In The Abyss (id 65707342) | Seasons In The Abyss | 559k |
+| heavy metal | Slayer – War Ensemble | Slayer – War Ensemble (id 65707333) | Seasons In The Abyss | 494k |
+| heavy metal | Slayer – Dead Skin Mask | Slayer – Dead Skin Mask (id 65707337) | Seasons In The Abyss | 519k |
+| heavy metal | Slayer – Disciple | Slayer – Disciple (id 65690428) | God Hates Us All | 496k |
+| heavy metal | Slayer – Repentless | Slayer – Repentless (id 651520622) | Repentless | 527k |
+| heavy metal | Slayer – Mandatory Suicide | Slayer – Mandatory Suicide (Album Version) (id 65724651) | South Of Heaven | 469k |
+| heavy metal | Slayer – Postmortem | Slayer – Postmortem (id 65690448) | Reign In Blood (Expanded) | 486k |
+| heavy metal | Megadeth – Sweating Bullets | Megadeth – Sweating Bullets (Remastered 2004) (id 3089037) | Countdown To Extinction (Expanded Edition - Remastered) | 496k |
+| heavy metal | Megadeth – Tornado Of Souls | Megadeth – Tornado Of Souls (id 3339550) | Rust In Peace | 506k |
+| heavy metal | Megadeth – Trust | Megadeth – Trust (id 3121523) | Greatest Hits: Back To The Start | 500k |
+| heavy metal | Megadeth – Wake Up Dead | Megadeth – Wake Up Dead (2004 Remaster) (id 3088969) | Peace Sells...But Who's Buying? (Expanded Edition - Remastered) | 410k |
+| heavy metal | Megadeth – In My Darkest Hour | Megadeth – In My Darkest Hour (Remastered 2004) (id 3088946) | So Far, So Good...So What! (Expanded Edition - Remastered) | 415k |
+| heavy metal | System of a Down – Sugar | System of a Down – Sugar (id 70996746) | System Of A Down | 749k |
+| heavy metal | System of a Down – Question! | System of a Down – Question! (id 559727) | Mezmerize | 703k |
+| heavy metal | System of a Down – Hypnotize | System of a Down – Hypnotize (id 561753) | Hypnotize | 786k |
+| heavy metal | System of a Down – Prison Song | System of a Down – Prison Song (id 15523769) | Toxicity | 716k |
+| heavy metal | System of a Down – Chop Suey! | System of a Down – Chop Suey! (id 859699) | Chop Suey! | 940k |
+| heavy metal | System of a Down – B.Y.O.B. | System of a Down – B.Y.O.B. (id 559789) | Mezmerize | 863k |
+| heavy metal | KoЯn – Coming Undone | KoЯn – Coming Undone (id 1549660202) | See You On the Other Side | 758k |
+| heavy metal | KoЯn – Twisted Transistor | KoЯn – Twisted Transistor (id 1549660122) | See You On the Other Side | 698k |
+| heavy metal | KoЯn – Did My Time | KoЯn – Did My Time (id 82700690) | Take A Look In The Mirror | 643k |
+| heavy metal | KoЯn – Shoots and Ladders | KoЯn – Shoots and Ladders (id 13378876) | Korn | 601k |
+| heavy metal | KoЯn – A.D.I.D.A.S. | KoЯn – A.D.I.D.A.S. (id 95292468) | Life Is Peachy | 647k |
+| heavy metal | KoЯn – Word Up! | KoЯn – Word Up! (id 15375876) | Greatest Hits, Vol. 1 | 779k |
+| heavy metal | Slipknot – Before I Forget | Slipknot – Before I Forget (id 3819914) | Vol. 3: The Subliminal Verses (Special Edition) | 797k |
+| heavy metal | Slipknot – Snuff | Slipknot – Snuff (id 1195567) | All Hope Is Gone | 805k |
+| heavy metal | Slipknot – The Devil in I | Slipknot – The Devil in I (id 87536143) | .5: The Gray Chapter | 557k |
+| heavy metal | Slipknot – Vermilion | Slipknot – Vermilion (id 3819912) | Vol. 3: The Subliminal Verses (Special Edition) | 653k |
+| heavy metal | Slipknot – Spit It Out | Slipknot – Spit It Out (id 4197813) | Slipknot (10th Anniversary Edition) | 618k |
+| heavy metal | Slipknot – Surfacing | Slipknot – Surfacing (id 4197812) | Slipknot (10th Anniversary Edition) | 521k |
+| heavy metal | Rage Against the Machine – Guerrilla Radio | Rage Against the Machine – Guerrilla Radio (id 15178643) | The Battle Of Los Angeles | 691k |
+| heavy metal | Rage Against the Machine – Sleep Now In the Fire | Rage Against the Machine – Sleep Now In the Fire (id 15176223) | The Battle Of Los Angeles | 619k |
+| heavy metal | Rage Against the Machine – Bombtrack | Rage Against the Machine – Bombtrack (id 62082828) | Rage Against The Machine - XX (20th Anniversary Special Edition) | 669k |
+| heavy metal | Rage Against the Machine – Wake Up | Rage Against the Machine – Wake Up (id 15177271) | Rage Against The Machine | 732k |
+| heavy metal | Rage Against the Machine – Testify | Rage Against the Machine – Testify (id 15178447) | The Battle Of Los Angeles | 564k |
+| heavy metal | Linkin Park – Faint | Linkin Park – Faint (id 14628999) | Meteora | 941k |
+| heavy metal | Linkin Park – Crawling | Linkin Park – Crawling (id 676171) | Hybrid Theory (Bonus Edition) | 891k |
+| heavy metal | Linkin Park – Somewhere I Belong | Linkin Park – Somewhere I Belong (id 14628995) | Meteora | 921k |
+| heavy metal | Linkin Park – Bleed It Out | Linkin Park – Bleed It Out (id 676840) | Minutes to Midnight | 858k |
+| heavy metal | Linkin Park – Points of Authority | Linkin Park – Points of Authority (id 676168) | Hybrid Theory (Bonus Edition) | 709k |
+| heavy metal | Linkin Park – Given Up | Linkin Park – Given Up (id 676836) | Minutes to Midnight | 886k |
+| electronic | Björk – Hyperballad | Björk – Hyper-ballad (id 2629694172) | Post | 517k |
+| electronic | Björk – Big Time Sensuality | Björk – Big Time Sensuality (id 2629693232) | Debut | 507k |
+| electronic | Björk – Jóga | Björk – Jóga (id 2629693852) | Homogenic | 642k |
+| electronic | Massive Attack – Risingson | Massive Attack – Risingson (id 3129747) | Mezzanine | 607k |
+| electronic | Massive Attack – Inertia Creeps | Massive Attack – Inertia Creeps (id 3129749) | Mezzanine | 597k |
+| electronic | Massive Attack – Dissolved Girl | Massive Attack – Dissolved Girl (id 3129751) | Mezzanine | 633k |
+| electronic | Portishead – Only You | Portishead – Only You (id 984289) | Portishead | 582k |
+| electronic | Portishead – All Mine | Portishead – All Mine (id 984278) | Portishead | 546k |
+| electronic | Portishead – Machine Gun | Portishead – Machine Gun (id 4967856) | Third | 459k |
+| pop | Björk – It's Oh So Quiet | Björk – It's Oh So Quiet (id 2629694192) | Post | 683k |
+| pop | Linkin Park – Shadow of the Day | Linkin Park – Shadow of the Day (id 676844) | Minutes to Midnight | 862k |
+| für kenner | Radiohead – Pyramid Song | Radiohead – Pyramid Song (id 138540337) | Amnesiac | 687k |
+| für kenner | Radiohead – Reckoner | Radiohead – Reckoner (id 138546815) | In Rainbows | 752k |
+| für kenner | Radiohead – Nude | Radiohead – Nude (id 138546807) | In Rainbows | 770k |
+| für kenner | Radiohead – Idioteque | Radiohead – Idioteque (id 138547601) | Kid A | 611k |
+| für kenner | Radiohead – Daydreaming | Radiohead – Daydreaming (id 138540793) | A Moon Shaped Pool | 597k |
+| für kenner | Radiohead – Lucky | Radiohead – Lucky (id 138539991) | OK Computer | 646k |
+| für kenner | Radiohead – Exit Music (For a Film) | Radiohead – Exit Music (For A Film) (id 138539977) | OK Computer | 879k |
+| für kenner | Radiohead – Weird Fishes/Arpeggi | Radiohead – Weird Fishes / Arpeggi (id 138546809) | In Rainbows | 847k |
+| für kenner | Radiohead – The National Anthem | Radiohead – The National Anthem (id 138547591) | Kid A | 537k |
+| für kenner | Radiohead – How to Disappear Completely | Radiohead – How to Disappear Completely (id 138547593) | Kid A | 691k |
+| für kenner | The Smashing Pumpkins – Thirty-Three | The Smashing Pumpkins – Thirty-Three (Remastered 2012) (id 62738625) | Mellon Collie And The Infinite Sadness (Remastered) | 444k |
+| für kenner | The Smashing Pumpkins – Rocket | The Smashing Pumpkins – Rocket (2011 Remaster) (id 14738296) | Siamese Dream (2011 - Remaster) | 440k |
+| für kenner | The Smashing Pumpkins – Stand Inside Your Love | The Smashing Pumpkins – Stand Inside Your Love (id 7753715) | Machina / The Machines Of God | 454k |
+| für kenner | The Smashing Pumpkins – Perfect | The Smashing Pumpkins – Perfect (id 84842025) | Adore (Super Deluxe) | 531k |
+| für kenner | The Smashing Pumpkins – Muzzle | The Smashing Pumpkins – Muzzle (Remastered 2012) (id 62738620) | Mellon Collie And The Infinite Sadness (Remastered) | 427k |
+| für kenner | The Smashing Pumpkins – Drown | The Smashing Pumpkins – Drown (id 2826354742) | El Sonido De Los 90 | 429k |
+| für kenner | Pearl Jam – Elderly Woman Behind the Counter in a Small Town | Pearl Jam – Elderly Woman Behind the Counter in a Small Town (Remastered) (id 10273987) | Vs. | 502k |
+| für kenner | Pearl Jam – Corduroy | Pearl Jam – Corduroy (id 10244860) | Vitalogy | 482k |
+| für kenner | Pearl Jam – Yellow Ledbetter | Pearl Jam – Yellow Ledbetter (id 7675322) | Lost Dogs | 688k |
+| für kenner | Pearl Jam – Animal | Pearl Jam – Animal (Remastered) (id 10273979) | Vs. | 581k |
+| für kenner | Pearl Jam – Spin the Black Circle | Pearl Jam – Spin the Black Circle (id 10244854) | Vitalogy | 375k |
+| für kenner | Pearl Jam – Nothingman | Pearl Jam – Nothingman (id 10244857) | Vitalogy | 501k |
+| für kenner | Soundgarden – Pretty Noose | Soundgarden – Pretty Noose (id 1124303) | Down On The Upside | 423k |
+| für kenner | Soundgarden – Blow Up The Outside World | Soundgarden – Blow Up The Outside World (id 1124308) | Down On The Upside | 449k |
+| für kenner | Soundgarden – Jesus Christ Pose | Soundgarden – Jesus Christ Pose (Remastered 2016) (id 136340406) | Badmotorfinger (25th Anniversary Remaster) | 417k |
+| für kenner | Soundgarden – Hunted Down | Soundgarden – Hunted Down (id 584262122) | Chris Cornell (Deluxe Edition) | 337k |
+| für kenner | Alice in Chains – Angry Chair | Alice in Chains – Angry Chair (2022 Remaster) (id 15178188) | Dirt (2022 Remaster) | 433k |
+| für kenner | Alice in Chains – Heaven Beside You | Alice in Chains – Heaven Beside You (id 70857285) | Alice In Chains | 521k |
+| für kenner | Alice in Chains – Got Me Wrong | Alice in Chains – Got Me Wrong (id 73745403) | Sap | 378k |
+| für kenner | Alice in Chains – Sea of Sorrow | Alice in Chains – Sea Of Sorrow (id 15523336) | Facelift | 403k |
+| für kenner | Alice in Chains – Again | Alice in Chains – Again (id 70857287) | Alice In Chains | 367k |
+| für kenner | Pixies – Hey | Pixies – Hey (id 945411) | Doolittle | 687k |
+| für kenner | Pixies – Caribou | Pixies – Caribou (id 936887) | Death to the Pixies | 423k |
+| für kenner | Pixies – Dig for Fire | Pixies – Dig for Fire (Albini Version) (id 4344685152) | Go Man Go / Dig for Fire (Albini Version) | 371k |
+| für kenner | Pixies – Velouria | Pixies – Velouria (id 936902) | Death to the Pixies | 388k |
+| für kenner | Pixies – Alec Eiffel | Pixies – Alec Eiffel (id 654310962) | Trompe le Monde | 409k |
+| für kenner | Pixies – Planet of Sound | Pixies – Planet of Sound (id 654310952) | Trompe le Monde | 308k |
+| für kenner | Pixies – Bone Machine | Pixies – Bone Machine (2007 Remaster) (id 105292076) | Surfer Rosa (2007 Remaster) | 452k |
+| für kenner | Pixies – Cactus | Pixies – Cactus (2007 Remaster) (id 105292090) | Surfer Rosa (2007 Remaster) | 410k |
+| für kenner | Foo Fighters – Big Me | Foo Fighters – Big Me (id 4311602) | Greatest Hits | 557k |
+| für kenner | Foo Fighters – Breakout | Foo Fighters – Breakout (id 4311603) | Greatest Hits | 579k |
+| für kenner | Foo Fighters – Generator | Foo Fighters – Generator (id 15479809) | There Is Nothing Left To Lose | 479k |
+| für kenner | Foo Fighters – Aurora | Foo Fighters – Aurora (id 15479811) | There Is Nothing Left To Lose | 448k |
+| für kenner | Foo Fighters – Stacked Actors | Foo Fighters – Stacked Actors (id 15479796) | There Is Nothing Left To Lose | 436k |
+| für kenner | Muse – Bliss | Muse – Bliss (id 13636685) | Origin of Symmetry | 704k |
+| für kenner | Muse – Unintended | Muse – Unintended (id 3824109) | Unintended | 757k |
+| für kenner | Muse – New Born | Muse – New Born (id 13636684) | Origin of Symmetry | 772k |
+| für kenner | Muse – Butterflies and Hurricanes | Muse – Butterflies and Hurricanes (id 3590220) | Butterflies and Hurricanes | 293k |
+| für kenner | Muse – Stockholm Syndrome | Muse – Stockholm Syndrome (id 2537712291) | Absolution | 665k |
+| für kenner | Muse – Invincible | Muse – Invincible (id 3590189) | Black Holes and Revelations | 575k |
+| für kenner | Placebo – Without You I'm Nothing | Placebo – Without You I'm Nothing (id 1895560267) | Without You I'm Nothing | 600k |
+| für kenner | Placebo – Taste in Men | Placebo – Taste in Men (id 1895381697) | Black Market Music | 457k |
+| für kenner | Placebo – Twenty Years | Placebo – Twenty Years (id 1893776417) | Twenty Years | 564k |
+| für kenner | Placebo – Protège-Moi | Placebo – Protège Moi (id 1893769137) | Sleeping With Ghosts: B-Sides | 520k |
+| für kenner | Placebo – Slave to the Wage | Placebo – Slave to the Wage (id 1895381767) | Black Market Music | 452k |
+| für kenner | Placebo – Song to Say Goodbye | Placebo – Song to Say Goodbye (id 1895402227) | Meds | 685k |
+| für kenner | The Strokes – Is This It | The Strokes – Is This It (id 958106) | Is This It | 622k |
+| für kenner | The Strokes – The Modern Age | The Strokes – The Modern Age (id 957756) | Is This It | 604k |
+| für kenner | The Strokes – Barely Legal | The Strokes – Barely Legal (id 958108) | Is This It | 565k |
+| für kenner | The Strokes – Heart in a Cage | The Strokes – Heart In a Cage (id 15529736) | First Impressions Of Earth | 670k |
+| für kenner | The Strokes – What Ever Happened? | The Strokes – What Ever Happened? (id 14880826) | Room On Fire | 598k |
+| für kenner | Franz Ferdinand – Michael | Franz Ferdinand – Michael (id 4315690) | Franz Ferdinand | 466k |
+| für kenner | Franz Ferdinand – Walk Away | Franz Ferdinand – Walk Away (id 4315299) | You Could Have It So Much Better | 563k |
+| für kenner | Franz Ferdinand – Eleanor Put Your Boots On | Franz Ferdinand – Eleanor Put Your Boots On (id 4315302) | You Could Have It So Much Better | 360k |
+| für kenner | Franz Ferdinand – Jacqueline | Franz Ferdinand – Jacqueline (id 4315682) | Franz Ferdinand | 512k |
+| für kenner | Franz Ferdinand – Right Action | Franz Ferdinand – Right Action (id 69828692) | Right Thoughts, Right Words, Right Action | 365k |
+| für kenner | Franz Ferdinand – Lucid Dreams | Franz Ferdinand – Lucid Dreams (id 4315499) | Tonight | 346k |
+| für kenner | Beck – Jack-Ass | Beck – Jack-Ass (id 1158914) | Odelay | 262k |
+| für kenner | Beck – The New Pollution | Beck – The New Pollution (id 971422862) | Odelay | 259k |
+| für kenner | Beck – Sexx Laws | Beck – Sexx Laws (id 102654684) | Midnite Vultures | 487k |
+| für kenner | Beck – Lost Cause | Beck – Lost Cause (id 916537) | Sea Change | 462k |
+| für kenner | Beck – Debra | Beck – Debra (id 102654708) | Midnite Vultures | 422k |
+| für kenner | Beck – Nobody's Fault but My Own | Beck – Nobody's Fault But My Own (id 916763) | Mutations | 271k |
+| für kenner | Weezer – El Scorcho | Weezer – El Scorcho (id 2960598) | Pinkerton | 406k |
+| für kenner | Weezer – The Good Life | Weezer – The Good Life (id 2960597) | Pinkerton | 405k |
+| für kenner | Weezer – Perfect Situation | Weezer – Perfect Situation (id 79779230) | Make Believe | 400k |
+| für kenner | Weezer – Pork and Beans | Weezer – Pork And Beans (id 914636) | Weezer (Red Album International Version) | 493k |
+| für kenner | Weezer – Only in Dreams | Weezer – Only In Dreams (id 2542123) | Weezer (Blue Album) | 477k |
+| für kenner | Weezer – Across the Sea | Weezer – Across The Sea (id 2960596) | Pinkerton | 595k |
+| für kenner | Green Day – Hitchin' a Ride | Green Day – Hitchin' a Ride (id 778346) | Nimrod | 517k |
+| für kenner | Green Day – Geek Stink Breath | Green Day – Geek Stink Breath (id 3599691) | Insomniac | 367k |
+| für kenner | Green Day – Nice Guys Finish Last | Green Day – Nice Guys Finish Last (id 778343) | Nimrod | 449k |
+| für kenner | Green Day – Warning | Green Day – Warning (id 2657769) | Warning | 500k |
+| für kenner | Green Day – She | Green Day – She (id 678045) | Dookie | 610k |
+| für kenner | Green Day – Welcome to Paradise | Green Day – Welcome to Paradise (id 678040) | Dookie | 633k |
+| für kenner | Green Day – Jesus of Suburbia | Green Day – Jesus of Suburbia (id 773379) | American Idiot (Deluxe) | 665k |
+| für kenner | The Offspring – All I Want | The Offspring – All I Want (id 137234166) | Ixnay On The Hombre | 587k |
+| für kenner | The Offspring – Gotta Get Away | The Offspring – Gotta Get Away (2008 Remaster) (id 378299561) | Smash (2008 Remaster) | 636k |
+| für kenner | The Offspring – Hit That | The Offspring – Hit That (id 137204110) | Splinter | 711k |
+| für kenner | The Offspring – Hammerhead | The Offspring – Hammerhead (id 137234206) | Rise And Fall, Rage And Grace | 473k |
+| für kenner | The Offspring – Defy You | The Offspring – Defy You (id 137234114) | Greatest Hits | 434k |
+| für kenner | The Offspring – Million Miles Away | The Offspring – Million Miles Away (id 137234044) | Conspiracy Of One | 583k |
+| für kenner | Kings of Leon – Four Kicks | Kings of Leon – Four Kicks (id 769466292) | Aha Shake Heartbreak | 272k |
+| für kenner | Kings of Leon – Fans | Kings of Leon – Fans (id 555263692) | Because Of The Times | 490k |
+| für kenner | Kings of Leon – Crawl | Kings of Leon – Crawl (id 15531169) | Only By The Night | 423k |
+| für kenner | Kings of Leon – Supersoaker | Kings of Leon – Supersoaker (id 70584818) | Mechanical Bull (Expanded Edition) | 557k |
+| für kenner | Kings of Leon – Waste a Moment | Kings of Leon – Waste A Moment (id 134024948) | WALLS | 630k |
+| für kenner | Kings of Leon – Charmer | Kings of Leon – Charmer (id 555263622) | Because Of The Times | 351k |
+| für kenner | The White Stripes – Dead Leaves and the Dirty Ground | The White Stripes – Dead Leaves and the Dirty Ground (id 1092292972) | White Blood Cells | 440k |
+| für kenner | The White Stripes – My Doorbell | The White Stripes – My Doorbell (id 1153182262) | The White Stripes Greatest Hits | 448k |
+| für kenner | The White Stripes – We're Going to Be Friends | The White Stripes – We're Going to Be Friends (id 1092293052) | White Blood Cells | 527k |
+| für kenner | The White Stripes – Hotel Yorba | The White Stripes – Hotel Yorba (id 1092292982) | White Blood Cells | 430k |
+| für kenner | The White Stripes – Ball and Biscuit | The White Stripes – Ball and Biscuit (id 1092293402) | Elephant | 536k |
+| für kenner | The White Stripes – I Just Don't Know What to Do with Myself | The White Stripes – I Just Don't Know What to Do With Myself (id 1164723022) | I Just Don't Know What To Do With Myself | 534k |
+| für kenner | Interpol – NYC | Interpol – NYC (id 1108605982) | Turn On The Bright Lights | 450k |
+| für kenner | Interpol – PDA | Interpol – PDA (id 1108605992) | Turn On The Bright Lights | 456k |
+| für kenner | Interpol – Untitled | Interpol – Untitled (id 1108605962) | Turn On The Bright Lights | 554k |
+| für kenner | Interpol – Rest My Chemistry | Interpol – Rest My Chemistry (id 1912817457) | Our Love To Admire | 552k |
+| für kenner | Interpol – Narc | Interpol – Narc (id 1108606092) | Antics (The Special Edition) | 378k |
+| für kenner | Interpol – Pioneer to the Falls | Interpol – Pioneer To The Falls (id 1912817387) | Our Love To Admire | 539k |
+| für kenner | Editors – Bullets | Editors – Bullets (id 494470292) | The Back Room | 211k |
+| für kenner | Editors – All Sparks | Editors – All Sparks (id 3755950) | The Back Room | 300k |
+| für kenner | Editors – The Racing Rats | Editors – The Racing Rats (id 3837645) | An End Has a Start | 472k |
+| für kenner | Editors – Ocean of Night | Editors – Ocean of Night (id 108539904) | In Dream (Deluxe Version) | 382k |
+| für kenner | Editors – Bricks and Mortar | Editors – Bricks and Mortar (id 516231872) | In This Light And On This Evening | 251k |
+| für kenner | Björk – Isobel | Björk – Isobel (id 2629694222) | Post | 456k |
+| für kenner | Björk – Bachelorette | Björk – Bachelorette (id 2629697142) | Greatest Hits | 645k |
+| für kenner | Björk – Pagan Poetry | Björk – Pagan Poetry (id 2629696702) | Vespertine | 499k |
+| für kenner | Björk – Hidden Place | Björk – Hidden Place (id 2629696662) | Vespertine | 488k |
+| für kenner | Björk – Cosmogony | Björk – Cosmogony (id 2333200905) | Biophilia (Deluxe Edition) | 249k |
+| für kenner | Björk – Venus as a Boy | Björk – Venus As A Boy (id 2629693202) | Debut | 624k |
+| für kenner | Björk – All Is Full of Love | Björk – All Is Full Of Love (Video Edit) (id 2680203912) | All Is Full Of Love | 568k |
+| für kenner | PJ Harvey – Rid of Me | PJ Harvey – Rid Of Me (id 1161109) | Rid Of Me | 376k |
+| für kenner | PJ Harvey – C'mon Billy | PJ Harvey – C'mon Billy (id 1169907) | To Bring You My Love | 439k |
+| für kenner | PJ Harvey – The Wheel | PJ Harvey – The Wheel (id 122885578) | The Hope Six Demolition Project | 313k |
+| für kenner | PJ Harvey – Let England Shake | PJ Harvey – Let England Shake (id 8141451) | Let England Shake | 396k |
+| für kenner | PJ Harvey – The Words That Maketh Murder | PJ Harvey – The Words That Maketh Murder (id 8141454) | Let England Shake | 381k |
+| für kenner | PJ Harvey – Dress | PJ Harvey – Dress (id 620493042) | Dry | 390k |
+| für kenner | Massive Attack – Hymn of the Big Wheel | Massive Attack – Hymn Of The Big Wheel (Remastered 2012) (id 61381710) | Blue Lines (2012 Mix/Master) | 441k |
+| für kenner | Massive Attack – Special Cases | Massive Attack – Special Cases (id 3092630) | 100th Window | 398k |
+| für kenner | Massive Attack – Butterfly Caught | Massive Attack – Butterfly Caught (id 3092631) | 100th Window | 363k |
+| für kenner | Massive Attack – Splitting the Atom | Massive Attack – Splitting The Atom (id 5317033) | Heligoland | 495k |
+| für kenner | Massive Attack – Dissolved Girl | Massive Attack – Dissolved Girl (id 3129751) | Mezzanine | 633k |
+| für kenner | Massive Attack – Group Four | Massive Attack – Group Four (id 3129755) | Mezzanine | 494k |
+| für kenner | Portishead – Cowboys | Portishead – Cowboys (id 984277) | Portishead | 452k |
+| für kenner | Portishead – Biscuit | Portishead – Biscuit (id 982676) | Dummy | 522k |
+| für kenner | Portishead – It Could Be Sweet | Portishead – It Could Be Sweet (id 982654) | Dummy | 562k |
+| für kenner | Portishead – The Rip | Portishead – The Rip (id 4967852) | Third | 580k |
+| für kenner | Portishead – Machine Gun | Portishead – Machine Gun (id 4967856) | Third | 459k |
+| für kenner | Portishead – Over | Portishead – Over (id 984283) | Portishead | 431k |
+| für kenner | Portishead – Undenied | Portishead – Undenied (id 984280) | Portishead | 468k |
+| für kenner | Iron Maiden – Afraid to Shoot Strangers | Iron Maiden – Afraid to Shoot Strangers (2015 Remaster) (id 585608782) | Fear of the Dark (2015 Remaster) | 583k |
+| für kenner | Iron Maiden – Stranger in a Strange Land | Iron Maiden – Stranger in a Strange Land (2015 Remaster) (id 585864342) | Somewhere in Time (2015 Remaster) | 504k |
+| für kenner | Iron Maiden – Flight of Icarus | Iron Maiden – Flight of Icarus (2015 Remaster) (id 585704522) | Piece of Mind (2015 Remaster) | 550k |
+| für kenner | Iron Maiden – Wildest Dreams | Iron Maiden – Wildest Dreams (2015 Remaster) (id 585588542) | Dance of Death (2015 Remaster) | 338k |
+| für kenner | Iron Maiden – Different World | Iron Maiden – Different World (2015 Remaster) (id 585864572) | A Matter of Life and Death (2015 Remaster) | 421k |
+| für kenner | Iron Maiden – Man on the Edge | Iron Maiden – Man on the Edge (2015 Remaster) (id 585629572) | The X Factor (2015 Remaster) | 395k |
+| für kenner | Black Sabbath – Sweet Leaf | Black Sabbath – Sweet Leaf (Remastered 2009) (id 3783164452) | Master of Reality | 512k |
+| für kenner | Black Sabbath – Into the Void | Black Sabbath – Into the Void (Remastered 2009) (id 3783164542) | Master of Reality | 521k |
+| für kenner | Black Sabbath – Snowblind | Black Sabbath – Snowblind (Remastered 2009) (id 3785899302) | Vol. 4 | 490k |
+| für kenner | Black Sabbath – Fairies Wear Boots | Black Sabbath – Fairies Wear Boots (Remastered 2009) (id 3788156112) | Paranoid | 472k |
+| für kenner | Black Sabbath – Hole in the Sky | Black Sabbath – Hole in the Sky (Remastered 2009) (id 3783164242) | Sabotage | 400k |
+| für kenner | Black Sabbath – Symptom of the Universe | Black Sabbath – Symptom of the Universe (Remastered 2009) (id 3783164262) | Sabotage | 456k |
+| für kenner | Judas Priest – Victim of Changes | Judas Priest – Victim of Changes (id 3151670491) | Sad Wings of Destiny | 291k |
+| für kenner | Judas Priest – Exciter | Judas Priest – Exciter (id 863123) | Stained Class | 296k |
+| für kenner | Judas Priest – Night Crawler | Judas Priest – Night Crawler (id 864766) | Painkiller | 478k |
+| für kenner | Judas Priest – Sinner | Judas Priest – Sinner (id 858998) | Sin After Sin | 288k |
+| für kenner | Judas Priest – Heading Out to the Highway | Judas Priest – Heading Out to the Highway (id 860187) | Point Of Entry | 332k |
+| für kenner | Motörhead – (We Are) The Road Crew | Motörhead – (We Are) The Road Crew (id 3806124542) | Ace of Spades | 320k |
+| für kenner | Motörhead – No Class | Motörhead – No Class (id 3771860692) | Overkill | 317k |
+| für kenner | Motörhead – Iron Fist | Motörhead – Iron Fist (id 3801681692) | Iron Fist | 355k |
+| für kenner | Motörhead – 1916 | Motörhead – 1916 (Album Version) (id 1065124) | 1916 | 368k |
+| für kenner | Motörhead – Going to Brazil | Motörhead – Going To Brazil (Album Version) (id 1065116) | 1916 | 406k |
+| für kenner | Motörhead – Eat the Rich | Motörhead – Eat the Rich (id 3786463902) | The 80s Hits | 318k |
+| für kenner | Metallica – Harvester Of Sorrow | Metallica – Harvester of Sorrow (id 575867592) | …And Justice for All (Remastered) | 546k |
+| für kenner | Metallica – Welcome Home (Sanitarium) | Metallica – Welcome Home (Sanitarium) (id 424565252) | Master Of Puppets (Remastered) | 635k |
+| für kenner | Metallica – Ride The Lightning | Metallica – Ride The Lightning (Remastered) (id 136338502) | Ride The Lightning (Remastered) | 623k |
+| für kenner | Metallica – Fight Fire With Fire | Metallica – Fight Fire With Fire (Remastered) (id 136338498) | Ride The Lightning (Remastered) | 552k |
+| für kenner | Metallica – King Nothing | Metallica – King Nothing (Remastered) (id 3407660541) | Load (Remastered Deluxe Box Set) | 472k |
+| für kenner | Metallica – Hero Of The Day | Metallica – Hero of the Day (Remastered) (id 3354176721) | Hero of the Day (Remastered) | 532k |
+| für kenner | Metallica – The Unforgiven II | Metallica – The Unforgiven II (id 2114517) | Reload | 687k |
+| für kenner | Metallica – Cyanide | Metallica – Cyanide (id 2114258) | Death Magnetic | 429k |
+| für kenner | Metallica – Moth Into Flame | Metallica – Moth Into Flame (id 136332802) | Hardwired…To Self-Destruct (Deluxe) | 545k |
+| für kenner | Metallica – Hardwired | Metallica – Hardwired (id 136332796) | Hardwired…To Self-Destruct (Deluxe) | 574k |
+| für kenner | Metallica – All Nightmare Long | Metallica – All Nightmare Long (id 2114257) | Death Magnetic | 544k |
+| für kenner | Metallica – Turn The Page | Metallica – Turn The Page (id 2114565) | Garage Inc. | 648k |
+| für kenner | Slayer – Hell Awaits | Slayer – Hell Awaits (id 88909399) | Hell Awaits | 435k |
+| für kenner | Slayer – Black Magic | Slayer – Black Magic (id 88951447) | Show No Mercy | 449k |
+| für kenner | Slayer – World Painted Blood | Slayer – World Painted Blood (id 76391265) | World Painted Blood | 442k |
+| für kenner | Slayer – Eyes of the Insane | Slayer – Eyes Of The Insane (Album Version) (id 76391258) | Christ Illusion | 277k |
+| für kenner | Slayer – Chemical Warfare | Slayer – Chemical Warfare (id 1537305662) | Haunting the Chapel | 332k |
+| für kenner | Slayer – Jesus Saves | Slayer – Jesus Saves (id 65690444) | Reign In Blood (Expanded) | 457k |
+| für kenner | Megadeth – Train Of Consequences | Megadeth – Train Of Consequences (Remastered 2004) (id 3088982) | Youthanasia (Expanded Edition - Remastered) | 391k |
+| für kenner | Megadeth – Skin O' My Teeth | Megadeth – Skin O' My Teeth (2004 Remastered) (id 3089033) | Countdown To Extinction (Expanded Edition - Remastered) | 411k |
+| für kenner | Megadeth – Angry Again | Megadeth – Angry Again (id 3121521) | Greatest Hits: Back To The Start | 512k |
+| für kenner | Megadeth – Rattlehead | Megadeth – Rattlehead (id 13235054) | Killing Is My Business...And Business Is Good! | 256k |
+| für kenner | Megadeth – Mechanix | Megadeth – Mechanix (id 13235055) | Killing Is My Business...And Business Is Good! | 363k |
+| für kenner | System of a Down – Spiders | System of a Down – Spiders (id 70996748) | System Of A Down | 736k |
+| für kenner | System of a Down – Needles | System of a Down – Needles (id 15523770) | Toxicity | 655k |
+| für kenner | System of a Down – Psycho | System of a Down – Psycho (id 15523796) | Toxicity | 670k |
+| für kenner | System of a Down – Radio/Video | System of a Down – Radio/Video (id 559728) | Mezmerize | 788k |
+| für kenner | System of a Down – Cigaro | System of a Down – Cigaro (id 559788) | Mezmerize | 671k |
+| für kenner | System of a Down – Forest | System of a Down – Forest (id 15523788) | Toxicity | 704k |
+| für kenner | System of a Down – ATWA | System of a Down – ATWA (id 15523790) | Toxicity | 790k |
+| für kenner | KoЯn – Shoots and Ladders | KoЯn – Shoots and Ladders (id 13378876) | Korn | 601k |
+| für kenner | KoЯn – A.D.I.D.A.S. | KoЯn – A.D.I.D.A.S. (id 95292468) | Life Is Peachy | 647k |
+| für kenner | KoЯn – Thoughtless | KoЯn – Thoughtless (id 15489776) | Untouchables | 589k |
+| für kenner | KoЯn – Y'All Want a Single | KoЯn – Y'all Want a Single (id 82700702) | Take A Look In The Mirror | 704k |
+| für kenner | KoЯn – Clown | KoЯn – Clown (id 13378873) | Korn | 507k |
+| für kenner | KoЯn – Dead Bodies Everywhere | KoЯn – Dead Bodies Everywhere (id 134523758) | Follow The Leader | 517k |
+| für kenner | Slipknot – Surfacing | Slipknot – Surfacing (id 4197812) | Slipknot (10th Anniversary Edition) | 521k |
+| für kenner | Slipknot – My Plague | Slipknot – My Plague (id 14499429) | Iowa (10th Anniversary Edition) | 591k |
+| für kenner | Slipknot – Dead Memories | Slipknot – Dead Memories (id 1195561) | All Hope Is Gone | 612k |
+| für kenner | Slipknot – Sulfur | Slipknot – Sulfur (id 1195559) | All Hope Is Gone | 556k |
+| für kenner | Slipknot – All Out Life | Slipknot – All Out Life (id 577855462) | All Out Life | 535k |
+| für kenner | Slipknot – People = Shit | Slipknot – People = Shit (id 14499427) | Iowa (10th Anniversary Edition) | 648k |
+| für kenner | Rage Against the Machine – Freedom | Rage Against the Machine – Freedom (id 15176785) | Rage Against The Machine | 565k |
+| für kenner | Rage Against the Machine – People Of The Sun | Rage Against the Machine – People of the Sun (id 7675195) | Evil Empire | 527k |
+| für kenner | Rage Against the Machine – Calm Like a Bomb | Rage Against the Machine – Calm Like a Bomb (id 15177593) | The Battle Of Los Angeles | 507k |
+| für kenner | Rage Against the Machine – Renegades Of Funk | Rage Against the Machine – Renegades Of Funk (id 15217246) | Renegades | 615k |
+| für kenner | Rage Against the Machine – Vietnow | Rage Against the Machine – Vietnow (id 7675197) | Evil Empire | 474k |
+| für kenner | Rage Against the Machine – Down Rodeo | Rage Against the Machine – Down Rodeo (id 7675201) | Evil Empire | 435k |
+| für kenner | Rage Against the Machine – Bullet In the Head | Rage Against the Machine – Bullet In the Head (id 15175794) | Rage Against The Machine | 602k |
+| für kenner | Linkin Park – Points of Authority | Linkin Park – Points of Authority (id 676168) | Hybrid Theory (Bonus Edition) | 709k |
+| für kenner | Linkin Park – Runaway | Linkin Park – Runaway (id 676175) | Hybrid Theory (Bonus Edition) | 744k |
+| für kenner | Linkin Park – From the Inside | Linkin Park – From the Inside (id 14629002) | Meteora | 774k |
+| für kenner | Linkin Park – Lying from You | Linkin Park – Lying from You (id 14628996) | Meteora | 822k |
+| für kenner | Linkin Park – Hands Held High | Linkin Park – Hands Held High (id 6611052) | Minutes to Midnight | 548k |
+| für kenner | Linkin Park – Iridescent | Linkin Park – Iridescent (id 7084416) | A Thousand Suns | 617k |
+| für kenner | Linkin Park – Castle of Glass | Linkin Park – CASTLE OF GLASS (id 37734441) | LIVING THINGS | 807k |
+| für kenner | Linkin Park – Leave Out All the Rest | Linkin Park – Leave Out All The Rest (id 676838) | Minutes to Midnight | 807k |
+| für kenner | Linkin Park – With You | Linkin Park – With You (id 676165) | Hybrid Theory (Bonus Edition) | 739k |
+| für kenner | Linkin Park – Cure for the Itch | Linkin Park – Cure for the Itch (id 676193) | Hybrid Theory (Bonus Edition) | 584k |
 
 ## Genres
 
 | Genre | Songs | Held back | Gone (kept) | Playlists |
 |---|---|---|---|---|
-| [rock](reports/genres/rock.md) | 900 | – | – | 13 |
-| [pop](reports/genres/pop.md) | 633 | – | 5 | 10 |
-| [electronic](reports/genres/electronic.md) | 424 | – | 10 | 8 |
+| [rock](reports/genres/rock.md) | 974 | – | – | 13 |
+| [pop](reports/genres/pop.md) | 635 | – | 5 | 10 |
+| [electronic](reports/genres/electronic.md) | 433 | – | 10 | 8 |
 | [r&b](reports/genres/r-and-b.md) | 517 | – | – | 10 |
-| [alternative](reports/genres/alternative.md) | 1519 | – | 16 | 16 |
-| [heavy metal](reports/genres/heavy-metal.md) | 652 | – | – | 10 |
-| [indie](reports/genres/indie.md) | 392 | – | – | 7 |
-| [classic rock](reports/genres/classic-rock.md) | 894 | – | – | 4 |
+| [alternative](reports/genres/alternative.md) | 1613 | – | 16 | 16 |
+| [heavy metal](reports/genres/heavy-metal.md) | 741 | – | – | 10 |
+| [indie](reports/genres/indie.md) | 427 | – | – | 7 |
+| [classic rock](reports/genres/classic-rock.md) | 915 | – | – | 4 |
 | [schlager](reports/genres/schlager.md) | 364 | – | – | 5 |
 | [ndw](reports/genres/ndw.md) | 198 | – | – | 7 |
 | [deutschpop](reports/genres/deutschpop.md) | 229 | – | – | 5 |
@@ -862,23 +1782,23 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | [k-pop](reports/genres/k-pop.md) | 342 | – | – | 10 |
 | [hip-hop](reports/genres/hip-hop.md) | 396 | – | 6 | 10 |
 | [xmas](reports/genres/xmas.md) | 319 | – | – | 5 |
-| [für kenner](reports/genres/fuer-kenner.md) | 713 | – | – | 17 |
+| [für kenner](reports/genres/fuer-kenner.md) | 936 | – | – | 17 |
 | [50s](reports/genres/50s.md) | 344 | 182 | – | 4 |
 | [60s](reports/genres/60s.md) | 481 | 152 | – | 7 |
-| [70s](reports/genres/70s.md) | 2195 | 951 | – | 7 |
-| [80s](reports/genres/80s.md) | 2828 | 709 | – | 7 |
-| [90s](reports/genres/90s.md) | 589 | 30 | 8 | 14 |
-| [2000+](reports/genres/2000-plus.md) | 1006 | 10 | – | 22 |
-| **Total** | **18197** | | | |
+| [70s](reports/genres/70s.md) | 2204 | 951 | – | 7 |
+| [80s](reports/genres/80s.md) | 2890 | 709 | – | 7 |
+| [90s](reports/genres/90s.md) | 730 | 30 | 8 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 1163 | 11 | – | 22 |
+| **Total** | **19113** | | | |
 
 ## Decade audit
 
 - **50s** — 526 songs, 65% in range (344/526, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 344, 1960s: 125, 1970s: 8, 1980s: 7, 1990s: 19, 2000s: 14, 2010s: 5
 - **60s** — 633 songs, 76% in range (481/633, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 481, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
-- **70s** — 3146 songs, 70% in range (2195/3146, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2195, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
-- **80s** — 3537 songs, 80% in range (2828/3537, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 78, 1980s: 2828, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
-- **90s** — 619 songs, 95% in range (589/619, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 589, 2000s: 13, 2010s: 4
-- **2000+** — 1016 songs, 99% in range (1006/1016, 0 without year) — 1970s: 1, 1990s: 9, 2000s: 370, 2010s: 377, 2020s: 259
+- **70s** — 3155 songs, 70% in range (2204/3155, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2204, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
+- **80s** — 3599 songs, 80% in range (2890/3599, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 78, 1980s: 2890, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
+- **90s** — 760 songs, 96% in range (730/760, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 730, 2000s: 13, 2010s: 4
+- **2000+** — 1174 songs, 99% in range (1163/1174, 0 without year) — 1970s: 1, 1990s: 10, 2000s: 503, 2010s: 401, 2020s: 259
 
 ## Top 25 open checks by popularity
 

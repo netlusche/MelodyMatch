@@ -1,6 +1,6 @@
 # r&b — 517 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -460,38 +460,38 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 450 | Taio Cruz | I'll Never Love Again | 2008 | 300k | musicbrainz |  |
 | 451 | R. Kelly | When a Woman's Fed Up | 1998 | 298k | musicbrainz |  |
 | 452 | Boyz II Men | I'll Make Love To You | 1994 | 297k | musicbrainz |  |
-| 453 | Baby Bash | Shorty DooWop | 2003 | 296k | musicbrainz |  |
-| 454 | Njomza | tidal wave | 2021 | 283k | musicbrainz |  |
-| 455 | Amber Mark | Competition | 2021 | 282k | musicbrainz |  |
-| 456 | Trey Songz | Gotta Go | 2005 | 280k | musicbrainz |  |
-| 457 | LL Cool J | Hey Lover | 1995 | 279k | musicbrainz |  |
-| 458 | Brandy | Can We | 2002 | 274k | musicbrainz |  |
-| 459 | R. Kelly | Don't You Say No | 2000 | 272k | musicbrainz |  |
-| 460 | Angela Winbush | Angel | 1987 | 269k | musicbrainz |  |
-| 461 | DAY26 | Got Me Going | 2008 | 258k | musicbrainz |  |
-| 462 | Brownstone | If You Love Me | 1994 | 257k | musicbrainz |  |
-| 463 | Voltio | Chevere | 2005 | 256k | musicbrainz |  |
-| 464 | Donell Jones | Shorty (Got Her Eyes on Me) | 1999 | 255k | musicbrainz |  |
-| 465 | Chris Brown | Poppin' (Main) | 2005 | 253k | itunes | ⚠️ |
-| 466 | Lloyd | Tru | 2016 | 249k | musicbrainz |  |
-| 467 | Lloyd | Hazel | 2007 | 246k | musicbrainz |  |
-| 468 | Patti LaBelle | If Only You Knew | 1983 | 246k | musicbrainz |  |
-| 469 | Talib Kweli | We Know | 2004 | 246k | musicbrainz |  |
-| 470 | Trey Songz | Wonder Woman | 2007 | 245k | musicbrainz |  |
-| 471 | Keri Hilson | Make Love | 2009 | 245k | musicbrainz |  |
-| 472 | Jesse Powell | You | 1996 | 243k | musicbrainz | ⚠️ |
-| 473 | Ginuwine | What's So Different? | 1999 | 241k | musicbrainz |  |
-| 474 | Johnny Gill | My, My, My | 1990 | 240k | musicbrainz |  |
-| 475 | R. Kelly | Like a Real Freak | 2000 | 239k | musicbrainz |  |
-| 476 | J Holiday | Bed | 2007 | 237k | musicbrainz |  |
-| 477 | Ryan Leslie | Something That I Like | 2009 | 236k | musicbrainz |  |
-| 478 | Ginuwine | There It Is | 2001 | 235k | musicbrainz |  |
-| 479 | Ciara | Oh (feat. Ludacris) | 2004 | 228k | itunes | ⚠️ |
-| 480 | Ashanti | Only U (No Intro) | 2004 | 221k | itunes | ⚠️ |
-| 481 | Chico DeBarge | Give You What You Want (Fa Sure) | 2000 | 218k | musicbrainz |  |
-| 482 | Arrested Development | Honeymoon Day | 2004 | 217k | musicbrainz |  |
-| 483 | TLC | Creep | 1994 | 216k | musicbrainz |  |
-| 484 | Next | What U Want (feat. Beanie Sigel) | 2000 | 216k | deezer | ⚠️ |
+| 453 | Njomza | tidal wave | 2021 | 283k | musicbrainz |  |
+| 454 | Amber Mark | Competition | 2021 | 282k | musicbrainz |  |
+| 455 | Trey Songz | Gotta Go | 2005 | 280k | musicbrainz |  |
+| 456 | LL Cool J | Hey Lover | 1995 | 279k | musicbrainz |  |
+| 457 | Brandy | Can We | 2002 | 274k | musicbrainz |  |
+| 458 | R. Kelly | Don't You Say No | 2000 | 272k | musicbrainz |  |
+| 459 | Angela Winbush | Angel | 1987 | 269k | musicbrainz |  |
+| 460 | DAY26 | Got Me Going | 2008 | 258k | musicbrainz |  |
+| 461 | Brownstone | If You Love Me | 1994 | 257k | musicbrainz |  |
+| 462 | Voltio | Chevere | 2005 | 256k | musicbrainz |  |
+| 463 | Donell Jones | Shorty (Got Her Eyes on Me) | 1999 | 255k | musicbrainz |  |
+| 464 | Chris Brown | Poppin' (Main) | 2005 | 253k | itunes | ⚠️ |
+| 465 | Lloyd | Tru | 2016 | 249k | musicbrainz |  |
+| 466 | Lloyd | Hazel | 2007 | 246k | musicbrainz |  |
+| 467 | Patti LaBelle | If Only You Knew | 1983 | 246k | musicbrainz |  |
+| 468 | Talib Kweli | We Know | 2004 | 246k | musicbrainz |  |
+| 469 | Trey Songz | Wonder Woman | 2007 | 245k | musicbrainz |  |
+| 470 | Keri Hilson | Make Love | 2009 | 245k | musicbrainz |  |
+| 471 | Jesse Powell | You | 1996 | 243k | musicbrainz | ⚠️ |
+| 472 | Ginuwine | What's So Different? | 1999 | 241k | musicbrainz |  |
+| 473 | Johnny Gill | My, My, My | 1990 | 240k | musicbrainz |  |
+| 474 | R. Kelly | Like a Real Freak | 2000 | 239k | musicbrainz |  |
+| 475 | J Holiday | Bed | 2007 | 237k | musicbrainz |  |
+| 476 | Ryan Leslie | Something That I Like | 2009 | 236k | musicbrainz |  |
+| 477 | Ginuwine | There It Is | 2001 | 235k | musicbrainz |  |
+| 478 | Ciara | Oh (feat. Ludacris) | 2004 | 228k | itunes | ⚠️ |
+| 479 | Ashanti | Only U (No Intro) | 2004 | 221k | itunes | ⚠️ |
+| 480 | Chico DeBarge | Give You What You Want (Fa Sure) | 2000 | 218k | musicbrainz |  |
+| 481 | Arrested Development | Honeymoon Day | 2004 | 217k | musicbrainz |  |
+| 482 | TLC | Creep | 1994 | 216k | musicbrainz |  |
+| 483 | Next | What U Want (feat. Beanie Sigel) | 2000 | 216k | deezer | ⚠️ |
+| 484 | Baby Bash | Shorty DooWop | 2003 | 208k | musicbrainz |  |
 | 485 | Frank Ocean | Novacane | 2011 | 208k | musicbrainz |  |
 | 486 | Burhan G | Burhan G | 2003 | 204k | musicbrainz |  |
 | 487 | Usher | Before I Met You | 2008 | 203k | musicbrainz |  |

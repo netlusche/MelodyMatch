@@ -45,6 +45,15 @@
     "year": 2012
   },
   {
+    "id": 5169799,
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "album": "The Ultimate Workout Collection: Blood Sweat And Tears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d7a6c133e9b66fe424ec71151c7ca8f/500x500-000000-80-0-0.jpg",
+    "rank": 671647,
+    "year": 1980
+  },
+  {
     "id": 4396738761,
     "title": "ACES",
     "artist": "Fall Out Boy",
@@ -52,6 +61,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6bc0237b1ec706c29f4c12cdf372229a/500x500-000000-80-0-0.jpg",
     "rank": 637178,
     "year": 2026
+  },
+  {
+    "id": 585594592,
+    "title": "Aces High",
+    "artist": "Iron Maiden",
+    "album": "Powerslave (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc4e2bcc61acc3c1bb834de9a241bf7a/500x500-000000-80-0-0.jpg",
+    "rank": 644569,
+    "year": 1984
   },
   {
     "id": 3356436,
@@ -207,6 +225,15 @@
     "year": 2021
   },
   {
+    "id": 4311594,
+    "title": "All My Life",
+    "artist": "Foo Fighters",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/266f01f1c7a04843d11cd08f9c07d11f/500x500-000000-80-0-0.jpg",
+    "rank": 696897,
+    "year": 2002
+  },
+  {
     "id": 929222,
     "title": "All Right Now",
     "artist": "Free",
@@ -284,7 +311,7 @@
     "artist": "PRESIDENT",
     "album": "Angel Wings",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a66673ab7ba3da14758ecc5b1d0487c5/500x500-000000-80-0-0.jpg",
-    "rank": 403055,
+    "rank": 436441,
     "year": 2026
   },
   {
@@ -522,6 +549,15 @@
     "year": 1977
   },
   {
+    "id": 678044,
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/500x500-000000-80-0-0.jpg",
+    "rank": 883330,
+    "year": 1994
+  },
+  {
     "id": 125468082,
     "title": "Bat Out of Hell",
     "artist": "Meat Loaf",
@@ -586,6 +622,15 @@
     "year": 1987
   },
   {
+    "id": 3819914,
+    "title": "Before I Forget",
+    "artist": "Slipknot",
+    "album": "Vol. 3: The Subliminal Verses (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/35b093d22fe1539003d5d18dd8f309eb/500x500-000000-80-0-0.jpg",
+    "rank": 797215,
+    "year": 2004
+  },
+  {
     "id": 2121812,
     "title": "Behind Blue Eyes",
     "artist": "The Who",
@@ -631,6 +676,24 @@
     "year": 2025
   },
   {
+    "id": 10244863,
+    "title": "Better Man",
+    "artist": "Pearl Jam",
+    "album": "Vitalogy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fe6bb4fba9c1a3892e0dcacf5df5465e/500x500-000000-80-0-0.jpg",
+    "rank": 636291,
+    "year": 1994
+  },
+  {
+    "id": 79779228,
+    "title": "Beverly Hills",
+    "artist": "Weezer",
+    "album": "Make Believe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03c500903d0504fd7939c4168b6cce89/500x500-000000-80-0-0.jpg",
+    "rank": 594928,
+    "year": 2005
+  },
+  {
     "id": 3026886191,
     "title": "Big Dick Energy",
     "artist": "Lambrini Girls",
@@ -674,6 +737,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/142065be374148957df9291af41b2e19/500x500-000000-80-0-0.jpg",
     "rank": 349948,
     "year": 2026
+  },
+  {
+    "id": 7675132,
+    "title": "Black",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg",
+    "rank": 836540,
+    "year": 1991
   },
   {
     "id": 541400,
@@ -729,6 +801,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/65f030c756bbf1b6d78175732a827de2/500x500-000000-80-0-0.jpg",
     "rank": 760067,
     "year": 1989
+  },
+  {
+    "id": 676840,
+    "title": "Bleed It Out",
+    "artist": "Linkin Park",
+    "album": "Minutes to Midnight",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2dd699adcd68089f49f3ab558a2bd296/500x500-000000-80-0-0.jpg",
+    "rank": 857664,
+    "year": 2007
   },
   {
     "id": 1885322217,
@@ -801,6 +882,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/521ac36d93b85c30c7b297a8039e12ab/500x500-000000-80-0-0.jpg",
     "rank": 436045,
     "year": 1990
+  },
+  {
+    "id": 1092293132,
+    "title": "Blue Orchid",
+    "artist": "The White Stripes",
+    "album": "Get Behind Me Satan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3f3d779fbd7ad2a42d56d1807c76205/500x500-000000-80-0-0.jpg",
+    "rank": 632518,
+    "year": 2005
   },
   {
     "id": 69070922,
@@ -992,6 +1082,15 @@
     "year": 1985
   },
   {
+    "id": 2542117,
+    "title": "Buddy Holly",
+    "artist": "Weezer",
+    "album": "Weezer (Blue Album)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/638ad930e4f20376e8a2851d9c41be00/500x500-000000-80-0-0.jpg",
+    "rank": 639973,
+    "year": 1994
+  },
+  {
     "id": 1341225162,
     "title": "Built By Nations",
     "artist": "Greta Van Fleet",
@@ -1008,6 +1107,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/604cf65ac87ccca2870943a04b26e95e/500x500-000000-80-0-0.jpg",
     "rank": 762895,
     "year": 1995
+  },
+  {
+    "id": 7675196,
+    "title": "Bulls On Parade",
+    "artist": "Rage Against the Machine",
+    "album": "Evil Empire",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bd78622abc0f6f8ef811b4c99fc4fcb1/500x500-000000-80-0-0.jpg",
+    "rank": 701434,
+    "year": 1996
   },
   {
     "id": 576423,
@@ -1159,7 +1267,7 @@
     "artist": "The Libertines",
     "album": "The Libertines",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8ed7851d76cf42d7cdbc2b2d23acf162/500x500-000000-80-0-0.jpg",
-    "rank": 594205,
+    "rank": 627192,
     "year": 2004
   },
   {
@@ -1298,6 +1406,15 @@
     "year": 1976
   },
   {
+    "id": 14738292,
+    "title": "Cherub Rock",
+    "artist": "The Smashing Pumpkins",
+    "album": "Siamese Dream (2011 - Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14fc556f659caee13ababa07f1ede592/500x500-000000-80-0-0.jpg",
+    "rank": 589218,
+    "year": 1993
+  },
+  {
     "id": 3476509921,
     "title": "Chevrolet",
     "artist": "Robert Plant",
@@ -1332,6 +1449,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg",
     "rank": 921515,
     "year": 2002
+  },
+  {
+    "id": 15531168,
+    "title": "Closer",
+    "artist": "Kings of Leon",
+    "album": "Only By The Night",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4d41f829fac22196b44e97824ee9180/500x500-000000-80-0-0.jpg",
+    "rank": 660201,
+    "year": 2008
   },
   {
     "id": 4098006451,
@@ -1440,6 +1566,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ac1c7fecab926478ee577c9a8248e34b/500x500-000000-80-0-0.jpg",
     "rank": 727197,
     "year": 2012
+  },
+  {
+    "id": 676171,
+    "title": "Crawling",
+    "artist": "Linkin Park",
+    "album": "Hybrid Theory (Bonus Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/033a271b5ec10842c287827c39244fb5/500x500-000000-80-0-0.jpg",
+    "rank": 890623,
+    "year": 2000
   },
   {
     "id": 138547415,
@@ -1901,6 +2036,15 @@
     "year": 1999
   },
   {
+    "id": 3819908,
+    "title": "Duality",
+    "artist": "Slipknot",
+    "album": "Vol. 3: The Subliminal Verses (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/35b093d22fe1539003d5d18dd8f309eb/500x500-000000-80-0-0.jpg",
+    "rank": 870262,
+    "year": 2004
+  },
+  {
     "id": 2301016,
     "title": "Du schreibst Geschichte",
     "artist": "Madsen",
@@ -2027,6 +2171,15 @@
     "year": 2025
   },
   {
+    "id": 1483825212,
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "album": "Metallica (Remastered 2021)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f2093c9d25852c8f1937ae5a47b99a6/500x500-000000-80-0-0.jpg",
+    "rank": 929543,
+    "year": 1991
+  },
+  {
     "id": 3590156,
     "title": "Epic",
     "artist": "Faith No More",
@@ -2079,6 +2232,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/137acec38a026a046961fb661fa3828e/500x500-000000-80-0-0.jpg",
     "rank": 366847,
     "year": 2023
+  },
+  {
+    "id": 121921372,
+    "title": "Everybody Hurts",
+    "artist": "R.E.M.",
+    "album": "Automatic For The People",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f9e1252bb3ee900f342a2c83a378922/500x500-000000-80-0-0.jpg",
+    "rank": 831789,
+    "year": 1992
   },
   {
     "id": 3508133681,
@@ -2162,6 +2324,15 @@
     "year": 1987
   },
   {
+    "id": 1895560297,
+    "title": "Every You Every Me",
+    "artist": "Placebo",
+    "album": "Without You I'm Nothing",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/704fc1d3226cbe373dfd6c00345f16f9/500x500-000000-80-0-0.jpg",
+    "rank": 808534,
+    "year": 1998
+  },
+  {
     "id": 963098,
     "title": "Eye of the Tiger",
     "artist": "Survivor",
@@ -2169,6 +2340,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/683e16c5063835a33513e8fa2b82b71d/500x500-000000-80-0-0.jpg",
     "rank": 812869,
     "year": 1982
+  },
+  {
+    "id": 14628999,
+    "title": "Faint",
+    "artist": "Linkin Park",
+    "album": "Meteora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/882448ab63952aa16e502c82db2df160/500x500-000000-80-0-0.jpg",
+    "rank": 940586,
+    "year": 2003
   },
   {
     "id": 99976956,
@@ -2225,6 +2405,15 @@
     "year": 2000
   },
   {
+    "id": 585608872,
+    "title": "Fear of the Dark",
+    "artist": "Iron Maiden",
+    "album": "Fear of the Dark (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0a2bbd32cdc42b5bf13f3344797bf94/500x500-000000-80-0-0.jpg",
+    "rank": 773958,
+    "year": 1992
+  },
+  {
     "id": 3129407,
     "title": "Feel Good Inc.",
     "artist": "Gorillaz",
@@ -2250,6 +2439,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d6b7e4826816647969cfc9f614c108c1/500x500-000000-80-0-0.jpg",
     "rank": 150776,
     "year": 2025
+  },
+  {
+    "id": 1409714902,
+    "title": "Fell In Love With a Girl",
+    "artist": "The White Stripes",
+    "album": "White Blood Cells (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aaab9b09e238e498268b07890cd2d91c/500x500-000000-80-0-0.jpg",
+    "rank": 615198,
+    "year": 2001
   },
   {
     "id": 7087587,
@@ -2648,6 +2846,15 @@
     "year": 1998
   },
   {
+    "id": 676836,
+    "title": "Given Up",
+    "artist": "Linkin Park",
+    "album": "Minutes to Midnight",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2dd699adcd68089f49f3ab558a2bd296/500x500-000000-80-0-0.jpg",
+    "rank": 886308,
+    "year": 2007
+  },
+  {
     "id": 3886566141,
     "title": "G.O.D. And The Broken Ribs",
     "artist": "Jack White",
@@ -2709,6 +2916,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1e189eb93b8508d102931bcd9293ce8/500x500-000000-80-0-0.jpg",
     "rank": 692845,
     "year": 2011
+  },
+  {
+    "id": 137234160,
+    "title": "Gone Away (1997)",
+    "artist": "The Offspring",
+    "album": "Ixnay On The Hombre",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a37c6ad4559a115a51f1c700de0dd7d6/500x500-000000-80-0-0.jpg",
+    "rank": 646966,
+    "year": 1997
   },
   {
     "id": 3065110821,
@@ -2808,6 +3024,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/54b3c6abe502f9bf37343e352eb7b936/500x500-000000-80-0-0.jpg",
     "rank": 395727,
     "year": 2012
+  },
+  {
+    "id": 15178643,
+    "title": "Guerrilla Radio",
+    "artist": "Rage Against the Machine",
+    "album": "The Battle Of Los Angeles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2cec0fa04bf4fe49a6ad539ddfbae77d/500x500-000000-80-0-0.jpg",
+    "rank": 690584,
+    "year": 1999
   },
   {
     "id": 2208312287,
@@ -3071,6 +3296,15 @@
     "year": 2005
   },
   {
+    "id": 138544261,
+    "title": "High and Dry",
+    "artist": "Radiohead",
+    "album": "The Bends",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d2ccaf5f7b35af57f3d9c8f4504a6e6/500x500-000000-80-0-0.jpg",
+    "rank": 776015,
+    "year": 1995
+  },
+  {
     "id": 344939021,
     "title": "High Enough",
     "artist": "K.FLAY",
@@ -3159,6 +3393,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/18a61113ea28b3261a97c6ca167f00ba/500x500-000000-80-0-0.jpg",
     "rank": 901793,
     "year": 1978
+  },
+  {
+    "id": 715954,
+    "title": "Holiday",
+    "artist": "Green Day",
+    "album": "Holiday",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cee32dee76dea2c67a13764457fbac48/500x500-000000-80-0-0.jpg",
+    "rank": 832749,
+    "year": 2004
   },
   {
     "id": 3056711801,
@@ -3278,6 +3521,15 @@
     "year": 1982
   },
   {
+    "id": 561753,
+    "title": "Hypnotize",
+    "artist": "System of a Down",
+    "album": "Hypnotize",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/047bea0f3708bd88049e675c918f9605/500x500-000000-80-0-0.jpg",
+    "rank": 786092,
+    "year": 2005
+  },
+  {
     "id": 2538019231,
     "title": "Hysteria",
     "artist": "Muse",
@@ -3339,6 +3591,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/aec1c4e63f3618841e8303967100f324/500x500-000000-80-0-0.jpg",
     "rank": 503725,
     "year": 2011
+  },
+  {
+    "id": 1092292672,
+    "title": "Icky Thump",
+    "artist": "The White Stripes",
+    "album": "Icky Thump",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b549bdba7b98578280692a74c668978c/500x500-000000-80-0-0.jpg",
+    "rank": 592068,
+    "year": 2007
   },
   {
     "id": 1787602737,
@@ -3438,6 +3699,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b69dea3aa6f96ba4bc2ce29f73157aa1/500x500-000000-80-0-0.jpg",
     "rank": 656929,
     "year": 2012
+  },
+  {
+    "id": 136341488,
+    "title": "Imitation Of Life",
+    "artist": "R.E.M.",
+    "album": "Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/525927b07e8d6029df264e07fc995c31/500x500-000000-80-0-0.jpg",
+    "rank": 624603,
+    "year": 2001
   },
   {
     "id": 78652582,
@@ -3546,6 +3816,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe34d9731f608634324ad239cabaae30/500x500-000000-80-0-0.jpg",
     "rank": 726116,
     "year": 1986
+  },
+  {
+    "id": 3788156072,
+    "title": "Iron Man",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb3b4d0378c91d2fca5204bac48f5e71/500x500-000000-80-0-0.jpg",
+    "rank": 756731,
+    "year": 1970
   },
   {
     "id": 67615719,
@@ -3737,6 +4016,15 @@
     "year": 2026
   },
   {
+    "id": 7675133,
+    "title": "Jeremy",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg",
+    "rank": 751418,
+    "year": 1991
+  },
+  {
     "id": 3157501,
     "title": "Jerk It Out",
     "artist": "Caesars",
@@ -3845,6 +4133,15 @@
     "year": 1978
   },
   {
+    "id": 138539981,
+    "title": "Karma Police",
+    "artist": "Radiohead",
+    "album": "OK Computer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg",
+    "rank": 898957,
+    "year": 1997
+  },
+  {
     "id": 95085780,
     "title": "Kashmir",
     "artist": "Led Zeppelin",
@@ -3924,6 +4221,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d24ab2974861ef22ee4dbbb3df8b7900/500x500-000000-80-0-0.jpg",
     "rank": 442329,
     "year": 2023
+  },
+  {
+    "id": 3590194,
+    "title": "Knights of Cydonia",
+    "artist": "Muse",
+    "album": "Black Holes and Revelations",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fc457d27a8c0b7fc6f9b56fb94e22a0d/500x500-000000-80-0-0.jpg",
+    "rank": 783936,
+    "year": 2006
   },
   {
     "id": 912072,
@@ -4151,6 +4457,15 @@
     "year": 1987
   },
   {
+    "id": 557641,
+    "title": "Living After Midnight",
+    "artist": "Judas Priest",
+    "album": "Metal Works '73-'93",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89de830c50ac44b2ed8ed096e205335e/500x500-000000-80-0-0.jpg",
+    "rank": 542087,
+    "year": 1980
+  },
+  {
     "id": 538660022,
     "title": "Livin' On A Prayer",
     "artist": "Bon Jovi",
@@ -4230,6 +4545,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/74b91372c66dbd964477b92cacca31f4/500x500-000000-80-0-0.jpg",
     "rank": 780110,
     "year": 1973
+  },
+  {
+    "id": 678038,
+    "title": "Longview",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/500x500-000000-80-0-0.jpg",
+    "rank": 572495,
+    "year": 1993
   },
   {
     "id": 883649,
@@ -4394,6 +4718,24 @@
     "year": 2025
   },
   {
+    "id": 15523335,
+    "title": "Man in the Box",
+    "artist": "Alice in Chains",
+    "album": "Facelift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e35ea43ea08ab9a2fc3d542470acf47b/500x500-000000-80-0-0.jpg",
+    "rank": 687412,
+    "year": 1990
+  },
+  {
+    "id": 121921384,
+    "title": "Man On The Moon",
+    "artist": "R.E.M.",
+    "album": "Automatic For The People",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f9e1252bb3ee900f342a2c83a378922/500x500-000000-80-0-0.jpg",
+    "rank": 655997,
+    "year": 1992
+  },
+  {
     "id": 4179203002,
     "title": "Marianne",
     "artist": "Fontaines D.C.",
@@ -4502,6 +4844,15 @@
     "year": 2025
   },
   {
+    "id": 2657779,
+    "title": "Minority",
+    "artist": "Green Day",
+    "album": "Warning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a92793f7cda0286e051d16da87d7d6f0/500x500-000000-80-0-0.jpg",
+    "rank": 508624,
+    "year": 2000
+  },
+  {
     "id": 3829140,
     "title": "Misery Business",
     "artist": "Paramore",
@@ -4536,6 +4887,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/07348a1ee308434ec12bd86a8eccadc6/500x500-000000-80-0-0.jpg",
     "rank": 661814,
     "year": 1985
+  },
+  {
+    "id": 4311601,
+    "title": "Monkey Wrench",
+    "artist": "Foo Fighters",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/266f01f1c7a04843d11cd08f9c07d11f/500x500-000000-80-0-0.jpg",
+    "rank": 591415,
+    "year": 1997
   },
   {
     "id": 84340025,
@@ -4626,6 +4986,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/23c805dcd2a98dd04131fcb5d89c1480/500x500-000000-80-0-0.jpg",
     "rank": 646589,
     "year": 1965
+  },
+  {
+    "id": 4311598,
+    "title": "My Hero",
+    "artist": "Foo Fighters",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/266f01f1c7a04843d11cd08f9c07d11f/500x500-000000-80-0-0.jpg",
+    "rank": 712664,
+    "year": 1997
   },
   {
     "id": 518458152,
@@ -4862,6 +5231,15 @@
     "year": 2025
   },
   {
+    "id": 1483825282,
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "album": "Metallica (Remastered 2021)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f2093c9d25852c8f1937ae5a47b99a6/500x500-000000-80-0-0.jpg",
+    "rank": 949142,
+    "year": 1991
+  },
+  {
     "id": 2636115962,
     "title": "Nothing Matters",
     "artist": "The Last Dinner Party",
@@ -4869,6 +5247,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f0ce30bef21f495f3fd8bad4187b0a69/500x500-000000-80-0-0.jpg",
     "rank": 491986,
     "year": 2022
+  },
+  {
+    "id": 15531175,
+    "title": "Notion",
+    "artist": "Kings of Leon",
+    "album": "Only By The Night",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4d41f829fac22196b44e97824ee9180/500x500-000000-80-0-0.jpg",
+    "rank": 500842,
+    "year": 2008
   },
   {
     "id": 2522288451,
@@ -4988,6 +5375,15 @@
     "year": 2000
   },
   {
+    "id": 575867572,
+    "title": "One",
+    "artist": "Metallica",
+    "album": "…And Justice for All (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce293de53f905a3ce444062ec5242d53/500x500-000000-80-0-0.jpg",
+    "rank": 810884,
+    "year": 1988
+  },
+  {
     "id": 14343282,
     "title": "One",
     "artist": "U2",
@@ -5051,6 +5447,24 @@
     "year": 1999
   },
   {
+    "id": 136340402,
+    "title": "Outshined",
+    "artist": "Soundgarden",
+    "album": "Badmotorfinger (25th Anniversary Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ed4bb82a29a4bea1282b79c41f5407a0/500x500-000000-80-0-0.jpg",
+    "rank": 553101,
+    "year": 1991
+  },
+  {
+    "id": 3771860642,
+    "title": "Overkill",
+    "artist": "Motörhead",
+    "album": "Overkill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f68d386748830749d7b581b7bfd2a38/500x500-000000-80-0-0.jpg",
+    "rank": 508227,
+    "year": 1979
+  },
+  {
     "id": 5094110,
     "title": "Owner of a Lonely Heart",
     "artist": "Yes",
@@ -5103,6 +5517,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg",
     "rank": 839016,
     "year": 1987
+  },
+  {
+    "id": 3788156052,
+    "title": "Paranoid",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb3b4d0378c91d2fca5204bac48f5e71/500x500-000000-80-0-0.jpg",
+    "rank": 862484,
+    "year": 1970
   },
   {
     "id": 1902564737,
@@ -5177,6 +5600,15 @@
     "year": 1996
   },
   {
+    "id": 13636688,
+    "title": "Plug in Baby",
+    "artist": "Muse",
+    "album": "Origin of Symmetry",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d51fca27f4e6f891e64eaab425264fce/500x500-000000-80-0-0.jpg",
+    "rank": 831653,
+    "year": 2001
+  },
+  {
     "id": 1015071,
     "title": "Poison",
     "artist": "Alice Cooper",
@@ -5220,6 +5652,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b3b4754fc449ee60752f3ae9f8152a6f/500x500-000000-80-0-0.jpg",
     "rank": 477714,
     "year": 2022
+  },
+  {
+    "id": 137233982,
+    "title": "Pretty Fly (For A White Guy)",
+    "artist": "The Offspring",
+    "album": "Americana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7d8a61b8c4b118e642acfb3db0a45a1/500x500-000000-80-0-0.jpg",
+    "rank": 861094,
+    "year": 1998
   },
   {
     "id": 10686738,
@@ -5276,6 +5717,15 @@
     "year": 1969
   },
   {
+    "id": 1195560,
+    "title": "Psychosocial",
+    "artist": "Slipknot",
+    "album": "All Hope Is Gone",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d4d0fe601be67cb2e13654d40d7101a/500x500-000000-80-0-0.jpg",
+    "rank": 836819,
+    "year": 2008
+  },
+  {
     "id": 4645351,
     "title": "Pull A U",
     "artist": "The Kills",
@@ -5283,6 +5733,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6092baf3ced535ba82ec4272f7b3f7fb/500x500-000000-80-0-0.jpg",
     "rank": 491620,
     "year": 2003
+  },
+  {
+    "id": 1895560227,
+    "title": "Pure Morning",
+    "artist": "Placebo",
+    "album": "Without You I'm Nothing",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/704fc1d3226cbe373dfd6c00345f16f9/500x500-000000-80-0-0.jpg",
+    "rank": 716206,
+    "year": 1998
   },
   {
     "id": 4952885,
@@ -5312,6 +5771,15 @@
     "year": 2025
   },
   {
+    "id": 7330118,
+    "title": "Pyro",
+    "artist": "Kings of Leon",
+    "album": "Come Around Sundown (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3f6cce3059573e9a7fab99e7ee27351/500x500-000000-80-0-0.jpg",
+    "rank": 637901,
+    "year": 2010
+  },
+  {
     "id": 670823,
     "title": "Queen of the Highway",
     "artist": "The Doors",
@@ -5319,6 +5787,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c184f52f4f8ba778a2809a32c287e0a5/500x500-000000-80-0-0.jpg",
     "rank": 533946,
     "year": 1970
+  },
+  {
+    "id": 559727,
+    "title": "Question!",
+    "artist": "System of a Down",
+    "album": "Mezmerize",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4954f43cc6033ddfa0fa3ee5514a26ca/500x500-000000-80-0-0.jpg",
+    "rank": 703164,
+    "year": 2005
   },
   {
     "id": 3472528001,
@@ -5338,6 +5815,15 @@
     "rank": 66126,
     "year": 1973,
     "gold": true
+  },
+  {
+    "id": 7330117,
+    "title": "Radioactive",
+    "artist": "Kings of Leon",
+    "album": "Come Around Sundown (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3f6cce3059573e9a7fab99e7ee27351/500x500-000000-80-0-0.jpg",
+    "rank": 533428,
+    "year": 2010
   },
   {
     "id": 4092326601,
@@ -5637,6 +6123,15 @@
     "year": 1980
   },
   {
+    "id": 15178364,
+    "title": "Rooster",
+    "artist": "Alice in Chains",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c51398889f088c86ac1efb3de4c728cc/500x500-000000-80-0-0.jpg",
+    "rank": 668896,
+    "year": 1992
+  },
+  {
     "id": 10287067,
     "title": "Rope",
     "artist": "Foo Fighters",
@@ -5763,6 +6258,15 @@
     "year": 1986
   },
   {
+    "id": 1483825222,
+    "title": "Sad But True",
+    "artist": "Metallica",
+    "album": "Metallica (Remastered 2021)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f2093c9d25852c8f1937ae5a47b99a6/500x500-000000-80-0-0.jpg",
+    "rank": 746065,
+    "year": 1991
+  },
+  {
     "id": 3836051521,
     "title": "Sarniezz",
     "artist": "Angine de Poitrine",
@@ -5833,6 +6337,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d4f444f6c9d9a061c027f2b3a8896bd/500x500-000000-80-0-0.jpg",
     "rank": 630550,
     "year": 2026
+  },
+  {
+    "id": 2542120,
+    "title": "Say It Ain't So",
+    "artist": "Weezer",
+    "album": "Weezer (Blue Album)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/638ad930e4f20376e8a2851d9c41be00/500x500-000000-80-0-0.jpg",
+    "rank": 662654,
+    "year": 1994
   },
   {
     "id": 2915499681,
@@ -6069,6 +6582,15 @@
     "year": 1985
   },
   {
+    "id": 15176223,
+    "title": "Sleep Now In the Fire",
+    "artist": "Rage Against the Machine",
+    "album": "The Battle Of Los Angeles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2cec0fa04bf4fe49a6ad539ddfbae77d/500x500-000000-80-0-0.jpg",
+    "rank": 618583,
+    "year": 1999
+  },
+  {
     "id": 3450600101,
     "title": "Slide Away",
     "artist": "Oasis",
@@ -6195,6 +6717,15 @@
     "year": 2026
   },
   {
+    "id": 14628995,
+    "title": "Somewhere I Belong",
+    "artist": "Linkin Park",
+    "album": "Meteora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/882448ab63952aa16e502c82db2df160/500x500-000000-80-0-0.jpg",
+    "rank": 920983,
+    "year": 2003
+  },
+  {
     "id": 2317363,
     "title": "Somewhere Only We Know",
     "artist": "Keane",
@@ -6258,6 +6789,15 @@
     "year": 2003
   },
   {
+    "id": 1895381717,
+    "title": "Special K",
+    "artist": "Placebo",
+    "album": "Black Market Music",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc88f8dcfcdec049a854a65fbdd9f4fc/500x500-000000-80-0-0.jpg",
+    "rank": 651304,
+    "year": 2000
+  },
+  {
     "id": 1090110432,
     "title": "Speed of the Sound of Loneliness",
     "artist": "Kurt Vile",
@@ -6292,6 +6832,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/187963a312df274d59be0900793c6c66/500x500-000000-80-0-0.jpg",
     "rank": 345898,
     "year": 2025
+  },
+  {
+    "id": 78690536,
+    "title": "Spoonman",
+    "artist": "Soundgarden",
+    "album": "Superunknown (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8823907821c34b505189a2122bace787/500x500-000000-80-0-0.jpg",
+    "rank": 588592,
+    "year": 1994
   },
   {
     "id": 88003859,
@@ -6481,6 +7030,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3a9c6bc8e984b1ced2b7d9a19dad8bd8/500x500-000000-80-0-0.jpg",
     "rank": 537270,
     "year": 2026
+  },
+  {
+    "id": 70996746,
+    "title": "Sugar",
+    "artist": "System of a Down",
+    "album": "System Of A Down",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d861e28aa0c976db91a019d6fe7c5463/500x500-000000-80-0-0.jpg",
+    "rank": 749288,
+    "year": 1998
   },
   {
     "id": 2263433,
@@ -6897,6 +7455,15 @@
     "year": 2005
   },
   {
+    "id": 2210446317,
+    "title": "The Hardest Button to Button",
+    "artist": "The White Stripes",
+    "album": "Elephant (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/370483b6b448fafeeff053a1556467da/500x500-000000-80-0-0.jpg",
+    "rank": 636463,
+    "year": 2003
+  },
+  {
     "id": 985979182,
     "title": "The Hindu Times",
     "artist": "Oasis",
@@ -6951,6 +7518,15 @@
     "year": 1994
   },
   {
+    "id": 15178296,
+    "title": "Them Bones",
+    "artist": "Alice in Chains",
+    "album": "Dirt (2022 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/31752b79ecbbdc65a26593759c8e08f8/500x500-000000-80-0-0.jpg",
+    "rank": 627170,
+    "year": 1992
+  },
+  {
     "id": 623714212,
     "title": "The Middle",
     "artist": "Jimmy Eat World",
@@ -6958,6 +7534,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2686d323375a5c8996b2833719955e7d/500x500-000000-80-0-0.jpg",
     "rank": 766958,
     "year": 2001
+  },
+  {
+    "id": 585704632,
+    "title": "The Number of the Beast",
+    "artist": "Iron Maiden",
+    "album": "The Number of the Beast (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ed7d6130119c3a0afa60499ae8e9599/500x500-000000-80-0-0.jpg",
+    "rank": 667005,
+    "year": 1982
   },
   {
     "id": 3154047,
@@ -7122,6 +7707,15 @@
     "year": 1983
   },
   {
+    "id": 1483825242,
+    "title": "The Unforgiven",
+    "artist": "Metallica",
+    "album": "Metallica (Remastered 2021)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f2093c9d25852c8f1937ae5a47b99a6/500x500-000000-80-0-0.jpg",
+    "rank": 849726,
+    "year": 1991
+  },
+  {
     "id": 66284856,
     "title": "The Way I Tend To Be",
     "artist": "Frank Turner",
@@ -7212,6 +7806,15 @@
     "year": 2001
   },
   {
+    "id": 3590214,
+    "title": "Time is Running Out",
+    "artist": "Muse",
+    "album": "Time Is Running Out",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a2d055d82de71b1d370d01cf2ca33d9/500x500-000000-80-0-0.jpg",
+    "rank": 836873,
+    "year": 2003
+  },
+  {
     "id": 15615738,
     "title": "Times Like These",
     "artist": "Foo Fighters",
@@ -7249,6 +7852,15 @@
     "gold": true
   },
   {
+    "id": 14738294,
+    "title": "Today",
+    "artist": "The Smashing Pumpkins",
+    "album": "Siamese Dream (2011 - Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14fc556f659caee13ababa07f1ede592/500x500-000000-80-0-0.jpg",
+    "rank": 676094,
+    "year": 1993
+  },
+  {
     "id": 3438367651,
     "title": "Today's Song",
     "artist": "Foo Fighters",
@@ -7274,6 +7886,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ee330e0d51624845386572426b5ed80/500x500-000000-80-0-0.jpg",
     "rank": 633994,
     "year": 1981
+  },
+  {
+    "id": 62791734,
+    "title": "Tonight, Tonight",
+    "artist": "The Smashing Pumpkins",
+    "album": "Mellon Collie And The Infinite Sadness (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/604cf65ac87ccca2870943a04b26e95e/500x500-000000-80-0-0.jpg",
+    "rank": 693240,
+    "year": 1995
   },
   {
     "id": 3247533281,
@@ -7436,6 +8057,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/91043dc582be268d9f6aa3c8208f2b6c/500x500-000000-80-0-0.jpg",
     "rank": 863638,
     "year": 2025
+  },
+  {
+    "id": 4195713,
+    "title": "Uprising",
+    "artist": "Muse",
+    "album": "The Resistance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79845461299661387ade37f8e34d643c/500x500-000000-80-0-0.jpg",
+    "rank": 942950,
+    "year": 2009
   },
   {
     "id": 1087592212,
@@ -7601,6 +8231,15 @@
     "gold": true
   },
   {
+    "id": 137234110,
+    "title": "Want You Bad",
+    "artist": "The Offspring",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e38c0e6dad70622e3cc1f2ec0cd5768b/500x500-000000-80-0-0.jpg",
+    "rank": 679095,
+    "year": 2000
+  },
+  {
     "id": 3551834,
     "title": "Warm Leatherette",
     "artist": "Grace Jones",
@@ -7608,6 +8247,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d48454bb4629b55476f92ea9ad5a72f3/500x500-000000-80-0-0.jpg",
     "rank": 269238,
     "year": 1980
+  },
+  {
+    "id": 3788156042,
+    "title": "War Pigs",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb3b4d0378c91d2fca5204bac48f5e71/500x500-000000-80-0-0.jpg",
+    "rank": 751653,
+    "year": 1970
   },
   {
     "id": 1518911112,
@@ -7835,6 +8483,15 @@
     "year": 2001
   },
   {
+    "id": 2114570,
+    "title": "Whiskey In The Jar",
+    "artist": "Metallica",
+    "album": "Garage Inc.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6b738c64650ac1d5b73ca476b9198d3/500x500-000000-80-0-0.jpg",
+    "rank": 730865,
+    "year": 1998
+  },
+  {
     "id": 3508653281,
     "title": "White Horses",
     "artist": "Wolf Alice",
@@ -8058,6 +8715,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/071bb5380779383415c9f8822c89091e/500x500-000000-80-0-0.jpg",
     "rank": 487688,
     "year": 1964
+  },
+  {
+    "id": 137234202,
+    "title": "You're Gonna Go Far, Kid",
+    "artist": "The Offspring",
+    "album": "Rise And Fall, Rage And Grace",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc0ca84841a98ea63016062df48142e1/500x500-000000-80-0-0.jpg",
+    "rank": 838424,
+    "year": 2008
   },
   {
     "id": 14113314,

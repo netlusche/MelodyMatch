@@ -1,6 +1,6 @@
 # ballermann — 432 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -114,122 +114,122 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 104 | Versengold | Thekenmädchen | 2019 | 431k | musicbrainz |  |
 | 105 | DJ Ötzi | 7 Sünden | 2006 | 431k | musicbrainz |  |
 | 106 | Julian Sommer | Eine Nacht in Arenal | 2025 | 430k | musicbrainz |  |
-| 107 | Ikke Hüftgold | Ich schwanke noch | 2021 | 423k | musicbrainz |  |
-| 108 | Peter Wackel | Die Nacht von Freitag auf Montag | 2015 | 420k | musicbrainz |  |
-| 109 | Die Tünnessee | LEICHE | 2025 | 418k | itunes |  |
-| 110 | Rumbombe | ALDI | 2026 | 418k | deezer | ⚠️ |
-| 111 | FiNCH | Abfahrt | 2018 | 418k | musicbrainz |  |
-| 112 | Breitner | Malle Maus | 2026 | 417k | musicbrainz |  |
-| 113 | Vincent Gross | Aperol Spritz | 2024 | 417k | musicbrainz |  |
-| 114 | Isi Glück | Mallearen | 2024 | 416k | musicbrainz |  |
-| 115 | McFly | Five Colours In Her Hair | 2004 | 415k | musicbrainz |  |
-| 116 | Mia Julia | MALLE BEREIT | 2024 | 415k | musicbrainz |  |
-| 117 | Lorenz Büffel | Midnight Lady | 2024 | 412k | musicbrainz |  |
-| 118 | Andreas Gabalier | Hulapalu | 2015 | 412k | musicbrainz |  |
-| 119 | Hermes House Band | Country Roads | 2001 | 411k | musicbrainz |  |
-| 120 | RUBI | ONLY 4 LIFE | 2022 | 409k | musicbrainz |  |
-| 121 | Bierkapitän | Lea | 2022 | 408k | musicbrainz |  |
-| 122 | Tobee | Saufi saufi | 2019 | 408k | musicbrainz |  |
-| 123 | Frenzy | Scheißegal | 2026 | 407k | musicbrainz |  |
-| 124 | Harris & Ford | Nachbarn | 2020 | 404k | itunes |  |
-| 125 | Gestört Aber GeiL | Wünsch Dir was | 2019 | 403k | musicbrainz |  |
-| 126 | Isi Glück | Chaos im Kopf | 2025 | 402k | musicbrainz |  |
-| 127 | SDP | Viva la Dealer | 2019 | 402k | musicbrainz |  |
-| 128 | FiNCH | KEiNE REGELN | 2022 | 402k | musicbrainz |  |
-| 129 | Throttle | Hit the Road Jack | 2017 | 401k | musicbrainz |  |
-| 130 | Gabby | Klempner Klaus | 2022 | 400k | musicbrainz |  |
-| 131 | Der Zipfelbube | Tretboot | 2025 | 400k | musicbrainz |  |
-| 132 | Balkonultra | Pyrotechnik | 2024 | 400k | musicbrainz |  |
-| 133 | Höhner | Viva Colonia (Da simmer dabei, dat is prima!) | 2003 | 397k | musicbrainz |  |
-| 134 | Ingo ohne Flamingo | Saufen morgens, mittags, abends | 2017 | 395k | musicbrainz |  |
-| 135 | Rumbombe | Zum Greifen nah | 2022 | 393k | musicbrainz |  |
-| 136 | Mia Julia | PARTYRADIKAL | 2025 | 393k | musicbrainz |  |
-| 137 | Isi Glück | Sonne, Mond & Playa | 2026 | 392k | itunes |  |
-| 138 | Calvin Kleinen | Ex on the Beach | 2025 | 390k | deezer | ⚠️ |
-| 139 | Peter Wackel | Scheiss drauf! (...Mallorca ist nur einmal im Jahr) | 2013 | 389k | musicbrainz |  |
-| 140 | Rumbombe | Mallelelele | 2023 | 386k | musicbrainz |  |
-| 141 | Tim Toupet | Inselverbot | 2018 | 385k | musicbrainz |  |
-| 142 | Mia Julia | Mallorca (Da bin ich daheim) | 2015 | 384k | musicbrainz |  |
-| 143 | Julian Sommer | Ruf den Doc (Inselfieber) | 2024 | 382k | musicbrainz |  |
-| 144 | Mickie Krause | Nie mehr Alkohol - freie Getränke | 2023 | 382k | itunes |  |
-| 145 | Lorenz Büffel | Immer viel trinken | 2026 | 380k | musicbrainz |  |
-| 146 | Tobee | Mozart (Ciao Niveau) | 2024 | 380k | musicbrainz |  |
-| 147 | Mickie Krause | Geh mal Bier hol'n - GmBh | 2014 | 379k | musicbrainz |  |
+| 107 | Mickie Krause | Geh mal Bier hol'n - GmBh | 2014 | 426k | musicbrainz |  |
+| 108 | Ikke Hüftgold | Ich schwanke noch | 2021 | 423k | musicbrainz |  |
+| 109 | Peter Wackel | Die Nacht von Freitag auf Montag | 2015 | 420k | musicbrainz |  |
+| 110 | Die Tünnessee | LEICHE | 2025 | 418k | itunes |  |
+| 111 | Rumbombe | ALDI | 2026 | 418k | deezer | ⚠️ |
+| 112 | FiNCH | Abfahrt | 2018 | 418k | musicbrainz |  |
+| 113 | Breitner | Malle Maus | 2026 | 417k | musicbrainz |  |
+| 114 | Vincent Gross | Aperol Spritz | 2024 | 417k | musicbrainz |  |
+| 115 | Isi Glück | Mallearen | 2024 | 416k | musicbrainz |  |
+| 116 | McFly | Five Colours In Her Hair | 2004 | 415k | musicbrainz |  |
+| 117 | Mia Julia | MALLE BEREIT | 2024 | 415k | musicbrainz |  |
+| 118 | Lorenz Büffel | Midnight Lady | 2024 | 412k | musicbrainz |  |
+| 119 | Andreas Gabalier | Hulapalu | 2015 | 412k | musicbrainz |  |
+| 120 | Hermes House Band | Country Roads | 2001 | 411k | musicbrainz |  |
+| 121 | RUBI | ONLY 4 LIFE | 2022 | 409k | musicbrainz |  |
+| 122 | Bierkapitän | Lea | 2022 | 408k | musicbrainz |  |
+| 123 | Tobee | Saufi saufi | 2019 | 408k | musicbrainz |  |
+| 124 | Frenzy | Scheißegal | 2026 | 407k | musicbrainz |  |
+| 125 | Harris & Ford | Nachbarn | 2020 | 404k | itunes |  |
+| 126 | Gestört Aber GeiL | Wünsch Dir was | 2019 | 403k | musicbrainz |  |
+| 127 | Isi Glück | Chaos im Kopf | 2025 | 402k | musicbrainz |  |
+| 128 | SDP | Viva la Dealer | 2019 | 402k | musicbrainz |  |
+| 129 | FiNCH | KEiNE REGELN | 2022 | 402k | musicbrainz |  |
+| 130 | Throttle | Hit the Road Jack | 2017 | 401k | musicbrainz |  |
+| 131 | Gabby | Klempner Klaus | 2022 | 400k | musicbrainz |  |
+| 132 | Der Zipfelbube | Tretboot | 2025 | 400k | musicbrainz |  |
+| 133 | Balkonultra | Pyrotechnik | 2024 | 400k | musicbrainz |  |
+| 134 | Höhner | Viva Colonia (Da simmer dabei, dat is prima!) | 2003 | 397k | musicbrainz |  |
+| 135 | Ingo ohne Flamingo | Saufen morgens, mittags, abends | 2017 | 395k | musicbrainz |  |
+| 136 | Rumbombe | Zum Greifen nah | 2022 | 393k | musicbrainz |  |
+| 137 | Mia Julia | PARTYRADIKAL | 2025 | 393k | musicbrainz |  |
+| 138 | Isi Glück | Sonne, Mond & Playa | 2026 | 392k | itunes |  |
+| 139 | Calvin Kleinen | Ex on the Beach | 2025 | 390k | deezer | ⚠️ |
+| 140 | Peter Wackel | Scheiss drauf! (...Mallorca ist nur einmal im Jahr) | 2013 | 389k | musicbrainz |  |
+| 141 | Rumbombe | Mallelelele | 2023 | 386k | musicbrainz |  |
+| 142 | Tim Toupet | Inselverbot | 2018 | 385k | musicbrainz |  |
+| 143 | Mia Julia | Mallorca (Da bin ich daheim) | 2015 | 384k | musicbrainz |  |
+| 144 | Julian Sommer | Ruf den Doc (Inselfieber) | 2024 | 382k | musicbrainz |  |
+| 145 | Mickie Krause | Nie mehr Alkohol - freie Getränke | 2023 | 382k | itunes |  |
+| 146 | Lorenz Büffel | Immer viel trinken | 2026 | 380k | musicbrainz |  |
+| 147 | Tobee | Mozart (Ciao Niveau) | 2024 | 380k | musicbrainz |  |
 | 148 | Lorenz Büffel | Hier kommt der Büffelmann | 2026 | 378k | musicbrainz |  |
 | 149 | Malle Anja | Dieter (Der LKW Song) | 2026 | 378k | musicbrainz |  |
 | 150 | Markus Becker | Bierkapitän | 2019 | 377k | musicbrainz |  |
-| 151 | Jürgen Drews | Ein Bett im Kornfeld | 1976 | 374k | musicbrainz | ⚠️ |
-| 152 | FiNCH | Wir eskalieren | 2022 | 370k | musicbrainz |  |
-| 153 | DJ Malle | Helikopter 117 (Mach' den Hub Hub Hub) | 2018 | 370k | musicbrainz |  |
-| 154 | Mallotzi Boys | Universalstecker | 2025 | 369k | musicbrainz |  |
-| 155 | Brings | Polka, Polka, Polka | 2014 | 368k | musicbrainz |  |
-| 156 | Buddy Poke | Major Tom | 2024 | 368k | deezer | ⚠️ |
-| 157 | Caro Winter | Flugbegleiterin | 2024 | 360k | musicbrainz |  |
-| 158 | Calvin Kleinen | Bauhaus | 2026 | 357k | musicbrainz |  |
-| 159 | Julian Sommer | Die Grössten | 2022 | 353k | musicbrainz |  |
-| 160 | Mickie Krause | Bock auf Bier | 2024 | 353k | musicbrainz |  |
-| 161 | Sotiria | Nacht voll Schatten | 2019 | 353k | musicbrainz |  |
-| 162 | Mickie Krause | ich bin solo | 2010 | 352k | musicbrainz |  |
-| 163 | Mia Julia | Dorfkind | 2017 | 351k | musicbrainz |  |
-| 164 | Malle Anja | SO VOLL | 2026 | 349k | itunes |  |
-| 165 | Melissa Naschenweng | I steh auf Bergbauernbuam | 2019 | 347k | musicbrainz |  |
-| 166 | Mia Julia | Bonnie und Clyde | 2026 | 346k | musicbrainz |  |
-| 167 | Peter Wackel | I Love Malle | 2018 | 346k | musicbrainz |  |
-| 168 | Mickie Krause | Mich hat ein Engel geküsst | 2017 | 345k | musicbrainz |  |
-| 169 | Lorenz Büffel | Hüpfen bis die Insel wackelt | 2022 | 344k | musicbrainz |  |
-| 170 | Mia Julia | Schnapsidee | 2023 | 344k | musicbrainz |  |
-| 171 | Julian Sommer | Arielle | 2023 | 342k | musicbrainz |  |
-| 172 | Talstrasse 3-5 | Mama Platz | 2021 | 341k | deezer | ⚠️ |
-| 173 | Peter Wackel | Inselfieber | 2023 | 340k | musicbrainz |  |
-| 174 | Lorenz Büffel | Beate, die Harte | 2018 | 337k | musicbrainz |  |
-| 175 | Andreas Gabalier | I sing a Liad für di | 2010 | 335k | musicbrainz |  |
-| 176 | Stereoact | Nummer Eins | 2016 | 334k | musicbrainz |  |
-| 177 | Kreisligalegende | Malle is' Liebe | 2024 | 332k | musicbrainz |  |
-| 178 | Kreisligalegende | Kabinenparty | 2023 | 330k | musicbrainz |  |
-| 179 | Calvin Kleinen | Mallegeil | 2025 | 329k | musicbrainz |  |
-| 180 | Brings | Kölsche Jung | 2013 | 328k | musicbrainz |  |
-| 181 | Mia Julia | Ich bleib hier | 2021 | 328k | musicbrainz |  |
-| 182 | David Dichter | Ciao 3 Tage Blau | 2023 | 326k | musicbrainz |  |
-| 183 | Peter Wackel | Schwarze Natascha | 2006 | 325k | musicbrainz |  |
-| 184 | FiNCH | ONE NiGHT STAND (ONS) | 2024 | 323k | musicbrainz |  |
-| 185 | Emanuel Bento | Endlich wieder Ballermann | 2026 | 322k | deezer | ⚠️ |
-| 186 | Aditotoro | Füllkrug | 2024 | 321k | musicbrainz |  |
-| 187 | Mia Julia | Endlich wieder Malle | 2017 | 320k | musicbrainz |  |
-| 188 | Ikke Hüftgold | Filmriss | 2023 | 319k | musicbrainz |  |
-| 189 | Andi schiebt anders | Kleiner Pimmel, großer Bauch | 2025 | 317k | musicbrainz |  |
-| 190 | DJ Ötzi | LEB! | 2009 | 317k | musicbrainz | ⚠️ |
-| 191 | Aqua | Barbie Girl | 1997 | 316k | override | ✏️ |
-| 192 | Schokkverliebt | Brave Mädchen | 2020 | 314k | musicbrainz |  |
-| 193 | Tobee | Lotusblume | 2007 | 314k | musicbrainz |  |
-| 194 | DJ Redblack | Sarà Perché Ti Amo | 2022 | 313k | musicbrainz |  |
-| 195 | Tobee | Der Bass muss fi**** | 2017 | 311k | musicbrainz |  |
-| 196 | Stefan Stürmer | Mallorca wir sind wieder da | 2014 | 310k | musicbrainz |  |
-| 197 | Alpenlydia | Bis die Hütte explodiert | 2023 | 309k | itunes |  |
-| 198 | Stefan Stürmer | Malle ist die Geilste Galaxie | 2016 | 308k | musicbrainz |  |
-| 199 | Mickie Krause | Eine Woche wach | 2019 | 307k | musicbrainz |  |
-| 200 | Mia Julia | Mond | 2026 | 307k | deezer | ⚠️ |
-| 201 | Nancy Franck | Fiebertraum | 2025 | 305k | itunes |  |
-| 202 | Usher | More | 2005 | 303k | musicbrainz | ⚠️ |
-| 203 | Der Zipfelbube | Hola Hola (Der Sohn von Miguel) | 2026 | 303k | musicbrainz |  |
-| 204 | Kid Bob | Dicke Anna | 2007 | 302k | musicbrainz |  |
-| 205 | Tobee | Aua im Kopf (Morgen sind wir schlauer...) | 2016 | 301k | musicbrainz |  |
-| 206 | Haddaway | What Is Love | 1992 | 300k | musicbrainz |  |
-| 207 | Mia Julia | Mallorca mein Zuhause | 2023 | 299k | musicbrainz |  |
-| 208 | Isi Glück | Mein Leben ist ein Club | 2023 | 299k | musicbrainz |  |
-| 209 | Julian Sommer | Morgen kickt der Kater | 2022 | 298k | musicbrainz |  |
-| 210 | Isi Glück | Ich schieß mich weg | 2023 | 298k | musicbrainz |  |
-| 211 | Andi schiebt anders | BIERBAUCH? | 2024 | 298k | musicbrainz |  |
-| 212 | Die Draufgänger | Komet | 2023 | 297k | musicbrainz |  |
-| 213 | Andreas Gabalier | Zuckerpuppen | 2013 | 297k | musicbrainz |  |
-| 214 | Mickie Krause | Kann ich so nicht sagen müsst ich nackt seh'n | 2021 | 295k | musicbrainz |  |
-| 215 | Peter Wackel | Ich verkaufe meinen Körper | 2017 | 294k | musicbrainz |  |
-| 216 | Mickie Krause | Finger weg von Sachen ohne Alkohol | 2016 | 293k | musicbrainz |  |
-| 217 | Mike Singer | Verdammt ich lieb' dich | 2021 | 292k | musicbrainz |  |
-| 218 | FiNCH | Scootermann | 2020 | 292k | deezer | ⚠️ |
-| 219 | Tobee | Can You English Please? | 2018 | 291k | musicbrainz |  |
-| 220 | Buddy Poke | Der Wellerman Song (Geil Geil Es ist so geil) | 2021 | 291k | deezer | ⚠️ |
-| 221 | Kreisligalegende | Wie ein Specht | 2024 | 291k | musicbrainz |  |
-| 222 | Mickie Krause | Biste braun, kriegste Fraun | 2014 | 291k | musicbrainz |  |
+| 151 | DJ Redblack | Sarà Perché Ti Amo | 2022 | 377k | musicbrainz |  |
+| 152 | Peter Wackel | Inselfieber | 2023 | 376k | musicbrainz |  |
+| 153 | Jürgen Drews | Ein Bett im Kornfeld | 1976 | 374k | musicbrainz | ⚠️ |
+| 154 | FiNCH | Wir eskalieren | 2022 | 370k | musicbrainz |  |
+| 155 | DJ Malle | Helikopter 117 (Mach' den Hub Hub Hub) | 2018 | 370k | musicbrainz |  |
+| 156 | Mallotzi Boys | Universalstecker | 2025 | 369k | musicbrainz |  |
+| 157 | Brings | Polka, Polka, Polka | 2014 | 368k | musicbrainz |  |
+| 158 | Buddy Poke | Major Tom | 2024 | 368k | deezer | ⚠️ |
+| 159 | Caro Winter | Flugbegleiterin | 2024 | 360k | musicbrainz |  |
+| 160 | Calvin Kleinen | Bauhaus | 2026 | 357k | musicbrainz |  |
+| 161 | Julian Sommer | Die Grössten | 2022 | 353k | musicbrainz |  |
+| 162 | Mickie Krause | Bock auf Bier | 2024 | 353k | musicbrainz |  |
+| 163 | Sotiria | Nacht voll Schatten | 2019 | 353k | musicbrainz |  |
+| 164 | Mickie Krause | ich bin solo | 2010 | 352k | musicbrainz |  |
+| 165 | Mia Julia | Dorfkind | 2017 | 351k | musicbrainz |  |
+| 166 | Malle Anja | SO VOLL | 2026 | 349k | itunes |  |
+| 167 | Melissa Naschenweng | I steh auf Bergbauernbuam | 2019 | 347k | musicbrainz |  |
+| 168 | Mia Julia | Bonnie und Clyde | 2026 | 346k | musicbrainz |  |
+| 169 | Peter Wackel | I Love Malle | 2018 | 346k | musicbrainz |  |
+| 170 | Mickie Krause | Mich hat ein Engel geküsst | 2017 | 345k | musicbrainz |  |
+| 171 | Lorenz Büffel | Hüpfen bis die Insel wackelt | 2022 | 344k | musicbrainz |  |
+| 172 | Mia Julia | Schnapsidee | 2023 | 344k | musicbrainz |  |
+| 173 | Julian Sommer | Arielle | 2023 | 342k | musicbrainz |  |
+| 174 | Talstrasse 3-5 | Mama Platz | 2021 | 341k | deezer | ⚠️ |
+| 175 | Lorenz Büffel | Beate, die Harte | 2018 | 337k | musicbrainz |  |
+| 176 | Andreas Gabalier | I sing a Liad für di | 2010 | 335k | musicbrainz |  |
+| 177 | Stereoact | Nummer Eins | 2016 | 334k | musicbrainz |  |
+| 178 | Kreisligalegende | Malle is' Liebe | 2024 | 332k | musicbrainz |  |
+| 179 | Kreisligalegende | Kabinenparty | 2023 | 330k | musicbrainz |  |
+| 180 | Calvin Kleinen | Mallegeil | 2025 | 329k | musicbrainz |  |
+| 181 | Brings | Kölsche Jung | 2013 | 328k | musicbrainz |  |
+| 182 | Mia Julia | Ich bleib hier | 2021 | 328k | musicbrainz |  |
+| 183 | Mickie Krause | Biste braun, kriegste Fraun | 2014 | 327k | musicbrainz |  |
+| 184 | David Dichter | Ciao 3 Tage Blau | 2023 | 326k | musicbrainz |  |
+| 185 | Peter Wackel | Schwarze Natascha | 2006 | 325k | musicbrainz |  |
+| 186 | FiNCH | ONE NiGHT STAND (ONS) | 2024 | 323k | musicbrainz |  |
+| 187 | Emanuel Bento | Endlich wieder Ballermann | 2026 | 322k | deezer | ⚠️ |
+| 188 | Aditotoro | Füllkrug | 2024 | 321k | musicbrainz |  |
+| 189 | Mia Julia | Endlich wieder Malle | 2017 | 320k | musicbrainz |  |
+| 190 | Ikke Hüftgold | Filmriss | 2023 | 319k | musicbrainz |  |
+| 191 | Andi schiebt anders | Kleiner Pimmel, großer Bauch | 2025 | 317k | musicbrainz |  |
+| 192 | DJ Ötzi | LEB! | 2009 | 317k | musicbrainz | ⚠️ |
+| 193 | Aqua | Barbie Girl | 1997 | 316k | override | ✏️ |
+| 194 | Schokkverliebt | Brave Mädchen | 2020 | 314k | musicbrainz |  |
+| 195 | Tobee | Lotusblume | 2007 | 314k | musicbrainz |  |
+| 196 | Tobee | Der Bass muss fi**** | 2017 | 311k | musicbrainz |  |
+| 197 | Stefan Stürmer | Mallorca wir sind wieder da | 2014 | 310k | musicbrainz |  |
+| 198 | Alpenlydia | Bis die Hütte explodiert | 2023 | 309k | itunes |  |
+| 199 | Stefan Stürmer | Malle ist die Geilste Galaxie | 2016 | 308k | musicbrainz |  |
+| 200 | Mickie Krause | Eine Woche wach | 2019 | 307k | musicbrainz |  |
+| 201 | Mia Julia | Mond | 2026 | 307k | deezer | ⚠️ |
+| 202 | Nancy Franck | Fiebertraum | 2025 | 305k | itunes |  |
+| 203 | Usher | More | 2005 | 303k | musicbrainz | ⚠️ |
+| 204 | Der Zipfelbube | Hola Hola (Der Sohn von Miguel) | 2026 | 303k | musicbrainz |  |
+| 205 | Kid Bob | Dicke Anna | 2007 | 302k | musicbrainz |  |
+| 206 | Tobee | Aua im Kopf (Morgen sind wir schlauer...) | 2016 | 301k | musicbrainz |  |
+| 207 | Haddaway | What Is Love | 1992 | 300k | musicbrainz |  |
+| 208 | Mia Julia | Mallorca mein Zuhause | 2023 | 299k | musicbrainz |  |
+| 209 | Isi Glück | Mein Leben ist ein Club | 2023 | 299k | musicbrainz |  |
+| 210 | Julian Sommer | Morgen kickt der Kater | 2022 | 298k | musicbrainz |  |
+| 211 | Isi Glück | Ich schieß mich weg | 2023 | 298k | musicbrainz |  |
+| 212 | Andi schiebt anders | BIERBAUCH? | 2024 | 298k | musicbrainz |  |
+| 213 | Die Draufgänger | Komet | 2023 | 297k | musicbrainz |  |
+| 214 | Andreas Gabalier | Zuckerpuppen | 2013 | 297k | musicbrainz |  |
+| 215 | Mickie Krause | Kann ich so nicht sagen müsst ich nackt seh'n | 2021 | 295k | musicbrainz |  |
+| 216 | Peter Wackel | Ich verkaufe meinen Körper | 2017 | 294k | musicbrainz |  |
+| 217 | Mickie Krause | Finger weg von Sachen ohne Alkohol | 2016 | 293k | musicbrainz |  |
+| 218 | Mike Singer | Verdammt ich lieb' dich | 2021 | 292k | musicbrainz |  |
+| 219 | FiNCH | Scootermann | 2020 | 292k | deezer | ⚠️ |
+| 220 | Tobee | Can You English Please? | 2018 | 291k | musicbrainz |  |
+| 221 | Buddy Poke | Der Wellerman Song (Geil Geil Es ist so geil) | 2021 | 291k | deezer | ⚠️ |
+| 222 | Kreisligalegende | Wie ein Specht | 2024 | 291k | musicbrainz |  |
 | 223 | Breitner | F*ck Verbucht | 2025 | 290k | musicbrainz |  |
 | 224 | DJ Ötzi | Sweet Caroline | 2008 | 290k | musicbrainz |  |
 | 225 | Mickie Krause | Links Rechts | 2018 | 289k | musicbrainz |  |
@@ -291,33 +291,33 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 281 | Carolina | Inselkind | 2019 | 234k | musicbrainz |  |
 | 282 | Almklausi | Mama Laudaaa | 2018 | 233k | musicbrainz |  |
 | 283 | Rick Arena | Radler ist kein Alkohol | 2015 | 233k | musicbrainz |  |
-| 284 | voXXclub | Auf der Vogelwiese | 2020 | 231k | musicbrainz |  |
-| 285 | Schürze | Madeleine | 2024 | 230k | musicbrainz |  |
-| 286 | Sabbotage | Wir versaufen unser Geld | 2015 | 229k | musicbrainz |  |
-| 287 | Ikke Hüftgold | Bumsbar | 2023 | 228k | musicbrainz |  |
-| 288 | Mickie Krause | 10 Liter Bier (und dann geht das) | 2020 | 228k | musicbrainz |  |
-| 289 | Stefan Stürmer | Willst du mit mir gehn | 2017 | 225k | musicbrainz |  |
-| 290 | Helene Fischer | Atemlos durch die Nacht | 2013 | 224k | musicbrainz |  |
-| 291 | Tobee | Westerland | 2008 | 223k | musicbrainz |  |
-| 292 | Isi Glück | OMG (Ober Malle Geil) | 2025 | 221k | musicbrainz |  |
-| 293 | FiNCH | Zukunft | 2022 | 218k | musicbrainz |  |
-| 294 | Lorenz Büffel | Ein bisschen Freibier | 2025 | 218k | musicbrainz |  |
-| 295 | Die Atzen | Alles Baba | 2020 | 217k | itunes |  |
-| 296 | voXXclub | Rock mi | 2013 | 216k | musicbrainz |  |
-| 297 | Mickie Krause | Jan Pillemann Otze | 2008 | 215k | musicbrainz |  |
-| 298 | Stefan Rauch | Dosenbier (feat. Hermann K.) | 2019 | 214k | itunes |  |
-| 299 | Mickie Krause | 10 nackte Friseusen | 1999 | 212k | musicbrainz | ⚠️ |
-| 300 | Almklausi | Martha (Ich werde Vater) | 2023 | 212k | musicbrainz |  |
-| 301 | Marry | Lebende Legenden | 2020 | 211k | musicbrainz |  |
-| 302 | Markus Becker | Die schönste Frau der Welt | 2015 | 210k | musicbrainz | ⚠️ |
-| 303 | Bierkapitän | Moritz bleibt treu | 2023 | 208k | itunes |  |
-| 304 | Jürgen Drews | Ich bau dir ein Schloss | 2009 | 208k | musicbrainz |  |
-| 305 | Frenzy | Boomerang (Malle Fieber) | 2023 | 206k | musicbrainz |  |
-| 306 | Juliano | GESCHICHTE | 2024 | 205k | deezer | ⚠️ |
-| 307 | Buddy Poke | Ab in den Süden | 2014 | 202k | deezer | ⚠️ |
-| 308 | Knossi | Bücher | 2020 | 201k | musicbrainz |  |
-| 309 | Mick Miles | Irgendwie, Irgendwo, Irgendwann | 2019 | 199k | musicbrainz |  |
-| 310 | Axel Fischer | Amsterdam | 2008 | 196k | musicbrainz |  |
+| 284 | Axel Fischer | Amsterdam | 2008 | 233k | musicbrainz |  |
+| 285 | voXXclub | Auf der Vogelwiese | 2020 | 231k | musicbrainz |  |
+| 286 | Schürze | Madeleine | 2024 | 230k | musicbrainz |  |
+| 287 | Sabbotage | Wir versaufen unser Geld | 2015 | 229k | musicbrainz |  |
+| 288 | Ikke Hüftgold | Bumsbar | 2023 | 228k | musicbrainz |  |
+| 289 | Mickie Krause | 10 Liter Bier (und dann geht das) | 2020 | 228k | musicbrainz |  |
+| 290 | Stefan Stürmer | Willst du mit mir gehn | 2017 | 225k | musicbrainz |  |
+| 291 | Helene Fischer | Atemlos durch die Nacht | 2013 | 224k | musicbrainz |  |
+| 292 | Tobee | Westerland | 2008 | 223k | musicbrainz |  |
+| 293 | Isi Glück | OMG (Ober Malle Geil) | 2025 | 221k | musicbrainz |  |
+| 294 | FiNCH | Zukunft | 2022 | 218k | musicbrainz |  |
+| 295 | Lorenz Büffel | Ein bisschen Freibier | 2025 | 218k | musicbrainz |  |
+| 296 | Die Atzen | Alles Baba | 2020 | 217k | itunes |  |
+| 297 | voXXclub | Rock mi | 2013 | 216k | musicbrainz |  |
+| 298 | Mickie Krause | Jan Pillemann Otze | 2008 | 215k | musicbrainz |  |
+| 299 | Stefan Rauch | Dosenbier (feat. Hermann K.) | 2019 | 214k | itunes |  |
+| 300 | Mickie Krause | 10 nackte Friseusen | 1999 | 212k | musicbrainz | ⚠️ |
+| 301 | Almklausi | Martha (Ich werde Vater) | 2023 | 212k | musicbrainz |  |
+| 302 | Marry | Lebende Legenden | 2020 | 211k | musicbrainz |  |
+| 303 | Markus Becker | Die schönste Frau der Welt | 2015 | 210k | musicbrainz | ⚠️ |
+| 304 | Bierkapitän | Moritz bleibt treu | 2023 | 208k | itunes |  |
+| 305 | Jürgen Drews | Ich bau dir ein Schloss | 2009 | 208k | musicbrainz |  |
+| 306 | Frenzy | Boomerang (Malle Fieber) | 2023 | 206k | musicbrainz |  |
+| 307 | Juliano | GESCHICHTE | 2024 | 205k | deezer | ⚠️ |
+| 308 | Buddy Poke | Ab in den Süden | 2014 | 202k | deezer | ⚠️ |
+| 309 | Knossi | Bücher | 2020 | 201k | musicbrainz |  |
+| 310 | Mick Miles | Irgendwie, Irgendwo, Irgendwann | 2019 | 199k | musicbrainz |  |
 | 311 | Gestört Aber GeiL | Party All The Time | 2019 | 195k | musicbrainz |  |
 | 312 | Mickie Krause | Nur noch Schuhe an! | 2012 | 192k | musicbrainz | ⚠️ |
 | 313 | FiNCH | Kurzurlaub | 2018 | 189k | musicbrainz |  |
@@ -332,54 +332,54 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 322 | Bierkapitän | BLAU | 2024 | 177k | musicbrainz |  |
 | 323 | Die Atzen | Mach ma nich so | 2020 | 177k | musicbrainz |  |
 | 324 | Dj Mox | Endlich wieder Skifahren | 2013 | 176k | musicbrainz |  |
-| 325 | Inki Nici | Hokus Pokus | 2023 | 176k | musicbrainz |  |
-| 326 | Mickie Krause | Ich mach mein Ding | 2026 | 175k | itunes |  |
-| 327 | Carolina | No No kein Radler | 2024 | 174k | musicbrainz |  |
-| 328 | Mickie Krause | Schatzi schenk mir ein Foto | 2010 | 174k | musicbrainz |  |
-| 329 | Peter Power | Flying Hirsch | 2018 | 174k | musicbrainz |  |
-| 330 | Lorenz Büffel | 100 Liter Bier | 2023 | 173k | musicbrainz |  |
-| 331 | Ikke Hüftgold | Dicke Titten, Kartoffelsalat | 2014 | 171k | musicbrainz |  |
-| 332 | Balek | Wodka E | 2022 | 170k | itunes |  |
-| 333 | Hannes | Lieber Schifoan | 2020 | 166k | musicbrainz |  |
-| 334 | Isi Glück | Ballerina (Mallorca wo die Liebe begann) | 2020 | 166k | musicbrainz |  |
-| 335 | Micha von der Rampe | Partyanimal | 2022 | 165k | musicbrainz |  |
-| 336 | Julian Sommer | Heisser Sand | 2023 | 164k | musicbrainz |  |
-| 337 | Matty Valentino | Des daugt ma | 2018 | 164k | musicbrainz |  |
-| 338 | FiNCH | Tindern auf der Autobahn | 2022 | 163k | musicbrainz |  |
-| 339 | Noisetime | Wir geben alles | 2023 | 162k | deezer | ⚠️ |
-| 340 | Carolina | Shots | 1999 | 161k | musicbrainz |  |
-| 341 | DJ Robin | Ohrgasmus | 2024 | 159k | deezer | ⚠️ |
-| 342 | Marianne Rosenberg | Ich bin wie du | 1975 | 159k | musicbrainz | ⚠️ |
-| 343 | Specktakel | Schniedel Woods | 2021 | 159k | musicbrainz |  |
-| 344 | Ingo ohne Flamingo | Hartz 4 und der Tag gehört dir | 2017 | 157k | musicbrainz |  |
-| 345 | Harris & Ford | Die Party Sind Wir | 2019 | 156k | itunes |  |
-| 346 | Peter Wackel | Party, Palmen, Weiber und 'n Bier | 2000 | 155k | musicbrainz |  |
-| 347 | Manni Manta | 1. Malle Liga | 2025 | 154k | itunes |  |
-| 348 | Axel Fischer | Griechischer Wein | 2010 | 154k | musicbrainz |  |
-| 349 | Lorenz Büffel | Trinken ist auch Sport | 2022 | 153k | musicbrainz |  |
-| 350 | Malle Anja | Bockwurst & Aperol Spritz | 2023 | 150k | itunes |  |
-| 351 | Carolina | Alles Steif (Papagei) | 2023 | 150k | musicbrainz |  |
-| 352 | Willi Herren | Is mir egal | 2015 | 147k | musicbrainz |  |
-| 353 | Bierstrassen Cowboys | Du hast den schönsten Arsch der Welt | 2008 | 146k | musicbrainz |  |
-| 354 | Rumbombe | Sauf die Insel leer | 2023 | 146k | musicbrainz |  |
-| 355 | Stefan Stürmer | Paradies | 2015 | 145k | musicbrainz |  |
-| 356 | Tobee | Holz vor der Tür | 2020 | 145k | musicbrainz |  |
-| 357 | Klaus Lage | 1000 und 1 Nacht | 1984 | 141k | musicbrainz |  |
-| 358 | Black & White Brothers | Put Your Hands Up | 1998 | 139k | itunes |  |
-| 359 | Ina Colada | Bambusmann | 2023 | 138k | deezer | ⚠️ |
-| 360 | Mickie Krause | Einhorn | 2017 | 137k | musicbrainz |  |
-| 361 | Helene Fischer | Nur mit Dir | 2017 | 135k | musicbrainz |  |
-| 362 | Jägermeister DJ Alex | Die Hände hoch | 2013 | 124k | musicbrainz |  |
-| 363 | Jürgen Drews | Unfassbar | 2020 | 123k | musicbrainz |  |
-| 364 | Die Draufgänger | Gianna | 2025 | 121k | musicbrainz |  |
-| 365 | Die Draufgänger | Rapunzel | 2022 | 120k | musicbrainz |  |
-| 366 | Ina Colada | Ola Ole | 2014 | 119k | musicbrainz |  |
-| 367 | Oesch's Die Dritten | Heimat | 2009 | 119k | musicbrainz | ⚠️ |
-| 368 | Finger & Kadel | Farbfilm | 2017 | 114k | itunes |  |
-| 369 | Original Alpenoberkrainer | Guten Morgen | 1984 | 111k | itunes | ⚠️ |
-| 370 | Die Aichers | Bierbrauertochter | 2019 | 111k | itunes |  |
-| 371 | Frenzy Blitz | Hier und Jetzt | 2019 | 109k | musicbrainz |  |
-| 372 | Nana Mouskouri | Guten Morgen Sonnenschein | 1977 | 107k | musicbrainz |  |
+| 325 | Nana Mouskouri | Guten Morgen Sonnenschein | 1977 | 176k | musicbrainz |  |
+| 326 | Inki Nici | Hokus Pokus | 2023 | 176k | musicbrainz |  |
+| 327 | Mickie Krause | Ich mach mein Ding | 2026 | 175k | itunes |  |
+| 328 | Carolina | No No kein Radler | 2024 | 174k | musicbrainz |  |
+| 329 | Mickie Krause | Schatzi schenk mir ein Foto | 2010 | 174k | musicbrainz |  |
+| 330 | Peter Power | Flying Hirsch | 2018 | 174k | musicbrainz |  |
+| 331 | Lorenz Büffel | 100 Liter Bier | 2023 | 173k | musicbrainz |  |
+| 332 | Ikke Hüftgold | Dicke Titten, Kartoffelsalat | 2014 | 171k | musicbrainz |  |
+| 333 | Balek | Wodka E | 2022 | 170k | itunes |  |
+| 334 | Hannes | Lieber Schifoan | 2020 | 166k | musicbrainz |  |
+| 335 | Isi Glück | Ballerina (Mallorca wo die Liebe begann) | 2020 | 166k | musicbrainz |  |
+| 336 | Micha von der Rampe | Partyanimal | 2022 | 165k | musicbrainz |  |
+| 337 | Julian Sommer | Heisser Sand | 2023 | 164k | musicbrainz |  |
+| 338 | Matty Valentino | Des daugt ma | 2018 | 164k | musicbrainz |  |
+| 339 | FiNCH | Tindern auf der Autobahn | 2022 | 163k | musicbrainz |  |
+| 340 | Noisetime | Wir geben alles | 2023 | 162k | deezer | ⚠️ |
+| 341 | Carolina | Shots | 1999 | 161k | musicbrainz |  |
+| 342 | DJ Robin | Ohrgasmus | 2024 | 159k | deezer | ⚠️ |
+| 343 | Marianne Rosenberg | Ich bin wie du | 1975 | 159k | musicbrainz | ⚠️ |
+| 344 | Specktakel | Schniedel Woods | 2021 | 159k | musicbrainz |  |
+| 345 | Ingo ohne Flamingo | Hartz 4 und der Tag gehört dir | 2017 | 157k | musicbrainz |  |
+| 346 | Harris & Ford | Die Party Sind Wir | 2019 | 156k | itunes |  |
+| 347 | Peter Wackel | Party, Palmen, Weiber und 'n Bier | 2000 | 155k | musicbrainz |  |
+| 348 | Manni Manta | 1. Malle Liga | 2025 | 154k | itunes |  |
+| 349 | Axel Fischer | Griechischer Wein | 2010 | 154k | musicbrainz |  |
+| 350 | Lorenz Büffel | Trinken ist auch Sport | 2022 | 153k | musicbrainz |  |
+| 351 | Malle Anja | Bockwurst & Aperol Spritz | 2023 | 150k | itunes |  |
+| 352 | Carolina | Alles Steif (Papagei) | 2023 | 150k | musicbrainz |  |
+| 353 | Willi Herren | Is mir egal | 2015 | 147k | musicbrainz |  |
+| 354 | Bierstrassen Cowboys | Du hast den schönsten Arsch der Welt | 2008 | 146k | musicbrainz |  |
+| 355 | Rumbombe | Sauf die Insel leer | 2023 | 146k | musicbrainz |  |
+| 356 | Stefan Stürmer | Paradies | 2015 | 145k | musicbrainz |  |
+| 357 | Tobee | Holz vor der Tür | 2020 | 145k | musicbrainz |  |
+| 358 | Klaus Lage | 1000 und 1 Nacht | 1984 | 141k | musicbrainz |  |
+| 359 | Black & White Brothers | Put Your Hands Up | 1998 | 139k | itunes |  |
+| 360 | Ina Colada | Bambusmann | 2023 | 138k | deezer | ⚠️ |
+| 361 | Mickie Krause | Einhorn | 2017 | 137k | musicbrainz |  |
+| 362 | Helene Fischer | Nur mit Dir | 2017 | 135k | musicbrainz |  |
+| 363 | Jägermeister DJ Alex | Die Hände hoch | 2013 | 124k | musicbrainz |  |
+| 364 | Jürgen Drews | Unfassbar | 2020 | 123k | musicbrainz |  |
+| 365 | Die Draufgänger | Gianna | 2025 | 121k | musicbrainz |  |
+| 366 | Die Draufgänger | Rapunzel | 2022 | 120k | musicbrainz |  |
+| 367 | Ina Colada | Ola Ole | 2014 | 119k | musicbrainz |  |
+| 368 | Oesch's Die Dritten | Heimat | 2009 | 119k | musicbrainz | ⚠️ |
+| 369 | Finger & Kadel | Farbfilm | 2017 | 114k | itunes |  |
+| 370 | Original Alpenoberkrainer | Guten Morgen | 1984 | 111k | itunes | ⚠️ |
+| 371 | Die Aichers | Bierbrauertochter | 2019 | 111k | itunes |  |
+| 372 | Frenzy Blitz | Hier und Jetzt | 2019 | 109k | musicbrainz |  |
 | 373 | Dimitri Vegas & Like Mike | Everybody Clap | 2019 | 105k | itunes |  |
 | 374 | Lollies | Arsch Im Schnee | 2009 | 105k | musicbrainz |  |
 | 375 | Sabbotage | Heute sauf ich wie ein Otter | 2022 | 104k | itunes | ⚠️ |
@@ -390,26 +390,26 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 380 | Señoritas | María, María | 2019 | 95k | musicbrainz |  |
 | 381 | Rick Arena | Allez Hopp | 2019 | 94k | musicbrainz |  |
 | 382 | Tim Toupet | Du bist der Hammer | 2019 | 90k | musicbrainz |  |
-| 383 | Beatrice Egli | Le Li La | 2019 | 89k | musicbrainz |  |
-| 384 | Kronkel Dom | Hops genommen | 2020 | 88k | musicbrainz |  |
-| 385 | Mia Julia | M.I.A. Meine Gang | 2017 | 84k | musicbrainz |  |
-| 386 | Klostertaler | Die längste Nacht der Welt | 2000 | 78k | musicbrainz |  |
-| 387 | Partymann Atze | Lederhosen | 2020 | 78k | musicbrainz |  |
-| 388 | Mickie Krause | Ich hab den Jürgen Drews gesehn | 2016 | 77k | musicbrainz |  |
-| 389 | Marry | Wir | 2011 | 76k | musicbrainz |  |
-| 390 | Ibo | Ibiza | 1985 | 75k | musicbrainz |  |
-| 391 | Ingo ohne Flamingo | Zur Party | 2023 | 74k | itunes |  |
-| 392 | Tobee | Hey Bobby (Richtig einen brennen) | 2021 | 73k | musicbrainz |  |
-| 393 | KO&KO | Wo ist das Paracetamol | 2020 | 69k | itunes |  |
-| 394 | Rotzlöffl | Du mit mir, ich mit Dir | 2019 | 69k | itunes | ⚠️ |
-| 395 | Chris Gold | I Believe | 2019 | 68k | musicbrainz |  |
-| 396 | Matty Valentino | Vogulisi | 2009 | 67k | musicbrainz |  |
-| 397 | Ikke Hüftgold | Wir sind der Ballermann | 2016 | 66k | musicbrainz |  |
-| 398 | Axel Fischer | Bella Ciao | 2018 | 66k | musicbrainz |  |
-| 399 | Ikke Hüftgold | Engel | 2023 | 64k | musicbrainz |  |
-| 400 | Lorenz Büffel | Die Krüge hoch! | 2012 | 63k | musicbrainz |  |
-| 401 | Honk! | Anna-Lena | 2019 | 62k | musicbrainz |  |
-| 402 | DJ Düse | Ihr seid zu Hause | 2016 | 59k | itunes |  |
+| 383 | Kronkel Dom | Hops genommen | 2020 | 88k | musicbrainz |  |
+| 384 | Mia Julia | M.I.A. Meine Gang | 2017 | 84k | musicbrainz |  |
+| 385 | Klostertaler | Die längste Nacht der Welt | 2000 | 78k | musicbrainz |  |
+| 386 | Partymann Atze | Lederhosen | 2020 | 78k | musicbrainz |  |
+| 387 | Mickie Krause | Ich hab den Jürgen Drews gesehn | 2016 | 77k | musicbrainz |  |
+| 388 | Marry | Wir | 2011 | 76k | musicbrainz |  |
+| 389 | Ibo | Ibiza | 1985 | 75k | musicbrainz |  |
+| 390 | Ingo ohne Flamingo | Zur Party | 2023 | 74k | itunes |  |
+| 391 | Tobee | Hey Bobby (Richtig einen brennen) | 2021 | 73k | musicbrainz |  |
+| 392 | KO&KO | Wo ist das Paracetamol | 2020 | 69k | itunes |  |
+| 393 | Rotzlöffl | Du mit mir, ich mit Dir | 2019 | 69k | itunes | ⚠️ |
+| 394 | Chris Gold | I Believe | 2019 | 68k | musicbrainz |  |
+| 395 | Matty Valentino | Vogulisi | 2009 | 67k | musicbrainz |  |
+| 396 | Ikke Hüftgold | Wir sind der Ballermann | 2016 | 66k | musicbrainz |  |
+| 397 | Axel Fischer | Bella Ciao | 2018 | 66k | musicbrainz |  |
+| 398 | Ikke Hüftgold | Engel | 2023 | 64k | musicbrainz |  |
+| 399 | Lorenz Büffel | Die Krüge hoch! | 2012 | 63k | musicbrainz |  |
+| 400 | Honk! | Anna-Lena | 2019 | 62k | musicbrainz |  |
+| 401 | DJ Düse | Ihr seid zu Hause | 2016 | 59k | itunes |  |
+| 402 | Beatrice Egli | Le Li La | 2019 | 54k | musicbrainz |  |
 | 403 | Isi Glück | Der kleine Haifisch | 2017 | 54k | musicbrainz |  |
 | 404 | Marco Mzee | Love & Peace & Volxmusik | 2020 | 54k | itunes |  |
 | 405 | Ina Colada | Auf das Leben | 2019 | 54k | musicbrainz |  |

@@ -1,6 +1,6 @@
 # hip-hop — 396 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 10 · sorted by Deezer popularity (Rank).
 
@@ -203,30 +203,30 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 193 | Offset | Every Night | 2026 | 572k | musicbrainz |  |
 | 194 | Method Man | I'll Be There For You/You're All I Need To Get By | 2014 | 570k | deezer | ⚠️ |
 | 195 | Outkast | ATLiens | 1996 | 570k | override | ✏️ |
-| 196 | Quavo | HAAVIN | 2026 | 568k | musicbrainz |  |
-| 197 | Mos Def | Oh No | 2000 | 565k | musicbrainz |  |
-| 198 | Drake | Over | 2010 | 565k | override | ✏️ |
-| 199 | Belly Gang Kushington | WTF GOIN (feat. 21 Savage) | 2026 | 564k | itunes |  |
-| 200 | Flo Milli | Throw That Money | 2026 | 561k | musicbrainz |  |
-| 201 | Migos | Straightenin | 2021 | 559k | musicbrainz |  |
-| 202 | Busta Rhymes | Put Your Hands Where My Eyes Could See (feat. Jamal) | 2007 | 558k | deezer | ⚠️ |
-| 203 | Obie Trice | Shit Hits The Fan | 2003 | 554k | override | ✏️ |
-| 204 | The Game | Westside Story | 2005 | 551k | musicbrainz |  |
-| 205 | The Beatnuts | Se Acabo | 1999 | 550k | musicbrainz |  |
-| 206 | Mos Def | Ms. Fat Booty | 1999 | 549k | override | ✏️ |
-| 207 | Yung Miami | Spend Dat | 2026 | 547k | musicbrainz |  |
-| 208 | Mark Ronson | Ooh Wee (feat. Ghostface Killah, Nate Dogg, Trife & Saigon) | 2003 | 546k | override | ✏️ |
-| 209 | Eazy-E | No More ?'s | 1988 | 546k | override | ✏️ |
-| 210 | Mase | Feel so Good | 1997 | 546k | musicbrainz |  |
-| 211 | Pooh Shiesty | I'm Back | 2026 | 545k | musicbrainz |  |
-| 212 | Black Rob | Whoa! | 1999 | 543k | musicbrainz |  |
+| 196 | Mos Def | Oh No | 2000 | 565k | musicbrainz |  |
+| 197 | Drake | Over | 2010 | 565k | override | ✏️ |
+| 198 | Belly Gang Kushington | WTF GOIN (feat. 21 Savage) | 2026 | 564k | itunes |  |
+| 199 | Flo Milli | Throw That Money | 2026 | 561k | musicbrainz |  |
+| 200 | Migos | Straightenin | 2021 | 559k | musicbrainz |  |
+| 201 | Busta Rhymes | Put Your Hands Where My Eyes Could See (feat. Jamal) | 2007 | 558k | deezer | ⚠️ |
+| 202 | Obie Trice | Shit Hits The Fan | 2003 | 554k | override | ✏️ |
+| 203 | The Game | Westside Story | 2005 | 551k | musicbrainz |  |
+| 204 | The Beatnuts | Se Acabo | 1999 | 550k | musicbrainz |  |
+| 205 | Mos Def | Ms. Fat Booty | 1999 | 549k | override | ✏️ |
+| 206 | Yung Miami | Spend Dat | 2026 | 547k | musicbrainz |  |
+| 207 | Mark Ronson | Ooh Wee (feat. Ghostface Killah, Nate Dogg, Trife & Saigon) | 2003 | 546k | override | ✏️ |
+| 208 | Eazy-E | No More ?'s | 1988 | 546k | override | ✏️ |
+| 209 | Mase | Feel so Good | 1997 | 546k | musicbrainz |  |
+| 210 | Pooh Shiesty | I'm Back | 2026 | 545k | musicbrainz |  |
+| 211 | Black Rob | Whoa! | 1999 | 543k | musicbrainz |  |
+| 212 | Quavo | Backwards | 2026 | 543k | musicbrainz |  |
 | 213 | Raekwon | Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna) | 1994 | 543k | deezer | ⚠️ 👻 |
 | 214 | WC | The Streets | 2002 | 542k | musicbrainz |  |
 | 215 | jayy v vondon | Don in my city pt. 2 | 2026 | 538k | musicbrainz |  |
 | 216 | Juicy J | Bandz A Make Her Dance (feat. Lil' Wayne & 2 Chainz) | 2012 | 536k | itunes | ⚠️ |
-| 217 | Bad Boys 2 The Original Motion Picture Soundtrack featuring P.Diddy, Nelly and Murphy Lee | Shake Ya Tailfeather | 2003 | 535k | itunes | ⚠️ |
-| 218 | Outkast | Player's Ball | 1993 | 533k | musicbrainz |  |
-| 219 | Quavo | Backwards | 2026 | 533k | musicbrainz |  |
+| 217 | Quavo | HAAVIN | 2026 | 536k | musicbrainz |  |
+| 218 | Bad Boys 2 The Original Motion Picture Soundtrack featuring P.Diddy, Nelly and Murphy Lee | Shake Ya Tailfeather | 2003 | 535k | itunes | ⚠️ |
+| 219 | Outkast | Player's Ball | 1993 | 533k | musicbrainz |  |
 | 220 | Rakim | When I B On Tha Mic | 1999 | 533k | override | ✏️ |
 | 221 | Big L | Put It On | 1994 | 533k | override | ✏️ |
 | 222 | JAY Z | La-La-La (Excuse Me Again) | 2003 | 532k | musicbrainz |  |

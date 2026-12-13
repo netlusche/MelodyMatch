@@ -99,6 +99,15 @@
     "year": 1985
   },
   {
+    "id": 585594602,
+    "title": "2 Minutes to Midnight",
+    "artist": "Iron Maiden",
+    "album": "Powerslave (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc4e2bcc61acc3c1bb834de9a241bf7a/500x500-000000-80-0-0.jpg",
+    "rank": 642271,
+    "year": 1984
+  },
+  {
     "id": 3089792,
     "title": "4.W.D.",
     "artist": "Jethro Tull",
@@ -251,6 +260,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f2a6ad9f3f4dae03d5ed4865e1c35af9/500x500-000000-80-0-0.jpg",
     "rank": 77760,
     "year": 1981
+  },
+  {
+    "id": 5169799,
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "album": "The Ultimate Workout Collection: Blood Sweat And Tears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d7a6c133e9b66fe424ec71151c7ca8f/500x500-000000-80-0-0.jpg",
+    "rank": 671647,
+    "year": 1980
+  },
+  {
+    "id": 585594592,
+    "title": "Aces High",
+    "artist": "Iron Maiden",
+    "album": "Powerslave (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc4e2bcc61acc3c1bb834de9a241bf7a/500x500-000000-80-0-0.jpg",
+    "rank": 644569,
+    "year": 1984
   },
   {
     "id": 549266572,
@@ -456,7 +483,7 @@
     "artist": "Romeo Void",
     "album": "Club Epic - A Collection Of Classic Dance Mixes - Volume 5",
     "cover": "https://cdn-images.dzcdn.net/images/cover/28641298f1866e41c3be63c64c833624/500x500-000000-80-0-0.jpg",
-    "rank": 176206,
+    "rank": 138265,
     "year": 1984
   },
   {
@@ -964,6 +991,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/de71296444ae782f8a3e135c26a4f81a/500x500-000000-80-0-0.jpg",
     "rank": 315437,
     "year": 1984
+  },
+  {
+    "id": 65690440,
+    "title": "Angel Of Death",
+    "artist": "Slayer",
+    "album": "Reign In Blood (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f3a4d7b906782502b53231fd546fa6b/500x500-000000-80-0-0.jpg",
+    "rank": 610009,
+    "year": 1986
   },
   {
     "id": 909885,
@@ -1583,7 +1619,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 262743,
+    "rank": 294668,
     "year": 1989
   },
   {
@@ -1720,6 +1756,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6703db61f02b2ac4ce7164c78691f7ad/500x500-000000-80-0-0.jpg",
     "rank": 72207,
     "year": 1980
+  },
+  {
+    "id": 424565222,
+    "title": "Battery",
+    "artist": "Metallica",
+    "album": "Master Of Puppets (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/291e2af9295ca885b154eee75dfa0432/500x500-000000-80-0-0.jpg",
+    "rank": 646256,
+    "year": 1986
   },
   {
     "id": 3098945,
@@ -2087,7 +2132,7 @@
     "artist": "Jethro Tull",
     "album": "Rock Island (2006 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e5647c006c6f67f7bebae7558696c16/500x500-000000-80-0-0.jpg",
-    "rank": 65149,
+    "rank": 32571,
     "year": 1989
   },
   {
@@ -2261,6 +2306,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e7edb5bd29d54091b97da7204157562/500x500-000000-80-0-0.jpg",
     "rank": 205820,
     "year": 1984
+  },
+  {
+    "id": 88951447,
+    "title": "Black Magic",
+    "artist": "Slayer",
+    "album": "Show No Mercy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e87fb8dcd643443eceea136e2095b086/500x500-000000-80-0-0.jpg",
+    "rank": 448677,
+    "year": 1983
   },
   {
     "id": 3089788,
@@ -2531,6 +2585,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/30140867bbe1a6a4a572c9aa194133da/500x500-000000-80-0-0.jpg",
     "rank": 194649,
     "year": 1986
+  },
+  {
+    "id": 557625,
+    "title": "Breaking the Law",
+    "artist": "Judas Priest",
+    "album": "Metal Works '73-'93",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89de830c50ac44b2ed8ed096e205335e/500x500-000000-80-0-0.jpg",
+    "rank": 653042,
+    "year": 1980
   },
   {
     "id": 2814885,
@@ -2929,6 +2992,15 @@
     "year": 1980
   },
   {
+    "id": 585875352,
+    "title": "Can I Play with Madness",
+    "artist": "Iron Maiden",
+    "album": "Seventh Son of a Seventh Son (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fe994fe50548762f294a98fc7000c76d/500x500-000000-80-0-0.jpg",
+    "rank": 555277,
+    "year": 1988
+  },
+  {
     "id": 2503286,
     "title": "Cannonball",
     "artist": "Supertramp",
@@ -3062,6 +3134,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a887eb7d7162ea3fd3f4a3ab3de189f/500x500-000000-80-0-0.jpg",
     "rank": 643285,
     "year": 1984
+  },
+  {
+    "id": 936887,
+    "title": "Caribou",
+    "artist": "Pixies",
+    "album": "Death to the Pixies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa4a3bb8ef29a683940f740a6ef85601/500x500-000000-80-0-0.jpg",
+    "rank": 422725,
+    "year": 1987
   },
   {
     "id": 1079799,
@@ -3258,7 +3339,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 172627,
+    "rank": 141611,
     "year": 1985
   },
   {
@@ -3848,6 +3929,15 @@
     "year": 1985
   },
   {
+    "id": 136338512,
+    "title": "Creeping Death",
+    "artist": "Metallica",
+    "album": "Ride The Lightning (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5f397660c6ec7a445f386edac05b9e/500x500-000000-80-0-0.jpg",
+    "rank": 633740,
+    "year": 1984
+  },
+  {
     "id": 70093718,
     "title": "Crises",
     "artist": "Mike Oldfield",
@@ -4388,6 +4478,15 @@
     "year": 1987
   },
   {
+    "id": 945378,
+    "title": "Debaser",
+    "artist": "Pixies",
+    "album": "Doolittle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ca682e61a245cb93065a0e4ec61e404/500x500-000000-80-0-0.jpg",
+    "rank": 570051,
+    "year": 1989
+  },
+  {
     "id": 99930226,
     "title": "Debut",
     "artist": "Art of Noise",
@@ -4602,6 +4701,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/33ec2ce4c23becbf98a12280e9d47b19/500x500-000000-80-0-0.jpg",
     "rank": 894437,
     "year": 1986
+  },
+  {
+    "id": 3807050992,
+    "title": "Die Young",
+    "artist": "Black Sabbath",
+    "album": "Heaven & Hell (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91552607491a3e136a0449a645b59fe5/500x500-000000-80-0-0.jpg",
+    "rank": 479591,
+    "year": 1980
   },
   {
     "id": 1161420,
@@ -5504,6 +5612,15 @@
     "year": 1985
   },
   {
+    "id": 3786463902,
+    "title": "Eat the Rich",
+    "artist": "Motörhead",
+    "album": "The 80s Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb9327138e626288c2622493c8ca9eb8/500x500-000000-80-0-0.jpg",
+    "rank": 317905,
+    "year": 1987
+  },
+  {
     "id": 8146942,
     "title": "Echo",
     "artist": "Joe Satriani",
@@ -5619,6 +5736,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0ec5d3e566373109767afce9f9879eb/500x500-000000-80-0-0.jpg",
     "rank": 445967,
     "year": 1987
+  },
+  {
+    "id": 870936,
+    "title": "Electric Eye",
+    "artist": "Judas Priest",
+    "album": "Screaming For Vengeance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2b5c85ac151387805158bcb8c3c8dfd3/500x500-000000-80-0-0.jpg",
+    "rank": 577412,
+    "year": 1982
   },
   {
     "id": 91182671,
@@ -6032,7 +6158,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 286836,
+    "rank": 255566,
     "year": 1985
   },
   {
@@ -6169,6 +6295,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cba589975d6744b1cc25eecb96ffda28/500x500-000000-80-0-0.jpg",
     "rank": 321183,
     "year": 1983
+  },
+  {
+    "id": 136338506,
+    "title": "Fade To Black",
+    "artist": "Metallica",
+    "album": "Ride The Lightning (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5f397660c6ec7a445f386edac05b9e/500x500-000000-80-0-0.jpg",
+    "rank": 766049,
+    "year": 1984
   },
   {
     "id": 5422839,
@@ -6441,6 +6576,15 @@
     "year": 1987
   },
   {
+    "id": 136338498,
+    "title": "Fight Fire With Fire",
+    "artist": "Metallica",
+    "album": "Ride The Lightning (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5f397660c6ec7a445f386edac05b9e/500x500-000000-80-0-0.jpg",
+    "rank": 551751,
+    "year": 1984
+  },
+  {
     "id": 2267946,
     "title": "Final Dream",
     "artist": "Toto",
@@ -6648,6 +6792,15 @@
     "year": 1989
   },
   {
+    "id": 585704522,
+    "title": "Flight of Icarus",
+    "artist": "Iron Maiden",
+    "album": "Piece of Mind (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f606b39b6ef26c7dbcf69efaebc8f97/500x500-000000-80-0-0.jpg",
+    "rank": 550183,
+    "year": 1983
+  },
+  {
     "id": 83939097,
     "title": "Flip City",
     "artist": "Glenn Frey",
@@ -6837,6 +6990,15 @@
     "year": 1983
   },
   {
+    "id": 136338504,
+    "title": "For Whom The Bell Tolls",
+    "artist": "Metallica",
+    "album": "Ride The Lightning (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5f397660c6ec7a445f386edac05b9e/500x500-000000-80-0-0.jpg",
+    "rank": 757257,
+    "year": 1984
+  },
+  {
     "id": 4408065691,
     "title": "For you, for only you",
     "artist": "Peter Richard",
@@ -6907,6 +7069,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e7edb5bd29d54091b97da7204157562/500x500-000000-80-0-0.jpg",
     "rank": 220524,
     "year": 1985
+  },
+  {
+    "id": 870947,
+    "title": "Freewheel Burning",
+    "artist": "Judas Priest",
+    "album": "Defenders Of The Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/224f051a224029a73491860430959f91/500x500-000000-80-0-0.jpg",
+    "rank": 374892,
+    "year": 1984
   },
   {
     "id": 1161417,
@@ -7310,7 +7481,7 @@
     "artist": "Simple Minds",
     "album": "New Gold Dream (81/82/83/84)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/988188f6b585f9cbee6f5eb10585b64e/500x500-000000-80-0-0.jpg",
-    "rank": 316857,
+    "rank": 358176,
     "year": 1982
   },
   {
@@ -7710,6 +7881,15 @@
     "year": 1982
   },
   {
+    "id": 585704662,
+    "title": "Hallowed Be Thy Name",
+    "artist": "Iron Maiden",
+    "album": "The Number of the Beast (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ed7d6130119c3a0afa60499ae8e9599/500x500-000000-80-0-0.jpg",
+    "rank": 728495,
+    "year": 1982
+  },
+  {
     "id": 4092335541,
     "title": "Hammer to Fall",
     "artist": "Queen",
@@ -7791,6 +7971,15 @@
     "year": 1986
   },
   {
+    "id": 575867592,
+    "title": "Harvester of Sorrow",
+    "artist": "Metallica",
+    "album": "…And Justice for All (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce293de53f905a3ce444062ec5242d53/500x500-000000-80-0-0.jpg",
+    "rank": 545621,
+    "year": 1988
+  },
+  {
     "id": 1581557,
     "title": "Harvest Home",
     "artist": "Big Country",
@@ -7843,6 +8032,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e8c06584dbc5860ea94c4ecec7ab85e/500x500-000000-80-0-0.jpg",
     "rank": 91661,
     "year": 1985
+  },
+  {
+    "id": 860187,
+    "title": "Heading Out to the Highway",
+    "artist": "Judas Priest",
+    "album": "Point Of Entry",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7632f409f0802e662be7ffa588aae649/500x500-000000-80-0-0.jpg",
+    "rank": 332231,
+    "year": 1981
   },
   {
     "id": 8165060,
@@ -8079,6 +8277,15 @@
     "year": 1984
   },
   {
+    "id": 3783164742,
+    "title": "Heaven and Hell",
+    "artist": "Black Sabbath",
+    "album": "Heaven & Hell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91552607491a3e136a0449a645b59fe5/500x500-000000-80-0-0.jpg",
+    "rank": 622052,
+    "year": 1980
+  },
+  {
     "id": 5093607,
     "title": "Heaven Knows I'm Miserable Now",
     "artist": "The Smiths",
@@ -8122,6 +8329,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7925b0bd5db7d66098cb405110e201b4/500x500-000000-80-0-0.jpg",
     "rank": 344769,
     "year": 1982
+  },
+  {
+    "id": 88909399,
+    "title": "Hell Awaits",
+    "artist": "Slayer",
+    "album": "Hell Awaits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14e537a16b51dd315549cece0996cb07/500x500-000000-80-0-0.jpg",
+    "rank": 434606,
+    "year": 1984
   },
   {
     "id": 64104302,
@@ -8174,7 +8390,7 @@
     "artist": "Oingo Boingo",
     "album": "Dead Man's Party",
     "cover": "https://cdn-images.dzcdn.net/images/cover/74b83e12741e09882af3e8a2694ef948/500x500-000000-80-0-0.jpg",
-    "rank": 201350,
+    "rank": 159822,
     "year": 1985
   },
   {
@@ -8185,6 +8401,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ed8942548ec4fc2a9016eff35ee5e06b/500x500-000000-80-0-0.jpg",
     "rank": 156672,
     "year": 1980
+  },
+  {
+    "id": 945389,
+    "title": "Here Comes Your Man",
+    "artist": "Pixies",
+    "album": "Doolittle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ca682e61a245cb93065a0e4ec61e404/500x500-000000-80-0-0.jpg",
+    "rank": 685360,
+    "year": 1989
   },
   {
     "id": 900440122,
@@ -8300,7 +8525,7 @@
     "artist": "Joe Satriani",
     "album": "Surfing With The Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc40cd8326a46d0925320e7df17486f3/500x500-000000-80-0-0.jpg",
-    "rank": 203341,
+    "rank": 235097,
     "year": 1987
   },
   {
@@ -8633,7 +8858,7 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 199366,
+    "rank": 245921,
     "year": 1987
   },
   {
@@ -9156,7 +9381,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 230154,
+    "rank": 193521,
     "year": 1985
   },
   {
@@ -9682,6 +9907,15 @@
     "year": 1988
   },
   {
+    "id": 3088946,
+    "title": "In My Darkest Hour",
+    "artist": "Megadeth",
+    "album": "So Far, So Good...So What! (Expanded Edition - Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/617c01bc16b93b05327d2c7bfd0908f9/500x500-000000-80-0-0.jpg",
+    "rank": 414544,
+    "year": 1988
+  },
+  {
     "id": 1635307282,
     "title": "In My Mind",
     "artist": "Play",
@@ -10006,6 +10240,24 @@
     "year": 1988
   },
   {
+    "id": 3801681692,
+    "title": "Iron Fist",
+    "artist": "Motörhead",
+    "album": "Iron Fist",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/87b05fd2107ca10294602ad34b4e4a38/500x500-000000-80-0-0.jpg",
+    "rank": 354751,
+    "year": 1982
+  },
+  {
+    "id": 585604512,
+    "title": "Iron Maiden",
+    "artist": "Iron Maiden",
+    "album": "Iron Maiden (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63e115578d6b7087fcca3de8502de1d5/500x500-000000-80-0-0.jpg",
+    "rank": 456582,
+    "year": 1980
+  },
+  {
     "id": 1055274,
     "title": "Isabella's Eyes",
     "artist": "Kenny Loggins",
@@ -10290,7 +10542,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 201798,
+    "rank": 161023,
     "year": 1985
   },
   {
@@ -10353,7 +10605,7 @@
     "artist": "Bow Wow Wow",
     "album": "We Are The '80s",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b70fcf74f7041a066fa4c11028222965/500x500-000000-80-0-0.jpg",
-    "rank": 143734,
+    "rank": 106792,
     "year": 1982
   },
   {
@@ -10871,6 +11123,15 @@
     "year": 1984
   },
   {
+    "id": 3783038562,
+    "title": "Killed by Death",
+    "artist": "Motörhead",
+    "album": "All the Aces",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/46f5dab82a555f110f11dd8ce20c27b5/500x500-000000-80-0-0.jpg",
+    "rank": 507004,
+    "year": 1984
+  },
+  {
     "id": 461045202,
     "title": "Kingdom Come",
     "artist": "David Bowie",
@@ -11038,7 +11299,7 @@
     "artist": "Molly Hatchet",
     "album": "Take No Prisoners",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cfe006a3afa28d07d352bf2418aff454/500x500-000000-80-0-0.jpg",
-    "rank": 90527,
+    "rank": 150801,
     "year": 1981
   },
   {
@@ -11272,7 +11533,7 @@
     "artist": "Information Society",
     "album": "Information Society",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4f5f764f926d8e0ec4ab396045e4b329/500x500-000000-80-0-0.jpg",
-    "rank": 288050,
+    "rank": 292651,
     "year": 1988
   },
   {
@@ -11942,6 +12203,15 @@
     "year": 1986
   },
   {
+    "id": 557641,
+    "title": "Living After Midnight",
+    "artist": "Judas Priest",
+    "album": "Metal Works '73-'93",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89de830c50ac44b2ed8ed096e205335e/500x500-000000-80-0-0.jpg",
+    "rank": 542087,
+    "year": 1980
+  },
+  {
     "id": 79595668,
     "title": "Living In Sin",
     "artist": "Bon Jovi",
@@ -12327,7 +12597,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 250844,
+    "rank": 169401,
     "year": 1985
   },
   {
@@ -12783,6 +13053,15 @@
     "year": 1985
   },
   {
+    "id": 65724651,
+    "title": "Mandatory Suicide",
+    "artist": "Slayer",
+    "album": "South Of Heaven",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c8abbb763d091672f26c0fd0bf449481/500x500-000000-80-0-0.jpg",
+    "rank": 468699,
+    "year": 1988
+  },
+  {
     "id": 13130292,
     "title": "Maneater",
     "artist": "Daryl Hall & John Oates",
@@ -13000,6 +13279,15 @@
     "year": 1984
   },
   {
+    "id": 424562692,
+    "title": "Master Of Puppets",
+    "artist": "Metallica",
+    "album": "Master Of Puppets (Deluxe Box Set / Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/291e2af9295ca885b154eee75dfa0432/500x500-000000-80-0-0.jpg",
+    "rank": 781207,
+    "year": 1986
+  },
+  {
     "id": 723861,
     "title": "Material Girl",
     "artist": "Madonna",
@@ -13151,6 +13439,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5d06ac4635e032c43a8757440b44df42/500x500-000000-80-0-0.jpg",
     "rank": 160645,
     "year": 1983
+  },
+  {
+    "id": 860703,
+    "title": "Metal Gods",
+    "artist": "Judas Priest",
+    "album": "British Steel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/312b80288236fe0ed1ede3b921501305/500x500-000000-80-0-0.jpg",
+    "rank": 408874,
+    "year": 1980
   },
   {
     "id": 3450905,
@@ -13520,6 +13817,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
     "rank": 968490,
     "year": 1985
+  },
+  {
+    "id": 936906,
+    "title": "Monkey Gone to Heaven",
+    "artist": "Pixies",
+    "album": "Death to the Pixies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa4a3bb8ef29a683940f740a6ef85601/500x500-000000-80-0-0.jpg",
+    "rank": 568865,
+    "year": 1989
   },
   {
     "id": 2624810892,
@@ -13990,6 +14296,15 @@
     "year": 1986
   },
   {
+    "id": 3807050942,
+    "title": "Neon Knights",
+    "artist": "Black Sabbath",
+    "album": "Heaven & Hell (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91552607491a3e136a0449a645b59fe5/500x500-000000-80-0-0.jpg",
+    "rank": 432664,
+    "year": 1980
+  },
+  {
     "id": 691922092,
     "title": "Neurotica",
     "artist": "King Crimson",
@@ -14454,7 +14769,7 @@
     "artist": "Art of Noise",
     "album": "In No Sense? Nonsense!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9053018e482ce24b28f418a1030e433/500x500-000000-80-0-0.jpg",
-    "rank": 215540,
+    "rank": 241751,
     "year": 1987
   },
   {
@@ -14692,12 +15007,21 @@
     "year": 1989
   },
   {
+    "id": 575867572,
+    "title": "One",
+    "artist": "Metallica",
+    "album": "…And Justice for All (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce293de53f905a3ce444062ec5242d53/500x500-000000-80-0-0.jpg",
+    "rank": 810884,
+    "year": 1988
+  },
+  {
     "id": 8165063,
     "title": "One Big Rush",
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 254228,
+    "rank": 286426,
     "year": 1989
   },
   {
@@ -15071,6 +15395,15 @@
     "gold": true
   },
   {
+    "id": 3801318672,
+    "title": "Orgasmatron",
+    "artist": "Motörhead",
+    "album": "Lawn Killers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9f0d8edc2d098dd9e55844beb8dbbfa/500x500-000000-80-0-0.jpg",
+    "rank": 393801,
+    "year": 1986
+  },
+  {
     "id": 508095012,
     "title": "Original Miami Vice Theme",
     "artist": "Jan Hammer",
@@ -15413,6 +15746,15 @@
     "year": 1989
   },
   {
+    "id": 12565751,
+    "title": "Peace Sells",
+    "artist": "Megadeth",
+    "album": "Peace Sells...But Who's Buying (Deluxe Edition - Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/451129645169db3500114c5a15dfc19c/500x500-000000-80-0-0.jpg",
+    "rank": 563089,
+    "year": 1986
+  },
+  {
     "id": 920063,
     "title": "Penny Lover",
     "artist": "Lionel Richie",
@@ -15519,6 +15861,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/77cdcbfa989c2c77bbe49b674c57bba4/500x500-000000-80-0-0.jpg",
     "rank": 27612,
     "year": 1989
+  },
+  {
+    "id": 585604472,
+    "title": "Phantom of the Opera",
+    "artist": "Iron Maiden",
+    "album": "Iron Maiden (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63e115578d6b7087fcca3de8502de1d5/500x500-000000-80-0-0.jpg",
+    "rank": 630348,
+    "year": 1980
   },
   {
     "id": 449183832,
@@ -15646,6 +15997,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0c481e5f0cf6154db24630381927885/500x500-000000-80-0-0.jpg",
     "rank": 314418,
     "year": 1980
+  },
+  {
+    "id": 3803071392,
+    "title": "Please Don't Touch",
+    "artist": "Motörhead",
+    "album": "The Best of Motörhead",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95961cbe60b950ea9e96bf6ecf6d3cc8/500x500-000000-80-0-0.jpg",
+    "rank": 319897,
+    "year": 1981
   },
   {
     "id": 6635051,
@@ -15801,6 +16161,15 @@
     "year": 1989
   },
   {
+    "id": 65690448,
+    "title": "Postmortem",
+    "artist": "Slayer",
+    "album": "Reign In Blood (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f3a4d7b906782502b53231fd546fa6b/500x500-000000-80-0-0.jpg",
+    "rank": 485964,
+    "year": 1986
+  },
+  {
     "id": 447552822,
     "title": "Pour Some Sugar On Me",
     "artist": "Def Leppard",
@@ -15817,6 +16186,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cfe006a3afa28d07d352bf2418aff454/500x500-000000-80-0-0.jpg",
     "rank": 125756,
     "year": 1981
+  },
+  {
+    "id": 585594652,
+    "title": "Powerslave",
+    "artist": "Iron Maiden",
+    "album": "Powerslave (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc4e2bcc61acc3c1bb834de9a241bf7a/500x500-000000-80-0-0.jpg",
+    "rank": 547000,
+    "year": 1984
   },
   {
     "id": 113828992,
@@ -15986,7 +16364,7 @@
     "artist": "John Carpenter",
     "album": "Big Trouble in Little China (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fbbb4318ea8253487c0956e818125c82/500x500-000000-80-0-0.jpg",
-    "rank": 103412,
+    "rank": 69589,
     "year": 1986
   },
   {
@@ -16355,8 +16733,17 @@
     "artist": "Eloy",
     "album": "Ra",
     "cover": "https://cdn-images.dzcdn.net/images/cover/614bebc505bb41be21f2b3f7c095a7ee/500x500-000000-80-0-0.jpg",
-    "rank": 98713,
+    "rank": 66427,
     "year": 1988
+  },
+  {
+    "id": 65690449,
+    "title": "Raining Blood",
+    "artist": "Slayer",
+    "album": "Reign In Blood (Expanded)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f3a4d7b906782502b53231fd546fa6b/500x500-000000-80-0-0.jpg",
+    "rank": 682299,
+    "year": 1986
   },
   {
     "id": 440353012,
@@ -16733,7 +17120,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 170852,
+    "rank": 213504,
     "year": 1989
   },
   {
@@ -16771,6 +17158,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba3a1747c876ab29ec60059e38f4e90d/500x500-000000-80-0-0.jpg",
     "rank": 180569,
     "year": 1983
+  },
+  {
+    "id": 136338502,
+    "title": "Ride The Lightning",
+    "artist": "Metallica",
+    "album": "Ride The Lightning (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5f397660c6ec7a445f386edac05b9e/500x500-000000-80-0-0.jpg",
+    "rank": 623171,
+    "year": 1984
   },
   {
     "id": 3168937,
@@ -17115,6 +17511,15 @@
     "year": 1984
   },
   {
+    "id": 585604462,
+    "title": "Running Free",
+    "artist": "Iron Maiden",
+    "album": "Iron Maiden (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63e115578d6b7087fcca3de8502de1d5/500x500-000000-80-0-0.jpg",
+    "rank": 483304,
+    "year": 1980
+  },
+  {
     "id": 912495,
     "title": "Running To Stand Still",
     "artist": "U2",
@@ -17131,6 +17536,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7050e918a1ead7bdbd7cadd9dfa2b858/500x500-000000-80-0-0.jpg",
     "rank": 458101,
     "year": 1983
+  },
+  {
+    "id": 3158433,
+    "title": "Run to the Hills",
+    "artist": "Iron Maiden",
+    "album": "Somewhere Back in Time (The Best of 1980 - 1989)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ca87a7fc5b10f79866925db083d99ef0/500x500-000000-80-0-0.jpg",
+    "rank": 723380,
+    "year": 1982
   },
   {
     "id": 88902735,
@@ -17615,7 +18029,7 @@
     "artist": "Eloy",
     "album": "Metromania",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc7d4254c5dff7687ecc7cef8ad2c008/500x500-000000-80-0-0.jpg",
-    "rank": 85115,
+    "rank": 125022,
     "year": 1984
   },
   {
@@ -17626,6 +18040,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/413be7f2f527f3952d23afbb6e0013d9/500x500-000000-80-0-0.jpg",
     "rank": 257545,
     "year": 1981
+  },
+  {
+    "id": 136332702,
+    "title": "Seek & Destroy",
+    "artist": "Metallica",
+    "album": "Kill 'Em All (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6d4ff72804ee17684a9b7b79a906898/500x500-000000-80-0-0.jpg",
+    "rank": 709564,
+    "year": 1983
   },
   {
     "id": 68513819,
@@ -17867,7 +18290,7 @@
     "artist": "Blue Öyster Cult",
     "album": "Club Ninja",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a164e88e44a29df2804eff110b226f7/500x500-000000-80-0-0.jpg",
-    "rank": 129786,
+    "rank": 96429,
     "year": 1985
   },
   {
@@ -17912,7 +18335,7 @@
     "artist": "Saga",
     "album": "The Beginner's Guide to Throwing Shapes",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b9e81d1d7a3160b938612488dc653262/500x500-000000-80-0-0.jpg",
-    "rank": 48764,
+    "rank": 125545,
     "year": 1989
   },
   {
@@ -18785,7 +19208,7 @@
     "artist": "Saga",
     "album": "Silent Knight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ed8942548ec4fc2a9016eff35ee5e06b/500x500-000000-80-0-0.jpg",
-    "rank": 113123,
+    "rank": 111838,
     "year": 1980
   },
   {
@@ -18941,6 +19364,15 @@
     "rank": 444222,
     "year": 1984,
     "gold": true
+  },
+  {
+    "id": 65724647,
+    "title": "South Of Heaven",
+    "artist": "Slayer",
+    "album": "South Of Heaven",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c8abbb763d091672f26c0fd0bf449481/500x500-000000-80-0-0.jpg",
+    "rank": 621515,
+    "year": 1988
   },
   {
     "id": 3153779,
@@ -19452,7 +19884,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 182761,
+    "rank": 146876,
     "year": 1989
   },
   {
@@ -19473,6 +19905,15 @@
     "rank": 367404,
     "year": 1987,
     "gold": true
+  },
+  {
+    "id": 585864342,
+    "title": "Stranger in a Strange Land",
+    "artist": "Iron Maiden",
+    "album": "Somewhere in Time (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/90d8e420be733fa971deb04509b6f117/500x500-000000-80-0-0.jpg",
+    "rank": 503624,
+    "year": 1986
   },
   {
     "id": 1079802,
@@ -19697,7 +20138,7 @@
     "artist": "Joe Satriani",
     "album": "Surfing With The Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc40cd8326a46d0925320e7df17486f3/500x500-000000-80-0-0.jpg",
-    "rank": 521222,
+    "rank": 490322,
     "year": 1987
   },
   {
@@ -19706,7 +20147,7 @@
     "artist": "The Flirts",
     "album": "10 Cents For A Dance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a4556b92b77ea4627732469585ed8e5/500x500-000000-80-0-0.jpg",
-    "rank": 65478,
+    "rank": 34814,
     "year": 1982
   },
   {
@@ -20327,7 +20768,7 @@
     "artist": "Christopher Cross",
     "album": "Every Turn of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6945729ed2b727a9af6103c3fbd3fc/500x500-000000-80-0-0.jpg",
-    "rank": 248184,
+    "rank": 177648,
     "year": 1985
   },
   {
@@ -20579,7 +21020,7 @@
     "artist": "Makoto Matsushita",
     "album": "The Pressures and the Pleasures (2018 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0486d341bba6509dbfad3c8c6879d052/500x500-000000-80-0-0.jpg",
-    "rank": 113352,
+    "rank": 76279,
     "year": 1982
   },
   {
@@ -20736,6 +21177,15 @@
     "year": 1986
   },
   {
+    "id": 585875362,
+    "title": "The Evil That Men Do",
+    "artist": "Iron Maiden",
+    "album": "Seventh Son of a Seventh Son (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fe994fe50548762f294a98fc7000c76d/500x500-000000-80-0-0.jpg",
+    "rank": 567169,
+    "year": 1988
+  },
+  {
     "id": 540516612,
     "title": "The Family And The Fishing Net",
     "artist": "Peter Gabriel",
@@ -20840,7 +21290,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 345103,
+    "rank": 340639,
     "year": 1989
   },
   {
@@ -21151,6 +21601,15 @@
     "year": 1989
   },
   {
+    "id": 3788329182,
+    "title": "The Mob Rules",
+    "artist": "Black Sabbath",
+    "album": "Mob Rules (Remastered and Expanded Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fedf3e45605cfe15774e8ed3106a2f83/500x500-000000-80-0-0.jpg",
+    "rank": 321147,
+    "year": 1981
+  },
+  {
     "id": 2270481397,
     "title": "The Model",
     "artist": "The Members",
@@ -21192,7 +21651,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 224149,
+    "rank": 281516,
     "year": 1989
   },
   {
@@ -21212,6 +21671,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b9e81d1d7a3160b938612488dc653262/500x500-000000-80-0-0.jpg",
     "rank": 89001,
     "year": 1989
+  },
+  {
+    "id": 585704632,
+    "title": "The Number of the Beast",
+    "artist": "Iron Maiden",
+    "album": "The Number of the Beast (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ed7d6130119c3a0afa60499ae8e9599/500x500-000000-80-0-0.jpg",
+    "rank": 667005,
+    "year": 1982
   },
   {
     "id": 3125146,
@@ -21318,7 +21786,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 159706,
+    "rank": 217411,
     "year": 1989
   },
   {
@@ -21502,6 +21970,15 @@
     "year": 1980
   },
   {
+    "id": 3806124542,
+    "title": "(We Are) The Road Crew",
+    "artist": "Motörhead",
+    "album": "Ace of Spades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f60324817862973ecdcf359d85cee7e/500x500-000000-80-0-0.jpg",
+    "rank": 320318,
+    "year": 1980
+  },
+  {
     "id": 115180796,
     "title": "The Roof Is Leaking",
     "artist": "Phil Collins",
@@ -21552,7 +22029,7 @@
     "artist": "Steve Hillage",
     "album": "For To Next - And Not Or",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f6c25de7eddcd9d0716a34855870653/500x500-000000-80-0-0.jpg",
-    "rank": 63276,
+    "rank": 116564,
     "year": 1982
   },
   {
@@ -21781,6 +22258,15 @@
     "year": 1985
   },
   {
+    "id": 3155089,
+    "title": "The Trooper",
+    "artist": "Iron Maiden",
+    "album": "Ed Hunter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f4df1d0cc2d586cefd98dde8da717acd/500x500-000000-80-0-0.jpg",
+    "rank": 751043,
+    "year": 1983
+  },
+  {
     "id": 1416075402,
     "title": "The Truth Of Skies",
     "artist": "Andy Summers",
@@ -21975,7 +22461,7 @@
     "artist": "Miko Mission",
     "album": "Greatest Hits & Remixes",
     "cover": "https://cdn-images.dzcdn.net/images/cover/77e0b4aa37c4a653c795c7b095672121/500x500-000000-80-0-0.jpg",
-    "rank": 66161,
+    "rank": 105613,
     "year": 1984
   },
   {
@@ -22056,7 +22542,7 @@
     "artist": "The Sisters of Mercy",
     "album": "Floodland Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/26eb91399bdae5bd50bdb6ce72ee4b69/500x500-000000-80-0-0.jpg",
-    "rank": 188620,
+    "rank": 264258,
     "year": 1987
   },
   {
@@ -22852,6 +23338,15 @@
     "year": 1980
   },
   {
+    "id": 141335425,
+    "title": "Turbo Lover",
+    "artist": "Judas Priest",
+    "album": "Turbo 30 (Remastered 30th Anniversary Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aec8d3fcc6e7c097b10d6ebd2e1af0fc/500x500-000000-80-0-0.jpg",
+    "rank": 523666,
+    "year": 1986
+  },
+  {
     "id": 1079779,
     "title": "Turn Back",
     "artist": "Toto",
@@ -22895,6 +23390,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ee02fc0e61bcb906c732e097b94fd6d/500x500-000000-80-0-0.jpg",
     "rank": 204561,
     "year": 1987
+  },
+  {
+    "id": 3783102772,
+    "title": "Turn Up the Night",
+    "artist": "Black Sabbath",
+    "album": "Mob Rules",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c58171bbd87513268d89c746ccd11853/500x500-000000-80-0-0.jpg",
+    "rank": 331439,
+    "year": 1981
   },
   {
     "id": 664205,
@@ -23654,6 +24158,15 @@
     "year": 1987
   },
   {
+    "id": 3088969,
+    "title": "Wake Up Dead",
+    "artist": "Megadeth",
+    "album": "Peace Sells...But Who's Buying? (Expanded Edition - Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e069892d14bac0cac8380f9a2c0169ec/500x500-000000-80-0-0.jpg",
+    "rank": 409813,
+    "year": 1986
+  },
+  {
     "id": 1580929662,
     "title": "Walking Away",
     "artist": "Information Society",
@@ -23790,6 +24303,15 @@
     "year": 1989
   },
   {
+    "id": 585864292,
+    "title": "Wasted Years",
+    "artist": "Iron Maiden",
+    "album": "Somewhere in Time (2015 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/90d8e420be733fa971deb04509b6f117/500x500-000000-80-0-0.jpg",
+    "rank": 707122,
+    "year": 1986
+  },
+  {
     "id": 3125720,
     "title": "Watchdogs",
     "artist": "UB40",
@@ -23833,6 +24355,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
     "rank": 198806,
     "year": 1988
+  },
+  {
+    "id": 945382,
+    "title": "Wave of Mutilation",
+    "artist": "Pixies",
+    "album": "Doolittle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ca682e61a245cb93065a0e4ec61e404/500x500-000000-80-0-0.jpg",
+    "rank": 541207,
+    "year": 1989
   },
   {
     "id": 432017902,
@@ -23950,6 +24481,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a4556b92b77ea4627732469585ed8e5/500x500-000000-80-0-0.jpg",
     "rank": 111474,
     "year": 1983
+  },
+  {
+    "id": 424565252,
+    "title": "Welcome Home (Sanitarium)",
+    "artist": "Metallica",
+    "album": "Master Of Puppets (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/291e2af9295ca885b154eee75dfa0432/500x500-000000-80-0-0.jpg",
+    "rank": 635264,
+    "year": 1986
   },
   {
     "id": 518458092,
@@ -24302,6 +24842,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cb81cd5eb9bb712855b071085c3c5457/500x500-000000-80-0-0.jpg",
     "rank": 516931,
     "year": 1987
+  },
+  {
+    "id": 936899,
+    "title": "Where Is My Mind?",
+    "artist": "Pixies",
+    "album": "Death to the Pixies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa4a3bb8ef29a683940f740a6ef85601/500x500-000000-80-0-0.jpg",
+    "rank": 935713,
+    "year": 1988
   },
   {
     "id": 1076743,
@@ -24886,7 +25435,7 @@
     "artist": "Black",
     "album": "Wonderful Life",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9dbec07d425020b13eb06b32503066ea/500x500-000000-80-0-0.jpg",
-    "rank": 726863,
+    "rank": 758316,
     "year": 1987
   },
   {
@@ -25410,6 +25959,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b4880397248bc8f2520d9b0b8379803/500x500-000000-80-0-0.jpg",
     "rank": 183155,
     "year": 1988
+  },
+  {
+    "id": 870942,
+    "title": "You've Got Another Thing Comin'",
+    "artist": "Judas Priest",
+    "album": "Screaming For Vengeance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2b5c85ac151387805158bcb8c3c8dfd3/500x500-000000-80-0-0.jpg",
+    "rank": 545812,
+    "year": 1982
   },
   {
     "id": 73277417,

@@ -1,6 +1,6 @@
 # schlager — 364 songs
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -124,37 +124,37 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 114 | Beatrice Egli | Verliebt, verlobt, verflixt nochmal | 2018 | 353k | musicbrainz |  |
 | 115 | Michelle | Silbermond und Sternenfeuer | 1994 | 352k | musicbrainz |  |
 | 116 | Höhner | Viva Colonia (Da simmer dabei, dat is prima!) | 2003 | 352k | musicbrainz |  |
-| 117 | Vanessa Mai | Nie wieder | 2017 | 351k | musicbrainz |  |
-| 118 | Marina Marx | One Night Stand | 2019 | 350k | musicbrainz |  |
-| 119 | Matthias Reim | Blaulicht | 1990 | 350k | musicbrainz | ⚠️ |
-| 120 | Marina Marx | Steh auf und leb | 2024 | 349k | musicbrainz |  |
-| 121 | Paso Doble | Herz an Herz | 1985 | 348k | musicbrainz | ⚠️ |
-| 122 | Ute Freudenberg | Jugendliebe | 1980 | 347k | musicbrainz | ⚠️ |
-| 123 | Axel Fischer | Amsterdam | 2008 | 347k | musicbrainz |  |
-| 124 | Wencke Myhre | Er hat ein knallrotes Gummiboot | 1970 | 346k | musicbrainz | ⚠️ |
-| 125 | Wolkenfrei | Wolke 7 | 2015 | 346k | musicbrainz |  |
-| 126 | Kerstin Ott | An diesen Tagen | 2023 | 343k | musicbrainz |  |
-| 127 | DJ Herzbeat | Weekend | 2019 | 342k | musicbrainz |  |
-| 128 | DJ Herzbeat | Maybe | 2020 | 342k | musicbrainz |  |
-| 129 | Benny | Amigo Charly Brown | 2006 | 342k | musicbrainz |  |
-| 130 | Ixi | Der Knutschfleck | 1983 | 337k | musicbrainz | ⚠️ |
-| 131 | Johanna Von Koczian | Das bisschen Haushalt... sagt mein Mann | 2005 | 336k | musicbrainz |  |
-| 132 | Ben Zucker | Was ich will, bist du (Ohne dich) | 2022 | 334k | musicbrainz |  |
-| 133 | SONIA LIEBING | Nein, Baby! | 2024 | 334k | musicbrainz |  |
-| 134 | Maite Kelly | Es war noch nie so schön | 2016 | 333k | musicbrainz |  |
-| 135 | Maite Kelly | Die Liebe siegt sowieso | 2018 | 333k | musicbrainz |  |
-| 136 | Christin Stark | Spinnst du | 2020 | 332k | musicbrainz |  |
-| 137 | Mia Julia | Schlechte Manieren | 2023 | 331k | musicbrainz |  |
-| 138 | Dieter Thomas Kuhn & Band | Über den Wolken | 1996 | 331k | itunes | ⚠️ |
-| 139 | Jawoll | Rendezvous - Ich hab' Dich seit langem nicht gesehen | 1997 | 326k | musicbrainz |  |
-| 140 | Münchener Freiheit | Es gibt kein nächstes Mal | 1986 | 325k | musicbrainz |  |
-| 141 | Nik P. | Mit den Füßen im Meer | 2023 | 325k | musicbrainz |  |
-| 142 | Wolkenfrei | Uns gehört die Welt | 2023 | 324k | musicbrainz |  |
-| 143 | Roland Kaiser | Du, deine Freundin und ich | 2022 | 324k | musicbrainz |  |
-| 144 | Nancy Franck | Ufo | 2025 | 324k | musicbrainz |  |
-| 145 | Christin Stark | Barcelona | 2025 | 322k | musicbrainz |  |
-| 146 | DJ Ötzi | Für immer jung | 2017 | 319k | musicbrainz |  |
-| 147 | Helene Fischer | Wenn alles durchdreht | 2021 | 318k | musicbrainz |  |
+| 117 | Marina Marx | One Night Stand | 2019 | 350k | musicbrainz |  |
+| 118 | Matthias Reim | Blaulicht | 1990 | 350k | musicbrainz | ⚠️ |
+| 119 | Marina Marx | Steh auf und leb | 2024 | 349k | musicbrainz |  |
+| 120 | Paso Doble | Herz an Herz | 1985 | 348k | musicbrainz | ⚠️ |
+| 121 | Ute Freudenberg | Jugendliebe | 1980 | 347k | musicbrainz | ⚠️ |
+| 122 | Axel Fischer | Amsterdam | 2008 | 347k | musicbrainz |  |
+| 123 | Wencke Myhre | Er hat ein knallrotes Gummiboot | 1970 | 346k | musicbrainz | ⚠️ |
+| 124 | Wolkenfrei | Wolke 7 | 2015 | 346k | musicbrainz |  |
+| 125 | Kerstin Ott | An diesen Tagen | 2023 | 343k | musicbrainz |  |
+| 126 | DJ Herzbeat | Weekend | 2019 | 342k | musicbrainz |  |
+| 127 | DJ Herzbeat | Maybe | 2020 | 342k | musicbrainz |  |
+| 128 | Benny | Amigo Charly Brown | 2006 | 342k | musicbrainz |  |
+| 129 | Ixi | Der Knutschfleck | 1983 | 337k | musicbrainz | ⚠️ |
+| 130 | Johanna Von Koczian | Das bisschen Haushalt... sagt mein Mann | 2005 | 336k | musicbrainz |  |
+| 131 | Ben Zucker | Was ich will, bist du (Ohne dich) | 2022 | 334k | musicbrainz |  |
+| 132 | SONIA LIEBING | Nein, Baby! | 2024 | 334k | musicbrainz |  |
+| 133 | Maite Kelly | Es war noch nie so schön | 2016 | 333k | musicbrainz |  |
+| 134 | Maite Kelly | Die Liebe siegt sowieso | 2018 | 333k | musicbrainz |  |
+| 135 | Christin Stark | Spinnst du | 2020 | 332k | musicbrainz |  |
+| 136 | Mia Julia | Schlechte Manieren | 2023 | 331k | musicbrainz |  |
+| 137 | Dieter Thomas Kuhn & Band | Über den Wolken | 1996 | 331k | itunes | ⚠️ |
+| 138 | Jawoll | Rendezvous - Ich hab' Dich seit langem nicht gesehen | 1997 | 326k | musicbrainz |  |
+| 139 | Münchener Freiheit | Es gibt kein nächstes Mal | 1986 | 325k | musicbrainz |  |
+| 140 | Nik P. | Mit den Füßen im Meer | 2023 | 325k | musicbrainz |  |
+| 141 | Wolkenfrei | Uns gehört die Welt | 2023 | 324k | musicbrainz |  |
+| 142 | Roland Kaiser | Du, deine Freundin und ich | 2022 | 324k | musicbrainz |  |
+| 143 | Nancy Franck | Ufo | 2025 | 324k | musicbrainz |  |
+| 144 | Christin Stark | Barcelona | 2025 | 322k | musicbrainz |  |
+| 145 | DJ Ötzi | Für immer jung | 2017 | 319k | musicbrainz |  |
+| 146 | Helene Fischer | Wenn alles durchdreht | 2021 | 318k | musicbrainz |  |
+| 147 | Vanessa Mai | Nie wieder | 2017 | 318k | musicbrainz |  |
 | 148 | Malaria! | Kaltes Klares Wasser | 1982 | 318k | musicbrainz |  |
 | 149 | Howard Carpendale | Du bist das Letzte... | 2003 | 318k | musicbrainz | ⚠️ |
 | 150 | Christin Stark | Sag wann | 2024 | 316k | musicbrainz |  |
@@ -257,10 +257,10 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 247 | Franziska Wiese | Märchen | 2017 | 248k | musicbrainz |  |
 | 248 | Die Draufgänger | Mars | 2021 | 248k | musicbrainz |  |
 | 249 | Francine Jordi | Ich gehe durch die Hölle für dich | 2018 | 248k | musicbrainz |  |
-| 250 | Wolfgang Petry | Weiß der Geier Tanzbar! | 2014 | 246k | deezer | ⚠️ |
-| 251 | DJ Ötzi | Bambälä (Die Seele wieder baumeln lassen) | 2021 | 245k | musicbrainz |  |
-| 252 | Andrea Berg | Der letzte Tag im Paradies DJ Mix | 2014 | 243k | musicbrainz |  |
-| 253 | Tim Peters | Du allein ?? | 2026 | 243k | musicbrainz |  |
+| 250 | Tim Peters | Du allein ?? | 2026 | 246k | musicbrainz |  |
+| 251 | Wolfgang Petry | Weiß der Geier Tanzbar! | 2014 | 246k | deezer | ⚠️ |
+| 252 | DJ Ötzi | Bambälä (Die Seele wieder baumeln lassen) | 2021 | 245k | musicbrainz |  |
+| 253 | Andrea Berg | Der letzte Tag im Paradies DJ Mix | 2014 | 243k | musicbrainz |  |
 | 254 | Marc Eggers | Amore & Alaaf | 2026 | 243k | deezer | ⚠️ |
 | 255 | Andrea Jürgens | Dieses Parfüm auf deiner Haut | 2008 | 240k | musicbrainz |  |
 | 256 | Schürze | Sommernächte | 2026 | 240k | deezer | ⚠️ |

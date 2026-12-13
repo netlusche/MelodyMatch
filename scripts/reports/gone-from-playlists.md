@@ -1,6 +1,6 @@
 # Gone from playlists (kept in pool)
 
-Generated 2026-12-13 18:54 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-13 20:33 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 These songs are no longer in any playlist of their genre, but stay in the pool. Remove one via `src/data/excludes.txt` if it doesn't belong anymore.
 
