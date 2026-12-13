@@ -1,0 +1,76 @@
+# Excludes — songs that must not be in a pool, even if a playlist contains them.
+#
+# [*] = all genres, [genre] = only that genre (genre id as in src/data/playlists.ts, e.g. 80s, deutscher rap)
+# Then one song per line:  Interpret – Titel
+# Lines starting with # are comments. After editing run:  node scripts/build-pools.mjs --offline
+# Removed songs are logged permanently in scripts/data/removed-songs.json.
+
+[*]
+
+[deutscher rap]
+Ino Casablanca – BUENA ONDA
+Altın Gün – Goca Dünya
+Acid Arab – Halim Guelil
+Acid Arab – La Hafla
+Taxi Kebab – Lmchi w Rjou3
+Glass Beams – Mahal
+Anakronic Electro Orkestra – (E)Met
+Anakronic Electro Orkestra – Noise in Sepher, Pt. 1
+Taxi Kebab – Ttabla (Musique de Fëte, Vol. 2)
+Taxi Kebab – Wana
+
+# Genre outliers reviewed 2026-12-13 (scripts/reports/genre-outliers.md) — the songs stay in their other genres
+
+[schlager]
+BAP – Kristallnaach
+Peter Schilling – Major Tom
+Falco – Der Kommissar
+Falco – Vienna Calling
+Hubert Kah – Sternenhimmel
+Geier Sturzflug – Bruttosozialprodukt
+Extrabreit – Hurra, hurra, die Schule brennt
+Extrabreit – Polizisten
+Spider Murphy Gang – Schickeria
+Trio – Da Da Da ich lieb dich nicht du liebst mich nicht Aha Aha Aha
+Trio – Anna - Lassmichreinlassmichraus
+Fehlfarben – Ein Jahr (Es geht voran)
+Ideal – Monotonie
+Ideal – Berlin
+Markus – Ich will Spass
+Rheingold – Dreiklangsdimensionen
+
+[ndw]
+Wolfgang Petry – Wahnsinn
+Juliane Werding – Wenn du denkst du denkst dann denkst du nur du denkst
+Die Ärzte – Westerland
+Westernhagen – Freiheit
+
+[deutschpop]
+Bonez MC – Ohne mein Team
+Kontra K – Erfolg ist kein Glück
+K.I.Z – Hurra die Welt geht unter
+Beginner – Ahnma
+Massive Töne – Cruisen
+Die Firma – Die Eine 2005
+
+[deutschrock]
+Die Firma – Die Eine 2005
+Massive Töne – Cruisen
+Die Fantastischen Vier – Troy
+Jan Delay – Oh Jonny
+Sarah Connor – From Sarah With Love
+Ich + Ich – Vom selben Stern
+Rosenstolz – Ich bin ich (Wir sind wir)
+SDP – Männer und Frauen
+
+[classic rock]
+Nina Hagen – Du hast den Farbfilm vergessen
+
+[electronic]
+The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony)
+
+[new wave]
+Mary J. Blige – Harden My Heart
+
+[k-pop]
+Coco & Clair Clair – Pop Star

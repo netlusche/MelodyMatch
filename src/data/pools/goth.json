@@ -18,12 +18,21 @@
     "year": 2017
   },
   {
+    "id": 948593,
+    "title": "A Day",
+    "artist": "Clan of Xymox",
+    "album": "Clan Of Xymox",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8f42ebadb7a809782fadfd4e3c313af/500x500-000000-80-0-0.jpg",
+    "rank": 320839,
+    "year": 1985
+  },
+  {
     "id": 5075072,
     "title": "Adrenaline",
     "artist": "Rosetta Stone",
     "album": "Epitome EP",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4ff28b7dc4e06a717cbe5835e83b0d22/500x500-000000-80-0-0.jpg",
-    "rank": 251391,
+    "rank": 206224,
     "year": 1992
   },
   {
@@ -34,6 +43,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e7bc87da0296382c7089aa7631f00058/500x500-000000-80-0-0.jpg",
     "rank": 918052,
     "year": 1980
+  },
+  {
+    "id": 107907786,
+    "title": "Age of Consent",
+    "artist": "New Order",
+    "album": "Power Corruption and Lies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08d515a96171ce611eeea453018d5873/500x500-000000-80-0-0.jpg",
+    "rank": 600855,
+    "year": 1983
   },
   {
     "id": 105098832,
@@ -50,7 +68,7 @@
     "artist": "Project Pitchfork",
     "album": "Akkretion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/baf7967a99217f6b423765a3585bb9e3/500x500-000000-80-0-0.jpg",
-    "rank": 160617,
+    "rank": 173793,
     "year": 2018
   },
   {
@@ -59,7 +77,7 @@
     "artist": "The Sisters of Mercy",
     "album": "Some Girls Wander by Mistake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67a88cee465741d8e8efebd0e53009e7/500x500-000000-80-0-0.jpg",
-    "rank": 412234,
+    "rank": 442670,
     "year": 1982
   },
   {
@@ -68,7 +86,7 @@
     "artist": "Suspiria",
     "album": "The Gothic Sounds Of Nightbreed Volumes One & Two",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c889713a8a6fc709ffda3100a79a6c12/500x500-000000-80-0-0.jpg",
-    "rank": 181606,
+    "rank": 266554,
     "year": 1994
   },
   {
@@ -95,7 +113,7 @@
     "artist": "This Mortal Coil",
     "album": "It'll End In Tears (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cf5f4fc60d5d865e7103ce92982dd432/500x500-000000-80-0-0.jpg",
-    "rank": 324503,
+    "rank": 289629,
     "year": 1984
   },
   {
@@ -113,8 +131,17 @@
     "artist": "Dramarama",
     "album": "Cinema Verite",
     "cover": "https://cdn-images.dzcdn.net/images/cover/51f22745fa66623aff979ad62437797a/500x500-000000-80-0-0.jpg",
-    "rank": 262960,
+    "rank": 323708,
     "year": 1985
+  },
+  {
+    "id": 720261,
+    "title": "A Promise",
+    "artist": "Echo and the Bunnymen",
+    "album": "The Best of Echo & The Bunnymen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/81957b95e4ff1ba6d249cfa4bc6b26b7/500x500-000000-80-0-0.jpg",
+    "rank": 332435,
+    "year": 1981
   },
   {
     "id": 1148493,
@@ -122,7 +149,7 @@
     "artist": "Siouxsie and The Banshees",
     "album": "Juju",
     "cover": "https://cdn-images.dzcdn.net/images/cover/218fd9b857115b772a34b4d056294ddf/500x500-000000-80-0-0.jpg",
-    "rank": 459289,
+    "rank": 428483,
     "year": 1981
   },
   {
@@ -140,7 +167,7 @@
     "artist": "Misfits",
     "album": "Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/54eda585e9a79f5748ad0d66ac549c56/500x500-000000-80-0-0.jpg",
-    "rank": 268630,
+    "rank": 313413,
     "year": 1982
   },
   {
@@ -176,7 +203,7 @@
     "artist": "Vision Video",
     "album": "Beautiful Day to Die",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4dfc941ac1596203c199ee264addb49f/500x500-000000-80-0-0.jpg",
-    "rank": 165864,
+    "rank": 123235,
     "year": 2022
   },
   {
@@ -185,7 +212,7 @@
     "artist": "Specimen",
     "album": "Azoic",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ed5bf47143e3dc3a0db3658c28cf4823/500x500-000000-80-0-0.jpg",
-    "rank": 176346,
+    "rank": 188750,
     "year": 1983
   },
   {
@@ -195,7 +222,7 @@
     "album": "Music for the Masses",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b8c8e74cea08c1ec54bb12da4d84d2f/500x500-000000-80-0-0.jpg",
     "rank": 312740,
-    "year": 1985
+    "year": 1987
   },
   {
     "id": 559910652,
@@ -221,7 +248,7 @@
     "artist": "Christian Death",
     "album": "Between Youth",
     "cover": "https://cdn-images.dzcdn.net/images/cover/79a26c3aae3b8506433fedf10a3bc7dc/500x500-000000-80-0-0.jpg",
-    "rank": 79743,
+    "rank": 159301,
     "year": 1986
   },
   {
@@ -230,7 +257,7 @@
     "artist": "The Mission",
     "album": "Children",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8533dcc2cb6516a9ba0709c2d7129026/500x500-000000-80-0-0.jpg",
-    "rank": 160104,
+    "rank": 202331,
     "year": 1988
   },
   {
@@ -275,7 +302,7 @@
     "artist": "Concrete Blonde",
     "album": "Bloodletting - 20th Anniversary Edition (Remastered 2010)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d2d9f7e7f52903afaf6f3cd95e274274/500x500-000000-80-0-0.jpg",
-    "rank": 188213,
+    "rank": 154396,
     "year": 1990
   },
   {
@@ -293,7 +320,7 @@
     "artist": "The Birthday Massacre",
     "album": "Violet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6d238fd48801efb483076f4d5115986d/500x500-000000-80-0-0.jpg",
-    "rank": 291886,
+    "rank": 287368,
     "year": 2004
   },
   {
@@ -306,12 +333,21 @@
     "year": 1988
   },
   {
+    "id": 4315218,
+    "title": "Brand - New - Life",
+    "artist": "Young Marble Giants",
+    "album": "Colossal Youth",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f95ef353ec447694046208a853a70e24/500x500-000000-80-0-0.jpg",
+    "rank": 326236,
+    "year": 1991
+  },
+  {
     "id": 729498822,
     "title": "Breathless",
     "artist": "Anders Manga",
     "album": "Breathless",
     "cover": "https://cdn-images.dzcdn.net/images/cover/13f35acd2919ebb4f06f5d831b79d1f0/500x500-000000-80-0-0.jpg",
-    "rank": 110332,
+    "rank": 123329,
     "year": 2019
   },
   {
@@ -356,7 +392,7 @@
     "artist": "Dead Can Dance",
     "album": "A Passage in Time",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5391ed4f5e39edb602c71ed3c9faf54c/500x500-000000-80-0-0.jpg",
-    "rank": 196280,
+    "rank": 195808,
     "year": 1987
   },
   {
@@ -365,7 +401,7 @@
     "artist": "La Scaltra",
     "album": "Freakshow",
     "cover": "https://cdn-images.dzcdn.net/images/cover/df697ffec299fd8d45ac89724385c631/500x500-000000-80-0-0.jpg",
-    "rank": 234995,
+    "rank": 194791,
     "year": 2017
   },
   {
@@ -383,7 +419,7 @@
     "artist": "Children on Stun",
     "album": "Tourniquets of Love's Desire (Deluxe Edition - 2021 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1b7fb9753059c80949a3aa55d009e38/500x500-000000-80-0-0.jpg",
-    "rank": 115938,
+    "rank": 134690,
     "year": 1994
   },
   {
@@ -401,8 +437,17 @@
     "artist": "Christian Death",
     "album": "Only Theatre of Pain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f3c3100e2deb90c95c06580447def305/500x500-000000-80-0-0.jpg",
-    "rank": 235881,
+    "rank": 189889,
     "year": 1990
+  },
+  {
+    "id": 908888,
+    "title": "Charlotte Sometimes (Single 10/81)",
+    "artist": "The Cure",
+    "album": "Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/add6a0cc038394cc97414d4ce6162dc5/500x500-000000-80-0-0.jpg",
+    "rank": 581301,
+    "year": 1981
   },
   {
     "id": 1714324,
@@ -473,7 +518,7 @@
     "artist": "Play Dead",
     "album": "Company of Justice",
     "cover": "https://cdn-images.dzcdn.net/images/cover/90e870389abd7523ba3f5ce4da10c244/500x500-000000-80-0-0.jpg",
-    "rank": 123449,
+    "rank": 91720,
     "year": 1985
   },
   {
@@ -486,12 +531,21 @@
     "year": 2011
   },
   {
+    "id": 11534322,
+    "title": "Coup",
+    "artist": "23 Skidoo",
+    "album": "Urban Gamelan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/407a019595bdfca96953de7a05cd9a7c/500x500-000000-80-0-0.jpg",
+    "rank": 225214,
+    "year": 1983
+  },
+  {
     "id": 138800025,
     "title": "Creep Show",
     "artist": "Plastique Noir",
     "album": "Dead Pop",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35a76819cf6dc31c14d6811fde4141c3/500x500-000000-80-0-0.jpg",
-    "rank": 193257,
+    "rank": 156461,
     "year": 2006
   },
   {
@@ -509,7 +563,7 @@
     "artist": "Qual",
     "album": "Cupio Dissolvi - E.P",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ccaf8d8315bf05826024b3ca5f47f59e/500x500-000000-80-0-0.jpg",
-    "rank": 169011,
+    "rank": 130352,
     "year": 2017
   },
   {
@@ -531,6 +585,15 @@
     "year": 1987
   },
   {
+    "id": 1260944082,
+    "title": "Damaged Goods",
+    "artist": "Gang of Four",
+    "album": "Entertainment! (2021 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ebf80bab8b3e46dd0320543b0da354b/500x500-000000-80-0-0.jpg",
+    "rank": 380619,
+    "year": 1978
+  },
+  {
     "id": 105098826,
     "title": "Dark Entries",
     "artist": "Bauhaus",
@@ -545,7 +608,7 @@
     "artist": "Rosetta Stone",
     "album": "Adrenaline Deluxe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/50b0ac44224988da65177f838aa4b355/500x500-000000-80-0-0.jpg",
-    "rank": 130014,
+    "rank": 90890,
     "year": 1991
   },
   {
@@ -554,7 +617,7 @@
     "artist": "Fields of the Nephilim",
     "album": "Dawnrazor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5f100d3939904ba671bb2bc916c28489/500x500-000000-80-0-0.jpg",
-    "rank": 142236,
+    "rank": 179897,
     "year": 1985
   },
   {
@@ -572,7 +635,7 @@
     "artist": "O. Children",
     "album": "Dead - Single",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c6614069ac09d3212bf96a7be7cf3c5/500x500-000000-80-0-0.jpg",
-    "rank": 232235,
+    "rank": 266025,
     "year": 2009
   },
   {
@@ -599,7 +662,7 @@
     "artist": "Christian Death",
     "album": "Only Theatre of Pain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f3c3100e2deb90c95c06580447def305/500x500-000000-80-0-0.jpg",
-    "rank": 270439,
+    "rank": 218538,
     "year": 1984
   },
   {
@@ -608,7 +671,7 @@
     "artist": "Joy Division",
     "album": "Closer (40th Anniversary; 2020 Digital Master)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3b792f72b3bf3f0e2385be44ffd16848/500x500-000000-80-0-0.jpg",
-    "rank": 438236,
+    "rank": 430285,
     "year": 1980
   },
   {
@@ -626,7 +689,7 @@
     "artist": "Altar De Fey",
     "album": "Echoes in the Corridor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/100fc8a6b8360b4450985f63f05a88ba/500x500-000000-80-0-0.jpg",
-    "rank": 155483,
+    "rank": 113744,
     "year": 2013
   },
   {
@@ -635,7 +698,7 @@
     "artist": "Gene Loves Jezebel",
     "album": "Discover",
     "cover": "https://cdn-images.dzcdn.net/images/cover/75b5bfd6c98591c89dc67738ce8eff49/500x500-000000-80-0-0.jpg",
-    "rank": 205547,
+    "rank": 265165,
     "year": 1985
   },
   {
@@ -680,7 +743,7 @@
     "artist": "Switchblade Symphony",
     "album": "Serpentine Gallery - Deluxe 2005 Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/da660040228dd336b8b0de3c03eb9064/500x500-000000-80-0-0.jpg",
-    "rank": 183194,
+    "rank": 220975,
     "year": 1995
   },
   {
@@ -689,7 +752,7 @@
     "artist": "Holygram",
     "album": "Holygram",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c434eb89d24b963b8fcf0259db834e54/500x500-000000-80-0-0.jpg",
-    "rank": 143326,
+    "rank": 104506,
     "year": 2016
   },
   {
@@ -702,12 +765,21 @@
     "year": 1987
   },
   {
+    "id": 431599592,
+    "title": "Do The Du (Casse)",
+    "artist": "A Certain Ratio",
+    "album": "The Graveyard and the Ballroom",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5f34593610fcd0039df547e319e06f87/500x500-000000-80-0-0.jpg",
+    "rank": 270632,
+    "year": 1980
+  },
+  {
     "id": 935201,
     "title": "Down in the Park",
     "artist": "Gary Numan",
     "album": "Replicas Redux",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e333a46440174c156d16ff6b935f43cd/500x500-000000-80-0-0.jpg",
-    "rank": 308499,
+    "rank": 345798,
     "year": 1980
   },
   {
@@ -716,8 +788,17 @@
     "artist": "Kaelan Mikla",
     "album": "Nótt eftir nótt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/95eb3d05b3441aa58519530272275c2e/500x500-000000-80-0-0.jpg",
-    "rank": 228337,
+    "rank": 241643,
     "year": 2018
+  },
+  {
+    "id": 107750866,
+    "title": "Dreams Never End",
+    "artist": "New Order",
+    "album": "Movement",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8c6b57dd8eeb35e858acf6fa7e337425/500x500-000000-80-0-0.jpg",
+    "rank": 493320,
+    "year": 1981
   },
   {
     "id": 88740251,
@@ -725,7 +806,7 @@
     "artist": "Ash Code",
     "album": "Oblivion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bf996f1921e39d504926691231b1762b/500x500-000000-80-0-0.jpg",
-    "rank": 191176,
+    "rank": 230772,
     "year": 2014
   },
   {
@@ -734,7 +815,7 @@
     "artist": "Alien Sex Fiend",
     "album": "Pink Box: Songs Of Pink Floyd",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a07dd9e05a56198e4a3f802843d38baa/500x500-000000-80-0-0.jpg",
-    "rank": 77369,
+    "rank": 47154,
     "year": 1995
   },
   {
@@ -743,8 +824,26 @@
     "artist": "Killing Joke",
     "album": "Singles Collection 1979 - 2012",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b33cf0986bfba59657c3da1bdccd1cc2/500x500-000000-80-0-0.jpg",
-    "rank": 299980,
+    "rank": 285752,
     "year": 1984
+  },
+  {
+    "id": 594253182,
+    "title": "Eisbär",
+    "artist": "Grauzone",
+    "album": "Eisbär",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7831f929fa8ffaffc1a350bfb922c6e2/500x500-000000-80-0-0.jpg",
+    "rank": 559317,
+    "year": 1981
+  },
+  {
+    "id": 3156220,
+    "title": "Electricity",
+    "artist": "Orchestral Manoeuvres in the Dark",
+    "album": "The OMD Singles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6da4544e6c1fa244bcde6b3e13a9eaa5/500x500-000000-80-0-0.jpg",
+    "rank": 682601,
+    "year": 1979
   },
   {
     "id": 659313412,
@@ -761,7 +860,7 @@
     "artist": "These New Puritans",
     "album": "Beat Pyramid",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa27f42919d500c595c5f75e50ba960d/500x500-000000-80-0-0.jpg",
-    "rank": 218752,
+    "rank": 179449,
     "year": 2006
   },
   {
@@ -788,8 +887,17 @@
     "artist": "Them Are Us Too",
     "album": "Remain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/53e557179ffa07b3c2b5fa184b9c0ae2/500x500-000000-80-0-0.jpg",
-    "rank": 127175,
+    "rank": 166425,
     "year": 2015
+  },
+  {
+    "id": 376014231,
+    "title": "Ever Fallen in Love",
+    "artist": "Buzzcocks",
+    "album": "Love Bites",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/193aef27739bf139676bf32eeced3612/500x500-000000-80-0-0.jpg",
+    "rank": 375423,
+    "year": 1978
   },
   {
     "id": 7036576,
@@ -797,7 +905,7 @@
     "artist": "Ministry",
     "album": "Every Day Is Halloween",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c5c1d26340c9304b767e4f00e168e71/500x500-000000-80-0-0.jpg",
-    "rank": 185593,
+    "rank": 218703,
     "year": 1985
   },
   {
@@ -842,7 +950,7 @@
     "artist": "Boy Harsher",
     "album": "Fate",
     "cover": "https://cdn-images.dzcdn.net/images/cover/923d47bf88ebd3a1ea81701478b08780/500x500-000000-80-0-0.jpg",
-    "rank": 381352,
+    "rank": 424365,
     "year": 2018
   },
   {
@@ -851,7 +959,7 @@
     "artist": "The Southern Death Cult",
     "album": "The Southern Death Cult",
     "cover": "https://cdn-images.dzcdn.net/images/cover/33f4f4444d2ad74bd6f5dc3b5a98c9e4/500x500-000000-80-0-0.jpg",
-    "rank": 151710,
+    "rank": 117019,
     "year": 1982
   },
   {
@@ -860,7 +968,7 @@
     "artist": "London After Midnight",
     "album": "Violent Acts of Beauty",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6424298ad34712191c0d35586335fe4f/500x500-000000-80-0-0.jpg",
-    "rank": 217030,
+    "rank": 249365,
     "year": 2007
   },
   {
@@ -869,8 +977,17 @@
     "artist": "Jenny Hval",
     "album": "Blood Bitch",
     "cover": "https://cdn-images.dzcdn.net/images/cover/baaf0e74b7dc32b55db28c9ee20b16f1/500x500-000000-80-0-0.jpg",
-    "rank": 208180,
+    "rank": 171460,
     "year": 2016
+  },
+  {
+    "id": 1641685,
+    "title": "Fire",
+    "artist": "Lizzy Mercier Descloux",
+    "album": "Best Off",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c0faba9110f776594de923fff529dffa/500x500-000000-80-0-0.jpg",
+    "rank": 318581,
+    "year": 1979
   },
   {
     "id": 104094654,
@@ -878,7 +995,7 @@
     "artist": "The Sisters of Mercy",
     "album": "First and Last and Always",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a18c53eb92eb71ddf3b9b5f53682d17f/500x500-000000-80-0-0.jpg",
-    "rank": 255138,
+    "rank": 286232,
     "year": 1985
   },
   {
@@ -896,7 +1013,7 @@
     "artist": "Fields of the Nephilim",
     "album": "Elizium",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b2cf2b7abf7368eac838bc512bde580b/500x500-000000-80-0-0.jpg",
-    "rank": 278213,
+    "rank": 243943,
     "year": 1989
   },
   {
@@ -923,7 +1040,7 @@
     "artist": "The KVB",
     "album": "Out of Body",
     "cover": "https://cdn-images.dzcdn.net/images/cover/118e727b5d39f72b2c7fa028c05e9e18/500x500-000000-80-0-0.jpg",
-    "rank": 182140,
+    "rank": 200769,
     "year": 2014
   },
   {
@@ -941,7 +1058,7 @@
     "artist": "The Creatures",
     "album": "A Bestiary Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd6f3d1bf5406b377b47a7fb6bd95ebc/500x500-000000-80-0-0.jpg",
-    "rank": 63027,
+    "rank": 143985,
     "year": 1983
   },
   {
@@ -950,7 +1067,7 @@
     "artist": "Xmal Deutschland",
     "album": "Fetisch",
     "cover": "https://cdn-images.dzcdn.net/images/cover/629db2366908ff8343e6cdb2b1d42513/500x500-000000-80-0-0.jpg",
-    "rank": 166712,
+    "rank": 186953,
     "year": 1983
   },
   {
@@ -981,6 +1098,15 @@
     "year": 2018
   },
   {
+    "id": 1579119,
+    "title": "Gloria",
+    "artist": "U2",
+    "album": "October (Deluxe Edition Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f0e3bd2b0e31bc34bf9ad8d54b596cf/500x500-000000-80-0-0.jpg",
+    "rank": 476272,
+    "year": 1981
+  },
+  {
     "id": 3105736,
     "title": "Goo Goo Muck",
     "artist": "The Cramps",
@@ -1004,7 +1130,7 @@
     "artist": "Switchblade Symphony",
     "album": "Serpentine Gallery - Deluxe 2005 Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/da660040228dd336b8b0de3c03eb9064/500x500-000000-80-0-0.jpg",
-    "rank": 197116,
+    "rank": 157651,
     "year": 1995
   },
   {
@@ -1049,7 +1175,7 @@
     "artist": "Void Vision",
     "album": "Sub Rosa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/61d342b8dbbff461844952ebc5c46a93/500x500-000000-80-0-0.jpg",
-    "rank": 194456,
+    "rank": 159679,
     "year": 2014
   },
   {
@@ -1058,7 +1184,7 @@
     "artist": "Holygram",
     "album": "Holygram",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c434eb89d24b963b8fcf0259db834e54/500x500-000000-80-0-0.jpg",
-    "rank": 231240,
+    "rank": 230387,
     "year": 2016
   },
   {
@@ -1076,8 +1202,17 @@
     "artist": "Bauhaus",
     "album": "Mask",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7097e10edb798afb33977293551d1414/500x500-000000-80-0-0.jpg",
-    "rank": 238415,
+    "rank": 198018,
     "year": 1981
+  },
+  {
+    "id": 527823711,
+    "title": "Hong Kong Garden",
+    "artist": "Siouxsie and The Banshees",
+    "album": "The Scream",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/82e60635a2adaec99bac11fb7875ff83/500x500-000000-80-0-0.jpg",
+    "rank": 513225,
+    "year": 1978
   },
   {
     "id": 5093609,
@@ -1099,6 +1234,15 @@
     "year": 2007
   },
   {
+    "id": 444231552,
+    "title": "I Am the Fly",
+    "artist": "Wire",
+    "album": "Chairs Missing",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e48bd81e7d9c17f7bb55f9396a21e6c7/500x500-000000-80-0-0.jpg",
+    "rank": 342156,
+    "year": 1978
+  },
+  {
     "id": 1823855147,
     "title": "I Am The Storm",
     "artist": "Suzi Sabotage",
@@ -1108,12 +1252,21 @@
     "year": 2022
   },
   {
+    "id": 1461763312,
+    "title": "Ignore the Machine",
+    "artist": "Alien Sex Fiend",
+    "album": "The Singles 1983-1995",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0e32871ebf8bfa3f6e3c7808369b63bf/500x500-000000-80-0-0.jpg",
+    "rank": 260663,
+    "year": 1983
+  },
+  {
     "id": 936922192,
     "title": "I Like It When a Soldier Dies",
     "artist": "Horror Vacui",
     "album": "In Darkness You Will Feel Alright",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21ceac62b6d1c14bad3b6f26e565bdd5/500x500-000000-80-0-0.jpg",
-    "rank": 128366,
+    "rank": 94092,
     "year": 2012
   },
   {
@@ -1131,7 +1284,7 @@
     "artist": "Ex-VoTo",
     "album": "Anno Domini",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7aa121fd3542d33473b73fa4f6a9c6d0/500x500-000000-80-0-0.jpg",
-    "rank": 114927,
+    "rank": 177764,
     "year": 1998
   },
   {
@@ -1149,7 +1302,7 @@
     "artist": "Xmal Deutschland",
     "album": "Tocsin",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e3d1ce74b7f1f83da19bd7dbd2c87a49/500x500-000000-80-0-0.jpg",
-    "rank": 314253,
+    "rank": 325761,
     "year": 1983
   },
   {
@@ -1167,7 +1320,7 @@
     "artist": "Peter Murphy",
     "album": "Love Hysteria",
     "cover": "https://cdn-images.dzcdn.net/images/cover/83e34538902a06d7d663851e7bd1a574/500x500-000000-80-0-0.jpg",
-    "rank": 239866,
+    "rank": 196770,
     "year": 1988
   },
   {
@@ -1185,7 +1338,7 @@
     "artist": "Joy Division",
     "album": "Unknown Pleasures (Collector's Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d16f5dd2ada54c4d849b05077b0fcfad/500x500-000000-80-0-0.jpg",
-    "rank": 272033,
+    "rank": 236007,
     "year": 1979
   },
   {
@@ -1194,7 +1347,7 @@
     "artist": "Bauhaus",
     "album": "In the Flat Field",
     "cover": "https://cdn-images.dzcdn.net/images/cover/77807d5d529506462946ce65a1fb3daf/500x500-000000-80-0-0.jpg",
-    "rank": 323648,
+    "rank": 289019,
     "year": 1980
   },
   {
@@ -1203,7 +1356,7 @@
     "artist": "Black Marble",
     "album": "It's Immaterial",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2175da01dc844e86a80cc3d05eda031a/500x500-000000-80-0-0.jpg",
-    "rank": 277908,
+    "rank": 274903,
     "year": 2016
   },
   {
@@ -1214,6 +1367,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1cc9accfc49614e1567ff34ece461d2/500x500-000000-80-0-0.jpg",
     "rank": 252059,
     "year": 2002
+  },
+  {
+    "id": 1021197492,
+    "title": "Isolation (2020 Digital Master)",
+    "artist": "Joy Division",
+    "album": "Closer (40th Anniversary; 2020 Digital Master)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3b792f72b3bf3f0e2385be44ffd16848/500x500-000000-80-0-0.jpg",
+    "rank": 437677,
+    "year": 1980
   },
   {
     "id": 624844742,
@@ -1232,6 +1394,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/925900ccdf0a38b24e8252c019bb5c40/500x500-000000-80-0-0.jpg",
     "rank": 179494,
     "year": 1985
+  },
+  {
+    "id": 2521919,
+    "title": "Jumping Someone Else's Train",
+    "artist": "The Cure",
+    "album": "Three Imaginary Boys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d57645acf7aa53bffe91a5e94b13d388/500x500-000000-80-0-0.jpg",
+    "rank": 466420,
+    "year": 1979
   },
   {
     "id": 910120,
@@ -1266,7 +1437,7 @@
     "artist": "London After Midnight",
     "album": "Psycho Magnet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6ef4a27f2a36bc5f62ccaab6ade57cfe/500x500-000000-80-0-0.jpg",
-    "rank": 231073,
+    "rank": 194217,
     "year": 1995
   },
   {
@@ -1275,7 +1446,7 @@
     "artist": "Specimen",
     "album": "Azoic",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ed5bf47143e3dc3a0db3658c28cf4823/500x500-000000-80-0-0.jpg",
-    "rank": 302178,
+    "rank": 304147,
     "year": 1983
   },
   {
@@ -1311,7 +1482,7 @@
     "artist": "The Soft Moon",
     "album": "Criminal",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2dadf0514be2e561157a880bae6e07d8/500x500-000000-80-0-0.jpg",
-    "rank": 150323,
+    "rank": 183532,
     "year": 2018
   },
   {
@@ -1333,12 +1504,21 @@
     "year": 2009
   },
   {
+    "id": 69924599,
+    "title": "London Calling",
+    "artist": "The Clash",
+    "album": "London Calling (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1dbb7d7bee08ed2b18deabffd675bd36/500x500-000000-80-0-0.jpg",
+    "rank": 789007,
+    "year": 1979
+  },
+  {
     "id": 34020541,
     "title": "Looking Glass",
     "artist": "The Birthday Massacre",
     "album": "Looking Glass",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3f50b931d13d183e68bf8cf46393a209/500x500-000000-80-0-0.jpg",
-    "rank": 101113,
+    "rank": 243279,
     "year": 2007
   },
   {
@@ -1356,7 +1536,7 @@
     "artist": "Clan of Xymox",
     "album": "Medusa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e75f52e7f63635d70c820fb8d093ad4/500x500-000000-80-0-0.jpg",
-    "rank": 293804,
+    "rank": 289575,
     "year": 1986
   },
   {
@@ -1376,6 +1556,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8847a1c0930d04e5e072a265785435c5/500x500-000000-80-0-0.jpg",
     "rank": 481619,
     "year": 1985
+  },
+  {
+    "id": 10686757,
+    "title": "Love My Way",
+    "artist": "The Psychedelic Furs",
+    "album": "Heaven: The Best Of The Psychedelic Furs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c947d748d474bdf46e87bbd2746297f1/500x500-000000-80-0-0.jpg",
+    "rank": 654288,
+    "year": 1982
   },
   {
     "id": 797434,
@@ -1415,6 +1604,15 @@
     "year": 1986
   },
   {
+    "id": 444062112,
+    "title": "Mannequin",
+    "artist": "Wire",
+    "album": "Pink Flag (2006 Remastered Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5f9b565cfc3eac3478a495860f59a32f/500x500-000000-80-0-0.jpg",
+    "rank": 330561,
+    "year": 1977
+  },
+  {
     "id": 104094652,
     "title": "Marian",
     "artist": "The Sisters of Mercy",
@@ -1424,6 +1622,15 @@
     "year": 1984
   },
   {
+    "id": 718312,
+    "title": "Marquee Moon",
+    "artist": "Television",
+    "album": "Marquee Moon",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ee22cb01343143b8d78c63e2aa53c2b3/500x500-000000-80-0-0.jpg",
+    "rank": 497261,
+    "year": 1977
+  },
+  {
     "id": 7273554,
     "title": "Matador",
     "artist": "Xmal Deutschland",
@@ -1431,6 +1638,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/677b2c05ea1b52b38771b9434837a0bd/500x500-000000-80-0-0.jpg",
     "rank": 260279,
     "year": 1986
+  },
+  {
+    "id": 74681170,
+    "title": "Meet You in the Subway (Bonus Track)",
+    "artist": "Chrome",
+    "album": "One Million Eyes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a7b39f9af4ca53a717c65bb1cbe483cd/500x500-000000-80-0-0.jpg",
+    "rank": 178463,
+    "year": 1982
   },
   {
     "id": 1090636,
@@ -1460,12 +1676,21 @@
     "year": 2009
   },
   {
+    "id": 30516301,
+    "title": "Mind Your Own Business",
+    "artist": "Delta 5",
+    "album": "Singles and Sessions 1979-1981",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/04dbfafcc0b7959f2a9789f0c5ed311b/500x500-000000-80-0-0.jpg",
+    "rank": 362964,
+    "year": 1979
+  },
+  {
     "id": 941529,
     "title": "Mirror People",
     "artist": "Love and Rockets",
     "album": "Earth Sun Moon",
     "cover": "https://cdn-images.dzcdn.net/images/cover/09ec332573450e362945f004c785d8b2/500x500-000000-80-0-0.jpg",
-    "rank": 164841,
+    "rank": 123076,
     "year": 1987
   },
   {
@@ -1474,7 +1699,7 @@
     "artist": "Siouxsie and The Banshees",
     "album": "Juju",
     "cover": "https://cdn-images.dzcdn.net/images/cover/218fd9b857115b772a34b4d056294ddf/500x500-000000-80-0-0.jpg",
-    "rank": 359933,
+    "rank": 321505,
     "year": 1981
   },
   {
@@ -1483,7 +1708,7 @@
     "artist": "The Chameleons",
     "album": "Script of the Bridge (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6e3ac384580ebcd93b5d725076b799ea/500x500-000000-80-0-0.jpg",
-    "rank": 316745,
+    "rank": 351798,
     "year": 1983
   },
   {
@@ -1501,7 +1726,7 @@
     "artist": "Fields of the Nephilim",
     "album": "The Nephilim",
     "cover": "https://cdn-images.dzcdn.net/images/cover/815a310ef7b9789c92f044e03fce662e/500x500-000000-80-0-0.jpg",
-    "rank": 318486,
+    "rank": 288455,
     "year": 1988,
     "gold": true
   },
@@ -1520,7 +1745,7 @@
     "artist": "The Southern Death Cult",
     "album": "The Southern Death Cult",
     "cover": "https://cdn-images.dzcdn.net/images/cover/33f4f4444d2ad74bd6f5dc3b5a98c9e4/500x500-000000-80-0-0.jpg",
-    "rank": 232278,
+    "rank": 194175,
     "year": 1982
   },
   {
@@ -1529,8 +1754,26 @@
     "artist": "Ritual Howls",
     "album": "Turkish Leather",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a885e19fd4a14987c5a0f37191311a0/500x500-000000-80-0-0.jpg",
-    "rank": 172887,
+    "rank": 172421,
     "year": 2014
+  },
+  {
+    "id": 72790405,
+    "title": "Nag, Nag, Nag",
+    "artist": "Cabaret Voltaire",
+    "album": "The Original Sound of Sheffield: '78 / '82 Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/85c2949d60174f71617a1365f8f08aaf/500x500-000000-80-0-0.jpg",
+    "rank": 300746,
+    "year": 1979
+  },
+  {
+    "id": 105407016,
+    "title": "Natural's Not in It",
+    "artist": "Gang of Four",
+    "album": "Entertainment!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8951d30640b23a8662e27b3157c62d64/500x500-000000-80-0-0.jpg",
+    "rank": 337826,
+    "year": 1979
   },
   {
     "id": 1380699,
@@ -1547,7 +1790,7 @@
     "artist": "Suzi Sabotage",
     "album": "Nazi Goths, Fuck Off",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1b20e8d615909c0fb910389f026f79c/500x500-000000-80-0-0.jpg",
-    "rank": 166479,
+    "rank": 123691,
     "year": 2021
   },
   {
@@ -1556,7 +1799,7 @@
     "artist": "Ritual Howls",
     "album": "Into the Water",
     "cover": "https://cdn-images.dzcdn.net/images/cover/47f12532325098999a963af706b787c1/500x500-000000-80-0-0.jpg",
-    "rank": 162214,
+    "rank": 158232,
     "year": 2016
   },
   {
@@ -1574,7 +1817,7 @@
     "artist": "Plastique Noir",
     "album": "Dead Pop",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35a76819cf6dc31c14d6811fde4141c3/500x500-000000-80-0-0.jpg",
-    "rank": 54225,
+    "rank": 22239,
     "year": 2008
   },
   {
@@ -1619,7 +1862,7 @@
     "artist": "The Sisters of Mercy",
     "album": "First and Last and Always",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a18c53eb92eb71ddf3b9b5f53682d17f/500x500-000000-80-0-0.jpg",
-    "rank": 345140,
+    "rank": 261175,
     "year": 1984
   },
   {
@@ -1641,6 +1884,24 @@
     "year": 1994
   },
   {
+    "id": 5093672,
+    "title": "Once in a Lifetime",
+    "artist": "Talking Heads",
+    "album": "Remain in Light (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1f829d18efbdb8a54fbca7701d5098a9/500x500-000000-80-0-0.jpg",
+    "rank": 640028,
+    "year": 1980
+  },
+  {
+    "id": 931899,
+    "title": "One Hundred Years",
+    "artist": "The Cure",
+    "album": "Pornography",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ebdc7ddf8633da5203031b626889dd8/500x500-000000-80-0-0.jpg",
+    "rank": 512340,
+    "year": 1982
+  },
+  {
     "id": 1714335,
     "title": "Orchid Dreaming",
     "artist": "Big Electric Cat",
@@ -1655,7 +1916,7 @@
     "artist": "Terrortron",
     "album": "Orgy of the Vampires (Original Soundtrack Recording)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c244261f1c57344fbb3500e41d3ff8bb/500x500-000000-80-0-0.jpg",
-    "rank": 92281,
+    "rank": 60899,
     "year": 2017
   },
   {
@@ -1673,7 +1934,7 @@
     "artist": "Drab Majesty",
     "album": "Modern Mirror",
     "cover": "https://cdn-images.dzcdn.net/images/cover/59b2f24d35cca333be884bc119112773/500x500-000000-80-0-0.jpg",
-    "rank": 234687,
+    "rank": 227840,
     "year": 2019
   },
   {
@@ -1682,7 +1943,7 @@
     "artist": "Skeleton Hands",
     "album": "Gone",
     "cover": "https://cdn-images.dzcdn.net/images/cover/48ceab1c7675af8e0aabe0f11a9bc606/500x500-000000-80-0-0.jpg",
-    "rank": 218487,
+    "rank": 249723,
     "year": 2013
   },
   {
@@ -1700,8 +1961,17 @@
     "artist": "Mephisto Walz",
     "album": "Crocosmia",
     "cover": "https://cdn-images.dzcdn.net/images/cover/42743c2762e42c6eb9cd1bde05fb33e4/500x500-000000-80-0-0.jpg",
-    "rank": 199043,
+    "rank": 160397,
     "year": 1992
+  },
+  {
+    "id": 50320701,
+    "title": "Party of the Mind",
+    "artist": "The Sound",
+    "album": "All Fall Down",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abc0d5e671362ff80bfa769035eaaeeb/500x500-000000-80-0-0.jpg",
+    "rank": 300745,
+    "year": 1982
   },
   {
     "id": 3879340,
@@ -1709,7 +1979,7 @@
     "artist": "45 Grave",
     "album": "Sleep In Safety",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8968110c76f0a4deaeea2ec7438f34b1/500x500-000000-80-0-0.jpg",
-    "rank": 137158,
+    "rank": 99549,
     "year": 1983
   },
   {
@@ -1731,6 +2001,15 @@
     "year": 1984
   },
   {
+    "id": 6215171,
+    "title": "Pictures Of You",
+    "artist": "The Cure",
+    "album": "Disintegration (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b27b53659ff4c90f5e9bdf856d1eff6/500x500-000000-80-0-0.jpg",
+    "rank": 688671,
+    "year": 1989
+  },
+  {
     "id": 7273562,
     "title": "Polarlicht",
     "artist": "Xmal Deutschland",
@@ -1745,7 +2024,7 @@
     "artist": "The Agnes Circle",
     "album": "Some Vague Desire",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9eef6572840d5d4862375e445fc707a7/500x500-000000-80-0-0.jpg",
-    "rank": 226169,
+    "rank": 193469,
     "year": 2016
   },
   {
@@ -1754,7 +2033,7 @@
     "artist": "Fields of the Nephilim",
     "album": "Dawnrazor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5f100d3939904ba671bb2bc916c28489/500x500-000000-80-0-0.jpg",
-    "rank": 121616,
+    "rank": 162859,
     "year": 1985
   },
   {
@@ -1763,7 +2042,7 @@
     "artist": "Fields of the Nephilim",
     "album": "Dawnrazor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5f100d3939904ba671bb2bc916c28489/500x500-000000-80-0-0.jpg",
-    "rank": 219019,
+    "rank": 258094,
     "year": 1987
   },
   {
@@ -1781,7 +2060,7 @@
     "artist": "Skeletal Family",
     "album": "Best Of…: The Singles Plus 1983-85",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb2f2e03c9e7ca596b743a4601430fd1/500x500-000000-80-0-0.jpg",
-    "rank": 290489,
+    "rank": 295632,
     "year": 1969
   },
   {
@@ -1817,7 +2096,7 @@
     "artist": "Xmal Deutschland",
     "album": "Fetisch",
     "cover": "https://cdn-images.dzcdn.net/images/cover/629db2366908ff8343e6cdb2b1d42513/500x500-000000-80-0-0.jpg",
-    "rank": 206395,
+    "rank": 168700,
     "year": 1983
   },
   {
@@ -1826,7 +2105,7 @@
     "artist": "The Cult",
     "album": "Love (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a7f0538927f2da50a9a5f8e3f106bf2f/500x500-000000-80-0-0.jpg",
-    "rank": 270105,
+    "rank": 233462,
     "year": 1985
   },
   {
@@ -1835,7 +2114,7 @@
     "artist": "Second Still",
     "album": "Second Still",
     "cover": "https://cdn-images.dzcdn.net/images/cover/72f4798d8031c9dcb427bbb5b17a7fb9/500x500-000000-80-0-0.jpg",
-    "rank": 204676,
+    "rank": 137735,
     "year": 2017
   },
   {
@@ -1844,7 +2123,7 @@
     "artist": "The Birthday Massacre",
     "album": "Walking With Strangers",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4128c2b42a54ac5baeb533f1f02f1802/500x500-000000-80-0-0.jpg",
-    "rank": 387560,
+    "rank": 355817,
     "year": 2007
   },
   {
@@ -1862,7 +2141,7 @@
     "artist": "black tape for a blue girl",
     "album": "The Best Of (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e525dbdbc44cbf3e6b76a10ce7e6a5e3/500x500-000000-80-0-0.jpg",
-    "rank": 31024,
+    "rank": 81670,
     "year": 2007
   },
   {
@@ -1871,7 +2150,7 @@
     "artist": "The Church",
     "album": "Starfish",
     "cover": "https://cdn-images.dzcdn.net/images/cover/30913e8b694113d8d82e243eb3389c09/500x500-000000-80-0-0.jpg",
-    "rank": 408626,
+    "rank": 438793,
     "year": 1988
   },
   {
@@ -1893,6 +2172,15 @@
     "year": 1980
   },
   {
+    "id": 141827139,
+    "title": "Rip It Up",
+    "artist": "Orange Juice",
+    "album": "Gold (Original Motion Picture Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6de403b3afb36ddfead83de09259acf/500x500-000000-80-0-0.jpg",
+    "rank": 251041,
+    "year": 1982
+  },
+  {
     "id": 432478142,
     "title": "Roadkill",
     "artist": "Silent Runners",
@@ -1907,7 +2195,7 @@
     "artist": "Christian Death",
     "album": "Only Theatre of Pain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f3c3100e2deb90c95c06580447def305/500x500-000000-80-0-0.jpg",
-    "rank": 379585,
+    "rank": 329863,
     "year": 2012
   },
   {
@@ -1925,7 +2213,7 @@
     "artist": "O. Children",
     "album": "Ruins - Single",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c2b815363abfd55c8951bfc16f862c8/500x500-000000-80-0-0.jpg",
-    "rank": 94013,
+    "rank": 125393,
     "year": 2010
   },
   {
@@ -1934,7 +2222,7 @@
     "artist": "London After Midnight",
     "album": "Selected Scenes from the End of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4114d7d889e88eda0f97819c8c135753/500x500-000000-80-0-0.jpg",
-    "rank": 451919,
+    "rank": 411916,
     "year": 1990
   },
   {
@@ -1943,7 +2231,7 @@
     "artist": "Shad Shadows",
     "album": "Toxic Behaviours",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f285feb06226c4fe3046e1b7dd48c605/500x500-000000-80-0-0.jpg",
-    "rank": 154443,
+    "rank": 115658,
     "year": 2020
   },
   {
@@ -1988,7 +2276,7 @@
     "artist": "Ritual Howls",
     "album": "Scatter the Scars",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea9157083448df7781382c5a3556f5e8/500x500-000000-80-0-0.jpg",
-    "rank": 194925,
+    "rank": 161775,
     "year": 2016
   },
   {
@@ -2033,7 +2321,7 @@
     "artist": "The Horrors",
     "album": "Strange House",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cb55ba6ed3e3cfbe4e58aa5f674d4303/500x500-000000-80-0-0.jpg",
-    "rank": 136350,
+    "rank": 101307,
     "year": 2006
   },
   {
@@ -2069,8 +2357,17 @@
     "artist": "She Wants Revenge",
     "album": "This Is Forever",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b87632ae84c08c84de0d5331bb213eac/500x500-000000-80-0-0.jpg",
-    "rank": 333853,
+    "rank": 288168,
     "year": 2007
+  },
+  {
+    "id": 3110837,
+    "title": "Shot By Both Sides",
+    "artist": "Magazine",
+    "album": "Real Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ede5b33bb00563eb9776fb8a8111ab46/500x500-000000-80-0-0.jpg",
+    "rank": 413606,
+    "year": 1978
   },
   {
     "id": 1470454212,
@@ -2105,7 +2402,7 @@
     "artist": "Cold Showers",
     "album": "Sliver",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ccdd6485c923141c4760b1a533cbf8a7/500x500-000000-80-0-0.jpg",
-    "rank": 179884,
+    "rank": 214010,
     "year": 2022
   },
   {
@@ -2114,7 +2411,7 @@
     "artist": "The March Violets",
     "album": "The Botanic Verses",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7df3281669b9a05984a5b6af432d2bd/500x500-000000-80-0-0.jpg",
-    "rank": 129690,
+    "rank": 96359,
     "year": 1993
   },
   {
@@ -2123,7 +2420,7 @@
     "artist": "Fields of the Nephilim",
     "album": "Dawnrazor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5f100d3939904ba671bb2bc916c28489/500x500-000000-80-0-0.jpg",
-    "rank": 122771,
+    "rank": 190390,
     "year": 1987
   },
   {
@@ -2132,7 +2429,7 @@
     "artist": "The March Violets",
     "album": "The Botanic Verses",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7df3281669b9a05984a5b6af432d2bd/500x500-000000-80-0-0.jpg",
-    "rank": 289275,
+    "rank": 251976,
     "year": 1984
   },
   {
@@ -2141,7 +2438,7 @@
     "artist": "Void Vision",
     "album": "Sub Rosa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/61d342b8dbbff461844952ebc5c46a93/500x500-000000-80-0-0.jpg",
-    "rank": 242495,
+    "rank": 193844,
     "year": 2010
   },
   {
@@ -2168,7 +2465,7 @@
     "artist": "London After Midnight",
     "album": "Selected Scenes from the End of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4114d7d889e88eda0f97819c8c135753/500x500-000000-80-0-0.jpg",
-    "rank": 295949,
+    "rank": 331632,
     "year": 1991
   },
   {
@@ -2186,7 +2483,7 @@
     "artist": "Bauhaus",
     "album": "Singles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c337f319763399cc04bfba278a2a1b1d/500x500-000000-80-0-0.jpg",
-    "rank": 152310,
+    "rank": 209312,
     "year": 1982
   },
   {
@@ -2195,7 +2492,7 @@
     "artist": "Christian Death",
     "album": "Only Theatre of Pain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f3c3100e2deb90c95c06580447def305/500x500-000000-80-0-0.jpg",
-    "rank": 280671,
+    "rank": 240648,
     "year": 2012
   },
   {
@@ -2204,7 +2501,7 @@
     "artist": "The Mission",
     "album": "God's Own Medicine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7b7cd19d00cf49131579b288c2ca99b7/500x500-000000-80-0-0.jpg",
-    "rank": 297924,
+    "rank": 314658,
     "year": 1986
   },
   {
@@ -2213,7 +2510,7 @@
     "artist": "Bauhaus",
     "album": "In the Flat Field",
     "cover": "https://cdn-images.dzcdn.net/images/cover/77807d5d529506462946ce65a1fb3daf/500x500-000000-80-0-0.jpg",
-    "rank": 303319,
+    "rank": 303241,
     "year": 1980
   },
   {
@@ -2222,7 +2519,7 @@
     "artist": "Holygram",
     "album": "Holygram",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c434eb89d24b963b8fcf0259db834e54/500x500-000000-80-0-0.jpg",
-    "rank": 201307,
+    "rank": 269309,
     "year": 2016
   },
   {
@@ -2233,6 +2530,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1b99e3dff5a19178640e1fa2323472e/500x500-000000-80-0-0.jpg",
     "rank": 73409,
     "year": 2005
+  },
+  {
+    "id": 2124799897,
+    "title": "Street Waves",
+    "artist": "Pere Ubu",
+    "album": "The Hearpen Singles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/abbe5b0979a6d8fb179ffd6487044569/500x500-000000-80-0-0.jpg",
+    "rank": 264368,
+    "year": 1976
   },
   {
     "id": 3117047,
@@ -2249,7 +2555,7 @@
     "artist": "The Beauty of Gemina",
     "album": "Diary of a Lost",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b992a2452fffc356625de48a8c88e0b0/500x500-000000-80-0-0.jpg",
-    "rank": 167053,
+    "rank": 168572,
     "year": 2007
   },
   {
@@ -2267,7 +2573,7 @@
     "artist": "Siouxsie and The Banshees",
     "album": "Tinderbox",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ffec427f834069bcfdb6e72124e69f70/500x500-000000-80-0-0.jpg",
-    "rank": 355811,
+    "rank": 322266,
     "year": 1985
   },
   {
@@ -2285,7 +2591,7 @@
     "artist": "The Sisters of Mercy",
     "album": "Some Girls Wander by Mistake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67a88cee465741d8e8efebd0e53009e7/500x500-000000-80-0-0.jpg",
-    "rank": 222317,
+    "rank": 182373,
     "year": 1992
   },
   {
@@ -2298,13 +2604,31 @@
     "year": 2002
   },
   {
+    "id": 949204,
+    "title": "That's When I Reach for My Revolver",
+    "artist": "Mission Of Burma",
+    "album": "Signals, Calls and Marches",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1d54f33b6fd0325f7568a6b33669df96/500x500-000000-80-0-0.jpg",
+    "rank": 303527,
+    "year": 1981
+  },
+  {
     "id": 2479778,
     "title": "That was you (+)",
     "artist": "Pink Turns Blue",
     "album": "If Two Worlds Kiss",
     "cover": "https://cdn-images.dzcdn.net/images/cover/31337c2ad83df9ca54f5d8e3175304a4/500x500-000000-80-0-0.jpg",
-    "rank": 69459,
+    "rank": 179411,
     "year": 1987
+  },
+  {
+    "id": 4645299,
+    "title": "The Boy With The Perpetual Nervousness",
+    "artist": "The Feelies",
+    "album": "Crazy Rhythms",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14863d3f5ab43871a35a249b2599503a/500x500-000000-80-0-0.jpg",
+    "rank": 321239,
+    "year": 1980
   },
   {
     "id": 85929923,
@@ -2321,7 +2645,7 @@
     "artist": "Iggy Pop",
     "album": "Play It Safe - The Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/11e9ae2f673fbc66d968f609aa0eef68/500x500-000000-80-0-0.jpg",
-    "rank": 115022,
+    "rank": 77403,
     "year": 1979
   },
   {
@@ -2339,7 +2663,7 @@
     "artist": "The Cure",
     "album": "Pornography (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5859f1bd5a6ad93ee48bcbf810b71d4/500x500-000000-80-0-0.jpg",
-    "rank": 266652,
+    "rank": 330353,
     "year": 1982
   },
   {
@@ -2348,7 +2672,7 @@
     "artist": "Second Still",
     "album": "The Future",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4753b1949700eaebff23d1dce9581de8/500x500-000000-80-0-0.jpg",
-    "rank": 218031,
+    "rank": 175541,
     "year": 2019
   },
   {
@@ -2376,7 +2700,7 @@
     "album": "Ocean Rain (Expanded; 2007 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb36f786b4d37dccf0b4a6bed971a645/500x500-000000-80-0-0.jpg",
     "rank": 574926,
-    "year": 1983
+    "year": 1984
   },
   {
     "id": 940895,
@@ -2384,7 +2708,7 @@
     "artist": "Clan of Xymox",
     "album": "Medusa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e75f52e7f63635d70c820fb8d093ad4/500x500-000000-80-0-0.jpg",
-    "rank": 157631,
+    "rank": 117119,
     "year": 1986
   },
   {
@@ -2393,7 +2717,7 @@
     "artist": "Rasputina",
     "album": "How We Quit the Forest",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4eb3c5f73852f401a8d51a4b7a17e2da/500x500-000000-80-0-0.jpg",
-    "rank": 62554,
+    "rank": 111139,
     "year": 1998
   },
   {
@@ -2447,7 +2771,7 @@
     "artist": "Void Vision",
     "album": "Sub Rosa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/61d342b8dbbff461844952ebc5c46a93/500x500-000000-80-0-0.jpg",
-    "rank": 157643,
+    "rank": 208446,
     "year": 2014
   },
   {
@@ -2456,7 +2780,7 @@
     "artist": "Forever Grey",
     "album": "Alabaster Chamber",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1fe86be7642b5210e1d2bad67a634f0e/500x500-000000-80-0-0.jpg",
-    "rank": 307697,
+    "rank": 342681,
     "year": 2016
   },
   {
@@ -2465,7 +2789,7 @@
     "artist": "Ritual Howls",
     "album": "Turkish Leather",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a885e19fd4a14987c5a0f37191311a0/500x500-000000-80-0-0.jpg",
-    "rank": 135534,
+    "rank": 182155,
     "year": 2014
   },
   {
@@ -2492,7 +2816,7 @@
     "artist": "Twin Tribes",
     "album": "Shadows",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c911702ad62144570a8a267e8a10fad5/500x500-000000-80-0-0.jpg",
-    "rank": 191456,
+    "rank": 148871,
     "year": 2018
   },
   {
@@ -2501,7 +2825,7 @@
     "artist": "Fields of the Nephilim",
     "album": "The Nephilim",
     "cover": "https://cdn-images.dzcdn.net/images/cover/815a310ef7b9789c92f044e03fce662e/500x500-000000-80-0-0.jpg",
-    "rank": 222635,
+    "rank": 233347,
     "year": 1988
   },
   {
@@ -2519,8 +2843,17 @@
     "artist": "Human Tetris",
     "album": "Things I Don't Need",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7ef546c971188b9c65d3210695633445/500x500-000000-80-0-0.jpg",
-    "rank": 337163,
+    "rank": 304872,
     "year": 2010
+  },
+  {
+    "id": 5093604,
+    "title": "This Charming Man",
+    "artist": "The Smiths",
+    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
+    "rank": 753695,
+    "year": 1983
   },
   {
     "id": 112715674,
@@ -2530,6 +2863,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/26eb91399bdae5bd50bdb6ce72ee4b69/500x500-000000-80-0-0.jpg",
     "rank": 382483,
     "year": 1987
+  },
+  {
+    "id": 549307962,
+    "title": "This Is Not A Love Song",
+    "artist": "Public Image Limited",
+    "album": "The Public Image Is Rotten (Songs From The Heart)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc5ce2f1b44bb3d2ed8a6382d129924a/500x500-000000-80-0-0.jpg",
+    "rank": 507169,
+    "year": 1983
   },
   {
     "id": 397301142,
@@ -2546,7 +2888,7 @@
     "artist": "Whispering Sons",
     "album": "Endless Party",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5be342d3b00d274412d79be2a39234c8/500x500-000000-80-0-0.jpg",
-    "rank": 290642,
+    "rank": 246601,
     "year": 2015
   },
   {
@@ -2555,7 +2897,7 @@
     "artist": "The Birthday Massacre",
     "album": "Walking With Strangers",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4128c2b42a54ac5baeb533f1f02f1802/500x500-000000-80-0-0.jpg",
-    "rank": 219721,
+    "rank": 256469,
     "year": 2002
   },
   {
@@ -2568,12 +2910,21 @@
     "year": 2019
   },
   {
+    "id": 2476006731,
+    "title": "Too Many Creeps",
+    "artist": "Bush Tetras",
+    "album": "New York Noise – Dance Music From The New York Underground 1978-82",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e8c9576dfe709fb2a84f74e28c48a9c/500x500-000000-80-0-0.jpg",
+    "rank": 148060,
+    "year": 1980
+  },
+  {
     "id": 1098965,
     "title": "Tower Of Strength",
     "artist": "The Mission",
     "album": "Children",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8533dcc2cb6516a9ba0709c2d7129026/500x500-000000-80-0-0.jpg",
-    "rank": 306371,
+    "rank": 328039,
     "year": 1987
   },
   {
@@ -2587,12 +2938,21 @@
     "gold": true
   },
   {
+    "id": 1140837,
+    "title": "Typical Girls",
+    "artist": "The Slits",
+    "album": "Cut",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e33cd277d9bd76743a5fbdc904d1ab45/500x500-000000-80-0-0.jpg",
+    "rank": 375412,
+    "year": 1979
+  },
+  {
     "id": 364296481,
     "title": "Under Your Spell",
     "artist": "The Birthday Massacre",
     "album": "Under Your Spell",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3a932cc720ba1a39c39aeeea0000adcf/500x500-000000-80-0-0.jpg",
-    "rank": 365724,
+    "rank": 333609,
     "year": 2017
   },
   {
@@ -2610,8 +2970,17 @@
     "artist": "The Sisters of Mercy",
     "album": "First and Last and Always Collection (Digital Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8496d5126f5eea6170b7fcab0858acc8/500x500-000000-80-0-0.jpg",
-    "rank": 312091,
+    "rank": 335470,
     "year": 1984
+  },
+  {
+    "id": 77942035,
+    "title": "Warm Leatherette",
+    "artist": "The Normal",
+    "album": "Warm Leatherette / T.V.O.D.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2683264f975e69c250d51b7a61e1929/500x500-000000-80-0-0.jpg",
+    "rank": 349851,
+    "year": 1978
   },
   {
     "id": 355966911,
@@ -2628,7 +2997,7 @@
     "artist": "The Mission",
     "album": "God's Own Medicine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7b7cd19d00cf49131579b288c2ca99b7/500x500-000000-80-0-0.jpg",
-    "rank": 353511,
+    "rank": 390954,
     "year": 1986
   },
   {
@@ -2637,7 +3006,7 @@
     "artist": "Undertheskin",
     "album": "Wave",
     "cover": "https://cdn-images.dzcdn.net/images/cover/807a90a20264aabc2d8408f55642c9b4/500x500-000000-80-0-0.jpg",
-    "rank": 219298,
+    "rank": 210654,
     "year": 2016
   },
   {
@@ -2655,7 +3024,7 @@
     "artist": "London After Midnight",
     "album": "Psycho Magnet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6ef4a27f2a36bc5f62ccaab6ade57cfe/500x500-000000-80-0-0.jpg",
-    "rank": 252781,
+    "rank": 207364,
     "year": 1995
   },
   {
@@ -2664,7 +3033,7 @@
     "artist": "The Agnes Circle",
     "album": "Some Vague Desire",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9eef6572840d5d4862375e445fc707a7/500x500-000000-80-0-0.jpg",
-    "rank": 160492,
+    "rank": 204855,
     "year": 2016
   },
   {
@@ -2673,7 +3042,7 @@
     "artist": "Secret Shame",
     "album": "Secret Shame",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7e0707104a716cbbe138eec9d2206a9f/500x500-000000-80-0-0.jpg",
-    "rank": 96722,
+    "rank": 130007,
     "year": 2017
   },
   {
@@ -2700,7 +3069,7 @@
     "artist": "Switchblade Symphony",
     "album": "Bread And Jam For Frances",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0e19a3523f7b128377c9b748ef2fe4f6/500x500-000000-80-0-0.jpg",
-    "rank": 185558,
+    "rank": 152219,
     "year": 1997
   },
   {
@@ -2727,7 +3096,7 @@
     "artist": "Veil of Light",
     "album": "Ursprung",
     "cover": "https://cdn-images.dzcdn.net/images/cover/468562ab84e30ce07bea975e30c5edc8/500x500-000000-80-0-0.jpg",
-    "rank": 111542,
+    "rank": 78707,
     "year": 2016
   },
   {
@@ -2745,7 +3114,7 @@
     "artist": "London After Midnight",
     "album": "Selected Scenes from the End of the World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4114d7d889e88eda0f97819c8c135753/500x500-000000-80-0-0.jpg",
-    "rank": 233079,
+    "rank": 192905,
     "year": 1990
   },
   {

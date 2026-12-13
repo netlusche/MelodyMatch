@@ -21,8 +21,8 @@
  *   - gone from its playlist       → kept, listed in the review
  *   - not playable on Deezer       → removed
  *   (every removal is appended to scripts/data/removed-songs.json — a permanent log, never overwritten)
- *   - listed in pool-exclude.json  → removed
- *   - listed in year-overrides.json → override year wins, and the song is considered reviewed
+ *   - listed in src/data/excludes.txt        → removed
+ *   - listed in src/data/year-corrections.txt → that year wins, and the song is considered reviewed
  *   - decade genres (50s … 2000+)  → songs whose year lies outside the decade are held back
  *                                    (kept in scripts/data/held-back.json, not shipped; they return
  *                                    automatically once an override puts them inside the decade)
@@ -45,19 +45,23 @@ import {
   earliestMusicBrainzYear,
   earliestItunesYear,
   getYearFromString,
+  normalizeString,
 } from '../src/utils/stringUtils.ts';
 
 // ── Paths & args ─────────────────────────────────────────────────────────────
 const ROOT = path.resolve(import.meta.dirname, '..');
 const POOLS_DIR = path.join(ROOT, 'src/data/pools');
-const OVERRIDES_FILE = path.join(ROOT, 'src/data/year-overrides.json');
-const EXCLUDE_FILE = path.join(ROOT, 'src/data/pool-exclude.json');
+const CORRECTIONS_FILE = path.join(ROOT, 'src/data/year-corrections.txt');
+const EXCLUDES_FILE = path.join(ROOT, 'src/data/excludes.txt');
 const CACHE_FILE = path.join(ROOT, 'scripts/data/year-cache.json');
 const REVIEW_FILE = path.join(ROOT, 'scripts/pool-review.md');
 const HELD_BACK_FILE = path.join(ROOT, 'scripts/data/held-back.json');
+const ADDED_FILE = path.join(ROOT, 'scripts/data/last-added.json');
 const REMOVED_LOG_FILE = path.join(ROOT, 'scripts/data/removed-songs.json');
 const GONE_FILE = path.join(ROOT, 'scripts/data/gone.json');
 const GOLD_FILE = path.join(ROOT, 'src/data/goldstuecke.txt');
+const SINGLES_FILE = path.join(ROOT, 'src/data/einzelsongs.txt');
+const SINGLES_CACHE_FILE = path.join(ROOT, 'scripts/data/einzelsongs.json');
 const REPORTS_DIR = path.join(ROOT, 'scripts/reports');
 
 const args = process.argv.slice(2);
@@ -67,7 +71,7 @@ const OFFLINE = flag('offline');
 const AUDIT_ONLY = flag('audit');
 const USE_ITUNES = !flag('no-itunes');
 
-const USER_AGENT = 'MelodyMatch-PoolBuilder/0.8 ( frank@example.com )';
+const USER_AGENT = 'MelodyMatch-PoolBuilder ( https://github.com/netlusche/MelodyMatch )';
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -155,7 +159,7 @@ const fetchMusicBrainzYear = async (title, artist) => {
 const fetchItunesYear = async (title, artist) => {
   const q = cleanQueryForYearSearch(artist, title);
   const data = await getJson(`https://itunes.apple.com/search?term=${encodeURIComponent(q)}&media=music&limit=10`, { gate: itunesGate });
-  return earliestItunesYear(data?.results, title);
+  return earliestItunesYear(data?.results, title, artist);
 };
 
 // ── Year logic ───────────────────────────────────────────────────────────────
@@ -229,10 +233,88 @@ const main = async () => {
     return;
   }
 
-  const overrides = readJson(OVERRIDES_FILE, {});
-  const exclude = readJson(EXCLUDE_FILE, { '*': [] });
+  // Year corrections ("Artist – Title = 1981") and excludes ("[genre]" + "Artist – Title"),
+  // both plain text so they are easy to edit. Problems are listed in pool-review.md.
+  const textProblems = [];
+  const readLines = (file) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '')
+    .split('\n').map((l, i) => ({ line: l.trim(), no: i + 1 })).filter(l => l.line && !l.line.startsWith('#'));
+  const SONG_LINE = /^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/;
+  const keyOfLine = (text) => {
+    const m = text.match(SONG_LINE);
+    return m ? songKey(cleanSongTitle(m[2].trim()), m[1].trim()) : null;
+  };
+  const overrides = {};
+  for (const { line, no } of readLines(CORRECTIONS_FILE)) {
+    const m = line.match(/^(.*)=\s*(\d{4})\s*$/);
+    const key = m ? keyOfLine(m[1].trim()) : null;
+    if (!key) { textProblems.push(`year-corrections.txt line ${no}: not "Artist – Title = Year": ${line}`); continue; }
+    const year = parseInt(m[2], 10);
+    if (overrides[key] != null && overrides[key] !== year) textProblems.push(`year-corrections.txt line ${no}: ${line} — conflicts with ${overrides[key]} further up (the later line wins)`);
+    overrides[key] = year;
+  }
+  const exclude = { '*': [] };
+  {
+    let section = '*';
+    for (const { line, no } of readLines(EXCLUDES_FILE)) {
+      const sec = line.match(/^\[(.+)\]$/);
+      if (sec) {
+        section = sec[1].trim().toLowerCase();
+        if (section !== '*' && !PLAYLIST_MAP[section]) textProblems.push(`excludes.txt line ${no}: unknown genre "${section}"`);
+        continue;
+      }
+      const key = keyOfLine(line);
+      if (!key) { textProblems.push(`excludes.txt line ${no}: not "Artist – Title": ${line}`); continue; }
+      (exclude[section] ||= []).push(key);
+    }
+  }
+  if (textProblems.length) textProblems.forEach(p => log(`  ⚠ ${p}`));
   const cache = readJson(CACHE_FILE, {});
   const isExcluded = (genre, key) => (exclude['*'] || []).includes(key) || (exclude[genre] || []).includes(key);
+
+  // Einzelsongs: songs added to a genre although no playlist contains them.
+  // "[genre]" starts a section, then "Artist – Title" per line, # = comment.
+  const singleLines = [];
+  {
+    let section = null;
+    for (const raw of (fs.existsSync(SINGLES_FILE) ? fs.readFileSync(SINGLES_FILE, 'utf8') : '').split('\n')) {
+      const line = raw.trim();
+      if (!line || line.startsWith('#')) continue;
+      const sec = line.match(/^\[(.+)\]$/);
+      if (sec) { section = sec[1].trim().toLowerCase(); continue; }
+      const m = line.match(/^(.+?)(?:\s*[–—]\s*|\s+-\s*|\s*-\s+)(.+)$/);
+      singleLines.push({
+        line, genre: section, artist: m?.[1].trim(), title: m?.[2].trim(),
+        key: m ? songKey(cleanSongTitle(m[2]), m[1]) : null,
+        problem: !section ? 'no [genre] section above it' : !PLAYLIST_MAP[section] ? `unknown genre "${section}"` : !m ? 'not "Artist – Title"' : null,
+      });
+    }
+  }
+  const singlesCache = readJson(SINGLES_CACHE_FILE, {});
+  const BAD_VERSION = /\b(live|demo|acoustic|instrumental|karaoke|remix|re-?recorded|cover)\b/i;
+  /** Finds the original, playable Deezer track for an Einzelsong (null if none). */
+  const findSingle = async ({ artist, title, key }) => {
+    // Deezer's advanced search (artist:"…" track:"…") sometimes misses songs → plain search as fallback
+    const search = async (q) => (await getJson(`https://api.deezer.com/search?q=${encodeURIComponent(q)}&limit=50`, { gate: deezerGate }))?.data || [];
+    return pickSingle(await search(`artist:"${artist}" track:"${title}"`), { artist, title, key })
+      ?? pickSingle(await search(`${artist} ${title}`), { artist, title, key });
+  };
+  const pickSingle = (results, { artist, title, key }) => {
+    const hits = results.filter(t => t?.id && t.readable !== false && t.preview &&
+      normalizeString(t.artist?.name || '') === normalizeString(artist));
+    const wantsVariant = BAD_VERSION.test(title);
+    // live/demo/… versions are skipped — also when only the album says so ("Live '98")
+    const LIVE_ALBUM = /\(live|\blive\)|\blive\s+(?:at|in|aus|from|'?\d{2,4})\b|\bunplugged\b|\bmtv\b/i;
+    const ok = (t) => wantsVariant || (!BAD_VERSION.test(`${t.title} ${t.title_version || ''}`) && !LIVE_ALBUM.test(t.album?.title || ''));
+    const exact = hits.filter(t => songKey(cleanSongTitle(t.title), t.artist.name) === key && ok(t));
+    const loose = hits.filter(t => normalizeString(cleanSongTitle(t.title)).startsWith(normalizeString(cleanSongTitle(title))) && ok(t));
+    const best = [...(exact.length ? exact : loose)].sort((a, b) => (b.rank || 0) - (a.rank || 0))[0];
+    if (!best) return null;
+    return {
+      id: best.id, title: cleanSongTitle(best.title), artist: best.artist.name,
+      album: best.album?.title || '', cover: best.album?.cover_big || '', rank: best.rank || 0,
+      matchedTitle: best.title,
+    };
+  };
 
   // 1. Collect tracks per genre
   /** @type {Record<string, Map<string, any>>} genre → key → entry */
@@ -277,6 +359,22 @@ const main = async () => {
       }
     }
 
+    // Einzelsongs of this genre (looked up once, then cached in scripts/data/einzelsongs.json)
+    if (!OFFLINE) {
+      for (const sl of singleLines.filter(l => l.genre === genre && !l.problem)) {
+        const cacheKey = `${genre}|${sl.key}`;
+        if (!singlesCache[cacheKey]) {
+          try { singlesCache[cacheKey] = await findSingle(sl); } catch { singlesCache[cacheKey] = null; }
+        }
+        const hit = singlesCache[cacheKey];
+        if (!hit) continue;
+        const { matchedTitle, ...entry } = hit;
+        const key = songKey(entry.title, entry.artist);
+        unplayable.delete(key);
+        if (!current.has(key)) current.set(key, entry);
+      }
+    }
+
     // a song is only lost if no playlist offers a playable version of it
     for (const key of unplayable) {
       if (current.has(key)) continue;
@@ -306,6 +404,8 @@ const main = async () => {
     }
     collected[genre] = current;
   }
+
+  if (!OFFLINE) writeJson(SINGLES_CACHE_FILE, singlesCache);
 
   // 2. Resolve years for keys not in the cache
   const todo = new Map(); // key → entry
@@ -468,6 +568,17 @@ const main = async () => {
   writeJson(GONE_FILE, goneState);
   const isGone = (g, k) => goneState[g]?.[k] != null;
 
+  // Songs new in the last online run — persisted, so that the --offline run after
+  // reviewing still lists them (now with the corrected years)
+  const addedState = readJson(ADDED_FILE, { date: null, genres: {} });
+  if (!OFFLINE) {
+    addedState.date = today;
+    for (const g of genres) {
+      if (added[g]?.length) addedState.genres[g] = added[g]; else delete addedState.genres[g];
+    }
+    writeJson(ADDED_FILE, addedState);
+  }
+
   // Year checks (per song, once) — decade issues are covered by held-back.md
   // iTunes and Deezer agreeing without MusicBrainz is good enough — no review needed
   const sourcesAgree = (c) => c.itunes != null && c.itunes === c.deezer;
@@ -519,8 +630,8 @@ const main = async () => {
   ];
   const howTo = [
     '**How to resolve an entry**',
-    '- Year correct or corrected → add `"<key>": <year>` to `src/data/year-overrides.json` (also marks it as reviewed).',
-    '- Song does not belong → add the key to `src/data/pool-exclude.json` (under `"*"` for all pools or under a genre id).',
+    '- Year correct or corrected → add `Artist – Title = Year` to `src/data/year-corrections.txt` (also marks it as reviewed).',
+    '- Song does not belong → add `Artist – Title` to `src/data/excludes.txt` (under `[*]` for all pools or under `[genre]`).',
     '- Then run `node scripts/build-pools.mjs --offline` to rewrite pools and reports.',
     '',
   ];
@@ -592,7 +703,7 @@ const main = async () => {
   }).sort(byRank);
   writeMd('gone-from-playlists.md', [
     ...header('Gone from playlists (kept in pool)'),
-    'These songs are no longer in any playlist of their genre, but stay in the pool. Remove one via `src/data/pool-exclude.json` if it doesn\'t belong anymore.',
+    'These songs are no longer in any playlist of their genre, but stay in the pool. Remove one via `src/data/excludes.txt` if it doesn\'t belong anymore.',
     '',
     `**${goneRows.length}** songs.`,
     '',
@@ -610,7 +721,7 @@ const main = async () => {
     'Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).',
     '',
     '- **not playable** — Deezer no longer streams any version of it',
-    '- **excluded** — listed in `src/data/pool-exclude.json`',
+    '- **excluded** — listed in `src/data/excludes.txt`',
     '',
     `**${removedLog.length}** entries.`,
     '',
@@ -621,7 +732,80 @@ const main = async () => {
     ] : ['_None._']),
   ]);
 
-  // 5f. Start page: pool-review.md
+  // 5e2. Genre outliers: songs whose artist otherwise lives in other genres
+  //      (e.g. BAP – Kristallnaach in Schlager although BAP is Deutschrock/NDW)
+  const CONTEXT_GENRES = new Set(['für kenner', 'xmas', 'partyhits', 'ballermann', ...Object.keys(DECADE_RANGES)]);
+  const styleGenres = allGenres.filter(g => !CONTEXT_GENRES.has(g));
+  const artistGenres = new Map(); // artist → genre → song count
+  const artistId = (a) => normalizeString(a);
+  for (const g of styleGenres) {
+    for (const e of poolOf(g)) {
+      const m = artistGenres.get(artistId(e.artist)) || new Map();
+      m.set(g, (m.get(g) || 0) + 1);
+      artistGenres.set(artistId(e.artist), m);
+    }
+  }
+  const outlierRows = [];
+  for (const g of styleGenres) {
+    for (const e of poolOf(g)) {
+      const m = artistGenres.get(artistId(e.artist));
+      const total = [...m.values()].reduce((n, v) => n + v, 0);
+      const here = m.get(g) || 0;
+      const [topGenre, topCount] = [...m.entries()].sort((a, b) => b[1] - a[1])[0];
+      // suspicious: the artist has ≥ 3 songs, at most a quarter of them in this genre,
+      // and another genre clearly dominates
+      if (total >= 3 && here / total <= 0.25 && topGenre !== g && topCount / total >= 0.5) {
+        outlierRows.push({ genre: g, e, key: keyOf(e), elsewhere: [...m.entries()].filter(([x]) => x !== g).sort((a, b) => b[1] - a[1]).map(([x, n]) => `${x} ${n}`).join(', '), here, total });
+      }
+    }
+  }
+  outlierRows.sort(byRank);
+  writeMd('genre-outliers.md', [
+    ...header('Genre outliers'),
+    'Songs whose artist mostly appears in other genres — e.g. a Deutschrock band in Schlager. A playlist put them there; check whether they really belong. Most popular first.',
+    '',
+    `Rule: artist has ≥ 3 songs across the style genres, at most 25 % of them in this genre, and another genre has ≥ 50 %. Not checked: ${[...CONTEXT_GENRES].join(', ')} (mixed by design).`,
+    '',
+    'Doesn\'t belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where it is → nothing to do.',
+    '',
+    `**${outlierRows.length}** songs.`,
+    '',
+    ...(outlierRows.length ? [
+      '| Genre | Artist | Title | Year | Rank | Artist here | Artist elsewhere |',
+      '|---|---|---|---|---|---|---|',
+      ...outlierRows.map(r => `| ${r.genre} | ${esc(r.e.artist)} | ${esc(r.e.title)} | ${fmt(r.e.year)} | ${fmtRank(r.e.rank)} | ${r.here} of ${r.total} | ${r.elsewhere} |`),
+    ] : ['_None._']),
+  ]);
+
+  // 5f. Songs added in the last online run — to check their years before a release
+  const addedRows = Object.entries(addedState.genres).flatMap(([g, keys]) => {
+    const inPool = new Map(poolOf(g).map(e => [keyOf(e), e]));
+    const inHeld = new Map(heldOf(g).map(e => [keyOf(e), e]));
+    return keys.map(k => ({ genre: g, key: k, e: inPool.get(k) || inHeld.get(k), held: !inPool.has(k), c: cache[k] || {} }))
+      .filter(r => r.e);
+  }).sort(byRank);
+  const addedCount = addedRows.length;
+  writeMd('added-songs.md', [
+    ...header('Songs added in the last online run'),
+    `New songs from the playlists in the online run of **${addedState.date ?? '–'}**, most popular first. Check their years before a release — the most popular ones are drawn most often.`,
+    '',
+    'Notes: ⭐ Goldstück · ✏️ year set manually (override, i.e. reviewed) · ⚠️ year in [years-to-check.md](years-to-check.md) · ⏸ held back (year outside the decade, see [held-back.md](held-back.md))',
+    '',
+    `**${addedCount}** songs.`,
+    '',
+    ...(addedCount ? [
+      '| Genre | Artist | Title | Year | MB | iTunes | Deezer | Source | Rank | Notes | Key |',
+      '|---|---|---|---|---|---|---|---|---|---|---|',
+      ...addedRows.map(({ genre, key, e, held, c }) => {
+        const notes = [e.gold && '⭐', overrides[key] != null && '✏️', flaggedKeys.has(key) && '⚠️', held && '⏸'].filter(Boolean).join(' ');
+        return `| ${genre} | ${esc(e.artist)} | ${esc(e.title)} | **${fmt(e.year)}** | ${fmt(c.mb)} | ${fmt(c.itunes)} | ${fmt(c.deezer)} | ${sourceOf(key)} | ${fmtRank(e.rank)} | ${notes} | \`${key}\` |`;
+      }),
+      '',
+      ...howTo,
+    ] : ['_None._']),
+  ]);
+
+  // 5g. Start page: pool-review.md
   const allKeys = new Set(allGenres.flatMap(g => [...poolOf(g), ...heldOf(g)].map(keyOf)));
   const unmatchedGold = goldLines.filter(g => !g.key || !allKeys.has(g.key));
   const openChecks = Object.values(flagged).reduce((n, rows) => n + rows.length, 0);
@@ -635,19 +819,36 @@ const main = async () => {
     '',
     '## This run',
     '',
-    `- Songs added: ${OFFLINE ? '– (offline run)' : Object.values(added).reduce((n, l) => n + l.length, 0)}`,
+    `- Songs added: ${OFFLINE ? `– (offline run; last online run ${addedState.date ?? '–'}: ${addedCount}, see [added-songs.md](${reportLink('added-songs.md')}))` : `${Object.values(added).reduce((n, l) => n + l.length, 0)} — see [added-songs.md](${reportLink('added-songs.md')})`}`,
     `- Songs removed: ${removed.length}${removed.length ? ` (${removed.map(r => `${r.entry.artist} – ${r.entry.title} [${r.genre}, ${r.reason}]`).join('; ')})` : ''}`,
     `- Gone from playlists (kept): ${goneRows.length}`,
     `- Goldstücke: ${goldLines.length - unmatchedGold.length} of ${goldLines.length} found${unmatchedGold.length ? ` — **not found** (check spelling in \`src/data/goldstuecke.txt\`): ${unmatchedGold.map(g => g.line).join('; ')}` : ''}`,
     ...(failedPlaylists.length ? [`- **Failed playlists** (pool kept as before for those songs): ${failedPlaylists.join('; ')}`] : []),
+    ...(textProblems.length ? [`- **Problems in year-corrections.txt / excludes.txt** (${textProblems.length}): ${textProblems.map(esc).join('; ')}`] : []),
     '',
     '## Reports',
     '',
+    `- [Genre outliers](${reportLink('genre-outliers.md')}) — ${outlierRows.length} songs whose artist mostly appears in other genres`,
+    `- [Songs added in the last online run](${reportLink('added-songs.md')}) — ${addedCount} (${addedState.date ?? '–'}), check their years before a release`,
     `- [Years to check](${reportLink('years-to-check.md')}) — ${openChecks} open (${Object.entries(flagged).map(([k, r]) => `${k}: ${r.length}`).join(', ')})`,
     `- [Held back from decade pools](${reportLink('held-back.md')}) — ${heldRows.length}, of which ${suspiciousHeld.length} likely have a wrong year`,
     `- [Gone from playlists](${reportLink('gone-from-playlists.md')}) — ${goneRows.length}`,
     `- [Removed songs](${reportLink('removed-songs.md')}) — ${removedLog.length} in total`,
     '',
+    ...(singleLines.length ? [
+      '## Einzelsongs',
+      '',
+      'From `src/data/einzelsongs.txt` — songs added although no playlist contains them. Check that the right version was found.',
+      '',
+      '| Genre | Line | Found on Deezer | Album | Rank |',
+      '|---|---|---|---|---|',
+      ...singleLines.map(sl => {
+        const hit = sl.problem ? null : singlesCache[`${sl.genre}|${sl.key}`];
+        const found = sl.problem ? `**${sl.problem}**` : hit ? `${esc(hit.artist)} – ${esc(hit.matchedTitle || hit.title)} (id ${hit.id})` : (OFFLINE && !(`${sl.genre}|${sl.key}` in singlesCache) ? '_not looked up yet (run online)_' : '**not found**');
+        return `| ${sl.genre ?? '–'} | ${esc(sl.line)} | ${found} | ${esc(hit?.album || '')} | ${fmtRank(hit?.rank)} |`;
+      }),
+      '',
+    ] : []),
     '## Genres',
     '',
     '| Genre | Songs | Held back | Gone (kept) | Playlists |',

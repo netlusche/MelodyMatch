@@ -1,10 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useGame } from '../state/GameContext';
 import { translations } from '../i18n/translations';
 import { Smartphone, Play, Loader2 } from 'lucide-react';
 import { normalizeString } from '../utils/stringUtils';
 import { audioManager } from '../services/audio';
-import { fetchTrackYear, prepareSongForPlayback, isTrackUnavailable } from '../services/api';
+import { fetchTrackYear, fetchDeezerReleaseYear, prepareSongForPlayback, isTrackUnavailable } from '../services/api';
 import { Song } from '../types';
 
 export const PassDeviceScreen: React.FC = () => {
@@ -16,6 +16,16 @@ export const PassDeviceScreen: React.FC = () => {
   // Pool songs carry no preview URL, so it is fetched here in advance: the audio
   // must start synchronously inside the "Begin Turn" tap for iOS Safari.
   const [preparedSong, setPreparedSong] = useState<Song | null>(null);
+  // Year lookup for live songs (Charts) started while the device is passed on,
+  // so it has much more time than the 4 s after "Begin Turn".
+  const yearLookup = useRef<{ id: number; promise: Promise<string> } | null>(null);
+
+  const startYearLookup = (song: Song): Promise<string> => {
+    if (yearLookup.current?.id === song.id) return yearLookup.current.promise;
+    const promise = fetchTrackYear(song.id, song.title, song.artist);
+    yearLookup.current = { id: song.id, promise };
+    return promise;
+  };
 
   const pickRandomSong = (exclude: Set<number>): Song | null => {
     const playedKeys = new Set(
@@ -47,7 +57,9 @@ export const PassDeviceScreen: React.FC = () => {
   useEffect(() => {
     let cancelled = false;
     pickPlayableSong().then((song) => {
-      if (!cancelled && song) setPreparedSong(song);
+      if (cancelled || !song) return;
+      setPreparedSong(song);
+      if (!song.year) startYearLookup(song);
     });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -77,17 +89,18 @@ export const PassDeviceScreen: React.FC = () => {
     const delayPromise = new Promise(resolve => setTimeout(resolve, 4000));
 
     // 2. Resolve the release year: pooled songs already carry a verified year,
-    //    live songs (Charts) are looked up on-the-fly with a strict 4-second timeout
+    //    live songs (Charts) are looked up from the moment the song is prepared; if that takes
+    //    longer than 4 s after the tap, the Deezer release date is used instead
     const yearPromise: Promise<string> = songPromise.then((song) => {
       if (song.year) return song.year;
       if (!song.id || song.id === 1) return '2023';
       const timeoutPromise = new Promise<string>((_, reject) =>
         setTimeout(() => reject(new Error("Year fetch timeout")), 4000)
       );
-      return Promise.race([
-        fetchTrackYear(song.id, song.title, song.artist),
-        timeoutPromise
-      ]).catch(() => new Date().getFullYear().toString());
+      // Too slow: Deezer's release date of the track is a much better guess than "this year"
+      return Promise.race([startYearLookup(song), timeoutPromise])
+        .catch(() => fetchDeezerReleaseYear(song.id))
+        .then((year) => year || new Date().getFullYear().toString());
     });
 
     // 3. Wait for the delay, the song and its year

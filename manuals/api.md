@@ -7,6 +7,8 @@ To obtain original release years (rather than compilation release dates), the ap
 
 > **Since 0.8.0 — fixed song pools.** All genres except Charts are served from pre-built pools (`src/data/pools/*.json`) that `scripts/build-pools.mjs` generates locally from the playlists below, with verified years, Deezer popularity rank and a popularity-weighted draw. The live fetching described in this manual now only applies to **Charts** and as a fallback for genres without a pool. Hip-Hop moved from `GENRE_MAP` to curated playlists, X-Mas was added. Playlist IDs live in `src/data/playlists.ts`; the per-playlist size notes below describe the pre-0.8.0 state (`limit=300`). See [documentation.md — Section 6](documentation.md#6-song-pool--genre-system) for the current architecture and pool workflow.
 
+> **Since 0.8.2 — live year lookup:** For Charts songs the lookup starts while the device is passed on; if it hasn't finished 4 s after "Begin Turn", the track's Deezer `release_date` is used (`fetchDeezerReleaseYear`) instead of the current year. iTunes results only count when the artist matches (`artistsMatch` in `stringUtils.ts`: credits are split at feat./ft./&/and/with/x/vs./comma/slash, one whole name must match).
+
 ---
 
 ## 1. Initial Song Pool Fetch
@@ -300,7 +302,7 @@ During the transition from the `PASS_DEVICE` screen to the `QUIZ` screen, the ap
      `artist:"${cleanLuceneQuery(cleanArtist)}" AND (recording:"${cleanLuceneQuery(var1)}" OR recording:"${cleanLuceneQuery(var2)}" OR ...)`
      - Grouping spelling variations inside strict double quotes prevents query token-splitting (which causes OR-pollution matching unrelated songs) and guarantees precise matches.
      - A helper `cleanLuceneQuery` strips Lucene special characters (`+ - & | ! ( ) { } [ ] ^ " ~ * ? : \ /`) to prevent 400 Bad Request query parse errors, while preserving apostrophes and dots to avoid zero-result mismatches.
-     - A custom `User-Agent` header (`MelodyMatch/1.0.0 ( frank@example.com )`) is sent with the request to comply with MusicBrainz API usage policies and prevent rate limiting.
+     - A custom `User-Agent` header (`MelodyMatch ( https://github.com/netlusche/MelodyMatch )`, the project URL as contact instead of an e-mail address) is sent with the request to comply with MusicBrainz API usage policies (browsers may drop it; the pool script sends `MelodyMatch-PoolBuilder ( … )`).
    - **Original Release Resolution**: Since duplicates and live releases often score higher than the original single, the query is fetched with `limit=100`. The code scans all returned recording records and selects the minimum `first-release-date` year (e.g., 1958 for *Johnny B. Goode*, 1975 for *Bohemian Rhapsody*).
    - If MusicBrainz resolves a year successfully (validated to be between 1900 and current calendar year + 2), it returns it immediately.
 

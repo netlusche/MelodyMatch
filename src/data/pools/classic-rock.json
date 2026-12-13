@@ -23,7 +23,7 @@
     "artist": "The Smashing Pumpkins",
     "album": "Mellon Collie And The Infinite Sadness (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eebc22076a527fa2ae9159a9b1b95649/500x500-000000-80-0-0.jpg",
-    "rank": 612821,
+    "rank": 643106,
     "year": 1995
   },
   {
@@ -41,7 +41,7 @@
     "artist": "Humble Pie",
     "album": "Smokin'",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0b413cef8c2218d5f00823209e648571/500x500-000000-80-0-0.jpg",
-    "rank": 327146,
+    "rank": 362675,
     "year": 1972
   },
   {
@@ -158,7 +158,7 @@
     "artist": "The Allman Brothers Band",
     "album": "Eat A Peach",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f90565f2b07075159e44de0d3196ba5e/500x500-000000-80-0-0.jpg",
-    "rank": 292799,
+    "rank": 254993,
     "year": 1972
   },
   {
@@ -186,7 +186,7 @@
     "album": "Ten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg",
     "rank": 782364,
-    "year": 1990
+    "year": 1991
   },
   {
     "id": 2447673,
@@ -194,7 +194,7 @@
     "artist": "Gin Blossoms",
     "album": "New Miserable Experience",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cee743ec4b5f47d66b7c61dc67b1f127/500x500-000000-80-0-0.jpg",
-    "rank": 165895,
+    "rank": 130302,
     "year": 1991
   },
   {
@@ -239,7 +239,7 @@
     "artist": "Don Henley",
     "album": "The Very Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e374e05d5e2991dda20e1b2636e69cc9/500x500-000000-80-0-0.jpg",
-    "rank": 314664,
+    "rank": 316333,
     "year": 1984
   },
   {
@@ -275,7 +275,7 @@
     "artist": "Boston",
     "album": "Don't Look Back",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f02ec4a1976bc01a6ee099a7c157168b/500x500-000000-80-0-0.jpg",
-    "rank": 362806,
+    "rank": 328601,
     "year": 1978
   },
   {
@@ -302,7 +302,7 @@
     "artist": "Van Halen",
     "album": "Best of Volume 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f36fbade737849d9dcc227c7f9e5b519/500x500-000000-80-0-0.jpg",
-    "rank": 271551,
+    "rank": 238687,
     "year": 1980
   },
   {
@@ -321,7 +321,7 @@
     "album": "Goats Head Soup (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e1fcf33bfd1c33b94511a040fa9b5b1/500x500-000000-80-0-0.jpg",
     "rank": 693181,
-    "year": 1974
+    "year": 1973
   },
   {
     "id": 559833,
@@ -491,7 +491,7 @@
     "artist": "Grand Funk Railroad",
     "album": "Greatest Hits: Grand Funk Railroad (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3449087a7606de9f7f95fa7341b3ef8a/500x500-000000-80-0-0.jpg",
-    "rank": 210556,
+    "rank": 267515,
     "year": 1974
   },
   {
@@ -528,7 +528,7 @@
     "album": "Dookie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/500x500-000000-80-0-0.jpg",
     "rank": 883330,
-    "year": 1993
+    "year": 1994
   },
   {
     "id": 8146741,
@@ -536,7 +536,7 @@
     "artist": "Meat Loaf",
     "album": "Mullets Rock!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/68ed1f747ff270aa583eacb1095e7888/500x500-000000-80-0-0.jpg",
-    "rank": 218441,
+    "rank": 183903,
     "year": 1977,
     "gold": true
   },
@@ -546,7 +546,7 @@
     "artist": "Kid Rock",
     "album": "Devil Without a Cause",
     "cover": "https://cdn-images.dzcdn.net/images/cover/245edb2931db77c18579e9154e676465/500x500-000000-80-0-0.jpg",
-    "rank": 557925,
+    "rank": 527326,
     "year": 1998
   },
   {
@@ -691,7 +691,7 @@
     "album": "Pure... Drive",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0740f28f1be5b17922bb47c0cd792ca5/500x500-000000-80-0-0.jpg",
     "rank": 240428,
-    "year": 1973
+    "year": 1970
   },
   {
     "id": 78621543,
@@ -699,7 +699,7 @@
     "artist": "Led Zeppelin",
     "album": "Led Zeppelin (Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/500x500-000000-80-0-0.jpg",
-    "rank": 430829,
+    "rank": 388617,
     "year": 1969
   },
   {
@@ -735,7 +735,7 @@
     "artist": "Jackson Browne",
     "album": "The Very Best Of Jackson Browne",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7dd26423779eb41b1f00d4aee3de0ea0/500x500-000000-80-0-0.jpg",
-    "rank": 121225,
+    "rank": 91058,
     "year": 1980
   },
   {
@@ -798,7 +798,7 @@
     "artist": "Matchbox Twenty",
     "album": "More Than You Think You Are",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f8bd730b69d7fd4293477422d41937e/500x500-000000-80-0-0.jpg",
-    "rank": 334336,
+    "rank": 379678,
     "year": 2002
   },
   {
@@ -825,7 +825,7 @@
     "artist": "Sarah McLachlan",
     "album": "Closer: The Best Of Sarah McLachlan",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1d8e9f5ae983c929f12677411d1a84a/500x500-000000-80-0-0.jpg",
-    "rank": 131466,
+    "rank": 179179,
     "year": 1997
   },
   {
@@ -852,7 +852,7 @@
     "artist": "Meat Loaf",
     "album": "Hell In A Handbasket",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ffb8667b960d2e0e694e443d3f8edaff/500x500-000000-80-0-0.jpg",
-    "rank": 182337,
+    "rank": 221856,
     "year": 2011
   },
   {
@@ -889,7 +889,7 @@
     "album": "Last Splash",
     "cover": "https://cdn-images.dzcdn.net/images/cover/50acacb956013c9fb5d26164895d6dff/500x500-000000-80-0-0.jpg",
     "rank": 743697,
-    "year": 1992
+    "year": 1993
   },
   {
     "id": 917731,
@@ -915,7 +915,7 @@
     "artist": "Todd Rundgren",
     "album": "The Very Best of Todd Rundgren",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7c6b65a5f4ce06832d1d9e6bb8f8096a/500x500-000000-80-0-0.jpg",
-    "rank": 314907,
+    "rank": 355880,
     "year": 1978
   },
   {
@@ -924,7 +924,7 @@
     "artist": "Toto",
     "album": "Isolation",
     "cover": "https://cdn-images.dzcdn.net/images/cover/de71296444ae782f8a3e135c26a4f81a/500x500-000000-80-0-0.jpg",
-    "rank": 229628,
+    "rank": 189848,
     "year": 1984
   },
   {
@@ -942,7 +942,7 @@
     "artist": "Grateful Dead",
     "album": "Complete Studio Albums Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/252f3e59f0a7edae486124ea3f3fb1a0/500x500-000000-80-0-0.jpg",
-    "rank": 214209,
+    "rank": 175723,
     "year": 1970
   },
   {
@@ -987,7 +987,7 @@
     "artist": "Donovan",
     "album": "Open Road",
     "cover": "https://cdn-images.dzcdn.net/images/cover/efeb84fb0ce488b9f9b70305ef2129f2/500x500-000000-80-0-0.jpg",
-    "rank": 412813,
+    "rank": 411590,
     "year": 1970
   },
   {
@@ -1041,7 +1041,7 @@
     "artist": "Rush",
     "album": "Chronicles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b02e6abde44eb832cc06e451e7d3ee8b/500x500-000000-80-0-0.jpg",
-    "rank": 308815,
+    "rank": 320334,
     "year": 1979
   },
   {
@@ -1059,7 +1059,7 @@
     "artist": "Chicago",
     "album": "Chicago IX: Chicago's Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3f168c1cbe51966a8a6ad951c1ec7176/500x500-000000-80-0-0.jpg",
-    "rank": 178962,
+    "rank": 146808,
     "year": 1970
   },
   {
@@ -1203,7 +1203,7 @@
     "artist": "Styx",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/338be59c909eac47c64a6a32c52d7be4/500x500-000000-80-0-0.jpg",
-    "rank": 256192,
+    "rank": 269487,
     "year": 1976
   },
   {
@@ -1221,7 +1221,7 @@
     "artist": "Led Zeppelin",
     "album": "Physical Graffiti (1994 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35e2fa1eaa6f3e741e8a0829a91a55b8/500x500-000000-80-0-0.jpg",
-    "rank": 227106,
+    "rank": 279607,
     "year": 1975
   },
   {
@@ -1230,7 +1230,7 @@
     "artist": "Steve Miller Band",
     "album": "Fly Like An Eagle",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b3fe4878bfcce630b7651a808872f8fb/500x500-000000-80-0-0.jpg",
-    "rank": 259360,
+    "rank": 212761,
     "year": 1976
   },
   {
@@ -1248,7 +1248,7 @@
     "artist": "The Cars",
     "album": "Complete Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4d8a5a7fd799672758f1c03a22367a8e/500x500-000000-80-0-0.jpg",
-    "rank": 230868,
+    "rank": 187765,
     "year": 1979
   },
   {
@@ -1320,7 +1320,7 @@
     "artist": "Seals & Crofts",
     "album": "Seals & Crofts' Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/acc4d1fcd78e408aab27e59811bd8981/500x500-000000-80-0-0.jpg",
-    "rank": 229318,
+    "rank": 188116,
     "year": 1972
   },
   {
@@ -1329,7 +1329,7 @@
     "artist": "The Beatles",
     "album": "Let It Be (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/500x500-000000-80-0-0.jpg",
-    "rank": 459121,
+    "rank": 421984,
     "year": 1969
   },
   {
@@ -1347,7 +1347,7 @@
     "artist": "Huey Lewis & The News",
     "album": "Fore!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4253584d6f6d14c5e535d269e60dbed3/500x500-000000-80-0-0.jpg",
-    "rank": 117331,
+    "rank": 158961,
     "year": 1986
   },
   {
@@ -1356,7 +1356,7 @@
     "artist": "The Cars",
     "album": "The Cars",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c93cb98f3a0fa37379b24d06cee7a0c/500x500-000000-80-0-0.jpg",
-    "rank": 199831,
+    "rank": 196657,
     "year": 1978
   },
   {
@@ -1365,7 +1365,7 @@
     "artist": "Grateful Dead",
     "album": "Complete Studio Albums Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/252f3e59f0a7edae486124ea3f3fb1a0/500x500-000000-80-0-0.jpg",
-    "rank": 43833,
+    "rank": 13355,
     "year": 1966
   },
   {
@@ -1428,7 +1428,7 @@
     "artist": "Marc Martel",
     "album": "My Way, Vol. 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b3e09881195ffde06903a67fd4aa795/500x500-000000-80-0-0.jpg",
-    "rank": 32455,
+    "rank": 80381,
     "year": 2018
   },
   {
@@ -1437,7 +1437,7 @@
     "artist": "Night Ranger",
     "album": "20th Century Masters: The Millennium Collection: Best Of Night Ranger",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a9dd103b9c0f5c5ce75df626224bdc8d/500x500-000000-80-0-0.jpg",
-    "rank": 319263,
+    "rank": 289164,
     "year": 1982
   },
   {
@@ -1500,7 +1500,7 @@
     "artist": "Lee Michaels",
     "album": "5th (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/943258cbad778ec86d7adf4a192bb847/500x500-000000-80-0-0.jpg",
-    "rank": 168567,
+    "rank": 138281,
     "year": 1971
   },
   {
@@ -1536,7 +1536,7 @@
     "artist": "Eddie Rabbitt",
     "album": "All Time Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b6be3acff28d687c306982dc60bf7f4c/500x500-000000-80-0-0.jpg",
-    "rank": 313771,
+    "rank": 278015,
     "year": 1979
   },
   {
@@ -1547,15 +1547,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7ff6fa0aacb3eb335a5ee96b6129c06a/500x500-000000-80-0-0.jpg",
     "rank": 410466,
     "year": 1987
-  },
-  {
-    "id": 13233341,
-    "title": "Du hast den Farbfilm vergessen",
-    "artist": "Nina Hagen",
-    "album": "Was denn... - Hits '74 - '95",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/22c06c7fe4cc140dbb01e6177072802c/500x500-000000-80-0-0.jpg",
-    "rank": 506930,
-    "year": 1974
   },
   {
     "id": 5250674,
@@ -1590,7 +1581,7 @@
     "artist": "Grateful Dead",
     "album": "The Very Best of the Grateful Dead",
     "cover": "https://cdn-images.dzcdn.net/images/cover/10bd85289dea4c0707d825af5eb76e6d/500x500-000000-80-0-0.jpg",
-    "rank": 165881,
+    "rank": 123248,
     "year": 1980
   },
   {
@@ -1618,7 +1609,7 @@
     "album": "Ten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg",
     "rank": 792202,
-    "year": 1990
+    "year": 1991
   },
   {
     "id": 1079002,
@@ -1626,7 +1617,7 @@
     "artist": "Heart",
     "album": "Greatest Hits / Live",
     "cover": "https://cdn-images.dzcdn.net/images/cover/86c286537e8340e368a8ea49c9cd2e13/500x500-000000-80-0-0.jpg",
-    "rank": 175792,
+    "rank": 144207,
     "year": 1980
   },
   {
@@ -1645,7 +1636,7 @@
     "album": "Fallen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/56c02d3764f5a078ceecd27b64b7d789/500x500-000000-80-0-0.jpg",
     "rank": 718133,
-    "year": 2002
+    "year": 2003
   },
   {
     "id": 2234314,
@@ -1734,7 +1725,7 @@
     "artist": "Grateful Dead",
     "album": "The Very Best of the Grateful Dead",
     "cover": "https://cdn-images.dzcdn.net/images/cover/10bd85289dea4c0707d825af5eb76e6d/500x500-000000-80-0-0.jpg",
-    "rank": 207369,
+    "rank": 170112,
     "year": 1973
   },
   {
@@ -1824,7 +1815,7 @@
     "artist": "Steve Perry",
     "album": "Street Talk (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1bf2e27bcc233d608f931e272ff018a/500x500-000000-80-0-0.jpg",
-    "rank": 459360,
+    "rank": 426590,
     "year": 1984
   },
   {
@@ -1860,7 +1851,7 @@
     "artist": "Starcastle",
     "album": "Fountains Of Light",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6ea564ab16314082e8ad58629f24f103/500x500-000000-80-0-0.jpg",
-    "rank": 128470,
+    "rank": 95452,
     "year": 1977
   },
   {
@@ -1869,7 +1860,7 @@
     "artist": "Grateful Dead",
     "album": "The Very Best of the Grateful Dead",
     "cover": "https://cdn-images.dzcdn.net/images/cover/10bd85289dea4c0707d825af5eb76e6d/500x500-000000-80-0-0.jpg",
-    "rank": 257110,
+    "rank": 300804,
     "year": 1975
   },
   {
@@ -1878,7 +1869,7 @@
     "artist": "The Beatles",
     "album": "Anthology 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6af301bd77dca5bdb99855ab775eb6c9/500x500-000000-80-0-0.jpg",
-    "rank": 527688,
+    "rank": 482906,
     "year": 1995
   },
   {
@@ -1905,7 +1896,7 @@
     "artist": "Tom Petty and the Heartbreakers",
     "album": "Echo",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9c150131cd79222b41e04797198485cc/500x500-000000-80-0-0.jpg",
-    "rank": 164885,
+    "rank": 124621,
     "year": 1999
   },
   {
@@ -1959,7 +1950,7 @@
     "artist": "The Who",
     "album": "Who's Next",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f1154d784ba6eb8540a6a9be716ce79/500x500-000000-80-0-0.jpg",
-    "rank": 215213,
+    "rank": 184969,
     "year": 1971
   },
   {
@@ -1968,7 +1959,7 @@
     "artist": "Iggy & the Stooges",
     "album": "Raw Power (Iggy Mix - 2023 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/671f4095d86c68b8b27136aabadfdc8f/500x500-000000-80-0-0.jpg",
-    "rank": 449251,
+    "rank": 483560,
     "year": 1973
   },
   {
@@ -1977,7 +1968,7 @@
     "artist": "Crazy Elephant",
     "album": "Crazy Elephant",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b9f9ec3d6ae1f05cb03b0c655edd094/500x500-000000-80-0-0.jpg",
-    "rank": 238307,
+    "rank": 205181,
     "year": 1969
   },
   {
@@ -1987,7 +1978,7 @@
     "album": "Let It Bleed",
     "cover": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/500x500-000000-80-0-0.jpg",
     "rank": 743006,
-    "year": 1971
+    "year": 1969
   },
   {
     "id": 116348268,
@@ -2022,7 +2013,7 @@
     "artist": "The Chairmen Of The Board",
     "album": "Soul Agenda",
     "cover": "https://cdn-images.dzcdn.net/images/cover/432447ec8b0538a68c7ea5a7d041f811/500x500-000000-80-0-0.jpg",
-    "rank": 174435,
+    "rank": 212261,
     "year": 1970
   },
   {
@@ -2040,7 +2031,7 @@
     "artist": "Delbert McClinton",
     "album": "Lost Hits Of The 80's (All Original Artists & Versions)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a97a4b3e4bb598d15d773eefc47b209/500x500-000000-80-0-0.jpg",
-    "rank": 114348,
+    "rank": 80047,
     "year": 1980
   },
   {
@@ -2049,7 +2040,7 @@
     "artist": "Traffic",
     "album": "John Barleycorn Must Die Deluxe Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cef3e390c4dfa2d054161c37c60cc0a/500x500-000000-80-0-0.jpg",
-    "rank": 120988,
+    "rank": 90181,
     "year": 1968
   },
   {
@@ -2166,7 +2157,7 @@
     "artist": "Edgar Winter",
     "album": "White Trash",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1132be6af6d06eeb6443d5db3b0ad71/500x500-000000-80-0-0.jpg",
-    "rank": 7363,
+    "rank": 52316,
     "year": 1971
   },
   {
@@ -2193,7 +2184,7 @@
     "artist": "The Flys",
     "album": "Holiday Man",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa08a4f4aea95092b26f88ac46f12f42/500x500-000000-80-0-0.jpg",
-    "rank": 366742,
+    "rank": 335442,
     "year": 1998
   },
   {
@@ -2202,7 +2193,7 @@
     "artist": "Styx",
     "album": "Pieces Of Eight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f9fac0be6d37c6c2f59fdedd1415f59/500x500-000000-80-0-0.jpg",
-    "rank": 174388,
+    "rank": 132615,
     "year": 1978
   },
   {
@@ -2220,7 +2211,7 @@
     "artist": "Styx",
     "album": "Paradise Theatre",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1be8a2d8947aadc5f12bc7bb682f32dd/500x500-000000-80-0-0.jpg",
-    "rank": 206153,
+    "rank": 169114,
     "year": 1981
   },
   {
@@ -2256,7 +2247,7 @@
     "artist": "Chicago",
     "album": "Chicago 17 (Expanded & Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b5defe99c0b4fbcec4edf5ed2316333/500x500-000000-80-0-0.jpg",
-    "rank": 336484,
+    "rank": 302516,
     "year": 1984
   },
   {
@@ -2301,7 +2292,7 @@
     "artist": "Styx",
     "album": "Kilroy Was Here",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2f685c388b1b20551a580cc338e9e2dc/500x500-000000-80-0-0.jpg",
-    "rank": 92115,
+    "rank": 127862,
     "year": 1983
   },
   {
@@ -2347,7 +2338,7 @@
     "album": "Harvest (2009 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8faf47b1704c3351a48b392e29ec80a4/500x500-000000-80-0-0.jpg",
     "rank": 851907,
-    "year": 1971
+    "year": 1972
   },
   {
     "id": 2421381,
@@ -2364,7 +2355,7 @@
     "artist": "Los Lonely Boys",
     "album": "Los Lonely Boys",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c396ec4c1c9bd5303b16db4929809ea/500x500-000000-80-0-0.jpg",
-    "rank": 290588,
+    "rank": 324210,
     "year": 2003
   },
   {
@@ -2400,7 +2391,7 @@
     "artist": "Alice Cooper",
     "album": "Alice Cooper's Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/75493160e74f2e8907e782815c8fa721/500x500-000000-80-0-0.jpg",
-    "rank": 105571,
+    "rank": 114582,
     "year": 1973
   },
   {
@@ -2437,7 +2428,7 @@
     "album": "Away From The Sun",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0fe967e7af33d23452daea54da22903b/500x500-000000-80-0-0.jpg",
     "rank": 809355,
-    "year": 2000
+    "year": 2002
   },
   {
     "id": 378390141,
@@ -2472,7 +2463,7 @@
     "artist": "Gin Blossoms",
     "album": "90's Rock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cfceee7e43e48a69e0f3c959c7c4971d/500x500-000000-80-0-0.jpg",
-    "rank": 171565,
+    "rank": 189949,
     "year": 1992
   },
   {
@@ -2508,7 +2499,7 @@
     "artist": "Creed",
     "album": "Human Clay",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7c5e2402a3bcb04b871d503087ef56da/500x500-000000-80-0-0.jpg",
-    "rank": 691509,
+    "rank": 722362,
     "year": 1999
   },
   {
@@ -2526,7 +2517,7 @@
     "artist": "Huey Lewis & The News",
     "album": "Fore!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4253584d6f6d14c5e535d269e60dbed3/500x500-000000-80-0-0.jpg",
-    "rank": 502462,
+    "rank": 461447,
     "year": 1986
   },
   {
@@ -2535,7 +2526,7 @@
     "artist": "Boston",
     "album": "Boston",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7e09ecb0a9944d65cc3902d60c0677f6/500x500-000000-80-0-0.jpg",
-    "rank": 318985,
+    "rank": 330138,
     "year": 1976
   },
   {
@@ -2553,7 +2544,7 @@
     "artist": "Santana",
     "album": "Shango",
     "cover": "https://cdn-images.dzcdn.net/images/cover/943fbd367a8299f03b6cae5852c73010/500x500-000000-80-0-0.jpg",
-    "rank": 356028,
+    "rank": 344963,
     "year": 1982
   },
   {
@@ -2571,7 +2562,7 @@
     "artist": "Everything",
     "album": "In the Juju Underworld",
     "cover": "https://cdn-images.dzcdn.net/images/cover/14cb27c71bbea33f950e348dc1f8b9ba/500x500-000000-80-0-0.jpg",
-    "rank": 146720,
+    "rank": 199544,
     "year": 1998
   },
   {
@@ -2616,7 +2607,7 @@
     "artist": "Third Eye Blind",
     "album": "The Third Eye Blind Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd2af2b7f924de46e86493178a6d3f89/500x500-000000-80-0-0.jpg",
-    "rank": 389516,
+    "rank": 349405,
     "year": 1995
   },
   {
@@ -2625,7 +2616,7 @@
     "artist": "The Smiths",
     "album": "Complete",
     "cover": "https://cdn-images.dzcdn.net/images/cover/babdf83b3ce1e224e030761d0bb81998/500x500-000000-80-0-0.jpg",
-    "rank": 428993,
+    "rank": 395149,
     "year": 1984,
     "gold": true
   },
@@ -2635,7 +2626,7 @@
     "artist": "James Taylor",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0216dd276ad91a1bb673c9c5fff47642/500x500-000000-80-0-0.jpg",
-    "rank": 528047,
+    "rank": 496559,
     "year": 1975
   },
   {
@@ -2689,7 +2680,7 @@
     "artist": "Styx",
     "album": "Big Bang Theory",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d87d8c617acc4c3104379cb94d990d41/500x500-000000-80-0-0.jpg",
-    "rank": 118407,
+    "rank": 160912,
     "year": 2004
   },
   {
@@ -2707,8 +2698,8 @@
     "artist": "The Darkness",
     "album": "Permission to Land",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4bc843e4700c1049f159ddb8f00a6aa7/500x500-000000-80-0-0.jpg",
-    "rank": 635096,
-    "year": 2002
+    "rank": 665942,
+    "year": 2003
   },
   {
     "id": 1078711,
@@ -2716,7 +2707,7 @@
     "artist": "Kenny Loggins",
     "album": "Celebrate Me Home",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a060a66ba316e149f3303dd9d568a56/500x500-000000-80-0-0.jpg",
-    "rank": 135614,
+    "rank": 100759,
     "year": 1977
   },
   {
@@ -2735,7 +2726,7 @@
     "album": "The Singles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/116fb0080e9ab3d4742ce4aed8514b87/500x500-000000-80-0-0.jpg",
     "rank": 251158,
-    "year": 1982
+    "year": 1981
   },
   {
     "id": 624803,
@@ -2743,7 +2734,7 @@
     "artist": "Kansas",
     "album": "Masque (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b1ca70341878d23156e479d83677cd4b/500x500-000000-80-0-0.jpg",
-    "rank": 290930,
+    "rank": 257241,
     "year": 1975
   },
   {
@@ -2752,7 +2743,7 @@
     "artist": "The J. Geils Band",
     "album": "Monkey Island",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cf22989e2fc88842b17fd82ac8ddbd74/500x500-000000-80-0-0.jpg",
-    "rank": 90659,
+    "rank": 125727,
     "year": 1977
   },
   {
@@ -2761,7 +2752,7 @@
     "artist": "Fleetwood Mac",
     "album": "Rumours (Super Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0199f3f00d23ed0916cf748d9b5d5030/500x500-000000-80-0-0.jpg",
-    "rank": 296117,
+    "rank": 326307,
     "year": 1977
   },
   {
@@ -2779,7 +2770,7 @@
     "artist": "Stevie Nicks",
     "album": "The Wild Heart (2016 Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a425e1aa998938db42d467344676990d/500x500-000000-80-0-0.jpg",
-    "rank": 107321,
+    "rank": 154380,
     "year": 1983
   },
   {
@@ -2788,7 +2779,7 @@
     "artist": "Atlas Genius",
     "album": "When It Was Now",
     "cover": "https://cdn-images.dzcdn.net/images/cover/96383a73c53ad03199a4b094b70dba93/500x500-000000-80-0-0.jpg",
-    "rank": 268872,
+    "rank": 254157,
     "year": 2012
   },
   {
@@ -2860,7 +2851,7 @@
     "artist": "The Beatles",
     "album": "A Hard Day's Night (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d1c6019481f5b2b2a6e5de1ee57425c/500x500-000000-80-0-0.jpg",
-    "rank": 377575,
+    "rank": 409699,
     "year": 1964
   },
   {
@@ -2905,7 +2896,7 @@
     "artist": "The Beatles",
     "album": "Beatles For Sale (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c1ebf7765293ec02d3aa124aadb258c/500x500-000000-80-0-0.jpg",
-    "rank": 417274,
+    "rank": 420383,
     "year": 1964
   },
   {
@@ -2941,7 +2932,7 @@
     "artist": "Led Zeppelin",
     "album": "In Through the out Door (1994 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/28a3784698c5f4e3dcf199083f2f62fe/500x500-000000-80-0-0.jpg",
-    "rank": 181293,
+    "rank": 219250,
     "year": 1979
   },
   {
@@ -2968,7 +2959,7 @@
     "artist": "Daryl Hall & John Oates",
     "album": "Abandoned Luncheonette",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3cb310d528f05696f21366f8504579eb/500x500-000000-80-0-0.jpg",
-    "rank": 231049,
+    "rank": 236341,
     "year": 1973
   },
   {
@@ -3031,7 +3022,7 @@
     "artist": "Led Zeppelin",
     "album": "Physical Graffiti (1994 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35e2fa1eaa6f3e741e8a0829a91a55b8/500x500-000000-80-0-0.jpg",
-    "rank": 227791,
+    "rank": 276414,
     "year": 1975
   },
   {
@@ -3041,7 +3032,7 @@
     "album": "Resident Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b02c78d7a20a5a8bf3a4c2233dad4d0d/500x500-000000-80-0-0.jpg",
     "rank": 611449,
-    "year": 1994
+    "year": 1995
   },
   {
     "id": 1177878,
@@ -3049,7 +3040,7 @@
     "artist": "The Police",
     "album": "The Police",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc246d8423a07d49e650bff3057b3613/500x500-000000-80-0-0.jpg",
-    "rank": 279684,
+    "rank": 229434,
     "year": 1981
   },
   {
@@ -3085,7 +3076,7 @@
     "artist": "U2",
     "album": "The Best Of 1980-1990 & B-Sides",
     "cover": "https://cdn-images.dzcdn.net/images/cover/76c4322b0ea4ab5ed1e3a9f7d3208e28/500x500-000000-80-0-0.jpg",
-    "rank": 442713,
+    "rank": 408806,
     "year": 1987
   },
   {
@@ -3094,7 +3085,7 @@
     "artist": "The Turtles",
     "album": "It Ain't Me Babe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dbd1e12758a738486de79fc58abdf186/500x500-000000-80-0-0.jpg",
-    "rank": 206419,
+    "rank": 218636,
     "year": 1965
   },
   {
@@ -3175,7 +3166,7 @@
     "artist": "The Beatles",
     "album": "Let It Be (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/500x500-000000-80-0-0.jpg",
-    "rank": 522259,
+    "rank": 488445,
     "year": 1969
   },
   {
@@ -3220,7 +3211,7 @@
     "artist": "George Michael",
     "album": "Faith",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f24a4351040ae09175cbd775607aafe6/500x500-000000-80-0-0.jpg",
-    "rank": 593716,
+    "rank": 628520,
     "year": 1987
   },
   {
@@ -3238,7 +3229,7 @@
     "artist": "Henry Lee Summer",
     "album": "Henry Lee Summer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9727d5b2b76d43b27e74f8a21b8be00e/500x500-000000-80-0-0.jpg",
-    "rank": 104242,
+    "rank": 146980,
     "year": 1986
   },
   {
@@ -3247,7 +3238,7 @@
     "artist": "Todd Rundgren",
     "album": "Todd",
     "cover": "https://cdn-images.dzcdn.net/images/cover/51ad8fb2a177a489cfe462c8a4f49ea8/500x500-000000-80-0-0.jpg",
-    "rank": 256459,
+    "rank": 171210,
     "year": 1974
   },
   {
@@ -3302,7 +3293,7 @@
     "album": "Johnny Be Goode",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a4ec30e6240c504117d554f6a2c32b0f/500x500-000000-80-0-0.jpg",
     "rank": 727748,
-    "year": 1975
+    "year": 1958
   },
   {
     "id": 115061270,
@@ -3337,7 +3328,7 @@
     "artist": "The J. Geils Band",
     "album": "Love Stinks",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d2795d6e533439acbd1e1753324b02f/500x500-000000-80-0-0.jpg",
-    "rank": 196385,
+    "rank": 165148,
     "year": 1980
   },
   {
@@ -3355,7 +3346,7 @@
     "artist": "Linda Ronstadt",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1696895b241451bc2946d5757c621956/500x500-000000-80-0-0.jpg",
-    "rank": 190202,
+    "rank": 150760,
     "year": 1978
   },
   {
@@ -3391,7 +3382,7 @@
     "artist": "Uncle Kracker",
     "album": "No Stranger to Shame",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8b0c29dccf7f2fce633b8f37317c9bec/500x500-000000-80-0-0.jpg",
-    "rank": 155945,
+    "rank": 203776,
     "year": 2002
   },
   {
@@ -3508,7 +3499,7 @@
     "artist": "Stevie Nicks",
     "album": "Timespace - The Best Of Stevie Nicks",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6385d47466d0a61d945daf09d9fa93de/500x500-000000-80-0-0.jpg",
-    "rank": 284017,
+    "rank": 247230,
     "year": 1991
   },
   {
@@ -3517,7 +3508,7 @@
     "artist": "Yes",
     "album": "90125 (Deluxe Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dfa52b10ccabc192ee2e21b1c06a765e/500x500-000000-80-0-0.jpg",
-    "rank": 365749,
+    "rank": 398835,
     "year": 1983
   },
   {
@@ -3526,7 +3517,7 @@
     "artist": "Scorpions",
     "album": "Lonesome Crow",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0f39272945c67db19282e3bfd9aae5d9/500x500-000000-80-0-0.jpg",
-    "rank": 388714,
+    "rank": 433167,
     "year": 1972
   },
   {
@@ -3535,7 +3526,7 @@
     "artist": "Jeff Beck",
     "album": "Wired",
     "cover": "https://cdn-images.dzcdn.net/images/cover/88fd811f29cba0fdb8122a1455aac0b8/500x500-000000-80-0-0.jpg",
-    "rank": 294374,
+    "rank": 206474,
     "year": 1976
   },
   {
@@ -3571,7 +3562,7 @@
     "artist": "Edgar Winter",
     "album": "White Trash",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1132be6af6d06eeb6443d5db3b0ad71/500x500-000000-80-0-0.jpg",
-    "rank": 145607,
+    "rank": 108184,
     "year": 1971
   },
   {
@@ -3580,7 +3571,7 @@
     "artist": "Styx",
     "album": "Cornerstone",
     "cover": "https://cdn-images.dzcdn.net/images/cover/87bef520784bf1c12a498ef45570f2b4/500x500-000000-80-0-0.jpg",
-    "rank": 170682,
+    "rank": 180934,
     "year": 1975
   },
   {
@@ -3625,7 +3616,7 @@
     "artist": "Electric Light Orchestra",
     "album": "70s 100 Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/62049901db5d47b6fafe6474d698a942/500x500-000000-80-0-0.jpg",
-    "rank": 264197,
+    "rank": 216729,
     "year": 1976
   },
   {
@@ -3643,7 +3634,7 @@
     "artist": "Styx",
     "album": "Equinox",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67fee25a65701eb998808cbd5c8c26e1/500x500-000000-80-0-0.jpg",
-    "rank": 49128,
+    "rank": 95080,
     "year": 1975
   },
   {
@@ -3724,7 +3715,7 @@
     "artist": "The Beatles",
     "album": "Sgt. Pepper's Lonely Hearts Club Band (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4fcb73352b17d47429a273c5112632b0/500x500-000000-80-0-0.jpg",
-    "rank": 466407,
+    "rank": 434755,
     "year": 1967
   },
   {
@@ -3751,7 +3742,7 @@
     "artist": "Crosby, Stills & Nash",
     "album": "Replay",
     "cover": "https://cdn-images.dzcdn.net/images/cover/313425562ce6521c1db7abdcfb668db9/500x500-000000-80-0-0.jpg",
-    "rank": 268844,
+    "rank": 267784,
     "year": 1970
   },
   {
@@ -3806,7 +3797,7 @@
     "artist": "Shawn Mullins",
     "album": "90s 100 Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/23200f2a6cecb3df661cd187a6889dba/500x500-000000-80-0-0.jpg",
-    "rank": 227217,
+    "rank": 281724,
     "year": 1998
   },
   {
@@ -3842,7 +3833,7 @@
     "artist": "Chicago",
     "album": "Chicago IX: Chicago's Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3f168c1cbe51966a8a6ad951c1ec7176/500x500-000000-80-0-0.jpg",
-    "rank": 162200,
+    "rank": 122972,
     "year": 1970
   },
   {
@@ -3851,7 +3842,7 @@
     "artist": "Chicago",
     "album": "The Very Best of Chicago: Only the Beginning",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fb83435f0d9bfee9397100320c59cfc/500x500-000000-80-0-0.jpg",
-    "rank": 282837,
+    "rank": 246644,
     "year": 2002
   },
   {
@@ -3887,7 +3878,7 @@
     "artist": "Toto",
     "album": "Toto",
     "cover": "https://cdn-images.dzcdn.net/images/cover/18a61113ea28b3261a97c6ca167f00ba/500x500-000000-80-0-0.jpg",
-    "rank": 322926,
+    "rank": 354531,
     "year": 1978
   },
   {
@@ -3905,7 +3896,7 @@
     "artist": "Crosby, Stills & Nash",
     "album": "Replay",
     "cover": "https://cdn-images.dzcdn.net/images/cover/313425562ce6521c1db7abdcfb668db9/500x500-000000-80-0-0.jpg",
-    "rank": 77711,
+    "rank": 47363,
     "year": 1971
   },
   {
@@ -3941,7 +3932,7 @@
     "artist": "The Beatles",
     "album": "Abbey Road (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
-    "rank": 522494,
+    "rank": 506941,
     "year": 1969
   },
   {
@@ -3968,7 +3959,7 @@
     "artist": "Billy Joel",
     "album": "The Essential Billy Joel 3.0",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e8433adef78d99aaf464b85073541cf1/500x500-000000-80-0-0.jpg",
-    "rank": 54214,
+    "rank": 86414,
     "year": 2006
   },
   {
@@ -3986,7 +3977,7 @@
     "artist": "Pretenders",
     "album": "The Best of / Break Up the Concrete",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0978d90e05734842ef2031c8636324fd/500x500-000000-80-0-0.jpg",
-    "rank": 141590,
+    "rank": 175879,
     "year": 1983
   },
   {
@@ -4031,7 +4022,7 @@
     "artist": "The Human League",
     "album": "The Very Best Of The Human League",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d8b5c34bfbaec2eee767f14fef9880b5/500x500-000000-80-0-0.jpg",
-    "rank": 197989,
+    "rank": 194939,
     "year": 1982
   },
   {
@@ -4049,7 +4040,7 @@
     "artist": "Styx",
     "album": "The Grand Illusion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c2debb959a44a07be0494677de7c06b/500x500-000000-80-0-0.jpg",
-    "rank": 227768,
+    "rank": 239912,
     "year": 1977
   },
   {
@@ -4067,7 +4058,7 @@
     "artist": "Led Zeppelin",
     "album": "Led Zeppelin IV (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/500x500-000000-80-0-0.jpg",
-    "rank": 295628,
+    "rank": 340153,
     "year": 1971
   },
   {
@@ -4094,7 +4085,7 @@
     "artist": "Fleetwood Mac",
     "album": "Fleetwood Mac",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35b5526dd0df498eb85355c7427a5a3b/500x500-000000-80-0-0.jpg",
-    "rank": 289777,
+    "rank": 331577,
     "year": 1975
   },
   {
@@ -4103,7 +4094,7 @@
     "artist": "Starbuck",
     "album": "Moonlight Feels Right",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d78e1e96f83564f7124f8e0263596763/500x500-000000-80-0-0.jpg",
-    "rank": 334845,
+    "rank": 280299,
     "year": 1975
   },
   {
@@ -4121,7 +4112,7 @@
     "artist": "Paul Simon",
     "album": "Paul Simon",
     "cover": "https://cdn-images.dzcdn.net/images/cover/95200dbcee79d925b0cd3ae74e21937e/500x500-000000-80-0-0.jpg",
-    "rank": 386735,
+    "rank": 429867,
     "year": 1972
   },
   {
@@ -4139,7 +4130,7 @@
     "artist": "The Critters",
     "album": "Dancing in the Street",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2d2f1b2589a812115f5c95e6d90a387b/500x500-000000-80-0-0.jpg",
-    "rank": 159592,
+    "rank": 118575,
     "year": 1966
   },
   {
@@ -4166,7 +4157,7 @@
     "artist": "The J. Geils Band",
     "album": "Best Of The J. Geils Band",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f2905bcbd2d1a180c93d371e2fa6e5e/500x500-000000-80-0-0.jpg",
-    "rank": 141753,
+    "rank": 102340,
     "year": 1974
   },
   {
@@ -4193,7 +4184,7 @@
     "artist": "Fleetwood Mac",
     "album": "Rumours (Super Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0199f3f00d23ed0916cf748d9b5d5030/500x500-000000-80-0-0.jpg",
-    "rank": 352111,
+    "rank": 414328,
     "year": 1977
   },
   {
@@ -4256,7 +4247,7 @@
     "artist": "The Cars",
     "album": "Candy-O",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a88f4cb85fd138e7a69966c60ab7be36/500x500-000000-80-0-0.jpg",
-    "rank": 143970,
+    "rank": 148725,
     "year": 1979
   },
   {
@@ -4265,7 +4256,7 @@
     "artist": "John Lennon",
     "album": "Milk And Honey",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9dc6b2b9f66ddca2ee9d0a8e8257d4c8/500x500-000000-80-0-0.jpg",
-    "rank": 387319,
+    "rank": 327941,
     "year": 1984
   },
   {
@@ -4293,7 +4284,7 @@
     "album": "Rubber Soul (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/da80520440d5d29876b9df3e375793b5/500x500-000000-80-0-0.jpg",
     "rank": 610424,
-    "year": 1966
+    "year": 1965
   },
   {
     "id": 2522288451,
@@ -4302,7 +4293,7 @@
     "album": "Now And Then",
     "cover": "https://cdn-images.dzcdn.net/images/cover/120998ec2b30b9e11c15092b16ff242a/500x500-000000-80-0-0.jpg",
     "rank": 768777,
-    "year": 1998
+    "year": 2023
   },
   {
     "id": 116348258,
@@ -4355,7 +4346,7 @@
     "artist": "Supertramp",
     "album": "The Very Best Of Supertramp 2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cff93646f7fce8e1a367db710be075e6/500x500-000000-80-0-0.jpg",
-    "rank": 327707,
+    "rank": 291255,
     "year": 1979
   },
   {
@@ -4373,7 +4364,7 @@
     "artist": "The Beatles",
     "album": "Past Masters (Vols. 1 & 2 / Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9d135ceacc863223f662c3d5954a66b1/500x500-000000-80-0-0.jpg",
-    "rank": 389285,
+    "rank": 289236,
     "year": 1969
   },
   {
@@ -4392,7 +4383,7 @@
     "album": "Harvest (2009 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8faf47b1704c3351a48b392e29ec80a4/500x500-000000-80-0-0.jpg",
     "rank": 733596,
-    "year": 1971
+    "year": 1972
   },
   {
     "id": 4136793741,
@@ -4418,7 +4409,7 @@
     "artist": "The Wallflowers",
     "album": "Bringing Down The Horse",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d3fcc02ae974d3eb6ff036ba325fb1e8/500x500-000000-80-0-0.jpg",
-    "rank": 705839,
+    "rank": 669578,
     "year": 1996
   },
   {
@@ -4472,7 +4463,7 @@
     "artist": "Santana",
     "album": "Inner Secrets",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a58bda0bfaeea0b677611d8a7ef0aef1/500x500-000000-80-0-0.jpg",
-    "rank": 222233,
+    "rank": 261620,
     "year": 1978
   },
   {
@@ -4500,7 +4491,7 @@
     "album": "Return To The Valley Of The Go-Go's",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4459d2cfe0cb0bb93a21858f39f25353/500x500-000000-80-0-0.jpg",
     "rank": 460587,
-    "year": 1979
+    "year": 1981
   },
   {
     "id": 11219664,
@@ -4526,7 +4517,7 @@
     "artist": "Fleetwood Mac",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/500x500-000000-80-0-0.jpg",
-    "rank": 398176,
+    "rank": 402538,
     "year": 1975
   },
   {
@@ -4553,7 +4544,7 @@
     "artist": "Genesis",
     "album": "Platinum Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4ce121328888d3d49fec4edd5e524f17/500x500-000000-80-0-0.jpg",
-    "rank": 260289,
+    "rank": 299598,
     "year": 1981
   },
   {
@@ -4652,7 +4643,7 @@
     "artist": "The Who",
     "album": "Tommy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/93f4ab6d46cc9d96afa34c871123f69d/500x500-000000-80-0-0.jpg",
-    "rank": 657843,
+    "rank": 688376,
     "year": 1969
   },
   {
@@ -4697,7 +4688,7 @@
     "artist": "Billy Joel",
     "album": "The Essential Billy Joel 3.0",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e8433adef78d99aaf464b85073541cf1/500x500-000000-80-0-0.jpg",
-    "rank": 142458,
+    "rank": 107674,
     "year": 1976
   },
   {
@@ -4706,7 +4697,7 @@
     "artist": "Daryl Hall & John Oates",
     "album": "Hall & Oates",
     "cover": "https://cdn-images.dzcdn.net/images/cover/084418943ca099a45cbec1047ef8d2eb/500x500-000000-80-0-0.jpg",
-    "rank": 174657,
+    "rank": 197013,
     "year": 1981
   },
   {
@@ -4715,7 +4706,7 @@
     "artist": "Soul Asylum",
     "album": "Let Your Dim Light Shine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e99816e32ff87f58f384a0ce91054657/500x500-000000-80-0-0.jpg",
-    "rank": 187179,
+    "rank": 153549,
     "year": 1995
   },
   {
@@ -4742,7 +4733,7 @@
     "artist": "Chicago",
     "album": "Original Album Series",
     "cover": "https://cdn-images.dzcdn.net/images/cover/18542bb82e292dba25c80812bb95a58c/500x500-000000-80-0-0.jpg",
-    "rank": 55797,
+    "rank": 103391,
     "year": 1969
   },
   {
@@ -4751,7 +4742,7 @@
     "artist": "The Beatles",
     "album": "Past Masters (Vols. 1 & 2 / Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9d135ceacc863223f662c3d5954a66b1/500x500-000000-80-0-0.jpg",
-    "rank": 316266,
+    "rank": 331488,
     "year": 1966
   },
   {
@@ -4769,7 +4760,7 @@
     "artist": "Iggy & the Stooges",
     "album": "Raw Power (Iggy Mix - 2023 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/671f4095d86c68b8b27136aabadfdc8f/500x500-000000-80-0-0.jpg",
-    "rank": 361721,
+    "rank": 406822,
     "year": 1966
   },
   {
@@ -4877,7 +4868,7 @@
     "artist": "The Beatles",
     "album": "Beatles For Sale (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c1ebf7765293ec02d3aa124aadb258c/500x500-000000-80-0-0.jpg",
-    "rank": 442572,
+    "rank": 473976,
     "year": 1964
   },
   {
@@ -4931,7 +4922,7 @@
     "artist": "Herbie Hancock",
     "album": "The Best Of Herbie Hancock - The Hits!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/37441c8b3a8c8afeac14b88d2e1fff79/500x500-000000-80-0-0.jpg",
-    "rank": 228172,
+    "rank": 281677,
     "year": 1983
   },
   {
@@ -4940,7 +4931,7 @@
     "artist": "Traffic",
     "album": "The Low Spark Of High Heeled Boys",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4a551033ef6d254d6b128e0dda3d73bb/500x500-000000-80-0-0.jpg",
-    "rank": 278714,
+    "rank": 187559,
     "year": 1971
   },
   {
@@ -4985,7 +4976,7 @@
     "artist": "Pete Townshend",
     "album": "Empty Glass",
     "cover": "https://cdn-images.dzcdn.net/images/cover/155a2fcf531f2f195522e4388bcfd9de/500x500-000000-80-0-0.jpg",
-    "rank": 176479,
+    "rank": 244477,
     "year": 1980
   },
   {
@@ -5022,7 +5013,7 @@
     "album": "Grave Dancers Union (2022 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/518b3872eb41d98ca9c78edf4e55c8f7/500x500-000000-80-0-0.jpg",
     "rank": 792079,
-    "year": 1991
+    "year": 1992
   },
   {
     "id": 127776711,
@@ -5039,7 +5030,7 @@
     "artist": "Robert Palmer",
     "album": "Sneakin' Sally Through The Alley",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b75398593fc7d398a463fafd0df2f2df/500x500-000000-80-0-0.jpg",
-    "rank": 196964,
+    "rank": 161575,
     "year": 1974
   },
   {
@@ -5048,7 +5039,7 @@
     "artist": "Loggins & Messina",
     "album": "Full Sail",
     "cover": "https://cdn-images.dzcdn.net/images/cover/db10b0f32f56ff811565e48da3c700cb/500x500-000000-80-0-0.jpg",
-    "rank": 53098,
+    "rank": 127018,
     "year": 1972
   },
   {
@@ -5075,7 +5066,7 @@
     "artist": "Fleetwood Mac",
     "album": "Tusk (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/73fd3aba32a53946266acc112781ca8e/500x500-000000-80-0-0.jpg",
-    "rank": 239345,
+    "rank": 274759,
     "year": 1979
   },
   {
@@ -5084,7 +5075,7 @@
     "artist": "Chicago",
     "album": "Chicago IX: Chicago's Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3f168c1cbe51966a8a6ad951c1ec7176/500x500-000000-80-0-0.jpg",
-    "rank": 113291,
+    "rank": 149755,
     "year": 1972
   },
   {
@@ -5148,7 +5139,7 @@
     "album": "Best Of Live",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1263866ecf045c67703b730024592d2a/500x500-000000-80-0-0.jpg",
     "rank": 610556,
-    "year": 1993
+    "year": 1994
   },
   {
     "id": 622743,
@@ -5156,7 +5147,7 @@
     "artist": "Ricochet",
     "album": "What You Leave Behind",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7fbe0a2dbd3695f11736a95d7f361ed6/500x500-000000-80-0-0.jpg",
-    "rank": 18203,
+    "rank": 123912,
     "year": 2000
   },
   {
@@ -5201,7 +5192,7 @@
     "artist": "The Rolling Stones",
     "album": "Some Girls (Deluxe Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/500x500-000000-80-0-0.jpg",
-    "rank": 264864,
+    "rank": 306927,
     "year": 1980
   },
   {
@@ -5210,7 +5201,7 @@
     "artist": "The Beatles",
     "album": "Abbey Road (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
-    "rank": 520266,
+    "rank": 551535,
     "year": 1969
   },
   {
@@ -5219,7 +5210,7 @@
     "artist": "The Turtles",
     "album": "Happy Together",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f4c9d49cd251dd538e9f38ff83e3f46c/500x500-000000-80-0-0.jpg",
-    "rank": 319465,
+    "rank": 323281,
     "year": 1967
   },
   {
@@ -5237,7 +5228,7 @@
     "artist": "The Beatles",
     "album": "Past Masters (Vols. 1 & 2 / Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9d135ceacc863223f662c3d5954a66b1/500x500-000000-80-0-0.jpg",
-    "rank": 282831,
+    "rank": 305054,
     "year": 1963
   },
   {
@@ -5291,7 +5282,7 @@
     "artist": "Robert Plant",
     "album": "Now and Zen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b79e8647b6462832d69cfa8b8040504d/500x500-000000-80-0-0.jpg",
-    "rank": 291849,
+    "rank": 253513,
     "year": 1988
   },
   {
@@ -5319,7 +5310,7 @@
     "album": "Combat Rock (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dcb57e195538467662fbce4492f89c20/500x500-000000-80-0-0.jpg",
     "rank": 916917,
-    "year": 1981
+    "year": 1982
   },
   {
     "id": 2289261,
@@ -5336,7 +5327,7 @@
     "artist": "Graham Nash",
     "album": "Songs For Beginners",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ec9a4765827ad20dff5753693e86ea08/500x500-000000-80-0-0.jpg",
-    "rank": 312481,
+    "rank": 297352,
     "year": 1971
   },
   {
@@ -5354,7 +5345,7 @@
     "artist": "The Cars",
     "album": "Candy-O",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a88f4cb85fd138e7a69966c60ab7be36/500x500-000000-80-0-0.jpg",
-    "rank": 156850,
+    "rank": 123923,
     "year": 1979
   },
   {
@@ -5372,7 +5363,7 @@
     "artist": "Sly & The Family Stone",
     "album": "The Essential Sly & The Family Stone",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fae07034531ea50dba40db33c200e1da/500x500-000000-80-0-0.jpg",
-    "rank": 111201,
+    "rank": 143829,
     "year": 1968
   },
   {
@@ -5498,7 +5489,7 @@
     "artist": "Thunderclap Newman",
     "album": "Something In The Air",
     "cover": "https://cdn-images.dzcdn.net/images/cover/66c0ff7b0d50a73b89e22d699a946599/500x500-000000-80-0-0.jpg",
-    "rank": 139897,
+    "rank": 105241,
     "year": 1969
   },
   {
@@ -5507,7 +5498,7 @@
     "artist": "Crowded House",
     "album": "The Very Very Best Of Crowded House (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ec4de8398cf3c42c56ecb190394bbe6/500x500-000000-80-0-0.jpg",
-    "rank": 349818,
+    "rank": 309303,
     "year": 1986
   },
   {
@@ -5543,7 +5534,7 @@
     "artist": "Classics IV",
     "album": "Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/03af3e62270b2f2c151b79347d380860/500x500-000000-80-0-0.jpg",
-    "rank": 186581,
+    "rank": 228689,
     "year": 1968
   },
   {
@@ -5588,7 +5579,7 @@
     "artist": "Chicago",
     "album": "Chicago 17 (Expanded & Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b5defe99c0b4fbcec4edf5ed2316333/500x500-000000-80-0-0.jpg",
-    "rank": 270378,
+    "rank": 334693,
     "year": 1984
   },
   {
@@ -5669,7 +5660,7 @@
     "artist": "Pretenders",
     "album": "The Best of / Break Up the Concrete",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0978d90e05734842ef2031c8636324fd/500x500-000000-80-0-0.jpg",
-    "rank": 77366,
+    "rank": 115803,
     "year": 1979
   },
   {
@@ -5687,7 +5678,7 @@
     "artist": "Huey Lewis & The News",
     "album": "Fore!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4253584d6f6d14c5e535d269e60dbed3/500x500-000000-80-0-0.jpg",
-    "rank": 455006,
+    "rank": 449403,
     "year": 1986
   },
   {
@@ -5705,7 +5696,7 @@
     "artist": "War",
     "album": "Anthology 1970-1974",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8b553c0e67fa4f104932da6bdb6586aa/500x500-000000-80-0-0.jpg",
-    "rank": 188788,
+    "rank": 154868,
     "year": 1976
   },
   {
@@ -5723,7 +5714,7 @@
     "artist": "Johnny Rivers",
     "album": "Realization",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c01c7a8082aaca9996274909e6767779/500x500-000000-80-0-0.jpg",
-    "rank": 249369,
+    "rank": 296441,
     "year": 1968
   },
   {
@@ -5733,7 +5724,7 @@
     "album": "War (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c66b126bb3afe75c7fedd62f9df4956b/500x500-000000-80-0-0.jpg",
     "rank": 895042,
-    "year": 1987
+    "year": 1983
   },
   {
     "id": 3822208,
@@ -5759,7 +5750,7 @@
     "artist": "Shawn Colvin",
     "album": "A Few Small Repairs: 20th Anniversary Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3bc51210ad9699f5779678395a579db5/500x500-000000-80-0-0.jpg",
-    "rank": 186158,
+    "rank": 222406,
     "year": 1996
   },
   {
@@ -5768,7 +5759,7 @@
     "artist": "Five for Fighting",
     "album": "Bandits (Music from the MGM Motion Picture)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0b056221938bfb3102fb0714ac91a11f/500x500-000000-80-0-0.jpg",
-    "rank": 343989,
+    "rank": 310514,
     "year": 2000
   },
   {
@@ -5777,7 +5768,7 @@
     "artist": "R.E.M.",
     "album": "Lifes Rich Pageant",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d2387ffc05fc02cbc15b34120892cbdc/500x500-000000-80-0-0.jpg",
-    "rank": 240333,
+    "rank": 271029,
     "year": 1986
   },
   {
@@ -5786,7 +5777,7 @@
     "artist": "Styx",
     "album": "The Grand Illusion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c2debb959a44a07be0494677de7c06b/500x500-000000-80-0-0.jpg",
-    "rank": 185585,
+    "rank": 153592,
     "year": 1977
   },
   {
@@ -5796,7 +5787,7 @@
     "album": "Appetite For Destruction (Super Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg",
     "rank": 934281,
-    "year": 1988
+    "year": 1987
   },
   {
     "id": 24949681,
@@ -5840,7 +5831,7 @@
     "artist": "Mr. Big",
     "album": "Big, Bigger, Biggest! The Best Of Mr. Big",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d9f3a56b3c0804f95563a6c996fbfb45/500x500-000000-80-0-0.jpg",
-    "rank": 383594,
+    "rank": 415037,
     "year": 1996
   },
   {
@@ -5867,7 +5858,7 @@
     "artist": "Marc Martel",
     "album": "My Way, Vol. 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b3e09881195ffde06903a67fd4aa795/500x500-000000-80-0-0.jpg",
-    "rank": 92615,
+    "rank": 124170,
     "year": 2018
   },
   {
@@ -5876,7 +5867,7 @@
     "artist": "The Doobie Brothers",
     "album": "Best of The Doobies",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ae550fd1632fdd44fc11814341f39310/500x500-000000-80-0-0.jpg",
-    "rank": 145152,
+    "rank": 204814,
     "year": 1976
   },
   {
@@ -5894,7 +5885,7 @@
     "artist": "Pretenders",
     "album": "The Best of / Break Up the Concrete",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0978d90e05734842ef2031c8636324fd/500x500-000000-80-0-0.jpg",
-    "rank": 109654,
+    "rank": 166989,
     "year": 1980
   },
   {
@@ -5903,7 +5894,7 @@
     "artist": "Robert Plant",
     "album": "Now and Zen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b79e8647b6462832d69cfa8b8040504d/500x500-000000-80-0-0.jpg",
-    "rank": 179864,
+    "rank": 225252,
     "year": 1988
   },
   {
@@ -6038,7 +6029,7 @@
     "artist": "Led Zeppelin",
     "album": "Houses of the Holy (Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/500x500-000000-80-0-0.jpg",
-    "rank": 342904,
+    "rank": 383196,
     "year": 1973
   },
   {
@@ -6074,7 +6065,7 @@
     "artist": "Cheap Trick",
     "album": "The Essential Cheap Trick",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a331533b7b21ad6a30d0912a9895eff/500x500-000000-80-0-0.jpg",
-    "rank": 598705,
+    "rank": 567404,
     "year": 1988
   },
   {
@@ -6092,7 +6083,7 @@
     "artist": "Timbuk 3",
     "album": "Greetings From Timbuk 3",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b265ec3cf0634e78bc28f5e9842d58d8/500x500-000000-80-0-0.jpg",
-    "rank": 214377,
+    "rank": 257208,
     "year": 1986
   },
   {
@@ -6110,7 +6101,7 @@
     "artist": "The Psychedelic Furs",
     "album": "Heaven: The Best Of The Psychedelic Furs",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c947d748d474bdf46e87bbd2746297f1/500x500-000000-80-0-0.jpg",
-    "rank": 129349,
+    "rank": 96168,
     "year": 1984
   },
   {
@@ -6156,7 +6147,7 @@
     "album": "Aladdin Sane (2013 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3353282382a26c00787ff239cba0eb8/500x500-000000-80-0-0.jpg",
     "rank": 647171,
-    "year": 1973
+    "year": 1972
   },
   {
     "id": 2503274,
@@ -6192,7 +6183,7 @@
     "artist": "Donald Fagen",
     "album": "The Nightfly",
     "cover": "https://cdn-images.dzcdn.net/images/cover/321897fe378c1c9c8250f74bfab78e94/500x500-000000-80-0-0.jpg",
-    "rank": 367976,
+    "rank": 379996,
     "year": 1982
   },
   {
@@ -6255,7 +6246,7 @@
     "artist": "Utopia",
     "album": "Adventures In Utopia",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0114feba59616434c9ab1e82802fa20d/500x500-000000-80-0-0.jpg",
-    "rank": 84015,
+    "rank": 53294,
     "year": 1979
   },
   {
@@ -6273,7 +6264,7 @@
     "artist": "10,000 Maniacs",
     "album": "Our Time in Eden",
     "cover": "https://cdn-images.dzcdn.net/images/cover/36b2b7b090fc71047c03b43eeb561875/500x500-000000-80-0-0.jpg",
-    "rank": 320762,
+    "rank": 298936,
     "year": 1992
   },
   {
@@ -6327,7 +6318,7 @@
     "artist": "The Moody Blues",
     "album": "Long Distance Voyager (Expanded)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0ec725010350055f5bb6c5e50da0d92/500x500-000000-80-0-0.jpg",
-    "rank": 305020,
+    "rank": 346462,
     "year": 1981
   },
   {
@@ -6336,7 +6327,7 @@
     "artist": "Tom Petty and the Heartbreakers",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fc7a9b132524c63f26a70d26d15cff58/500x500-000000-80-0-0.jpg",
-    "rank": 305522,
+    "rank": 335916,
     "year": 1981
   },
   {
@@ -6435,7 +6426,7 @@
     "artist": "The Vaughan Brothers",
     "album": "Family Style",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5a6f1c1b9bbd606b181fba69118534f5/500x500-000000-80-0-0.jpg",
-    "rank": 196077,
+    "rank": 162246,
     "year": 1990
   },
   {
@@ -6462,7 +6453,7 @@
     "artist": "Booker T. & the M.G.'s",
     "album": "Stax Volt Chartbusters Vol 4",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0db4359d6a3368d6793a3fcf7ae27e85/500x500-000000-80-0-0.jpg",
-    "rank": 291285,
+    "rank": 352632,
     "year": 1969
   },
   {
@@ -6508,7 +6499,7 @@
     "artist": "Linda Ronstadt",
     "album": "Prisoner in Disguise",
     "cover": "https://cdn-images.dzcdn.net/images/cover/16c9e180f7530a88f2433c78873b99b3/500x500-000000-80-0-0.jpg",
-    "rank": 215905,
+    "rank": 177114,
     "year": 1975
   },
   {
@@ -6526,7 +6517,7 @@
     "artist": "Kraftwerk",
     "album": "Trans-Europe Express (2009 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8f20a7733da4467a7cd0f4813d9bc8d1/500x500-000000-80-0-0.jpg",
-    "rank": 342057,
+    "rank": 386458,
     "year": 1977
   },
   {
@@ -6535,7 +6526,7 @@
     "artist": "Loggins & Messina",
     "album": "The Best: Loggins & Messina Sittin' In Again",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b534f96150b2bd8c67297bf0c983825/500x500-000000-80-0-0.jpg",
-    "rank": 108233,
+    "rank": 72834,
     "year": 1973
   },
   {
@@ -6562,7 +6553,7 @@
     "artist": "Linda Ronstadt",
     "album": "Simple Dreams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1f89e36443a30b7ba1d467cfce8fde10/500x500-000000-80-0-0.jpg",
-    "rank": 277968,
+    "rank": 323942,
     "year": 1977
   },
   {
@@ -6571,7 +6562,7 @@
     "artist": "The Byrds",
     "album": "The Very Best Of The Byrds",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6b98d6712a409c7240b35c3b10aaba3a/500x500-000000-80-0-0.jpg",
-    "rank": 247964,
+    "rank": 208517,
     "year": 1965
   },
   {
@@ -6580,7 +6571,7 @@
     "artist": "Fleetwood Mac",
     "album": "The Very Best Of Fleetwood Mac",
     "cover": "https://cdn-images.dzcdn.net/images/cover/912a7e4c5dd282eec4751e4bcbf7c625/500x500-000000-80-0-0.jpg",
-    "rank": 221042,
+    "rank": 182293,
     "year": 1979
   },
   {
@@ -6607,7 +6598,7 @@
     "artist": "EMF",
     "album": "I Love Dad",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1a3adde034d32fc36f84cac4df912bbe/500x500-000000-80-0-0.jpg",
-    "rank": 290807,
+    "rank": 327277,
     "year": 1988
   },
   {
@@ -6652,7 +6643,7 @@
     "artist": "Matchbox Twenty",
     "album": "The Matchbox Twenty Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3a90b7a344caae4f0a479526bc43c527/500x500-000000-80-0-0.jpg",
-    "rank": 323125,
+    "rank": 362080,
     "year": 2002
   },
   {
@@ -6697,7 +6688,7 @@
     "artist": "Elvis Costello",
     "album": "Extreme Honey: The Very Best Of The Warner Brothers Years",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ab3ec8ab4526f06355497b2963bb145/500x500-000000-80-0-0.jpg",
-    "rank": 62369,
+    "rank": 101487,
     "year": 1989
   },
   {
@@ -6706,7 +6697,7 @@
     "artist": "Don McLean",
     "album": "American Pie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e8514b388d88fabe7e094b4d167c583d/500x500-000000-80-0-0.jpg",
-    "rank": 612294,
+    "rank": 742290,
     "year": 1971
   },
   {
@@ -6715,7 +6706,7 @@
     "artist": "Bonham",
     "album": "The Disregard of Timekeeping",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5c2900e725001f0e383ff3faadec1141/500x500-000000-80-0-0.jpg",
-    "rank": 192585,
+    "rank": 162052,
     "year": 1989
   },
   {
@@ -6724,7 +6715,7 @@
     "artist": "Toto",
     "album": "The very Best Of Toto & Foreigner",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aea0a6ca61d25d5730b678b19cf2f517/500x500-000000-80-0-0.jpg",
-    "rank": 33860,
+    "rank": 119024,
     "year": 1982
   },
   {
@@ -6778,7 +6769,7 @@
     "artist": "Eagles",
     "album": "Hotel California (2013 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ef02459f8e72f33acef71617a97d3999/500x500-000000-80-0-0.jpg",
-    "rank": 419573,
+    "rank": 456599,
     "year": 1976
   },
   {
@@ -6824,7 +6815,7 @@
     "album": "Appetite For Destruction (Super Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg",
     "rank": 887607,
-    "year": 1986
+    "year": 1987
   },
   {
     "id": 1080277,
@@ -6832,7 +6823,7 @@
     "artist": "Santana",
     "album": "Inner Secrets",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a58bda0bfaeea0b677611d8a7ef0aef1/500x500-000000-80-0-0.jpg",
-    "rank": 240529,
+    "rank": 281762,
     "year": 1978
   },
   {
@@ -6841,7 +6832,7 @@
     "artist": "Seals and Crofts",
     "album": "Diamond Girl",
     "cover": "https://cdn-images.dzcdn.net/images/cover/64576874f913c7d6c9e572a8bdade09c/500x500-000000-80-0-0.jpg",
-    "rank": 242819,
+    "rank": 199712,
     "year": 1973
   },
   {
@@ -6850,7 +6841,7 @@
     "artist": "Grand Funk Railroad",
     "album": "Greatest Hits: Grand Funk Railroad (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3449087a7606de9f7f95fa7341b3ef8a/500x500-000000-80-0-0.jpg",
-    "rank": 443527,
+    "rank": 480256,
     "year": 1973
   },
   {
@@ -6869,7 +6860,7 @@
     "album": "Ultimate",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fd30a6de217305241a50ce904a87b07a/500x500-000000-80-0-0.jpg",
     "rank": 524668,
-    "year": 1984
+    "year": 1985
   },
   {
     "id": 6617147,
@@ -6877,7 +6868,7 @@
     "artist": "The J. Geils Band",
     "album": "The Morning After",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ca03786fafabdf47c455b50a9e8c3efb/500x500-000000-80-0-0.jpg",
-    "rank": 260653,
+    "rank": 295588,
     "year": 1971
   },
   {
@@ -6923,7 +6914,7 @@
     "album": "Away From The Sun",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0fe967e7af33d23452daea54da22903b/500x500-000000-80-0-0.jpg",
     "rank": 609460,
-    "year": 2000
+    "year": 2002
   },
   {
     "id": 3664836,
@@ -6958,7 +6949,7 @@
     "artist": "George Harrison",
     "album": "Cloud Nine",
     "cover": "https://cdn-images.dzcdn.net/images/cover/585edfcba5ab1d6e3949963dc5ad7a20/500x500-000000-80-0-0.jpg",
-    "rank": 295446,
+    "rank": 299445,
     "year": 1987
   },
   {
@@ -7012,7 +7003,7 @@
     "artist": "Edgar Winter",
     "album": "White Trash",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d1132be6af6d06eeb6443d5db3b0ad71/500x500-000000-80-0-0.jpg",
-    "rank": 38257,
+    "rank": 77040,
     "year": 1971
   },
   {
@@ -7058,7 +7049,7 @@
     "album": "Billy Idol",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd56e697dda18672018f6f54207361e5/500x500-000000-80-0-0.jpg",
     "rank": 713464,
-    "year": 2008
+    "year": 1982
   },
   {
     "id": 78671026,
@@ -7120,7 +7111,7 @@
     "artist": "Dire Straits",
     "album": "Dire Straits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bf2bc47623db2ec36a38be064131ce5/500x500-000000-80-0-0.jpg",
-    "rank": 598652,
+    "rank": 629383,
     "year": 1978
   },
   {
@@ -7129,7 +7120,7 @@
     "artist": "Dave Mason",
     "album": "Mariposa De Oro",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3cce5e2bd795efbdeb5b9931e86e9503/500x500-000000-80-0-0.jpg",
-    "rank": 109665,
+    "rank": 165084,
     "year": 1978
   },
   {
@@ -7147,7 +7138,7 @@
     "artist": "Santana",
     "album": "Zebop!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/85a1b6707faf82afc5d94041a395b584/500x500-000000-80-0-0.jpg",
-    "rank": 377711,
+    "rank": 411220,
     "year": 1981
   },
   {
@@ -7156,7 +7147,7 @@
     "artist": "Steve Miller Band",
     "album": "Book Of Dreams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/82fbd3518efdb3d0307e8bb8a9d6f80f/500x500-000000-80-0-0.jpg",
-    "rank": 307665,
+    "rank": 331738,
     "year": 1977
   },
   {
@@ -7201,7 +7192,7 @@
     "artist": "Huey Lewis & The News",
     "album": "Picture This",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2f1fe3e4437e4c3ee1b4513852b61c59/500x500-000000-80-0-0.jpg",
-    "rank": 149165,
+    "rank": 146621,
     "year": 1982
   },
   {
@@ -7228,7 +7219,7 @@
     "artist": "Fleetwood Mac",
     "album": "Fleetwood Mac",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35b5526dd0df498eb85355c7427a5a3b/500x500-000000-80-0-0.jpg",
-    "rank": 254076,
+    "rank": 298530,
     "year": 1975
   },
   {
@@ -7255,7 +7246,7 @@
     "artist": "Eurythmics",
     "album": "Be Yourself Tonight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d68c40aa16097bb08b7537d1774db3fa/500x500-000000-80-0-0.jpg",
-    "rank": 268935,
+    "rank": 229814,
     "year": 1985
   },
   {
@@ -7291,7 +7282,7 @@
     "artist": "Bachman-Turner Overdrive",
     "album": "Music For Seventies",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6059f23c20ffc2b34c8fcfe46959271c/500x500-000000-80-0-0.jpg",
-    "rank": 405296,
+    "rank": 444313,
     "year": 1974
   },
   {
@@ -7300,7 +7291,7 @@
     "artist": "Firefall",
     "album": "Firefall",
     "cover": "https://cdn-images.dzcdn.net/images/cover/368cb4e98e5d78b823fd3133226cc25d/500x500-000000-80-0-0.jpg",
-    "rank": 276068,
+    "rank": 235808,
     "year": 1976
   },
   {
@@ -7327,7 +7318,7 @@
     "artist": "The Cars",
     "album": "Candy-O",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a88f4cb85fd138e7a69966c60ab7be36/500x500-000000-80-0-0.jpg",
-    "rank": 114262,
+    "rank": 79303,
     "year": 1979
   },
   {
@@ -7354,7 +7345,7 @@
     "artist": "The Beatles",
     "album": "Past Masters (Vols. 1 & 2 / Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9d135ceacc863223f662c3d5954a66b1/500x500-000000-80-0-0.jpg",
-    "rank": 226156,
+    "rank": 243600,
     "year": 1970
   },
   {
@@ -7363,7 +7354,7 @@
     "artist": "Fleetwood Mac",
     "album": "Rumours (Super Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0199f3f00d23ed0916cf748d9b5d5030/500x500-000000-80-0-0.jpg",
-    "rank": 331717,
+    "rank": 381476,
     "year": 1977
   },
   {
@@ -7390,7 +7381,7 @@
     "artist": "The Beatles",
     "album": "Abbey Road (Remastered 2009)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
-    "rank": 582897,
+    "rank": 550397,
     "year": 1969
   },
   {
@@ -7408,7 +7399,7 @@
     "artist": "Clarence Clemons",
     "album": "Hero (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/756b86c18397ddbf80ae66b6e7a562df/500x500-000000-80-0-0.jpg",
-    "rank": 194490,
+    "rank": 241206,
     "year": 1985
   },
   {
@@ -7417,7 +7408,7 @@
     "artist": "Jessie Lee & The Alchemists",
     "album": "Legacy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0855f8f6bbaf3d147d466464d0a7c429/500x500-000000-80-0-0.jpg",
-    "rank": 146860,
+    "rank": 110957,
     "year": 2025
   },
   {
@@ -7453,7 +7444,7 @@
     "artist": "Steve Miller Band",
     "album": "Fly Like An Eagle",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b3fe4878bfcce630b7651a808872f8fb/500x500-000000-80-0-0.jpg",
-    "rank": 211018,
+    "rank": 173104,
     "year": 1976
   },
   {
@@ -7480,7 +7471,7 @@
     "artist": "Daryl Hall & John Oates",
     "album": "The Essential Daryl Hall & John Oates",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e2ef61a0aabd9865111b0db3b1806b9d/500x500-000000-80-0-0.jpg",
-    "rank": 112543,
+    "rank": 75734,
     "year": 1980
   },
   {

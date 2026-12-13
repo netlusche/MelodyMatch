@@ -17,7 +17,7 @@ import { poolSlug } from '../src/data/playlists.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIFFICULTY = {
-  easy:   { topShare: 0.25, minTop: 100, power: 4, surprise: 0 },
+  easy:   { topShare: 0.25, minTop: 150, power: 4, surprise: 0 },
   medium: { topShare: 1,    minTop: 0,   power: 3, surprise: 0.1 },
   hard:   { topShare: 1,    minTop: 0,   power: 1, surprise: 0.3 },
 };
@@ -51,7 +51,8 @@ function drawFromGenre(list, q, d, unweighted) {
 
 function fetchSongs(d) {
   const seen = new Set(), per = [];
-  for (const g of genres) {
+  // like the app: "Für Kenner" claims shared songs first
+  for (const g of [...genres].sort((a, b) => Number(UNWEIGHTED.includes(b)) - Number(UNWEIGHTED.includes(a)))) {
     const songs = [];
     for (const s0 of load(g)) {
       const k = songKey(s0.title, s0.artist);

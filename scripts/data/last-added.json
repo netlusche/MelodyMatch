@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-13",
+  "genres": {
+    "80s": [
+      "spirit-bauhaus",
+      "kickintheeye-bauhaus",
+      "inthenameoflove-thompsontwins",
+      "lies-thompsontwins",
+      "layyourhandsonme-thompsontwins"
+    ],
+    "electronic": [
+      "notoriousthugs-thenotoriousbig"
+    ],
+    "deutschpop": [
+      "dieeine2005-diefirma",
+      "cruisen-massivetne",
+      "hurradieweltgehtunter-kiz",
+      "ohnemeinteam-bonezmc",
+      "ahnma-beginner",
+      "erfolgistkeinglck-kontrak"
+    ],
+    "deutschrock": [
+      "mnnerundfrauen-sdp",
+      "dieeine2005-diefirma",
+      "vomselbenstern-ichich",
+      "fromsarahwithlove-sarahconnor",
+      "ichbinich-rosenstolz",
+      "ohjonny-jandelay",
+      "troy-diefantastischenvier",
+      "cruisen-massivetne"
+    ],
+    "pop": [
+      "runawaywithme-carlyraejepsen",
+      "myonlyvice-justice",
+      "thenightscoming-justice",
+      "free-postmalone",
+      "ilovemyself-leony"
+    ],
+    "heavy metal": [
+      "magnolia-silentplanet",
+      "lethaldose-thewordalive",
+      "supernova-riseofthenorthstar",
+      "inferno-inotherclimes",
+      "comfort-icesealedeyes",
+      "sheen-venues",
+      "hollowspine-accvsed"
+    ],
+    "classic rock": [
+      "duhastdenfarbfilmvergessen-ninahagen"
+    ],
+    "schlager": [
+      "derkommissar-falco",
+      "kristallnaach-bap",
+      "viennacalling-falco",
+      "dadadaichliebdichnichtduliebstmichnichtahaahaaha-trio",
+      "bruttosozialprodukt-geiersturzflug",
+      "polizisten-extrabreit",
+      "einjahr-fehlfarben",
+      "schickeria-spidermurphygang",
+      "majortom-peterschilling",
+      "dreiklangsdimensionen-rheingold",
+      "hurrahurradieschulebrennt-extrabreit",
+      "sternenhimmel-hubertkah",
+      "ichwillspass-markus",
+      "monotonie-ideal",
+      "anna-trio",
+      "berlin-ideal"
+    ],
+    "ndw": [
+      "wahnsinn-wolfgangpetry",
+      "westerland-dierzte",
+      "wenndudenkstdudenkstdanndenkstdunurdudenkst-julianewerding",
+      "freiheit-westernhagen"
+    ],
+    "new wave": [
+      "hardenmyheart-maryjblige"
+    ],
+    "k-pop": [
+      "popstar-cococlairclair"
+    ],
+    "xmas": [
+      "calicochristmas-lanadelrey"
+    ],
+    "70s": [
+      "dontstopmenow-queen"
+    ]
+  }
+}

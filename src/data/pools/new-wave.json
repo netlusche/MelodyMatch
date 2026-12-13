@@ -32,7 +32,7 @@
     "artist": "Project Pitchfork",
     "album": "Black",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea8ea948fd1c4abb29e66c1c946e6a5f/500x500-000000-80-0-0.jpg",
-    "rank": 306550,
+    "rank": 275474,
     "year": 2013
   },
   {
@@ -50,7 +50,7 @@
     "artist": "Darkways",
     "album": "A Forest",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f267cba0c15d98fe29e03778cd8fa97/500x500-000000-80-0-0.jpg",
-    "rank": 189888,
+    "rank": 247190,
     "year": 2023
   },
   {
@@ -95,7 +95,7 @@
     "artist": "The Replacements",
     "album": "Pleased to Meet Me (Expanded)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/da635e118027da26ad98aff399fb8b47/500x500-000000-80-0-0.jpg",
-    "rank": 208903,
+    "rank": 207233,
     "year": 1987
   },
   {
@@ -113,7 +113,7 @@
     "artist": "The Sisters of Mercy",
     "album": "Some Girls Wander by Mistake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67a88cee465741d8e8efebd0e53009e7/500x500-000000-80-0-0.jpg",
-    "rank": 412234,
+    "rank": 442670,
     "year": 1982
   },
   {
@@ -171,12 +171,21 @@
     "year": 1981
   },
   {
+    "id": 1441425652,
+    "title": "A Question of Time",
+    "artist": "Depeche Mode",
+    "album": "Black Celebration (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac00f6338d900524c14fce148b70675b/500x500-000000-80-0-0.jpg",
+    "rank": 488938,
+    "year": 1986
+  },
+  {
     "id": 3353583,
     "title": "A Song From Under The Floorboards",
     "artist": "Magazine",
     "album": "Magazine... (Where The Power Is)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/61a98349cd81b9bc8d97c7f22870da25/500x500-000000-80-0-0.jpg",
-    "rank": 90137,
+    "rank": 54938,
     "year": 1980
   },
   {
@@ -270,12 +279,21 @@
     "year": 1986
   },
   {
+    "id": 2481156,
+    "title": "Bizarre Love Triangle",
+    "artist": "New Order",
+    "album": "Brotherhood (Collector's Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/de9f344c076cf9c44d6f5a7572cdd5cd/500x500-000000-80-0-0.jpg",
+    "rank": 573449,
+    "year": 1986
+  },
+  {
     "id": 705996,
     "title": "Bizarre Love Triangle '94",
     "artist": "New Order",
     "album": "The Best of New Order",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d268853991f812087660bfc8d54ed518/500x500-000000-80-0-0.jpg",
-    "rank": 672536,
+    "rank": 707856,
     "year": 1994
   },
   {
@@ -293,7 +311,7 @@
     "artist": "Le Castle Vania",
     "album": "Himmel und Hölle (From John Wick: Chapter 4 Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8f2f2a9c6323b7e13f37547fd1812dd7/500x500-000000-80-0-0.jpg",
-    "rank": 434011,
+    "rank": 403142,
     "year": 2023
   },
   {
@@ -329,7 +347,7 @@
     "artist": "Prefab Sprout",
     "album": "Steve McQueen/From Langley Park To Memphis",
     "cover": "https://cdn-images.dzcdn.net/images/cover/157eb63f5395dc9bf56e994aa8fd291a/500x500-000000-80-0-0.jpg",
-    "rank": 169889,
+    "rank": 178515,
     "year": 1985
   },
   {
@@ -414,6 +432,15 @@
     "year": 2025
   },
   {
+    "id": 1069047672,
+    "title": "Ceremony",
+    "artist": "New Order",
+    "album": "Substance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32c6f0d26778b4eddb5d6a6ba5436ef2/500x500-000000-80-0-0.jpg",
+    "rank": 521730,
+    "year": 1981
+  },
+  {
     "id": 664284,
     "title": "Charlie Dance",
     "artist": "James",
@@ -421,6 +448,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9f0c572d391c029155c55cc5b63c187e/500x500-000000-80-0-0.jpg",
     "rank": 55292,
     "year": 1988
+  },
+  {
+    "id": 908888,
+    "title": "Charlotte Sometimes (Single 10/81)",
+    "artist": "The Cure",
+    "album": "Faith",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/add6a0cc038394cc97414d4ce6162dc5/500x500-000000-80-0-0.jpg",
+    "rank": 581301,
+    "year": 1981
   },
   {
     "id": 2446608,
@@ -510,7 +546,7 @@
     "artist": "23 Skidoo",
     "album": "Urban Gamelan",
     "cover": "https://cdn-images.dzcdn.net/images/cover/407a019595bdfca96953de7a05cd9a7c/500x500-000000-80-0-0.jpg",
-    "rank": 227966,
+    "rank": 225214,
     "year": 1983
   },
   {
@@ -555,8 +591,17 @@
     "artist": "Lords Of The New Church",
     "album": "Killer Lords",
     "cover": "https://cdn-images.dzcdn.net/images/cover/13fa316a5e265c4c23b4aac6e61a303a/500x500-000000-80-0-0.jpg",
-    "rank": 348671,
+    "rank": 383012,
     "year": 1983
+  },
+  {
+    "id": 1798939627,
+    "title": "Dancing with Myself",
+    "artist": "Billy Idol",
+    "album": "Anthology",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ca903bf5da9cc8e63ab04731dc1d3fdc/500x500-000000-80-0-0.jpg",
+    "rank": 454861,
+    "year": 1981
   },
   {
     "id": 1787621717,
@@ -591,7 +636,7 @@
     "artist": "Joy Division",
     "album": "Closer (Collector's Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/356c66c9003b456b4caa11f8d7f79bc7/500x500-000000-80-0-0.jpg",
-    "rank": 225181,
+    "rank": 299328,
     "year": 1980
   },
   {
@@ -600,7 +645,7 @@
     "artist": "Blutengel",
     "album": "Seelenschmerz",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ede2cc9bf5792b4cd5972e6b3cd1296a/500x500-000000-80-0-0.jpg",
-    "rank": 205656,
+    "rank": 168706,
     "year": 2001
   },
   {
@@ -636,7 +681,7 @@
     "artist": "Covenant",
     "album": "The Blinding Dark",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21ad5d24fcf7bb267f92bc1c388e31e7/500x500-000000-80-0-0.jpg",
-    "rank": 219960,
+    "rank": 143406,
     "year": 2016
   },
   {
@@ -645,7 +690,7 @@
     "artist": "Paradise Lost",
     "album": "One Second",
     "cover": "https://cdn-images.dzcdn.net/images/cover/68334ac3b8598516630a65376e42bafe/500x500-000000-80-0-0.jpg",
-    "rank": 222004,
+    "rank": 179951,
     "year": 1997
   },
   {
@@ -682,7 +727,7 @@
     "album": "Essential: Eighties",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9371963f6b5c02991de9967b141248ee/500x500-000000-80-0-0.jpg",
     "rank": 675905,
-    "year": 1981
+    "year": 1982
   },
   {
     "id": 2525876,
@@ -727,7 +772,7 @@
     "album": "The Best Of Men At Work: Contraband",
     "cover": "https://cdn-images.dzcdn.net/images/cover/968a09e7739dfeee3448a1a79555504a/500x500-000000-80-0-0.jpg",
     "rank": 908171,
-    "year": 1980
+    "year": 1981
   },
   {
     "id": 1203434,
@@ -735,7 +780,7 @@
     "artist": "Theatre of Hate",
     "album": "Theatre Of Hate Selected Favorites",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0b0e3bee88cd4464a4d1644ca9502f9c/500x500-000000-80-0-0.jpg",
-    "rank": 191040,
+    "rank": 153301,
     "year": 2006
   },
   {
@@ -780,7 +825,7 @@
     "artist": "Lebanon Hanover",
     "album": "Let Them Be Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/362cf4db8159a7b726f7ed7d624021a3/500x500-000000-80-0-0.jpg",
-    "rank": 384372,
+    "rank": 337281,
     "year": 2018
   },
   {
@@ -789,7 +834,7 @@
     "artist": "This Cold Night",
     "album": "While I Disappear",
     "cover": "https://cdn-images.dzcdn.net/images/cover/af53f22349b0094fcd5f74b3b3c5b5cc/500x500-000000-80-0-0.jpg",
-    "rank": 238248,
+    "rank": 198734,
     "year": 2015
   },
   {
@@ -816,8 +861,8 @@
     "artist": "Grauzone",
     "album": "Eisbär",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7831f929fa8ffaffc1a350bfb922c6e2/500x500-000000-80-0-0.jpg",
-    "rank": 528508,
-    "year": 1980
+    "rank": 559317,
+    "year": 1981
   },
   {
     "id": 3156220,
@@ -852,7 +897,7 @@
     "artist": "Orchestral Manoeuvres in the Dark",
     "album": "The OMD Singles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6da4544e6c1fa244bcde6b3e13a9eaa5/500x500-000000-80-0-0.jpg",
-    "rank": 603758,
+    "rank": 639513,
     "year": 1980
   },
   {
@@ -934,7 +979,7 @@
     "artist": "Boy Harsher",
     "album": "Fate",
     "cover": "https://cdn-images.dzcdn.net/images/cover/923d47bf88ebd3a1ea81701478b08780/500x500-000000-80-0-0.jpg",
-    "rank": 381352,
+    "rank": 424365,
     "year": 2018
   },
   {
@@ -943,7 +988,7 @@
     "artist": "Lizzy Mercier Descloux",
     "album": "Best Off",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0faba9110f776594de923fff529dffa/500x500-000000-80-0-0.jpg",
-    "rank": 311146,
+    "rank": 318581,
     "year": 1979
   },
   {
@@ -988,7 +1033,7 @@
     "artist": "Talking Heads",
     "album": "The Best of Talking Heads",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c00dcb9a1eae464bc5e5336fd86608f/500x500-000000-80-0-0.jpg",
-    "rank": 239089,
+    "rank": 193391,
     "year": 1983
   },
   {
@@ -1007,7 +1052,7 @@
     "album": "October (Deluxe Edition Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8f0e3bd2b0e31bc34bf9ad8d54b596cf/500x500-000000-80-0-0.jpg",
     "rank": 476272,
-    "year": 1982
+    "year": 1981
   },
   {
     "id": 1070670982,
@@ -1025,7 +1070,7 @@
     "album": "Goodbye Horses - Single",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa12a619cf19fff39a267aa047857ebb/500x500-000000-80-0-0.jpg",
     "rank": 641300,
-    "year": 2013
+    "year": 1988
   },
   {
     "id": 428850822,
@@ -1051,17 +1096,8 @@
     "artist": "Sopor Aeternus & The Ensemble of Shadows",
     "album": "Dead Lovers Sarabande",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bfe22115278d01dfb8f85fa05398b3de/500x500-000000-80-0-0.jpg",
-    "rank": 194730,
+    "rank": 207422,
     "year": 2008
-  },
-  {
-    "id": 31039141,
-    "title": "Harden My Heart",
-    "artist": "Mary J. Blige",
-    "album": "Rock of Ages",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/50269d62c79ccabf51b6158757eee1b0/500x500-000000-80-0-0.jpg",
-    "rank": 267558,
-    "year": 2012
   },
   {
     "id": 709461,
@@ -1091,12 +1127,21 @@
     "year": 1978
   },
   {
+    "id": 5093607,
+    "title": "Heaven Knows I'm Miserable Now",
+    "artist": "The Smiths",
+    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
+    "rank": 738974,
+    "year": 1984
+  },
+  {
     "id": 80265114,
     "title": "Helpless (You Took My Love)",
     "artist": "The Flirts",
     "album": "Helpless (You Took My Love)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/641c9d7c6cea7c6648343ce44af2bec1/500x500-000000-80-0-0.jpg",
-    "rank": 446295,
+    "rank": 516061,
     "year": 1982
   },
   {
@@ -1123,7 +1168,7 @@
     "artist": "This Cold Night",
     "album": "While I Disappear",
     "cover": "https://cdn-images.dzcdn.net/images/cover/af53f22349b0094fcd5f74b3b3c5b5cc/500x500-000000-80-0-0.jpg",
-    "rank": 127440,
+    "rank": 91465,
     "year": 2016
   },
   {
@@ -1141,8 +1186,18 @@
     "artist": "Rue Oberkampf",
     "album": "Liebe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5c786deb6485d2981f57590facd84255/500x500-000000-80-0-0.jpg",
-    "rank": 210679,
+    "rank": 196328,
     "year": 2022
+  },
+  {
+    "id": 5093609,
+    "title": "How Soon Is Now?",
+    "artist": "The Smiths",
+    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
+    "rank": 723923,
+    "year": 1984,
+    "gold": true
   },
   {
     "id": 6592991,
@@ -1159,7 +1214,7 @@
     "artist": "Wire",
     "album": "Chairs Missing",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e48bd81e7d9c17f7bb55f9396a21e6c7/500x500-000000-80-0-0.jpg",
-    "rank": 304166,
+    "rank": 342156,
     "year": 1978
   },
   {
@@ -1168,7 +1223,7 @@
     "artist": "Gang of Four",
     "album": "A Brief History Of The 20th Century",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ee6fe198d0c3eff7a678f17742313a6b/500x500-000000-80-0-0.jpg",
-    "rank": 105328,
+    "rank": 70880,
     "year": 1982
   },
   {
@@ -1177,7 +1232,7 @@
     "artist": "Eighth Wonder",
     "album": "80s 100 Hits - Volume 2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd7a00f240f5e5ec50b84da099fcb45c/500x500-000000-80-0-0.jpg",
-    "rank": 339164,
+    "rank": 374261,
     "year": 1988
   },
   {
@@ -1195,7 +1250,7 @@
     "artist": "Martin Dupont",
     "album": "Hot Paradox",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cc1bf33eae57b819847c7db613e54f0/500x500-000000-80-0-0.jpg",
-    "rank": 394337,
+    "rank": 361674,
     "year": 1987
   },
   {
@@ -1232,7 +1287,7 @@
     "artist": "Desmond Doom",
     "album": "Surf - Goth",
     "cover": "https://cdn-images.dzcdn.net/images/cover/837f647221ab62dca75d0dbd11205076/500x500-000000-80-0-0.jpg",
-    "rank": 217244,
+    "rank": 177106,
     "year": 2022
   },
   {
@@ -1286,7 +1341,7 @@
     "artist": "Elli & Jacno",
     "album": "Boomerang",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a63f58b35cfd368a310d92d1a2703d8/500x500-000000-80-0-0.jpg",
-    "rank": 285552,
+    "rank": 360790,
     "year": 1982
   },
   {
@@ -1331,7 +1386,7 @@
     "artist": "Martin Dupont",
     "album": "Lost and Late...",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab3ec3da0f0fd02adff65de6002ea871/500x500-000000-80-0-0.jpg",
-    "rank": 222770,
+    "rank": 243210,
     "year": 1984
   },
   {
@@ -1467,7 +1522,7 @@
     "artist": "Spear of Destiny",
     "album": "The Best Of Spear Of Destiny",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a9ad0eb22a74f4d8e50092128e53c49b/500x500-000000-80-0-0.jpg",
-    "rank": 132193,
+    "rank": 98218,
     "year": 1984
   },
   {
@@ -1485,7 +1540,7 @@
     "artist": "Blondie",
     "album": "Autoamerican (Remastered 2001)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/07347dddc5fcf55249cd8b610b6652a9/500x500-000000-80-0-0.jpg",
-    "rank": 153656,
+    "rank": 199362,
     "year": 1980
   },
   {
@@ -1539,8 +1594,17 @@
     "artist": "Public Image Limited",
     "album": "The Greatest Hits... So Far",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d6b3abc2a2f54fe42db98b39456b4094/500x500-000000-80-0-0.jpg",
-    "rank": 179374,
+    "rank": 183388,
     "year": 2012
+  },
+  {
+    "id": 1143638,
+    "title": "Lovesong",
+    "artist": "The Cure",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/21d780d99cbe7eb5e1d8b5d31fce28c8/500x500-000000-80-0-0.jpg",
+    "rank": 783669,
+    "year": 1989
   },
   {
     "id": 797434,
@@ -1594,7 +1658,7 @@
     "artist": "Elli & Jacno",
     "album": "Tout Va Sauter",
     "cover": "https://cdn-images.dzcdn.net/images/cover/29ba9a3d860080b2eaede159a12ea557/500x500-000000-80-0-0.jpg",
-    "rank": 406659,
+    "rank": 437136,
     "year": 1982
   },
   {
@@ -1662,12 +1726,21 @@
     "year": 1977
   },
   {
+    "id": 68514297,
+    "title": "Master and Servant",
+    "artist": "Depeche Mode",
+    "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
+    "rank": 539110,
+    "year": 1984
+  },
+  {
     "id": 3222337,
     "title": "Mayor Of Simpleton",
     "artist": "XTC",
     "album": "Oranges & Lemons",
     "cover": "https://cdn-images.dzcdn.net/images/cover/63f58452be6aa4fdf8acf9c8713ce046/500x500-000000-80-0-0.jpg",
-    "rank": 276581,
+    "rank": 225338,
     "year": 1989
   },
   {
@@ -1712,7 +1785,7 @@
     "artist": "Solitary Experiments",
     "album": "Advance into Unknown",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c4dd262ead02944be6a95aa1306d5ec8/500x500-000000-80-0-0.jpg",
-    "rank": 86050,
+    "rank": 52446,
     "year": 2002
   },
   {
@@ -1721,7 +1794,7 @@
     "artist": "Pixies",
     "album": "Death to the Pixies",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa4a3bb8ef29a683940f740a6ef85601/500x500-000000-80-0-0.jpg",
-    "rank": 603863,
+    "rank": 568865,
     "year": 1989
   },
   {
@@ -1776,7 +1849,7 @@
     "artist": "Dommin",
     "album": "Love Is Gone [Special Edition]",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fc1620a81a474585d09ba0f05bebaf08/500x500-000000-80-0-0.jpg",
-    "rank": 255812,
+    "rank": 263727,
     "year": 2006
   },
   {
@@ -1794,7 +1867,7 @@
     "artist": "Gang of Four",
     "album": "Entertainment!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8951d30640b23a8662e27b3157c62d64/500x500-000000-80-0-0.jpg",
-    "rank": 373370,
+    "rank": 337826,
     "year": 1979
   },
   {
@@ -1812,7 +1885,7 @@
     "artist": "Depeche Mode",
     "album": "Music for the Masses (Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b4dc0967587f3d6c3fdfa3ea70f9dd43/500x500-000000-80-0-0.jpg",
-    "rank": 334647,
+    "rank": 289470,
     "year": 1987
   },
   {
@@ -1821,7 +1894,7 @@
     "artist": "Romeo Void",
     "album": "Benefactor",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9b99b51419a42fc096e3f5bc1f7f2342/500x500-000000-80-0-0.jpg",
-    "rank": 267513,
+    "rank": 194710,
     "year": 1982
   },
   {
@@ -1911,7 +1984,7 @@
     "artist": "Talking Heads",
     "album": "Remain in Light (Deluxe Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1f829d18efbdb8a54fbca7701d5098a9/500x500-000000-80-0-0.jpg",
-    "rank": 644378,
+    "rank": 640028,
     "year": 1980
   },
   {
@@ -1929,7 +2002,7 @@
     "artist": "Lords Of The New Church",
     "album": "Killer Lords",
     "cover": "https://cdn-images.dzcdn.net/images/cover/13fa316a5e265c4c23b4aac6e61a303a/500x500-000000-80-0-0.jpg",
-    "rank": 103955,
+    "rank": 149715,
     "year": 1982
   },
   {
@@ -1938,7 +2011,7 @@
     "artist": "Theatre of Hate",
     "album": "The Singles Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/002cc00d15bd53ceeb6d1f3f99732274/500x500-000000-80-0-0.jpg",
-    "rank": 113911,
+    "rank": 76655,
     "year": 1980
   },
   {
@@ -2023,6 +2096,24 @@
     "year": 1989
   },
   {
+    "id": 6215171,
+    "title": "Pictures Of You",
+    "artist": "The Cure",
+    "album": "Disintegration (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b27b53659ff4c90f5e9bdf856d1eff6/500x500-000000-80-0-0.jpg",
+    "rank": 688671,
+    "year": 1989
+  },
+  {
+    "id": 136331384,
+    "title": "Policy of Truth",
+    "artist": "Depeche Mode",
+    "album": "Violator (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2632e326fac7c48c2fbef198f295995a/500x500-000000-80-0-0.jpg",
+    "rank": 690207,
+    "year": 1990
+  },
+  {
     "id": 1148079,
     "title": "Poppy Day",
     "artist": "Siouxsie and The Banshees",
@@ -2047,7 +2138,7 @@
     "album": "The Best Of 1980-1990 & B-Sides",
     "cover": "https://cdn-images.dzcdn.net/images/cover/76c4322b0ea4ab5ed1e3a9f7d3208e28/500x500-000000-80-0-0.jpg",
     "rank": 536296,
-    "year": 1990
+    "year": 1984
   },
   {
     "id": 908849,
@@ -2064,7 +2155,7 @@
     "artist": "Skeletal Family",
     "album": "Best Of…: The Singles Plus 1983-85",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb2f2e03c9e7ca596b743a4601430fd1/500x500-000000-80-0-0.jpg",
-    "rank": 290489,
+    "rank": 295632,
     "year": 1969
   },
   {
@@ -2091,7 +2182,7 @@
     "artist": "Project Pitchfork",
     "album": "Black",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea8ea948fd1c4abb29e66c1c946e6a5f/500x500-000000-80-0-0.jpg",
-    "rank": 325796,
+    "rank": 348173,
     "year": 2013
   },
   {
@@ -2102,6 +2193,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e7bc589503d096fa55c16959cd9fc313/500x500-000000-80-0-0.jpg",
     "rank": 495857,
     "year": 1985
+  },
+  {
+    "id": 706007,
+    "title": "Regret",
+    "artist": "New Order",
+    "album": "The Best of New Order",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d268853991f812087660bfc8d54ed518/500x500-000000-80-0-0.jpg",
+    "rank": 556315,
+    "year": 1993
   },
   {
     "id": 479843772,
@@ -2118,7 +2218,7 @@
     "artist": "The Sisters of Mercy",
     "album": "Vision Thing",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cbfd59d488b0d9d68d3771373d338520/500x500-000000-80-0-0.jpg",
-    "rank": 238634,
+    "rank": 275159,
     "year": 1990
   },
   {
@@ -2136,7 +2236,7 @@
     "artist": "Orange Juice",
     "album": "Gold (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b6de403b3afb36ddfead83de09259acf/500x500-000000-80-0-0.jpg",
-    "rank": 258086,
+    "rank": 251041,
     "year": 1982
   },
   {
@@ -2181,7 +2281,7 @@
     "artist": "Blutengel",
     "album": "Seelenschmerz (25th Anniversary Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/29cb9a50a55dc61c79227e55a96fc3b2/500x500-000000-80-0-0.jpg",
-    "rank": 211950,
+    "rank": 245346,
     "year": 2001
   },
   {
@@ -2217,7 +2317,7 @@
     "artist": "Eyes Of The Nightmare Jungle",
     "album": "Fate",
     "cover": "https://cdn-images.dzcdn.net/images/cover/695133f53ccbf555cc30a6cdc4f5fa2d/500x500-000000-80-0-0.jpg",
-    "rank": 188548,
+    "rank": 154672,
     "year": 1989
   },
   {
@@ -2226,7 +2326,7 @@
     "artist": "Joy Division",
     "album": "The Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a27f24db62a35ed17ffac3e65c4dd10/500x500-000000-80-0-0.jpg",
-    "rank": 346484,
+    "rank": 379191,
     "year": 1979
   },
   {
@@ -2298,7 +2398,7 @@
     "artist": "Les Rita Mitsouko",
     "album": "Marc & Robert",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5ab1575899c68a3e6cc8bdd99a4be463/500x500-000000-80-0-0.jpg",
-    "rank": 558263,
+    "rank": 598161,
     "year": 1988
   },
   {
@@ -2326,7 +2426,7 @@
     "album": "Scream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/65cb7e82a3d79f1280454965d7bc58f8/500x500-000000-80-0-0.jpg",
     "rank": 714015,
-    "year": 1983
+    "year": 1984
   },
   {
     "id": 92871828,
@@ -2343,7 +2443,7 @@
     "artist": "Alphaville",
     "album": "Forever Young",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3cba7135b09c8e54f36a85ab857c5dff/500x500-000000-80-0-0.jpg",
-    "rank": 672739,
+    "rank": 637106,
     "year": 1984,
     "gold": true
   },
@@ -2362,8 +2462,18 @@
     "artist": "Lebanon Hanover",
     "album": "Tomb for Two",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b9b5eb1040987b4f4b9687ab8cdff3d6/500x500-000000-80-0-0.jpg",
-    "rank": 284472,
+    "rank": 239399,
     "year": 2013
+  },
+  {
+    "id": 68513960,
+    "title": "Strangelove",
+    "artist": "Depeche Mode",
+    "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
+    "rank": 675015,
+    "year": 1987,
+    "gold": true
   },
   {
     "id": 2124799897,
@@ -2371,8 +2481,17 @@
     "artist": "Pere Ubu",
     "album": "The Hearpen Singles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/abbe5b0979a6d8fb179ffd6487044569/500x500-000000-80-0-0.jpg",
-    "rank": 233087,
+    "rank": 264368,
     "year": 1976
+  },
+  {
+    "id": 1441425662,
+    "title": "Stripped",
+    "artist": "Depeche Mode",
+    "album": "Black Celebration (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac00f6338d900524c14fce148b70675b/500x500-000000-80-0-0.jpg",
+    "rank": 576811,
+    "year": 1986
   },
   {
     "id": 3129547,
@@ -2409,7 +2528,7 @@
     "album": "The Best Of 1980 - 1990",
     "cover": "https://cdn-images.dzcdn.net/images/cover/76c4322b0ea4ab5ed1e3a9f7d3208e28/500x500-000000-80-0-0.jpg",
     "rank": 669937,
-    "year": 1987
+    "year": 1983
   },
   {
     "id": 1243190052,
@@ -2417,7 +2536,7 @@
     "artist": "Haunt Me",
     "album": "Surrender to the Night",
     "cover": "https://cdn-images.dzcdn.net/images/cover/98e1a116ba7178ba0f11168a84560b28/500x500-000000-80-0-0.jpg",
-    "rank": 65972,
+    "rank": 131012,
     "year": 2021
   },
   {
@@ -2445,7 +2564,7 @@
     "album": "Hunting High and Low",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/500x500-000000-80-0-0.jpg",
     "rank": 988080,
-    "year": 1984
+    "year": 1985
   },
   {
     "id": 97095428,
@@ -2462,7 +2581,7 @@
     "artist": "The Romantics",
     "album": "Their Very Best (Rerecorded Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d4c7524cf27aeaa88eb321a7a6b48d7/500x500-000000-80-0-0.jpg",
-    "rank": 529190,
+    "rank": 561282,
     "year": 1983
   },
   {
@@ -2481,7 +2600,7 @@
     "album": "Tarzan Boy: The World Of Baltimora",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c572fb177857dee35a6810026759b24f/500x500-000000-80-0-0.jpg",
     "rank": 683437,
-    "year": 1984
+    "year": 1985
   },
   {
     "id": 3153782,
@@ -2502,12 +2621,21 @@
     "year": 1992
   },
   {
+    "id": 1069047692,
+    "title": "Temptation",
+    "artist": "New Order",
+    "album": "Substance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32c6f0d26778b4eddb5d6a6ba5436ef2/500x500-000000-80-0-0.jpg",
+    "rank": 589195,
+    "year": 1982
+  },
+  {
     "id": 949204,
     "title": "That's When I Reach for My Revolver",
     "artist": "Mission Of Burma",
     "album": "Signals, Calls and Marches",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d54f33b6fd0325f7568a6b33669df96/500x500-000000-80-0-0.jpg",
-    "rank": 314079,
+    "rank": 303527,
     "year": 1981
   },
   {
@@ -2516,7 +2644,7 @@
     "artist": "The Feelies",
     "album": "Crazy Rhythms",
     "cover": "https://cdn-images.dzcdn.net/images/cover/14863d3f5ab43871a35a249b2599503a/500x500-000000-80-0-0.jpg",
-    "rank": 273290,
+    "rank": 321239,
     "year": 1980
   },
   {
@@ -2525,7 +2653,7 @@
     "artist": "The Essence",
     "album": "Dancing In The Rain(Best Of...)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/11a9514821130c31c8ebe3af63d0c956/500x500-000000-80-0-0.jpg",
-    "rank": 250624,
+    "rank": 208118,
     "year": 1985
   },
   {
@@ -2534,7 +2662,7 @@
     "artist": "The Cure",
     "album": "Pornography (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5859f1bd5a6ad93ee48bcbf810b71d4/500x500-000000-80-0-0.jpg",
-    "rank": 266652,
+    "rank": 330353,
     "year": 1982
   },
   {
@@ -2552,7 +2680,7 @@
     "artist": "Camouflage",
     "album": "Best Of - We Stroke The Flames",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5e2dce6e96ae01ea0e1fffc174db5b9c/500x500-000000-80-0-0.jpg",
-    "rank": 259044,
+    "rank": 303329,
     "year": 1987,
     "gold": true
   },
@@ -2572,7 +2700,7 @@
     "album": "Ocean Rain (Expanded; 2007 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb36f786b4d37dccf0b4a6bed971a645/500x500-000000-80-0-0.jpg",
     "rank": 574926,
-    "year": 1983
+    "year": 1984
   },
   {
     "id": 1130751332,
@@ -2607,7 +2735,7 @@
     "artist": "ABC",
     "album": "The Look Of Love - The Very Best Of ABC",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3d2f98b343bdcdc8229a636066759ac7/500x500-000000-80-0-0.jpg",
-    "rank": 530233,
+    "rank": 569735,
     "year": 1982
   },
   {
@@ -2625,7 +2753,7 @@
     "artist": "The Buggles",
     "album": "The Age Of Plastic",
     "cover": "https://cdn-images.dzcdn.net/images/cover/439a6dac5585b1d5adfa7af05ae5f205/500x500-000000-80-0-0.jpg",
-    "rank": 382613,
+    "rank": 348640,
     "year": 1999
   },
   {
@@ -2636,6 +2764,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/500x500-000000-80-0-0.jpg",
     "rank": 653579,
     "year": 1983
+  },
+  {
+    "id": 5093617,
+    "title": "There Is a Light That Never Goes Out",
+    "artist": "The Smiths",
+    "album": "The Sound of the Smiths (Deluxe; 2008 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/500x500-000000-80-0-0.jpg",
+    "rank": 825338,
+    "year": 1986
   },
   {
     "id": 1174772,
@@ -2652,7 +2789,7 @@
     "artist": "Forever Grey",
     "album": "Alabaster Chamber",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1fe86be7642b5210e1d2bad67a634f0e/500x500-000000-80-0-0.jpg",
-    "rank": 307697,
+    "rank": 342681,
     "year": 2016
   },
   {
@@ -2670,7 +2807,7 @@
     "artist": "Depeche Mode",
     "album": "A Broken Frame (Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9aa71b1f30d5aef3ff16771999167edd/500x500-000000-80-0-0.jpg",
-    "rank": 410691,
+    "rank": 378426,
     "year": 1982
   },
   {
@@ -2688,7 +2825,7 @@
     "artist": "The Cure",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21d780d99cbe7eb5e1d8b5d31fce28c8/500x500-000000-80-0-0.jpg",
-    "rank": 587484,
+    "rank": 550403,
     "year": 1984
   },
   {
@@ -2716,7 +2853,7 @@
     "album": "The Public Image Is Rotten (Songs From The Heart)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc5ce2f1b44bb3d2ed8a6382d129924a/500x500-000000-80-0-0.jpg",
     "rank": 507169,
-    "year": 2013
+    "year": 1983
   },
   {
     "id": 3614317,
@@ -2742,7 +2879,7 @@
     "artist": "Sparks",
     "album": "Mael Intuition: Best Of Sparks 1974-76",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e8344eeb3213e063f846c41364d73def/500x500-000000-80-0-0.jpg",
-    "rank": 513220,
+    "rank": 564711,
     "year": 1974
   },
   {
@@ -2751,7 +2888,7 @@
     "artist": "Dead Can Dance",
     "album": "Dead Can Dance (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a2f0c864237fbf2a67b877319f1a866/500x500-000000-80-0-0.jpg",
-    "rank": 197190,
+    "rank": 217608,
     "year": 1984
   },
   {
@@ -2787,7 +2924,7 @@
     "artist": "Bush Tetras",
     "album": "New York Noise – Dance Music From The New York Underground 1978-82",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5e8c9576dfe709fb2a84f74e28c48a9c/500x500-000000-80-0-0.jpg",
-    "rank": 185888,
+    "rank": 148060,
     "year": 1980
   },
   {
@@ -2814,7 +2951,7 @@
     "artist": "The Clash",
     "album": "Hits Back",
     "cover": "https://cdn-images.dzcdn.net/images/cover/feca97420dd6f5679e7cae61d6d22438/500x500-000000-80-0-0.jpg",
-    "rank": 331711,
+    "rank": 279351,
     "year": 1979
   },
   {
@@ -2837,12 +2974,21 @@
     "year": 1983
   },
   {
+    "id": 1069047782,
+    "title": "True Faith",
+    "artist": "New Order",
+    "album": "Substance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32c6f0d26778b4eddb5d6a6ba5436ef2/500x500-000000-80-0-0.jpg",
+    "rank": 495456,
+    "year": 1987
+  },
+  {
     "id": 797446,
     "title": "Twenty Four Hours",
     "artist": "Joy Division",
     "album": "The Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a27f24db62a35ed17ffac3e65c4dd10/500x500-000000-80-0-0.jpg",
-    "rank": 398700,
+    "rank": 434760,
     "year": 1980
   },
   {
@@ -2851,7 +2997,7 @@
     "artist": "Corpus Delicti",
     "album": "Twilight",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2e78daaca50a150512f005df179e1f64/500x500-000000-80-0-0.jpg",
-    "rank": 253680,
+    "rank": 209381,
     "year": 1993
   },
   {
@@ -2860,7 +3006,7 @@
     "artist": "The Slits",
     "album": "Cut",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e33cd277d9bd76743a5fbdc904d1ab45/500x500-000000-80-0-0.jpg",
-    "rank": 342265,
+    "rank": 375412,
     "year": 1979
   },
   {
@@ -2906,7 +3052,7 @@
     "artist": "Kate Bush",
     "album": "Never for Ever",
     "cover": "https://cdn-images.dzcdn.net/images/cover/66af3ed33c26873c02793e7b4a201541/500x500-000000-80-0-0.jpg",
-    "rank": 309558,
+    "rank": 269472,
     "year": 1980
   },
   {
@@ -2916,7 +3062,7 @@
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3bdcbeeaa0df5998e003c25de3c271cc/500x500-000000-80-0-0.jpg",
     "rank": 778512,
-    "year": 1985
+    "year": 1986
   },
   {
     "id": 77942035,
@@ -2924,7 +3070,7 @@
     "artist": "The Normal",
     "album": "Warm Leatherette / T.V.O.D.",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2683264f975e69c250d51b7a61e1929/500x500-000000-80-0-0.jpg",
-    "rank": 291960,
+    "rank": 349851,
     "year": 1978
   },
   {
@@ -2933,7 +3079,7 @@
     "artist": "Cranes",
     "album": "Wings Of Joy (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/14eedada24ccb70355a4e34fd6019b2e/500x500-000000-80-0-0.jpg",
-    "rank": 232489,
+    "rank": 197290,
     "year": 1991
   },
   {
@@ -2960,8 +3106,8 @@
     "artist": "Pet Shop Boys",
     "album": "Please",
     "cover": "https://cdn-images.dzcdn.net/images/cover/393d2ce1ba348485b895213e226bd9da/500x500-000000-80-0-0.jpg",
-    "rank": 549130,
-    "year": 1984
+    "rank": 583458,
+    "year": 1985
   },
   {
     "id": 13776517,
@@ -2979,7 +3125,7 @@
     "artist": "Stegosaurus Rex",
     "album": "Undeniable",
     "cover": "https://cdn-images.dzcdn.net/images/cover/001ecb5873572b4a47b578d98e24ba6e/500x500-000000-80-0-0.jpg",
-    "rank": 202118,
+    "rank": 265431,
     "year": 2009
   },
   {
@@ -2988,7 +3134,7 @@
     "artist": "Soft Cell",
     "album": "The Very Best Of Soft Cell",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a809e8767a0cc557be1c894c5ed1c71e/500x500-000000-80-0-0.jpg",
-    "rank": 575414,
+    "rank": 542171,
     "year": 1981
   },
   {
@@ -2998,7 +3144,7 @@
     "album": "Billy Idol",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd56e697dda18672018f6f54207361e5/500x500-000000-80-0-0.jpg",
     "rank": 713464,
-    "year": 2008
+    "year": 1982
   },
   {
     "id": 72191377,
@@ -3034,7 +3180,7 @@
     "album": "Wonderful Life",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9dbec07d425020b13eb06b32503066ea/500x500-000000-80-0-0.jpg",
     "rank": 726863,
-    "year": 1986
+    "year": 1987
   },
   {
     "id": 50318951,
@@ -3042,7 +3188,7 @@
     "artist": "The Sound",
     "album": "Jeopardy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d2a4b649581121ad317b550ef5f579f/500x500-000000-80-0-0.jpg",
-    "rank": 228855,
+    "rank": 193241,
     "year": 1980
   },
   {
@@ -3051,7 +3197,7 @@
     "artist": "China Crisis",
     "album": "Working With Fire And Steel",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e478a125866b03769c7c64cc3449ab72/500x500-000000-80-0-0.jpg",
-    "rank": 326935,
+    "rank": 296112,
     "year": 1983
   },
   {

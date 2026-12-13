@@ -133,11 +133,36 @@ export const earliestMusicBrainzYear = (recordings: any[]): number | null => {
 };
 
 /** Earliest release year among iTunes results whose track name matches the title, or null. */
-export const earliestItunesYear = (results: any[], title: string): number | null => {
+/**
+ * Splits an artist credit into its single artists, normalized for comparison:
+ * "Muse feat. Ellie Goulding" → ["muse", "elliegoulding"], "The Cure" → ["cure"].
+ * Separators: feat./ft./featuring, &, and, with, x, vs., comma, slash, plus.
+ */
+export const artistParts = (artist: string): string[] =>
+  (artist || '')
+    .toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .split(/\s*(?:,|&|\+|\/|\bfeat\b\.?|\bft\b\.?|\bfeaturing\b|\band\b|\bwith\b|\bx\b|\bvs\b\.?)\s*/)
+    .map(p => p.trim().replace(/^the\s+/, '').replace(/[^a-z0-9]/g, ''))
+    .filter(Boolean);
+
+/** True if the two credits share at least one artist (whole names, not substrings). */
+export const artistsMatch = (a: string, b: string): boolean => {
+  const partsA = new Set(artistParts(a));
+  return artistParts(b).some(p => partsA.has(p));
+};
+
+/**
+ * Earliest iTunes release year among results with the same title — and, if an artist is
+ * given, the same artist (otherwise a same-titled song by someone else wins, e.g.
+ * Aimee Mann's "Patient Zero" from 2017 for Taylor Swift's from 2026).
+ */
+export const earliestItunesYear = (results: any[], title: string, artist?: string): number | null => {
   const targetNorm = cleanAndNormalizeTitle(cleanSongTitle(title));
   const years: number[] = [];
   (results || []).forEach((r: any) => {
     if (r.trackName && r.releaseDate) {
+      if (artist && !artistsMatch(artist, r.artistName || '')) return;
       if (cleanAndNormalizeTitle(cleanSongTitle(r.trackName)) === targetNorm) {
         const y = getYearFromString(r.releaseDate);
         if (y) years.push(parseInt(y, 10));

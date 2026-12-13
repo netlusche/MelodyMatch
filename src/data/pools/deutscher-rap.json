@@ -18,6 +18,15 @@
     "year": 2024
   },
   {
+    "id": 15382415,
+    "title": "1ste Liebe (feat. Joy Denalane)",
+    "artist": "Max Herre",
+    "album": "1ste Liebe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dfbce10735d87a3e05510c651e7d2572/500x500-000000-80-0-0.jpg",
+    "rank": 303261,
+    "year": 2004
+  },
+  {
     "id": 1053953022,
     "title": "2012",
     "artist": "Bausa",
@@ -41,7 +50,7 @@
     "artist": "Blumentopf",
     "album": "Kein Zufall",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bdfa62e879f9ed04ed301ec06cd70239/500x500-000000-80-0-0.jpg",
-    "rank": 258716,
+    "rank": 240931,
     "year": 1997
   },
   {
@@ -59,7 +68,7 @@
     "artist": "Pashanim",
     "album": "aç bleiben",
     "cover": "https://cdn-images.dzcdn.net/images/cover/68293936284fb10a8cbb4d7456f50688/500x500-000000-80-0-0.jpg",
-    "rank": 491452,
+    "rank": 455465,
     "year": 2024
   },
   {
@@ -104,7 +113,7 @@
     "artist": "Kool Savas",
     "album": "The Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/48ab1af44aa99128cbedd52b5b9f7f1e/500x500-000000-80-0-0.jpg",
-    "rank": 392258,
+    "rank": 435523,
     "year": 2005
   },
   {
@@ -113,7 +122,7 @@
     "artist": "SSIO",
     "album": "Alles oder Nix",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb859ae58e912a2523aeccc2d35ca3a6/500x500-000000-80-0-0.jpg",
-    "rank": 462439,
+    "rank": 495285,
     "year": 2008
   },
   {
@@ -135,12 +144,21 @@
     "year": 2024
   },
   {
+    "id": 15198785,
+    "title": "Anfang Vom Ende",
+    "artist": "Blumentopf",
+    "album": "Kein Zufall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bdfa62e879f9ed04ed301ec06cd70239/500x500-000000-80-0-0.jpg",
+    "rank": 118490,
+    "year": 1997
+  },
+  {
     "id": 15280430,
     "title": "A-N-N-A Radio Version 96",
     "artist": "Freundeskreis",
     "album": "A-N-N-A",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2a8e68b2ad321934a17a969665421a33/500x500-000000-80-0-0.jpg",
-    "rank": 199035,
+    "rank": 161685,
     "year": 2009
   },
   {
@@ -149,8 +167,17 @@
     "artist": "Deichkind",
     "album": "Arbeit nervt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/702956bc83c48e71e2043977711fb547/500x500-000000-80-0-0.jpg",
-    "rank": 352270,
+    "rank": 394112,
     "year": 2008
+  },
+  {
+    "id": 7393886,
+    "title": "ASD Comeback",
+    "artist": "Afrob",
+    "album": "Bis aufs Blut O.S.T.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e9b93c7a3235be19dfd90125bb0161cd/500x500-000000-80-0-0.jpg",
+    "rank": 83447,
+    "year": 2009
   },
   {
     "id": 4361410981,
@@ -158,7 +185,7 @@
     "artist": "Samra",
     "album": "ASSALAMUALEIKUM",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f561e9d8701793203ae3512fef71eb5/500x500-000000-80-0-0.jpg",
-    "rank": 610709,
+    "rank": 573738,
     "year": 2026
   },
   {
@@ -185,7 +212,7 @@
     "artist": "Levin Liam",
     "album": "gesicht verlieren",
     "cover": "https://cdn-images.dzcdn.net/images/cover/283fcacdea49e5ebc58a2aa9b0aa5546/500x500-000000-80-0-0.jpg",
-    "rank": 349916,
+    "rank": 360031,
     "year": 2024
   },
   {
@@ -194,7 +221,7 @@
     "artist": "Sosa La M",
     "album": "Rookie de l'année",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d0f2d3b990354dad5298f8c83789fa8/500x500-000000-80-0-0.jpg",
-    "rank": 562945,
+    "rank": 525571,
     "year": 2025
   },
   {
@@ -250,6 +277,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cd98427146d95a731da6b5a951737ef6/500x500-000000-80-0-0.jpg",
     "rank": 429174,
     "year": 2021
+  },
+  {
+    "id": 740405112,
+    "title": "Bei Sonnenuntergang",
+    "artist": "Kollegah",
+    "album": "Boss der Bosse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3e179e0c3efc53c0c41312f25ffd6b4a/500x500-000000-80-0-0.jpg",
+    "rank": 141311,
+    "year": 2006
   },
   {
     "id": 607504642,
@@ -311,7 +347,7 @@
     "artist": "RAF Camora",
     "album": "Blaues Licht",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a5c6dd795c688953e972e815474997b3/500x500-000000-80-0-0.jpg",
-    "rank": 566077,
+    "rank": 568801,
     "year": 2021
   },
   {
@@ -329,7 +365,7 @@
     "artist": "CRO",
     "album": "trip",
     "cover": "https://cdn-images.dzcdn.net/images/cover/56c73235e57b476017d27b2a97384d1e/500x500-000000-80-0-0.jpg",
-    "rank": 437655,
+    "rank": 407140,
     "year": 2021
   },
   {
@@ -338,7 +374,7 @@
     "artist": "Juju",
     "album": "Bling Bling",
     "cover": "https://cdn-images.dzcdn.net/images/cover/666dde98352317cd113ede301d00f6d7/500x500-000000-80-0-0.jpg",
-    "rank": 350984,
+    "rank": 317894,
     "year": 2019
   },
   {
@@ -369,6 +405,15 @@
     "year": 2024
   },
   {
+    "id": 3461434,
+    "title": "Bonjour",
+    "artist": "Fischmob",
+    "album": "Power",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f13160e040cec9776170cc05fd1dcafd/500x500-000000-80-0-0.jpg",
+    "rank": 148236,
+    "year": 1998
+  },
+  {
     "id": 1785435767,
     "title": "Bonnie & clyde",
     "artist": "Loredana",
@@ -383,7 +428,7 @@
     "artist": "Apache 207",
     "album": "Breaking your heart",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3346824ec77d121eb4cb4b1b72400a53/500x500-000000-80-0-0.jpg",
-    "rank": 534236,
+    "rank": 567027,
     "year": 2023
   },
   {
@@ -455,8 +500,26 @@
     "artist": "Haftbefehl",
     "album": "Chabos wissen wer der Babo ist",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3b566a4aa5f6af12d53c631805a2378/500x500-000000-80-0-0.jpg",
-    "rank": 570659,
+    "rank": 601572,
     "year": 2013
+  },
+  {
+    "id": 801675,
+    "title": "Chartbreaker (Einmal Star und zurück)",
+    "artist": "Massive Töne",
+    "album": "Überfall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bd300e53fa5c28a53bb47f4d7a8fe8af/500x500-000000-80-0-0.jpg",
+    "rank": 266028,
+    "year": 1999
+  },
+  {
+    "id": 3461442,
+    "title": "Checkt Den Flavour",
+    "artist": "Fischmob",
+    "album": "Power",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f13160e040cec9776170cc05fd1dcafd/500x500-000000-80-0-0.jpg",
+    "rank": 150928,
+    "year": 2003
   },
   {
     "id": 672190002,
@@ -491,8 +554,35 @@
     "artist": "Massive Töne",
     "album": "MT3",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d27806e272aae51f503c53758b2e8870/500x500-000000-80-0-0.jpg",
-    "rank": 398085,
+    "rank": 435304,
     "year": 2002
+  },
+  {
+    "id": 17188756,
+    "title": "Das Gegenteil Von Gut Ist Gut Gemeint",
+    "artist": "Kinderzimmer Productions",
+    "album": "Im Auftrag ewiger Jugend und Glückseligkeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32acf071862564f30a3314c84ced7075/500x500-000000-80-0-0.jpg",
+    "rank": 202016,
+    "year": 1996
+  },
+  {
+    "id": 1084579,
+    "title": "Das ist OR! (feat. Ercandize, Amar Azul, Moe Mitchell & Caput)",
+    "artist": "Kool Savas",
+    "album": "Das ist OR!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cbff1568d52e8802ff6f9b80110e834d/500x500-000000-80-0-0.jpg",
+    "rank": 218699,
+    "year": 1988
+  },
+  {
+    "id": 488531252,
+    "title": "Dein Herz schlägt schneller",
+    "artist": "Fünf Sterne Deluxe",
+    "album": "Sillium",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8f03605428bb64bae82a7e34b9535bd/500x500-000000-80-0-0.jpg",
+    "rank": 348013,
+    "year": 1998
   },
   {
     "id": 3226806331,
@@ -502,6 +592,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6423abfbb9738d52cbb83db2042bbafa/500x500-000000-80-0-0.jpg",
     "rank": 458225,
     "year": 2025
+  },
+  {
+    "id": 380114211,
+    "title": "Der beste Tag meines Lebens (feat. Valezka)",
+    "artist": "Kool Savas",
+    "album": "Der beste Tag meines Lebens",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df94abaaf0d1b535d750e79841a9377f/500x500-000000-80-0-0.jpg",
+    "rank": 342286,
+    "year": 2002
   },
   {
     "id": 4300806,
@@ -520,6 +619,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/18b4ea096a8f11735ff0ea8477009694/500x500-000000-80-0-0.jpg",
     "rank": 528091,
     "year": 2005
+  },
+  {
+    "id": 487795642,
+    "title": "Die Leude",
+    "artist": "Fünf Sterne Deluxe",
+    "album": "Neo.now",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/78c8931ed599fb92047bdb3596e8405b/500x500-000000-80-0-0.jpg",
+    "rank": 322843,
+    "year": 2000
   },
   {
     "id": 2526306351,
@@ -558,6 +666,15 @@
     "year": 2025
   },
   {
+    "id": 551958,
+    "title": "Einfach Sein",
+    "artist": "Die Fantastischen Vier",
+    "album": "Einfach sein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc0d29dcd7123d6e21afbc2ede4e177c/500x500-000000-80-0-0.jpg",
+    "rank": 376825,
+    "year": 2007
+  },
+  {
     "id": 124636284,
     "title": "Ein schöner Tag",
     "artist": "Moses Pelham",
@@ -572,7 +689,7 @@
     "artist": "UFO361",
     "album": "Rich Rich",
     "cover": "https://cdn-images.dzcdn.net/images/cover/537853c2c6c2787461355f2e9370df1f/500x500-000000-80-0-0.jpg",
-    "rank": 435618,
+    "rank": 471252,
     "year": 2020
   },
   {
@@ -583,6 +700,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/37ceac2a8ede7b0dd8ae3275857a5fbc/500x500-000000-80-0-0.jpg",
     "rank": 550575,
     "year": 2015
+  },
+  {
+    "id": 580534,
+    "title": "Ernten was wir säen",
+    "artist": "Die Fantastischen Vier",
+    "album": "Ernten was wir säen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1753e58bf87bb6cd383d3c229e7ea7a/500x500-000000-80-0-0.jpg",
+    "rank": 383206,
+    "year": 2007
+  },
+  {
+    "id": 589920502,
+    "title": "Erste Liebe",
+    "artist": "Rapsoul",
+    "album": "Achterbahn",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/97fe35cd0fd3289e153ae9e2ab08e278/500x500-000000-80-0-0.jpg",
+    "rank": 280672,
+    "year": 2007
+  },
+  {
+    "id": 69185314,
+    "title": "Esperanto (feat. Deborah)",
+    "artist": "Freundeskreis",
+    "album": "Esperanto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2a43bd41f67d2078b8f73699b50c8fa/500x500-000000-80-0-0.jpg",
+    "rank": 355944,
+    "year": 1999
   },
   {
     "id": 2725124681,
@@ -608,7 +752,7 @@
     "artist": "Nura",
     "album": "Auf der Suche",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6b584361e67cb6929b3f3ef074434293/500x500-000000-80-0-0.jpg",
-    "rank": 450414,
+    "rank": 480866,
     "year": 2021
   },
   {
@@ -619,6 +763,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/00dfe6770298e939963bc2383361122c/500x500-000000-80-0-0.jpg",
     "rank": 391451,
     "year": 1998
+  },
+  {
+    "id": 15251450,
+    "title": "Öffne die Augen (feat. D-Flame) Original",
+    "artist": "Afrob",
+    "album": "Made In Germany",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e2982a9e8608637b404bd3175f29c94e/500x500-000000-80-0-0.jpg",
+    "rank": 147248,
+    "year": 2001
   },
   {
     "id": 121488468,
@@ -639,6 +792,15 @@
     "year": 2018
   },
   {
+    "id": 983137112,
+    "title": "Fremd im eigenen Land",
+    "artist": "Advanced Chemistry",
+    "album": "Fremd im eigenen Land",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e2a69e22cbefd1daf947cf2ff2414ed2/500x500-000000-80-0-0.jpg",
+    "rank": 217077,
+    "year": 1992
+  },
+  {
     "id": 2294072085,
     "title": "Friesenjung",
     "artist": "Ski Aggu",
@@ -653,7 +815,7 @@
     "artist": "Xatar",
     "album": "Nr. 415 (Premium Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0ddd88d2a2790b548d7120b9960b6e69/500x500-000000-80-0-0.jpg",
-    "rank": 206636,
+    "rank": 201662,
     "year": 2012
   },
   {
@@ -664,6 +826,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0e395381e52a917db5acd88deadd6651/500x500-000000-80-0-0.jpg",
     "rank": 414937,
     "year": 2020
+  },
+  {
+    "id": 2285352,
+    "title": "Fäule",
+    "artist": "Beginner",
+    "album": "Fäule",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a63acea61951b6d56ee784b08a7b7282/500x500-000000-80-0-0.jpg",
+    "rank": 237532,
+    "year": 2003
+  },
+  {
+    "id": 92597620,
+    "title": "Ganxtaville, Pt. 2",
+    "artist": "DJ Tomekk",
+    "album": "Beat of Life, Vol. 1",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/269bfcf26ab17e4f4c1d5413ef083f40/500x500-000000-80-0-0.jpg",
+    "rank": 198398,
+    "year": 2002
+  },
+  {
+    "id": 1143198,
+    "title": "Geld essen (Ausgestopfte Rapper)",
+    "artist": "K.I.Z",
+    "album": "Hahnenkampf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0aecd8574176d9ba25b9fba8e144644/500x500-000000-80-0-0.jpg",
+    "rank": 376870,
+    "year": 2007
   },
   {
     "id": 730097272,
@@ -684,6 +873,15 @@
     "year": 2025
   },
   {
+    "id": 1418816442,
+    "title": "Gib alles",
+    "artist": "Cora E.",
+    "album": "CORAGE",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbbed450629d8fd2b52cf5d72316690f/500x500-000000-80-0-0.jpg",
+    "rank": 144941,
+    "year": 1998
+  },
+  {
     "id": 630800252,
     "title": "Gib Ihm",
     "artist": "Shirin David",
@@ -691,6 +889,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d19aa74feaae0291fc455fda2f4763e/500x500-000000-80-0-0.jpg",
     "rank": 459309,
     "year": 2019
+  },
+  {
+    "id": 2021809527,
+    "title": "Glatteis",
+    "artist": "Nina Chuba",
+    "album": "Fieber / Glatteis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/077676847aaf29f89a6fb1771e27305f/500x500-000000-80-0-0.jpg",
+    "rank": 580195,
+    "year": 2022
   },
   {
     "id": 4389571971,
@@ -707,7 +914,7 @@
     "artist": "Dorian",
     "album": "Gold & Eis",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5e5a96700169ab81f26ecb5187cbf9dd/500x500-000000-80-0-0.jpg",
-    "rank": 500559,
+    "rank": 456013,
     "year": 2025
   },
   {
@@ -729,6 +936,15 @@
     "year": 2017
   },
   {
+    "id": 730268372,
+    "title": "Grüne Brille",
+    "artist": "Dynamite Deluxe",
+    "album": "Deluxe Soundsystem",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/93dfb258f91ad770dcd29a0d4fd03b94/500x500-000000-80-0-0.jpg",
+    "rank": 305504,
+    "year": 2000
+  },
+  {
     "id": 3138211741,
     "title": "G.Ö.T.",
     "artist": "Summer Cem",
@@ -747,6 +963,15 @@
     "year": 2024
   },
   {
+    "id": 132193536,
+    "title": "Gustav Gans",
+    "artist": "Beginner",
+    "album": "Blast Action Heroes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b08371e86886c968fdc4516454af03e3/500x500-000000-80-0-0.jpg",
+    "rank": 345774,
+    "year": 2003
+  },
+  {
     "id": 3397283941,
     "title": "GWHF",
     "artist": "Apache 207",
@@ -754,6 +979,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d98524d35baff329bdb45b1a2d53332d/500x500-000000-80-0-0.jpg",
     "rank": 374041,
     "year": 2025
+  },
+  {
+    "id": 7332551,
+    "title": "Halbstark",
+    "artist": "K.I.Z",
+    "album": "Sexismus Gegen Rechts (Digital Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/102f44e4a708118a4db7b5b0dc3c3b24/500x500-000000-80-0-0.jpg",
+    "rank": 337411,
+    "year": 2009
+  },
+  {
+    "id": 124636448,
+    "title": "Hartreim Saga",
+    "artist": "Moses Pelham",
+    "album": "Geteiltes Leid I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73036f2054bd70c38d06daca58aeab80/500x500-000000-80-0-0.jpg",
+    "rank": 206168,
+    "year": 1998
   },
   {
     "id": 3086075631,
@@ -770,7 +1013,7 @@
     "artist": "Sido",
     "album": "Hey Du",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0af2f302e96722e1e5d1248d58249ef1/500x500-000000-80-0-0.jpg",
-    "rank": 367069,
+    "rank": 367351,
     "year": 2009
   },
   {
@@ -779,7 +1022,7 @@
     "artist": "Rödelheim Hartreim Projekt",
     "album": "Zurück nach Rödelheim (3p Master Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab677c5a938b686a450d4725b04f9306/500x500-000000-80-0-0.jpg",
-    "rank": 225273,
+    "rank": 305998,
     "year": 1996
   },
   {
@@ -788,7 +1031,7 @@
     "artist": "Juju",
     "album": "Bling Bling",
     "cover": "https://cdn-images.dzcdn.net/images/cover/666dde98352317cd113ede301d00f6d7/500x500-000000-80-0-0.jpg",
-    "rank": 394905,
+    "rank": 428326,
     "year": 2019
   },
   {
@@ -810,12 +1053,21 @@
     "year": 2026
   },
   {
+    "id": 1418816382,
+    "title": "Hip-Hop gibt mir 'n Titel",
+    "artist": "Cora E.",
+    "album": "CORAGE",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbbed450629d8fd2b52cf5d72316690f/500x500-000000-80-0-0.jpg",
+    "rank": 97387,
+    "year": 1998
+  },
+  {
     "id": 12088934,
     "title": "Hip-Hop und Rap",
     "artist": "Der Tobi",
     "album": "Bomb Worldwide (Revised)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/16d334a9eea32724020ec7e35685bc2b/500x500-000000-80-0-0.jpg",
-    "rank": 200019,
+    "rank": 212595,
     "year": 1995
   },
   {
@@ -824,8 +1076,26 @@
     "artist": "LACAZETTE",
     "album": "H&K",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba62e130f2a31a765eed6ef6dbf8959f/500x500-000000-80-0-0.jpg",
-    "rank": 474807,
+    "rank": 508121,
     "year": 2024
+  },
+  {
+    "id": 801651,
+    "title": "Hände hoch",
+    "artist": "Massive Töne",
+    "album": "Überfall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bd300e53fa5c28a53bb47f4d7a8fe8af/500x500-000000-80-0-0.jpg",
+    "rank": 150033,
+    "year": 1998
+  },
+  {
+    "id": 955099,
+    "title": "Hoffnung Stirbt Zuletzt",
+    "artist": "Bushido",
+    "album": "Das Beste",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/473cffd2428d3963714cbe70ed6e214d/500x500-000000-80-0-0.jpg",
+    "rank": 109450,
+    "year": 2004
   },
   {
     "id": 102597866,
@@ -842,7 +1112,7 @@
     "artist": "Eko Fresh",
     "album": "Ich bin jung und brauche das Geld",
     "cover": "https://cdn-images.dzcdn.net/images/cover/34d8c44c5566c78598bb2fa7ad3a4df7/500x500-000000-80-0-0.jpg",
-    "rank": 281512,
+    "rank": 293929,
     "year": 2003
   },
   {
@@ -851,7 +1121,7 @@
     "artist": "Dardan",
     "album": "Ich bring dir keine Blumen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/538c7a1983b0bc5ca0889584c2cc30fe/500x500-000000-80-0-0.jpg",
-    "rank": 429970,
+    "rank": 473924,
     "year": 2024
   },
   {
@@ -871,6 +1141,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5356536842027cc15204752c93eec084/500x500-000000-80-0-0.jpg",
     "rank": 555744,
     "year": 2014
+  },
+  {
+    "id": 70267012,
+    "title": "Im Ascheregen",
+    "artist": "Casper",
+    "album": "Hinterland",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff1dca7e97bb804a8a29652a72f299ef/500x500-000000-80-0-0.jpg",
+    "rank": 434975,
+    "year": 2013
+  },
+  {
+    "id": 64980503,
+    "title": "Im Zeichen des Freaks",
+    "artist": "Ferris MC",
+    "album": "Asimetrie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad9240cae261e1a822751378377a8dec/500x500-000000-80-0-0.jpg",
+    "rank": 178749,
+    "year": 1999
   },
   {
     "id": 3098061041,
@@ -914,7 +1202,7 @@
     "artist": "Sido",
     "album": "ISSA",
     "cover": "https://cdn-images.dzcdn.net/images/cover/318fe0882f23f7f15a26d4e14923da94/500x500-000000-80-0-0.jpg",
-    "rank": 763288,
+    "rank": 732098,
     "year": 2026
   },
   {
@@ -925,6 +1213,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5a3de298f458647cdc31c9a8e2b9de4b/500x500-000000-80-0-0.jpg",
     "rank": 297887,
     "year": 1999
+  },
+  {
+    "id": 3461436,
+    "title": "Johnny",
+    "artist": "Fischmob",
+    "album": "Power",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f13160e040cec9776170cc05fd1dcafd/500x500-000000-80-0-0.jpg",
+    "rank": 117201,
+    "year": 1998
   },
   {
     "id": 3426694681,
@@ -972,6 +1269,15 @@
     "year": 2020
   },
   {
+    "id": 2344531095,
+    "title": "Kids (2 Finger an den Kopf)",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft II (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f3aa6965e290fe828e8d802f1cb5fbce/500x500-000000-80-0-0.jpg",
+    "rank": 492000,
+    "year": 2013
+  },
+  {
     "id": 4014051331,
     "title": "KILLY MANJARO",
     "artist": "Summer Cem",
@@ -979,6 +1285,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d4ed574d122762cde979b966a0dc457/500x500-000000-80-0-0.jpg",
     "rank": 501499,
     "year": 2026
+  },
+  {
+    "id": 61169415,
+    "title": "Kimnotyze",
+    "artist": "DJ Tomekk",
+    "album": "Kimnotyze",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91f5ab043ac082166f5dbfd8eb5351fa/500x500-000000-80-0-0.jpg",
+    "rank": 388048,
+    "year": 2002
   },
   {
     "id": 740404642,
@@ -995,8 +1310,35 @@
     "artist": "Jan Delay",
     "album": "Mercedes Dance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b43ea3ba3a6f77f5a04d21695e65d450/500x500-000000-80-0-0.jpg",
-    "rank": 364736,
+    "rank": 396221,
     "year": 2006
+  },
+  {
+    "id": 15400485,
+    "title": "König von Deutschland (feat. Kool Savas & Valezka) Remix",
+    "artist": "Eko Fresh",
+    "album": "König von Deutschland",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52e29af75bc2ebd369b57f20a9ea6a6c/500x500-000000-80-0-0.jpg",
+    "rank": 160004,
+    "year": 2003
+  },
+  {
+    "id": 974866412,
+    "title": "Kopf hoch",
+    "artist": "Die Firma",
+    "album": "Das dritte Auge (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c17cac521e444bba8b82a04b3e3ef40f/500x500-000000-80-0-0.jpg",
+    "rank": 98412,
+    "year": 2002
+  },
+  {
+    "id": 740400832,
+    "title": "Kuck auf die Goldkette",
+    "artist": "Kollegah",
+    "album": "Zuhältertape (X-Mas Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d367aa5bbfbb38422f0f640bd9997635/500x500-000000-80-0-0.jpg",
+    "rank": 215499,
+    "year": 2005
   },
   {
     "id": 1754257057,
@@ -1004,7 +1346,7 @@
     "artist": "Loredana",
     "album": "Labyrinth",
     "cover": "https://cdn-images.dzcdn.net/images/cover/45857403a3450517c908fe42cd3b30f6/500x500-000000-80-0-0.jpg",
-    "rank": 300952,
+    "rank": 301643,
     "year": 2019
   },
   {
@@ -1013,8 +1355,17 @@
     "artist": "Rap La Rue",
     "album": "Lamine Yamal",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ff8a36e5f0b46ee3438da278f095c003/500x500-000000-80-0-0.jpg",
-    "rank": 385088,
+    "rank": 350537,
     "year": 2024
+  },
+  {
+    "id": 399689482,
+    "title": "Lang lebe der Tod (feat. Blixa Bargeld, Dagobert & Sizarr)",
+    "artist": "Casper",
+    "album": "Lang lebe der Tod",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2473713ea05d0f4b27c48f12c461545/500x500-000000-80-0-0.jpg",
+    "rank": 245501,
+    "year": 2017
   },
   {
     "id": 82120542,
@@ -1022,8 +1373,17 @@
     "artist": "Deichkind",
     "album": "Befehl von ganz unten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/306ed19a00714a3d43f29d12034c0358/500x500-000000-80-0-0.jpg",
-    "rank": 477312,
+    "rank": 507414,
     "year": 2012
+  },
+  {
+    "id": 1418816462,
+    "title": "Lügen ... ihr kriegt mich nie",
+    "artist": "Cora E.",
+    "album": "CORAGE",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbbed450629d8fd2b52cf5d72316690f/500x500-000000-80-0-0.jpg",
+    "rank": 105486,
+    "year": 1998
   },
   {
     "id": 2835324012,
@@ -1053,6 +1413,15 @@
     "year": 2023
   },
   {
+    "id": 15260048,
+    "title": "Liebe & Hass",
+    "artist": "Blumentopf",
+    "album": "eins A",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3674056ea6642f4b0902622a8b7fab56/500x500-000000-80-0-0.jpg",
+    "rank": 249152,
+    "year": 2001
+  },
+  {
     "id": 1417369122,
     "title": "Lieben wir",
     "artist": "Shirin David",
@@ -1062,6 +1431,24 @@
     "year": 2021
   },
   {
+    "id": 15760121,
+    "title": "Liebesbrief",
+    "artist": "Thomas D",
+    "album": "Liebesbrief",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01974289cb4a0d61f13ab196050f3d81/500x500-000000-80-0-0.jpg",
+    "rank": 348338,
+    "year": 1999
+  },
+  {
+    "id": 2176668,
+    "title": "Liebes Lied",
+    "artist": "Beginner",
+    "album": "Bambule",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/00dfe6770298e939963bc2383361122c/500x500-000000-80-0-0.jpg",
+    "rank": 382654,
+    "year": 1998
+  },
+  {
     "id": 740402072,
     "title": "Lieb's oder lass es",
     "artist": "Genetikk",
@@ -1069,6 +1456,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d7b836a23373ead5c3a49b08656cec0e/500x500-000000-80-0-0.jpg",
     "rank": 476120,
     "year": 2013
+  },
+  {
+    "id": 3782857202,
+    "title": "Lila Wolken",
+    "artist": "Marteria",
+    "album": "Lila Wolken",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/82af39e13cc30e98546235d91d92f34e/500x500-000000-80-0-0.jpg",
+    "rank": 614961,
+    "year": 2012
   },
   {
     "id": 3389252871,
@@ -1094,7 +1490,7 @@
     "artist": "Jamule",
     "album": "LOVEBOMB",
     "cover": "https://cdn-images.dzcdn.net/images/cover/505c8e3a1f209e129f83d6f8fd6a916f/500x500-000000-80-0-0.jpg",
-    "rank": 405430,
+    "rank": 356520,
     "year": 2024
   },
   {
@@ -1134,6 +1530,24 @@
     "year": 2018
   },
   {
+    "id": 124664272,
+    "title": "Mamaplazda",
+    "artist": "Rödelheim Hartreim Projekt",
+    "album": "Direkt aus Rödelheim",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86e6f031b5a855b89c79788b9eda6b91/500x500-000000-80-0-0.jpg",
+    "rank": 186230,
+    "year": 1994
+  },
+  {
+    "id": 2077798437,
+    "title": "Mangos mit Chili",
+    "artist": "Nina Chuba",
+    "album": "Mangos mit Chili",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/298dd6a92db050f19c7a80b89ebe6344/500x500-000000-80-0-0.jpg",
+    "rank": 514787,
+    "year": 2022
+  },
+  {
     "id": 3242754611,
     "title": "Many Men",
     "artist": "Mucco",
@@ -1161,12 +1575,21 @@
     "year": 2018
   },
   {
+    "id": 12601517,
+    "title": "Michael X",
+    "artist": "Casper",
+    "album": "XOXO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e44f183695ce135f87ebcf8d8db0248/500x500-000000-80-0-0.jpg",
+    "rank": 372534,
+    "year": 2011
+  },
+  {
     "id": 69185323,
     "title": "Mit Dir",
     "artist": "Freundeskreis",
     "album": "Esperanto",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2a43bd41f67d2078b8f73699b50c8fa/500x500-000000-80-0-0.jpg",
-    "rank": 428192,
+    "rank": 441221,
     "year": 1999
   },
   {
@@ -1177,6 +1600,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/44b4e1e4f0b321a4fb8b14ca53558957/500x500-000000-80-0-0.jpg",
     "rank": 295130,
     "year": 2019
+  },
+  {
+    "id": 740409582,
+    "title": "Mittelfinger hoch Remastered",
+    "artist": "Kollegah",
+    "album": "Legacy - Best Of (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8dd7b345d38c2b5d2f909495348c0c17/500x500-000000-80-0-0.jpg",
+    "rank": 357605,
+    "year": 2017
+  },
+  {
+    "id": 64980513,
+    "title": "Mittelklasse / Oberklasse",
+    "artist": "Ferris MC",
+    "album": "Asimetrie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad9240cae261e1a822751378377a8dec/500x500-000000-80-0-0.jpg",
+    "rank": 146568,
+    "year": 1999
   },
   {
     "id": 3088590921,
@@ -1220,7 +1661,7 @@
     "artist": "ZAH1DE",
     "album": "Mona Lisa Motion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/184301719c63f2bf859cbb34ab78cba9/500x500-000000-80-0-0.jpg",
-    "rank": 491957,
+    "rank": 525422,
     "year": 2025
   },
   {
@@ -1256,7 +1697,7 @@
     "artist": "Miksu / Macloud",
     "album": "Nachts wach (Remix EP)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f30c0c3d3acdf956ca9a5f671063770/500x500-000000-80-0-0.jpg",
-    "rank": 273616,
+    "rank": 307796,
     "year": 2022
   },
   {
@@ -1283,7 +1724,7 @@
     "artist": "Fero47",
     "album": "NENENE",
     "cover": "https://cdn-images.dzcdn.net/images/cover/028bc58c3e2b618be18dc0e4e0076418/500x500-000000-80-0-0.jpg",
-    "rank": 340358,
+    "rank": 340967,
     "year": 2019
   },
   {
@@ -1301,8 +1742,17 @@
     "artist": "Capital Bra",
     "album": "Berlin lebt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/efd5d34e606078c014679c0dc2a3287c/500x500-000000-80-0-0.jpg",
-    "rank": 587476,
+    "rank": 618377,
     "year": 2018
+  },
+  {
+    "id": 2176676,
+    "title": "Nicht allein",
+    "artist": "Beginner",
+    "album": "Bambule",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/00dfe6770298e939963bc2383361122c/500x500-000000-80-0-0.jpg",
+    "rank": 182245,
+    "year": 1998
   },
   {
     "id": 3927061001,
@@ -1319,7 +1769,7 @@
     "artist": "Sosa La M",
     "album": "1789",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe3f358114df52c24b9ef9aaa788dabd/500x500-000000-80-0-0.jpg",
-    "rank": 502388,
+    "rank": 470442,
     "year": 2025
   },
   {
@@ -1337,7 +1787,7 @@
     "artist": "Capital Bra",
     "album": "Nummer 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2585ff1cb26eae3f67fc50c5180f7cc2/500x500-000000-80-0-0.jpg",
-    "rank": 361973,
+    "rank": 323991,
     "year": 2019
   },
   {
@@ -1373,7 +1823,7 @@
     "artist": "MERO",
     "album": "Ohne dich",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1bf70f13fedaaa4ba6ecaca29130f56/500x500-000000-80-0-0.jpg",
-    "rank": 304737,
+    "rank": 249486,
     "year": 2020
   },
   {
@@ -1395,12 +1845,21 @@
     "year": 2016
   },
   {
+    "id": 2344531435,
+    "title": "OMG!",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/760953802d73571d1233c3612e9ed90b/500x500-000000-80-0-0.jpg",
+    "rank": 431918,
+    "year": 2014
+  },
+  {
     "id": 836374772,
     "title": "One Night Stand",
     "artist": "Capital Bra",
     "album": "Berlin lebt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/efd5d34e606078c014679c0dc2a3287c/500x500-000000-80-0-0.jpg",
-    "rank": 412853,
+    "rank": 443036,
     "year": 2018
   },
   {
@@ -1409,7 +1868,7 @@
     "artist": "RAF Camora",
     "album": "ONLY ONE",
     "cover": "https://cdn-images.dzcdn.net/images/cover/64e342f78c7fd60175e183886829d0e5/500x500-000000-80-0-0.jpg",
-    "rank": 442358,
+    "rank": 476227,
     "year": 2026
   },
   {
@@ -1445,7 +1904,7 @@
     "artist": "Jazeek",
     "album": "PARFUM",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a1e20ad8e50e36898437388a40c752be/500x500-000000-80-0-0.jpg",
-    "rank": 483389,
+    "rank": 516191,
     "year": 2025
   },
   {
@@ -1481,7 +1940,7 @@
     "artist": "Pashanim",
     "album": "Prada Sport",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd7a4687c7a5f48fb514ff74eff17d19/500x500-000000-80-0-0.jpg",
-    "rank": 551756,
+    "rank": 587397,
     "year": 2026
   },
   {
@@ -1492,6 +1951,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/766bfee9747c662a16b8a9f02981e364/500x500-000000-80-0-0.jpg",
     "rank": 386278,
     "year": 2024
+  },
+  {
+    "id": 1163878,
+    "title": "Prison Break Anthem",
+    "artist": "Azad",
+    "album": "Prison Break Anthem (Ich glaub an Dich)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/294bc5f17caedf563fae2de9617e13af/500x500-000000-80-0-0.jpg",
+    "rank": 396754,
+    "year": 2007
   },
   {
     "id": 3255058861,
@@ -1512,12 +1980,30 @@
     "year": 2025
   },
   {
+    "id": 15165298,
+    "title": "Rabenschwarze Nacht",
+    "artist": "Too Strong",
+    "album": "Rabenschwarze Nacht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/96d0fbf3bc033185b4e5e55025e3e9a8/500x500-000000-80-0-0.jpg",
+    "rank": 117712,
+    "year": 1993
+  },
+  {
+    "id": 801642,
+    "title": "Rapgame (U.N.) [feat. Blahzay Blahzay]",
+    "artist": "Massive Töne",
+    "album": "Überfall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bd300e53fa5c28a53bb47f4d7a8fe8af/500x500-000000-80-0-0.jpg",
+    "rank": 182775,
+    "year": 1999
+  },
+  {
     "id": 2960622271,
     "title": "Rapstar",
     "artist": "Amo",
     "album": "Rapstar",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2ec4b3f1ee61d33421d0cf0ade7e58e/500x500-000000-80-0-0.jpg",
-    "rank": 476614,
+    "rank": 510561,
     "year": 2024
   },
   {
@@ -1526,7 +2012,7 @@
     "artist": "MERO",
     "album": "Renaissance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d241fedc26517b0d89ff114340b39e7b/500x500-000000-80-0-0.jpg",
-    "rank": 435280,
+    "rank": 375579,
     "year": 2024
   },
   {
@@ -1537,6 +2023,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c3059f7c43293a270aed322cf143c51/500x500-000000-80-0-0.jpg",
     "rank": 429583,
     "year": 2025
+  },
+  {
+    "id": 124664260,
+    "title": "Reime",
+    "artist": "Rödelheim Hartreim Projekt",
+    "album": "Direkt aus Rödelheim",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86e6f031b5a855b89c79788b9eda6b91/500x500-000000-80-0-0.jpg",
+    "rank": 197138,
+    "year": 1994
+  },
+  {
+    "id": 15199547,
+    "title": "Reimemonster (feat. Ferris MC) Album Version",
+    "artist": "Afrob",
+    "album": "Rolle mit Hip Hop",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2cd7adbc31fdf33a28d0d40650238698/500x500-000000-80-0-0.jpg",
+    "rank": 386532,
+    "year": 1999
+  },
+  {
+    "id": 15198765,
+    "title": "Rendezvous",
+    "artist": "Blumentopf",
+    "album": "Kein Zufall",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bdfa62e879f9ed04ed301ec06cd70239/500x500-000000-80-0-0.jpg",
+    "rank": 199865,
+    "year": 1997
   },
   {
     "id": 4045679461,
@@ -1562,7 +2075,7 @@
     "artist": "Kool Savas",
     "album": "Die John Bello Story, Vol. 3",
     "cover": "https://cdn-images.dzcdn.net/images/cover/976028d8f9cc3adb6f0071309cabf41a/500x500-000000-80-0-0.jpg",
-    "rank": 437927,
+    "rank": 469528,
     "year": 2010
   },
   {
@@ -1598,7 +2111,7 @@
     "artist": "Loredana",
     "album": "Rosenkrieg",
     "cover": "https://cdn-images.dzcdn.net/images/cover/58e560b05a8031462dc98c2f5314b71c/500x500-000000-80-0-0.jpg",
-    "rank": 266601,
+    "rank": 260575,
     "year": 2021
   },
   {
@@ -1665,6 +2178,15 @@
     "year": 1995
   },
   {
+    "id": 750592362,
+    "title": "Sneak Preview",
+    "artist": "ASD",
+    "album": "Wer hätte das gedacht? (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47d69dc01bcb01993c8eff6dbacc7dc9/500x500-000000-80-0-0.jpg",
+    "rank": 321918,
+    "year": 2003
+  },
+  {
     "id": 1408516272,
     "title": "Sommergewitter",
     "artist": "Pashanim",
@@ -1688,7 +2210,7 @@
     "artist": "Bushido",
     "album": "Von der Skyline zum Bordstein zurück",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc59119d54de1c5c7aa092a1ff22ded7/500x500-000000-80-0-0.jpg",
-    "rank": 349016,
+    "rank": 391270,
     "year": 2006
   },
   {
@@ -1724,7 +2246,7 @@
     "artist": "Celo & Abdi",
     "album": "So So Def",
     "cover": "https://cdn-images.dzcdn.net/images/cover/27ee251d04bc9e5cc3647f5823081bed/500x500-000000-80-0-0.jpg",
-    "rank": 419632,
+    "rank": 419045,
     "year": 2024
   },
   {
@@ -1737,13 +2259,31 @@
     "year": 2015
   },
   {
+    "id": 64973559,
+    "title": "Spieglein, Spieglein ...",
+    "artist": "Ferris MC",
+    "album": "Ferris MC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/935e146fec7da5ddf87a74f0d251fce8/500x500-000000-80-0-0.jpg",
+    "rank": 137266,
+    "year": 2016
+  },
+  {
     "id": 3433316071,
     "title": "Sport & Diät",
     "artist": "Shindy",
     "album": "Sport & Diät",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cb83b766705cc97edc8b840e0d212d95/500x500-000000-80-0-0.jpg",
-    "rank": 274004,
+    "rank": 323324,
     "year": 2025
+  },
+  {
+    "id": 488431292,
+    "title": "Spüre diesen Groove...",
+    "artist": "MC Rene",
+    "album": "Renevolution",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dbdb91264220c7d6059c4e95b192f608/500x500-000000-80-0-0.jpg",
+    "rank": 121532,
+    "year": 1995
   },
   {
     "id": 2892896281,
@@ -1753,6 +2293,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5c87750a9d945f0a504079455415b307/500x500-000000-80-0-0.jpg",
     "rank": 501984,
     "year": 2024
+  },
+  {
+    "id": 69185320,
+    "title": "Sternstunde (oder die Revolution der Bärte) (feat. Mighty Tolga)",
+    "artist": "Freundeskreis",
+    "album": "Esperanto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2a43bd41f67d2078b8f73699b50c8fa/500x500-000000-80-0-0.jpg",
+    "rank": 189364,
+    "year": 1999
   },
   {
     "id": 2395821035,
@@ -1782,6 +2331,15 @@
     "year": 2025
   },
   {
+    "id": 69185318,
+    "title": "Tabula Rasa Pt. II",
+    "artist": "Freundeskreis",
+    "album": "Esperanto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2a43bd41f67d2078b8f73699b50c8fa/500x500-000000-80-0-0.jpg",
+    "rank": 233195,
+    "year": 1999
+  },
+  {
     "id": 531941511,
     "title": "Tamam Tamam",
     "artist": "Summer Cem",
@@ -1789,6 +2347,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a28bc468b7bcdfb2cfd3bea73e8aadd/500x500-000000-80-0-0.jpg",
     "rank": 567601,
     "year": 2018
+  },
+  {
+    "id": 64980504,
+    "title": "Tanz mit mir",
+    "artist": "Ferris MC",
+    "album": "Asimetrie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad9240cae261e1a822751378377a8dec/500x500-000000-80-0-0.jpg",
+    "rank": 230347,
+    "year": 1999
   },
   {
     "id": 571902532,
@@ -1814,7 +2381,7 @@
     "artist": "Luciano",
     "album": "THUG LIFE",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2668f4334f04f3644bdf960120809908/500x500-000000-80-0-0.jpg",
-    "rank": 502314,
+    "rank": 532405,
     "year": 2026
   },
   {
@@ -1823,7 +2390,7 @@
     "artist": "Capital Bra",
     "album": "Tilidin",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c771055df562b28f8462a0866e4af04e/500x500-000000-80-0-0.jpg",
-    "rank": 517280,
+    "rank": 551006,
     "year": 2019
   },
   {
@@ -1841,8 +2408,26 @@
     "artist": "Massive Töne",
     "album": "MT3",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d27806e272aae51f503c53758b2e8870/500x500-000000-80-0-0.jpg",
-    "rank": 306066,
+    "rank": 317477,
     "year": 2002
+  },
+  {
+    "id": 1424253052,
+    "title": "Türlich, Türlich (Sicher, Dicker)",
+    "artist": "Das Bo",
+    "album": "Nur der Zorn zählt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be8d1669796b334823c632fa0d0cb7fd/500x500-000000-80-0-0.jpg",
+    "rank": 467608,
+    "year": 2000
+  },
+  {
+    "id": 6172251,
+    "title": "Troy",
+    "artist": "Die Fantastischen Vier",
+    "album": "Troy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088190eb0aaca55c8c7829aade11a7fb/500x500-000000-80-0-0.jpg",
+    "rank": 279534,
+    "year": 2004
   },
   {
     "id": 4285914842,
@@ -1913,7 +2498,7 @@
     "artist": "Die Orsons",
     "album": "What's Goes?",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d43d7c552925430965f4b9f983bcada6/500x500-000000-80-0-0.jpg",
-    "rank": 354067,
+    "rank": 320149,
     "year": 2015
   },
   {
@@ -1924,6 +2509,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0309e19a0a1f22c97d93277f24209cff/500x500-000000-80-0-0.jpg",
     "rank": 598326,
     "year": 2019
+  },
+  {
+    "id": 1761910167,
+    "title": "Verstrahlt",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42e4c34c2b3e784336ec44005614173f/500x500-000000-80-0-0.jpg",
+    "rank": 399588,
+    "year": 2010
   },
   {
     "id": 1019429032,
@@ -1971,12 +2565,21 @@
     "year": 2020
   },
   {
+    "id": 2344531535,
+    "title": "Welt Der Wunder",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/760953802d73571d1233c3612e9ed90b/500x500-000000-80-0-0.jpg",
+    "rank": 362190,
+    "year": 2014
+  },
+  {
     "id": 3228735431,
     "title": "WER MACHT PARA 3",
     "artist": "Eno",
     "album": "WER MACHT PARA 3",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8ad638395a5a62495f5f884f3f438664/500x500-000000-80-0-0.jpg",
-    "rank": 369321,
+    "rank": 337703,
     "year": 2025
   },
   {
@@ -1994,7 +2597,7 @@
     "artist": "Apache 207",
     "album": "Wieso tust Du dir das an?",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92c13668d496d75e00d1da41fe704c62/500x500-000000-80-0-0.jpg",
-    "rank": 466751,
+    "rank": 427358,
     "year": 2019
   },
   {
@@ -2012,7 +2615,7 @@
     "artist": "Kardo",
     "album": "WIR SIND NICHT (WIE DU)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7f05da1a739889920d02443646eee55/500x500-000000-80-0-0.jpg",
-    "rank": 355105,
+    "rank": 401055,
     "year": 2024
   },
   {
@@ -2057,7 +2660,7 @@
     "artist": "LACAZETTE",
     "album": "XXX",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c1ccb539554e5177c35e6492cb41e12d/500x500-000000-80-0-0.jpg",
-    "rank": 453645,
+    "rank": 422632,
     "year": 2026
   },
   {
@@ -2075,7 +2678,16 @@
     "artist": "Peter Fox",
     "album": "Zukunft Pink (feat. Inéz)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/236da1a7bd2290091e12dd9049b2a36a/500x500-000000-80-0-0.jpg",
-    "rank": 589886,
+    "rank": 621149,
     "year": 2022
+  },
+  {
+    "id": 72300624,
+    "title": "Zur Erinnerung",
+    "artist": "Ferris MC",
+    "album": "Zur Erinnerung",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a6250145a5db94aa53bddf849239aad/500x500-000000-80-0-0.jpg",
+    "rank": 355336,
+    "year": 2003
   }
 ]

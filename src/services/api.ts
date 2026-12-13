@@ -89,7 +89,7 @@ export const fetchTrackYear = async (trackId: number, title: string, artist: str
     const res = await fetchWithTimeout(mbUrl, {
       headers: {
         'Accept': 'application/json',
-        'User-Agent': 'MelodyMatch/1.0.0 ( frank@example.com )'
+        'User-Agent': 'MelodyMatch ( https://github.com/netlusche/MelodyMatch )'
       }
     }, 1500);
     if (res.ok) {
@@ -117,7 +117,7 @@ export const fetchTrackYear = async (trackId: number, title: string, artist: str
       const res = await fetchWithTimeout(src.url, {}, src.timeout);
       if (res.ok) {
         const data = await res.json();
-        const year = earliestItunesYear(data?.results, title);
+        const year = earliestItunesYear(data?.results, title, artist);
         if (year) {
           console.log(`Fetched original year via ${src.label} for "${query}":`, year);
           return year.toString();
@@ -129,18 +129,27 @@ export const fetchTrackYear = async (trackId: number, title: string, artist: str
   }
 
   // 3. Fallback: Deezer track details (might be a compilation year, but safe fallback)
-  try {
-    const data = await fetchDeezerJsonp(`https://api.deezer.com/track/${trackId}`);
-    const year = data?.release_date ? getYearFromString(data.release_date) : null;
-    if (year) {
-      console.log(`Fetched fallback year via Deezer for "${query}":`, year);
-      return year;
-    }
-  } catch (e) {
-    console.error("Deezer year fetch failed:", e);
+  const deezerYear = await fetchDeezerReleaseYear(trackId);
+  if (deezerYear) {
+    console.log(`Fetched fallback year via Deezer for "${query}":`, deezerYear);
+    return deezerYear;
   }
 
-  return new Date().getFullYear().toString(); // safe fallback
+  return new Date().getFullYear().toString(); // last resort
+};
+
+/**
+ * Release year from Deezer's track details (one quick JSONP call). Can be a compilation
+ * or remaster year, but is far closer than "this year" — used when the full lookup is too slow.
+ */
+export const fetchDeezerReleaseYear = async (trackId: number): Promise<string | null> => {
+  try {
+    const data = await fetchDeezerJsonp(`https://api.deezer.com/track/${trackId}`);
+    return data?.release_date ? getYearFromString(data.release_date) : null;
+  } catch (e) {
+    console.warn("Deezer year fetch failed:", e);
+    return null;
+  }
 };
 
 // ── Song pools ────────────────────────────────────────────────────────────────
@@ -237,7 +246,7 @@ const UNWEIGHTED_GENRES = ['für kenner'];
  * Popularity is relative to the genre: "easy" Goth still means well-known Goth.
  */
 const DIFFICULTY_SETTINGS: Record<Difficulty, { topShare: number; minTop: number; power: number; surprise: number }> = {
-  easy:   { topShare: 0.25, minTop: 100, power: 4, surprise: 0 },
+  easy:   { topShare: 0.25, minTop: 150, power: 4, surprise: 0 },
   medium: { topShare: 1,    minTop: 0,   power: 3, surprise: 0.1 },
   hard:   { topShare: 1,    minTop: 0,   power: 1, surprise: 0.3 },
 };
@@ -322,10 +331,13 @@ export const fetchSongs = async (count: number, genres: string[] = ['all'], diff
       return true;
     });
 
-    // A song in several selected genres counts for the genre selected first
-    // "Für Kenner" is about deep cuts — popularity must not decide there
+    // A song in several selected genres counts for the genre selected first —
+    // except "Für Kenner": it is about deep cuts, so shared songs always belong there
+    // (drawn at random, popularity must not decide), whatever order the genres were picked in
+    const dedupeOrder = [...perGenre].sort((a, b) => Number(b.unweighted) - Number(a.unweighted));
+    const deduped = new Map(dedupeOrder.map(g => [g, filterAndDeduplicate(g.songs)]));
     const groups = perGenre
-      .map(g => ({ songs: filterAndDeduplicate(g.songs), unweighted: g.unweighted }))
+      .map(g => ({ songs: deduped.get(g)!, unweighted: g.unweighted }))
       .filter(g => g.songs.length > 0);
     const total = groups.reduce((n, g) => n + g.songs.length, 0);
 

@@ -1,0 +1,199 @@
+# Einzelsongs — songs added to a genre although none of its playlists contains them.
+#
+# [genre]  starts a section (the genre id as in src/data/playlists.ts, e.g. 80s, new wave, goth, 2000+)
+# Then one song per line:  Interpret – Titel   (– or - between them; case, umlauts and punctuation don't matter)
+# Lines starting with # are comments.
+#
+# The next ONLINE run (node scripts/build-pools.mjs) looks each song up on Deezer once (original,
+# playable version — no live/demo/remix unless the title asks for it) and adds it to the pool.
+# Found / not found and the exact Deezer track are listed in scripts/pool-review.md.
+# A song that should also come up like a big hit additionally goes into goldstuecke.txt.
+
+[80s]
+Billy Idol – Mony Mony
+Billy Idol – Dancing with Myself
+Billy Idol – Hot in the City
+Billy Idol – White Wedding
+Billy Idol – Rebel Yell
+The Cure – Lovesong
+The Cure – Pictures of You
+The Cure – Lullaby
+The Cure – Fascination Street
+The Cure – A Forest
+The Cure – Charlotte Sometimes
+Depeche Mode – See You
+Depeche Mode – Leave in Silence
+Depeche Mode – Get the Balance Right!
+Depeche Mode – Love, in Itself
+Depeche Mode – Master and Servant
+Depeche Mode – Blasphemous Rumours
+Depeche Mode – Somebody
+Depeche Mode – Shake the Disease
+Depeche Mode – A Question of Lust
+Depeche Mode – A Question of Time
+Depeche Mode – Behind the Wheel
+Depeche Mode – Never Let Me Down Again
+The Smiths – Heaven Knows I'm Miserable Now
+The Smiths – Please, Please, Please, Let Me Get What I Want
+The Smiths – William, It Was Really Nothing
+The Smiths – The Queen Is Dead
+The Smiths – Cemetry Gates
+The Smiths – Sheila Take a Bow
+The Smiths – Shoplifters of the World Unite
+New Order – Ceremony
+New Order – Temptation
+New Order – Blue Monday
+New Order – Bizarre Love Triangle
+New Order – True Faith
+
+[90s]
+Billy Idol – Cradle of Love
+The Cure – High
+The Cure – A Letter to Elise
+The Cure – Mint Car
+Depeche Mode – Policy of Truth
+Depeche Mode – World in My Eyes
+Depeche Mode – Halo
+Depeche Mode – I Feel You
+Depeche Mode – Walking in My Shoes
+Depeche Mode – In Your Room
+Depeche Mode – Barrel of a Gun
+Depeche Mode – It's No Good
+Depeche Mode – Home
+New Order – World in Motion
+New Order – Regret
+
+[2000+]
+New Order – Crystal
+
+[new wave]
+Billy Idol – Dancing with Myself
+The Cure – Pictures of You
+The Cure – Lovesong
+The Cure – Charlotte Sometimes
+Depeche Mode – Master and Servant
+Depeche Mode – A Question of Time
+Depeche Mode – Policy of Truth
+Depeche Mode – Stripped
+Depeche Mode – Strangelove
+The Smiths – There Is a Light That Never Goes Out
+The Smiths – How Soon Is Now?
+The Smiths – Heaven Knows I'm Miserable Now
+New Order – Ceremony
+New Order – Temptation
+New Order – True Faith
+New Order – Bizarre Love Triangle
+New Order – Regret
+
+[goth]
+The Cure – Pictures of You
+The Cure – Charlotte Sometimes
+The Cure – One Hundred Years
+Clan of Xymox – Alex
+Alien Sex Fiend – Ignore the Machine
+Clan of Xymox – A Day
+
+[indie]
+The Smiths – There Is a Light That Never Goes Out
+The Smiths – Heaven Knows I'm Miserable Now
+The Smiths – Panic
+
+[ndw]
+Trio – Da Da Da
+Markus – Ich will Spaß
+DAF – Der Mussolini
+Nena – Nur geträumt
+Nena – Irgendwie, irgendwo, irgendwann
+Nena – 99 Luftballons
+Nena – Leuchtturm
+Nena – Fragezeichen
+Ideal – Keine Heimat
+Joachim Witt – Herbergsvater
+Peter Schilling – Die Wüste lebt
+Gänsehaut – Karl der Käfer
+Trio – Bum Bum
+Rheingold – FanFanFanatisch
+Zaza – Zu spät
+Falco – Ganz Wien
+
+[deutschpop]
+Peter Fox – Haus am See
+Silbermond – Das Beste
+Rosenstolz – Liebe ist alles
+Xavier Naidoo – Dieser Weg
+Adel Tawil – Lieder
+Revolverheld – Halt dich an mir fest
+Clueso – Gewinner
+Annett Louisan – Das große Erwachen
+Lena – Satellite
+Cro – Easy
+Herbert Grönemeyer – Männer
+
+[deutschrock]
+Rammstein – Du hast
+Rammstein – Engel
+Die Ärzte – Männer sind Schweine
+Peter Maffay – Über sieben Brücken musst du gehn
+Karat – Über sieben Brücken
+Silly – Bataillon d'Amour
+City – Am Fenster
+Ton Steine Scherben – Keine Macht für Niemand
+Die Toten Hosen – Hier kommt Alex
+Die Ärzte – Westerland
+Westernhagen – Freiheit
+Udo Lindenberg – Sonderzug nach Pankow
+Puhdys – Alt wie ein Baum
+Die Toten Hosen – Bonnie & Clyde
+Die Toten Hosen – Steh auf, wenn du am Boden bist
+Rammstein – Ich will
+Rammstein – Mein Herz brennt
+Westernhagen – Johnny Walker
+Udo Lindenberg – Hinterm Horizont
+Peter Maffay – Du
+Herbert Grönemeyer – Alkohol
+Herbert Grönemeyer – Was soll das
+Fury in the Slaughterhouse – Won't Forget These Days
+Wir sind Helden – Guten Tag
+Madsen – Lass die Musik an
+Revolverheld – Freunde bleiben
+Ton Steine Scherben – Macht kaputt, was euch kaputt macht
+Puhdys – Wenn ein Mensch lebt
+Karat – Albatros
+In Extremo – Küss mich
+Subway to Sally – Julia und die Räuber
+Tocotronic – Kapitulation
+Element of Crime – Delmenhorst
+Selig – Sie hat geschrien
+Die Toten Hosen – Zehn kleine Jägermeister
+Die Ärzte – Schrei nach Liebe
+Rammstein – Sonne
+Udo Lindenberg – Cello
+BAP – Kristallnaach
+
+[deutschpop]
+Nina Chuba – Mangos mit Chili
+Nina Chuba – Glatteis
+Nina Chuba – Ich hass dich
+Nina Chuba – Fata Morgana
+Marteria – Lila Wolken
+
+[deutscher rap]
+Nina Chuba – Mangos mit Chili
+Nina Chuba – Glatteis
+Casper – Im Ascheregen
+Casper – Michael X
+Casper – Lang lebe der Tod
+Marteria – Lila Wolken
+Marteria – Kids (2 Finger an den Kopf)
+Marteria – OMG!
+Marteria – Welt der Wunder
+Marteria – Verstrahlt
+
+[deutschrock]
+Casper – Im Ascheregen
+Casper – Hinterland
+Casper – Lang lebe der Tod
+Casper – Alles ist erleuchtet
+
+[70s]
+Queen – Don't Stop Me Now

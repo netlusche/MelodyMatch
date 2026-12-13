@@ -5,7 +5,7 @@
     "artist": "The Smashing Pumpkins",
     "album": "Mellon Collie And The Infinite Sadness (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eebc22076a527fa2ae9159a9b1b95649/500x500-000000-80-0-0.jpg",
-    "rank": 612821,
+    "rank": 643106,
     "year": 1995
   },
   {
@@ -14,7 +14,7 @@
     "artist": "Spice Girls",
     "album": "Spice",
     "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
-    "rank": 760484,
+    "rank": 819311,
     "year": 1996
   },
   {
@@ -32,7 +32,7 @@
     "artist": "Brian McKnight",
     "album": "Back At One",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c79a0a494e9bddb36ada87ef97e9d451/500x500-000000-80-0-0.jpg",
-    "rank": 510300,
+    "rank": 554561,
     "year": 1999
   },
   {
@@ -42,7 +42,7 @@
     "album": "Ring",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c6c7515591bb1d506e22853ee4b6817f/500x500-000000-80-0-0.jpg",
     "rank": 824944,
-    "year": 1998
+    "year": 1993
   },
   {
     "id": 348244591,
@@ -61,6 +61,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bdb31c159e567866d5862285b8b91c39/500x500-000000-80-0-0.jpg",
     "rank": 409195,
     "year": 1996
+  },
+  {
+    "id": 1123018,
+    "title": "A Letter To Elise",
+    "artist": "The Cure",
+    "album": "Wish",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0f19ba90f7cde0d35cc1dfdad7949c8/500x500-000000-80-0-0.jpg",
+    "rank": 575695,
+    "year": 1992
   },
   {
     "id": 15477173,
@@ -105,7 +114,16 @@
     "album": "All Star Smash Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/34a4542cb4e8a54639674ed6aab1bd65/500x500-000000-80-0-0.jpg",
     "rank": 807187,
-    "year": 1997
+    "year": 1999
+  },
+  {
+    "id": 1039146,
+    "title": "All That I Got Is You (feat. Mary J. Blige)",
+    "artist": "Ghostface Killah",
+    "album": "Ironman",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/171be223840056c6d495518e3984ca05/500x500-000000-80-0-0.jpg",
+    "rank": 449513,
+    "year": 1996
   },
   {
     "id": 94676692,
@@ -131,7 +149,7 @@
     "artist": "Aphex Twin",
     "album": "A to Z: Bestival 2008 - compiled by Rob da Bank",
     "cover": "https://cdn-images.dzcdn.net/images/cover/398aea11fbce5eb2bd04596b7a75eb5c/500x500-000000-80-0-0.jpg",
-    "rank": 145550,
+    "rank": 114619,
     "year": 1993
   },
   {
@@ -140,7 +158,7 @@
     "artist": "Goldie",
     "album": "Timeless",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6711cd2e8f2f840af25af0d34be23182/500x500-000000-80-0-0.jpg",
-    "rank": 170804,
+    "rank": 205957,
     "year": 1995
   },
   {
@@ -177,7 +195,7 @@
     "album": "Homework",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b870579c8650cd59b1cce656dde2ef17/500x500-000000-80-0-0.jpg",
     "rank": 830730,
-    "year": 1996
+    "year": 1997
   },
   {
     "id": 3963791,
@@ -185,7 +203,7 @@
     "artist": "Carl Craig",
     "album": "A to Z: Bestival 2008 - compiled by Rob da Bank",
     "cover": "https://cdn-images.dzcdn.net/images/cover/398aea11fbce5eb2bd04596b7a75eb5c/500x500-000000-80-0-0.jpg",
-    "rank": 162205,
+    "rank": 121193,
     "year": 1993
   },
   {
@@ -306,13 +324,22 @@
     "year": 1997
   },
   {
+    "id": 136332074,
+    "title": "Barrel of a Gun",
+    "artist": "Depeche Mode",
+    "album": "Ultra (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9db38fa8d1c3f1c103a8f459dba58146/500x500-000000-80-0-0.jpg",
+    "rank": 378824,
+    "year": 1997
+  },
+  {
     "id": 678044,
     "title": "Basket Case",
     "artist": "Green Day",
     "album": "Dookie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/500x500-000000-80-0-0.jpg",
     "rank": 883330,
-    "year": 1993
+    "year": 1994
   },
   {
     "id": 11977896,
@@ -356,7 +383,7 @@
     "artist": "Squarepusher",
     "album": "Hard Normal Daddy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/98b449b8921f2aa55d05a0a0a89b5a35/500x500-000000-80-0-0.jpg",
-    "rank": 316243,
+    "rank": 280500,
     "year": 1997
   },
   {
@@ -384,6 +411,15 @@
     "album": "Produced by: Frank Farian",
     "cover": "https://cdn-images.dzcdn.net/images/cover/02f880e927fe2d0ea5c5c234ef0bd050/500x500-000000-80-0-0.jpg",
     "rank": 808872,
+    "year": 1994
+  },
+  {
+    "id": 2794596,
+    "title": "Big Poppa",
+    "artist": "The Notorious B.I.G.",
+    "album": "Bad Boy's 10th Anniversary- The Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7d983188446c6ac1c346a34b2e08b3e/500x500-000000-80-0-0.jpg",
+    "rank": 410052,
     "year": 1994
   },
   {
@@ -509,7 +545,7 @@
     "artist": "The Orb",
     "album": "The Orb - History Of The Future",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1c4f7886d60d4bdeb5c64af9911a5998/500x500-000000-80-0-0.jpg",
-    "rank": 182332,
+    "rank": 184689,
     "year": 1992
   },
   {
@@ -528,7 +564,7 @@
     "album": "A Collection 2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2643440263f3a0d9b67ae5222f168683/500x500-000000-80-0-0.jpg",
     "rank": 356373,
-    "year": 1995
+    "year": 1996
   },
   {
     "id": 582264,
@@ -536,7 +572,7 @@
     "artist": "Britney Spears",
     "album": "Greatest Hits: My Prerogative",
     "cover": "https://cdn-images.dzcdn.net/images/cover/34265ac018fe0d973eac131fe04038a2/500x500-000000-80-0-0.jpg",
-    "rank": 406275,
+    "rank": 437531,
     "year": 1999
   },
   {
@@ -546,7 +582,7 @@
     "album": "Home",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f27d35f211f3e2975176f41bd8ac079b/500x500-000000-80-0-0.jpg",
     "rank": 644317,
-    "year": 1993
+    "year": 1995
   },
   {
     "id": 94613616,
@@ -617,7 +653,7 @@
     "artist": "2Pac",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/924830874f01bb19bfa6153f0e428e15/500x500-000000-80-0-0.jpg",
-    "rank": 852076,
+    "rank": 883268,
     "year": 1995
   },
   {
@@ -645,7 +681,7 @@
     "album": "Last Splash",
     "cover": "https://cdn-images.dzcdn.net/images/cover/50acacb956013c9fb5d26164895d6dff/500x500-000000-80-0-0.jpg",
     "rank": 743697,
-    "year": 1992
+    "year": 1993
   },
   {
     "id": 2122556287,
@@ -771,7 +807,7 @@
     "album": "Different Class / Deluxe Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d9ad01bd9de95f5a8ed88ea31799c81c/500x500-000000-80-0-0.jpg",
     "rank": 675841,
-    "year": 1994
+    "year": 1995
   },
   {
     "id": 675582,
@@ -798,6 +834,15 @@
     "album": "Cowboys from Hell",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8e78de81ec615be64c9179589439d17/500x500-000000-80-0-0.jpg",
     "rank": 684325,
+    "year": 1990
+  },
+  {
+    "id": 354284151,
+    "title": "Cradle Of Love",
+    "artist": "Billy Idol",
+    "album": "Charmed Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/38a065da1b4efcb6e9ef41794ee220c2/500x500-000000-80-0-0.jpg",
+    "rank": 463255,
     "year": 1990
   },
   {
@@ -842,7 +887,7 @@
     "artist": "Cradle of Filth",
     "album": "Cruelty & The Beast",
     "cover": "https://cdn-images.dzcdn.net/images/cover/24976315346f6bbdd7ff0bd4a437a79c/500x500-000000-80-0-0.jpg",
-    "rank": 379834,
+    "rank": 385112,
     "year": 1998
   },
   {
@@ -878,7 +923,7 @@
     "artist": "Pavement",
     "album": "Crooked Rain, Crooked Rain: LA's Desert Origins",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4f7553a1987ef17d30c6e7c3c78674ed/500x500-000000-80-0-0.jpg",
-    "rank": 416060,
+    "rank": 449683,
     "year": 1994
   },
   {
@@ -959,7 +1004,7 @@
     "artist": "I:Cube",
     "album": "Disco Cubizm",
     "cover": "https://cdn-images.dzcdn.net/images/cover/08201383804fff9fa49498071a028bcf/500x500-000000-80-0-0.jpg",
-    "rank": 187764,
+    "rank": 179627,
     "year": 1995
   },
   {
@@ -1049,7 +1094,7 @@
     "artist": "Jade",
     "album": "Jade To The Max",
     "cover": "https://cdn-images.dzcdn.net/images/cover/805d39d9a8c92eb74a82ff97d37535b4/500x500-000000-80-0-0.jpg",
-    "rank": 465189,
+    "rank": 500017,
     "year": 1992
   },
   {
@@ -1077,7 +1122,7 @@
     "album": "Stars: The Best Of The Cranberries 1992-2002",
     "cover": "https://cdn-images.dzcdn.net/images/cover/29daf9a4798a4a4de0275446b77683c3/500x500-000000-80-0-0.jpg",
     "rank": 835642,
-    "year": 1991
+    "year": 1992
   },
   {
     "id": 813837,
@@ -1086,7 +1131,7 @@
     "album": "Angel Dust",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d3f0079a7063bd31087c9360d2e0d90b/500x500-000000-80-0-0.jpg",
     "rank": 719686,
-    "year": 1990
+    "year": 1992
   },
   {
     "id": 4109156,
@@ -1256,7 +1301,7 @@
     "artist": "Interactive",
     "album": "Forever Young",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f77707f4a99919b3d89135142cb7f8f0/500x500-000000-80-0-0.jpg",
-    "rank": 415604,
+    "rank": 383971,
     "year": 1994
   },
   {
@@ -1274,7 +1319,7 @@
     "artist": "KoЯn",
     "album": "Follow The Leader",
     "cover": "https://cdn-images.dzcdn.net/images/cover/35111a59f5d5ef0bf5a7ba2f3a203b25/500x500-000000-80-0-0.jpg",
-    "rank": 793659,
+    "rank": 830191,
     "year": 1998
   },
   {
@@ -1301,7 +1346,7 @@
     "artist": "En Vogue",
     "album": "The Very Best of En Vogue",
     "cover": "https://cdn-images.dzcdn.net/images/cover/088a17bc9f452a4440e803f2fd40a209/500x500-000000-80-0-0.jpg",
-    "rank": 446748,
+    "rank": 416111,
     "year": 1991
   },
   {
@@ -1328,7 +1373,7 @@
     "artist": "The Cure",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/21d780d99cbe7eb5e1d8b5d31fce28c8/500x500-000000-80-0-0.jpg",
-    "rank": 591982,
+    "rank": 624442,
     "year": 1992
   },
   {
@@ -1436,7 +1481,7 @@
     "artist": "Faithless",
     "album": "Forever Faithless - The Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/09150c41390667202b0e0d9e7ca10105/500x500-000000-80-0-0.jpg",
-    "rank": 555567,
+    "rank": 586597,
     "year": 1998
   },
   {
@@ -1463,7 +1508,7 @@
     "artist": "Marky Mark And The Funky Bunch",
     "album": "Good Vibrations",
     "cover": "https://cdn-images.dzcdn.net/images/cover/50304230e24ea9bf9b780e6bd12a5c46/500x500-000000-80-0-0.jpg",
-    "rank": 510844,
+    "rank": 479574,
     "year": 1991
   },
   {
@@ -1472,7 +1517,7 @@
     "artist": "Suicidal Tendencies",
     "album": "The Art Of Rebellion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/38f9810a9ba0ce76d86e69ba84594542/500x500-000000-80-0-0.jpg",
-    "rank": 263640,
+    "rank": 310113,
     "year": 1992
   },
   {
@@ -1499,7 +1544,7 @@
     "artist": "Kyuss",
     "album": "Blues for the Red Sun",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d40a0d457e1f5a98b36eabf05fae1a7/500x500-000000-80-0-0.jpg",
-    "rank": 413802,
+    "rank": 454493,
     "year": 1992
   },
   {
@@ -1530,6 +1575,15 @@
     "year": 1994
   },
   {
+    "id": 136331378,
+    "title": "Halo",
+    "artist": "Depeche Mode",
+    "album": "Violator (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2632e326fac7c48c2fbef198f295995a/500x500-000000-80-0-0.jpg",
+    "rank": 568874,
+    "year": 1990
+  },
+  {
     "id": 94676704,
     "title": "Happy Nation",
     "artist": "Ace of Base",
@@ -1537,6 +1591,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/599c31e92ab91c01f8fb889a96e54544/500x500-000000-80-0-0.jpg",
     "rank": 777276,
     "year": 1992
+  },
+  {
+    "id": 377242021,
+    "title": "Hard Knock Life (Ghetto Anthem)",
+    "artist": "JAY Z",
+    "album": "Vol.2... Hard Knock Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a91ee0f0bf443234f141ff9c9ae148dd/500x500-000000-80-0-0.jpg",
+    "rank": 693249,
+    "year": 1998
   },
   {
     "id": 677484,
@@ -1611,6 +1674,15 @@
     "year": 1997
   },
   {
+    "id": 1143640,
+    "title": "High",
+    "artist": "The Cure",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/21d780d99cbe7eb5e1d8b5d31fce28c8/500x500-000000-80-0-0.jpg",
+    "rank": 485941,
+    "year": 1992
+  },
+  {
     "id": 662896,
     "title": "Hollow",
     "artist": "Pantera",
@@ -1618,6 +1690,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba6c7c231c21930465a4f51a41e3d5a5/500x500-000000-80-0-0.jpg",
     "rank": 557028,
     "year": 1992
+  },
+  {
+    "id": 68515064,
+    "title": "Home",
+    "artist": "Depeche Mode",
+    "album": "The Singles 86-98",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e73716d037ee24f1331a8c0332526590/500x500-000000-80-0-0.jpg",
+    "rank": 430051,
+    "year": 1997
   },
   {
     "id": 1911482167,
@@ -1653,7 +1734,7 @@
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/78af18fc11e9d880befd78777baffd9e/500x500-000000-80-0-0.jpg",
     "rank": 843038,
-    "year": 1996
+    "year": 1997
   },
   {
     "id": 3129599,
@@ -1688,7 +1769,7 @@
     "artist": "Bonnie Raitt",
     "album": "The Best Of Bonnie Raitt On Capitol 1989-2003",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a1e22ae993d25577bed2ea342c404d18/500x500-000000-80-0-0.jpg",
-    "rank": 573268,
+    "rank": 604451,
     "year": 1991
   },
   {
@@ -1719,12 +1800,21 @@
     "year": 1998
   },
   {
+    "id": 68514212,
+    "title": "I Feel You",
+    "artist": "Depeche Mode",
+    "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
+    "rank": 548378,
+    "year": 1993
+  },
+  {
     "id": 1411971062,
     "title": "If I Ruled the World (Imagine That) (feat. Lauryn Hill)",
     "artist": "Nas",
     "album": "It Was Written (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cfe53f78b50a1f472ecc76a8d6d557a2/500x500-000000-80-0-0.jpg",
-    "rank": 587756,
+    "rank": 622576,
     "year": 1996
   },
   {
@@ -1832,7 +1922,7 @@
     "artist": "Goldie",
     "album": "Timeless",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6711cd2e8f2f840af25af0d34be23182/500x500-000000-80-0-0.jpg",
-    "rank": 237680,
+    "rank": 204535,
     "year": 1994
   },
   {
@@ -1860,7 +1950,7 @@
     "album": "Resident Alien",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b02c78d7a20a5a8bf3a4c2233dad4d0d/500x500-000000-80-0-0.jpg",
     "rank": 611449,
-    "year": 1994
+    "year": 1995
   },
   {
     "id": 3659216,
@@ -1881,6 +1971,15 @@
     "year": 1998
   },
   {
+    "id": 68515194,
+    "title": "In Your Room",
+    "artist": "Depeche Mode",
+    "album": "Songs of Faith and Devotion (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ede8785749ce4598de71e12aace6798d/500x500-000000-80-0-0.jpg",
+    "rank": 481235,
+    "year": 1993
+  },
+  {
     "id": 2680867,
     "title": "Iris",
     "artist": "The Goo Goo Dolls",
@@ -1896,7 +1995,7 @@
     "album": "The Collection (Standard Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/191593fa5b96cd100998796195095c8f/500x500-000000-80-0-0.jpg",
     "rank": 814470,
-    "year": 1994
+    "year": 1995
   },
   {
     "id": 86648039,
@@ -1962,6 +2061,15 @@
     "year": 1997
   },
   {
+    "id": 68513907,
+    "title": "It's No Good",
+    "artist": "Depeche Mode",
+    "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
+    "rank": 645848,
+    "year": 1997
+  },
+  {
     "id": 962142,
     "title": "It's Not Right But It's Okay",
     "artist": "Whitney Houston",
@@ -1976,7 +2084,7 @@
     "artist": "Christina Aguilera",
     "album": "Christina Aguilera (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/98276416e4db0e5eb6fbb9c9f1a52bdc/500x500-000000-80-0-0.jpg",
-    "rank": 519411,
+    "rank": 551505,
     "year": 1999
   },
   {
@@ -2048,7 +2156,7 @@
     "artist": "Kris Kross",
     "album": "Totally Krossed Out",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d58e99c2e63f2d62c13e0e097036da3c/500x500-000000-80-0-0.jpg",
-    "rank": 651222,
+    "rank": 681814,
     "year": 1992
   },
   {
@@ -2066,7 +2174,7 @@
     "artist": "Ministry",
     "album": "KE*A*H** (Psalm 69)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/70c5ff9a1cd73315cab8ef5b687133dc/500x500-000000-80-0-0.jpg",
-    "rank": 412062,
+    "rank": 412055,
     "year": 1991
   },
   {
@@ -2075,7 +2183,7 @@
     "artist": "Air",
     "album": "Moon Safari",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1ccd5dc034bd7ad4f59ab540378ae1f5/500x500-000000-80-0-0.jpg",
-    "rank": 650198,
+    "rank": 689840,
     "year": 1998
   },
   {
@@ -2102,7 +2210,7 @@
     "artist": "Fugees",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/db06562348299fb5b3bd9d0d8f5233d7/500x500-000000-80-0-0.jpg",
-    "rank": 902629,
+    "rank": 933513,
     "year": 1996
   },
   {
@@ -2111,7 +2219,7 @@
     "artist": "Seal",
     "album": "Best 1991 - 2004",
     "cover": "https://cdn-images.dzcdn.net/images/cover/42dba4c83a7432571d932f3cbf2e69f5/500x500-000000-80-0-0.jpg",
-    "rank": 784361,
+    "rank": 815689,
     "year": 1994
   },
   {
@@ -2237,7 +2345,7 @@
     "artist": "LFO",
     "album": "Frequencies",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a19b49d2c40ad9e4444e7f676c8c5a8/500x500-000000-80-0-0.jpg",
-    "rank": 284396,
+    "rank": 249008,
     "year": 1990
   },
   {
@@ -2246,7 +2354,7 @@
     "artist": "Des'ree",
     "album": "R&B - 100 Hits - The Greatest R n B album - 100 R & B Classics featuring Usher, Pitbull and Justin Timberlake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/50cfa2efd8f406d70c344f8d5552622a/500x500-000000-80-0-0.jpg",
-    "rank": 514543,
+    "rank": 562899,
     "year": 1998
   },
   {
@@ -2300,7 +2408,7 @@
     "artist": "Lamb",
     "album": "Fear Of Fours",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3eea38adf5dae544c5d0f2498265308c/500x500-000000-80-0-0.jpg",
-    "rank": 40027,
+    "rank": 88635,
     "year": 1999
   },
   {
@@ -2337,7 +2445,7 @@
     "album": "90s Rock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/819e389b479ee5e480b188f45445b929/500x500-000000-80-0-0.jpg",
     "rank": 602193,
-    "year": 1991
+    "year": 1993
   },
   {
     "id": 136334560,
@@ -2381,7 +2489,7 @@
     "artist": "Maurizio",
     "album": "M-Series",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5d855e5dae224ae02cf71eaa786f65ba/500x500-000000-80-0-0.jpg",
-    "rank": 107946,
+    "rank": 73946,
     "year": 1997
   },
   {
@@ -2390,7 +2498,7 @@
     "artist": "Los Del Rio",
     "album": "Hits Of The 90s",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a827921da4e6afde64294d7483cbf0e/500x500-000000-80-0-0.jpg",
-    "rank": 795609,
+    "rank": 744264,
     "year": 1993
   },
   {
@@ -2444,7 +2552,7 @@
     "artist": "Lucilectric",
     "album": "Back to the 90s Nr.1 Hits der 90er",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c9c7419d8c50f843b5e42e8300ebdcb/500x500-000000-80-0-0.jpg",
-    "rank": 377718,
+    "rank": 411851,
     "year": 1994
   },
   {
@@ -2475,6 +2583,15 @@
     "year": 1992
   },
   {
+    "id": 1143642,
+    "title": "Mint Car",
+    "artist": "The Cure",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/21d780d99cbe7eb5e1d8b5d31fce28c8/500x500-000000-80-0-0.jpg",
+    "rank": 498891,
+    "year": 1996
+  },
+  {
     "id": 1787737867,
     "title": "Missing",
     "artist": "Everything but the Girl",
@@ -2490,7 +2607,7 @@
     "album": "Middle Of Nowhere",
     "cover": "https://cdn-images.dzcdn.net/images/cover/394c44c400a9786a9582a7fed308622e/500x500-000000-80-0-0.jpg",
     "rank": 704930,
-    "year": 1996
+    "year": 1997
   },
   {
     "id": 3133998,
@@ -2535,7 +2652,7 @@
     "album": "Films About Ghosts (The Best Of Counting Crows)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/819a381af9372f741787144848278399/500x500-000000-80-0-0.jpg",
     "rank": 857462,
-    "year": 1991
+    "year": 1993
   },
   {
     "id": 17347911,
@@ -2570,7 +2687,7 @@
     "artist": "Daft Punk",
     "album": "Da Funk",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a1056aeed9c91e28359836c6eb89793c/500x500-000000-80-0-0.jpg",
-    "rank": 237109,
+    "rank": 200823,
     "year": 1995
   },
   {
@@ -2597,7 +2714,7 @@
     "artist": "Foo Fighters",
     "album": "The Colour And The Shape",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b60f3a75fb0eac77786603a940657164/500x500-000000-80-0-0.jpg",
-    "rank": 479804,
+    "rank": 438954,
     "year": 1995
   },
   {
@@ -2606,7 +2723,7 @@
     "artist": "En Vogue",
     "album": "Dynastie RnB, Vol. 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6df98cf4d02f08943faed15bce5cfdf1/500x500-000000-80-0-0.jpg",
-    "rank": 253895,
+    "rank": 277155,
     "year": 1992
   },
   {
@@ -2615,8 +2732,17 @@
     "artist": "Life of Agony",
     "album": "Soul Searching Sun (Digital)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/15d52c01996b4711478cf07e81f8c253/500x500-000000-80-0-0.jpg",
-    "rank": 386489,
+    "rank": 418252,
     "year": 1997
+  },
+  {
+    "id": 105989824,
+    "title": "My Name Is",
+    "artist": "Eminem",
+    "album": "The Slim Shady LP",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/83c5dc5ab4d1781ed3bb01c43956d71e/500x500-000000-80-0-0.jpg",
+    "rank": 456091,
+    "year": 1999
   },
   {
     "id": 778452,
@@ -2642,7 +2768,7 @@
     "artist": "Neotropic",
     "album": "Tumbleweed EP",
     "cover": "https://cdn-images.dzcdn.net/images/cover/89b97fa044e9dc3400e100670c259a59/500x500-000000-80-0-0.jpg",
-    "rank": 22030,
+    "rank": 86129,
     "year": 1995
   },
   {
@@ -2651,7 +2777,7 @@
     "artist": "2 Brothers on the 4th Floor",
     "album": "Dreams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0c61e6f3b7c63fa0c80831941bbff3ad/500x500-000000-80-0-0.jpg",
-    "rank": 443207,
+    "rank": 476803,
     "year": 1993
   },
   {
@@ -2661,7 +2787,7 @@
     "album": "All Hits (Special Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/857d5a6a2e578552e35d3a02b8e8a1e0/500x500-000000-80-0-0.jpg",
     "rank": 729328,
-    "year": 1994
+    "year": 1997
   },
   {
     "id": 1053796,
@@ -2669,7 +2795,7 @@
     "artist": "Suicidal Tendencies",
     "album": "The Art Of Rebellion",
     "cover": "https://cdn-images.dzcdn.net/images/cover/38f9810a9ba0ce76d86e69ba84594542/500x500-000000-80-0-0.jpg",
-    "rank": 433417,
+    "rank": 402393,
     "year": 1992
   },
   {
@@ -2678,7 +2804,7 @@
     "artist": "Blackstreet",
     "album": "Hip Hop - Universal Masters",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3e8d6013acc1043df9d1bda10f7a2475/500x500-000000-80-0-0.jpg",
-    "rank": 698758,
+    "rank": 729434,
     "year": 1996
   },
   {
@@ -2849,7 +2975,7 @@
     "artist": "The Wallflowers",
     "album": "Bringing Down The Horse",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d3fcc02ae974d3eb6ff036ba325fb1e8/500x500-000000-80-0-0.jpg",
-    "rank": 705839,
+    "rank": 669578,
     "year": 1996
   },
   {
@@ -2858,7 +2984,7 @@
     "artist": "Brian McKnight",
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a1073ae525550b8cfe1fe2ec689aed8a/500x500-000000-80-0-0.jpg",
-    "rank": 509937,
+    "rank": 560366,
     "year": 1992
   },
   {
@@ -2868,7 +2994,7 @@
     "album": "Relish",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6fcf1bc7b0971b8718c51a73b33ca5e1/500x500-000000-80-0-0.jpg",
     "rank": 843075,
-    "year": 1994
+    "year": 1995
   },
   {
     "id": 13805977,
@@ -2894,7 +3020,7 @@
     "artist": "112",
     "album": "Bad Boy Greatest Hits Vol. 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0625d742919a914dc8d9f51b0b11dc6b/500x500-000000-80-0-0.jpg",
-    "rank": 566471,
+    "rank": 597513,
     "year": 1996
   },
   {
@@ -2939,7 +3065,7 @@
     "artist": "The Future Sound of London",
     "album": "Accelerator Deluxe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0d59a26b97162bb88b5d62c305b058b7/500x500-000000-80-0-0.jpg",
-    "rank": 228027,
+    "rank": 262269,
     "year": 1991
   },
   {
@@ -2949,7 +3075,7 @@
     "album": "OK Computer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg",
     "rank": 785691,
-    "year": 1996
+    "year": 1997
   },
   {
     "id": 3102134,
@@ -2984,8 +3110,17 @@
     "artist": "Outkast",
     "album": "Southernplayalisticadillacmuzik",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ec7c6ce398c8d4f10f75a7c756c3379a/500x500-000000-80-0-0.jpg",
-    "rank": 567697,
+    "rank": 533083,
     "year": 1993
+  },
+  {
+    "id": 136331384,
+    "title": "Policy of Truth",
+    "artist": "Depeche Mode",
+    "album": "Violator (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2632e326fac7c48c2fbef198f295995a/500x500-000000-80-0-0.jpg",
+    "rank": 690207,
+    "year": 1990
   },
   {
     "id": 938197,
@@ -3029,7 +3164,7 @@
     "artist": "Beverley Craven",
     "album": "Promise Me - The Best of Beverley Craven",
     "cover": "https://cdn-images.dzcdn.net/images/cover/675bd3509c4b9a1c8998d8a16e6b5828/500x500-000000-80-0-0.jpg",
-    "rank": 625771,
+    "rank": 658547,
     "year": 1990
   },
   {
@@ -3087,6 +3222,15 @@
     "year": 1992
   },
   {
+    "id": 706007,
+    "title": "Regret",
+    "artist": "New Order",
+    "album": "The Best of New Order",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d268853991f812087660bfc8d54ed518/500x500-000000-80-0-0.jpg",
+    "rank": 556315,
+    "year": 1993
+  },
+  {
     "id": 2463406,
     "title": "Regulate",
     "artist": "Warren G",
@@ -3138,7 +3282,7 @@
     "album": "Return of the Mack",
     "cover": "https://cdn-images.dzcdn.net/images/cover/655e659d77faed4a3dca4f9c5a0fcd9e/500x500-000000-80-0-0.jpg",
     "rank": 764983,
-    "year": 1995
+    "year": 1996
   },
   {
     "id": 121126068,
@@ -3146,7 +3290,7 @@
     "artist": "Underworld",
     "album": "A Collection 2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2643440263f3a0d9b67ae5222f168683/500x500-000000-80-0-0.jpg",
-    "rank": 196679,
+    "rank": 161341,
     "year": 1993
   },
   {
@@ -3200,7 +3344,7 @@
     "artist": "Aqua",
     "album": "Aquarium",
     "cover": "https://cdn-images.dzcdn.net/images/cover/89c2dae2b498dc9ca9151324d02eca2d/500x500-000000-80-0-0.jpg",
-    "rank": 460859,
+    "rank": 492208,
     "year": 1996
   },
   {
@@ -3210,7 +3354,7 @@
     "album": "Grave Dancers Union (2022 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/518b3872eb41d98ca9c78edf4e55c8f7/500x500-000000-80-0-0.jpg",
     "rank": 792079,
-    "year": 1991
+    "year": 1992
   },
   {
     "id": 3119536,
@@ -3236,7 +3380,7 @@
     "artist": "Whigfield",
     "album": "Saturday Night Single",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e095e6b68d6b5455cf176f7e585c732d/500x500-000000-80-0-0.jpg",
-    "rank": 750509,
+    "rank": 785301,
     "year": 1994
   },
   {
@@ -3255,7 +3399,7 @@
     "album": "The Writing's On The Wall",
     "cover": "https://cdn-images.dzcdn.net/images/cover/73da200f9335f752d2f7cb5ed8933cef/500x500-000000-80-0-0.jpg",
     "rank": 960587,
-    "year": 1998
+    "year": 1999
   },
   {
     "id": 725254,
@@ -3272,7 +3416,7 @@
     "artist": "Die Ärzte",
     "album": "Bäst Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
-    "rank": 798349,
+    "rank": 765455,
     "year": 1993
   },
   {
@@ -3292,15 +3436,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7199697566542a1b1d7918e3cb381899/500x500-000000-80-0-0.jpg",
     "rank": 852048,
     "year": 1994
-  },
-  {
-    "id": 16499761,
-    "title": "Seven Days and One Week",
-    "artist": "BBE",
-    "album": "Seven Days and One Week",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/ff24114b3813d5f7597d74109f82df21/500x500-000000-80-0-0.jpg",
-    "rank": 560828,
-    "year": 1996
   },
   {
     "id": 2459527,
@@ -3327,7 +3462,7 @@
     "album": "Moon Safari",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1ccd5dc034bd7ad4f59ab540378ae1f5/500x500-000000-80-0-0.jpg",
     "rank": 763581,
-    "year": 1997
+    "year": 1998
   },
   {
     "id": 2657709,
@@ -3371,7 +3506,7 @@
     "artist": "Sin With Sebastian",
     "album": "Fuck You (I Am in Love)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/643c32a710ce48d9c7e2e3438725ae15/500x500-000000-80-0-0.jpg",
-    "rank": 433426,
+    "rank": 465322,
     "year": 1995
   },
   {
@@ -3443,7 +3578,7 @@
     "artist": "Prong",
     "album": "Cleansing",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d7caae81b57a79f38a023d597c6e3367/500x500-000000-80-0-0.jpg",
-    "rank": 485780,
+    "rank": 454211,
     "year": 1993
   },
   {
@@ -3453,7 +3588,7 @@
     "album": "Undertow",
     "cover": "https://cdn-images.dzcdn.net/images/cover/83540df6a4dc5286dc04e5fe67b73b8c/500x500-000000-80-0-0.jpg",
     "rank": 672922,
-    "year": 1991
+    "year": 1993
   },
   {
     "id": 540177,
@@ -3552,7 +3687,7 @@
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/400cd2df4bc4d7019b3d6e0e24ef9087/500x500-000000-80-0-0.jpg",
     "rank": 873530,
-    "year": 1993
+    "year": 1994
   },
   {
     "id": 70051874,
@@ -3596,7 +3731,7 @@
     "artist": "Death",
     "album": "Symbolic (Remastered Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7d3d936848e43937c0e8fe3d436e422f/500x500-000000-80-0-0.jpg",
-    "rank": 356325,
+    "rank": 324069,
     "year": 1994
   },
   {
@@ -3650,7 +3785,7 @@
     "artist": "Alanis Morissette",
     "album": "Supposed Former Infatuation Junkie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a129d2d2e2d64088d983c1afb226d67f/500x500-000000-80-0-0.jpg",
-    "rank": 697960,
+    "rank": 733454,
     "year": 1998
   },
   {
@@ -3659,7 +3794,7 @@
     "artist": "Shania Twain",
     "album": "Country Queens",
     "cover": "https://cdn-images.dzcdn.net/images/cover/15ad1841aa7c83cb7595703301661c5b/500x500-000000-80-0-0.jpg",
-    "rank": 458796,
+    "rank": 493794,
     "year": 1997
   },
   {
@@ -3688,6 +3823,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ecff532dd84c6538099b58baefccb8fb/500x500-000000-80-0-0.jpg",
     "rank": 558447,
     "year": 1999
+  },
+  {
+    "id": 2104708077,
+    "title": "The Bizness",
+    "artist": "De La Soul",
+    "album": "Stakes Is High",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63c56c8575dae9818e000e1c2b5ee8f0/500x500-000000-80-0-0.jpg",
+    "rank": 438625,
+    "year": 1996
   },
   {
     "id": 662355,
@@ -3722,7 +3866,7 @@
     "artist": "Obituary",
     "album": "The End Complete (Reissue)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d6b3ea800ea81cd6c45d19fb42039d42/500x500-000000-80-0-0.jpg",
-    "rank": 276034,
+    "rank": 317133,
     "year": 1992
   },
   {
@@ -3760,15 +3904,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b51ae3d912667b9ca2b948c1699d8866/500x500-000000-80-0-0.jpg",
     "rank": 509319,
     "year": 1997
-  },
-  {
-    "id": 2518361,
-    "title": "There She Goes",
-    "artist": "The La's",
-    "album": "The La's",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/173dda41a54b7ab5872ba308c7013646/500x500-000000-80-0-0.jpg",
-    "rank": 721924,
-    "year": 1990
   },
   {
     "id": 61419158,
@@ -3821,7 +3956,7 @@
     "artist": "E-Type",
     "album": "This Is The Way",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea7f3d1b919ed711f4a1637a34b42ea2/500x500-000000-80-0-0.jpg",
-    "rank": 445619,
+    "rank": 487306,
     "year": 1994
   },
   {
@@ -3884,7 +4019,7 @@
     "artist": "Savage Garden",
     "album": "Savage Garden (Remix album - The Future Of Earthly Delites)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/044443d71bea948840d963523fa8a399/500x500-000000-80-0-0.jpg",
-    "rank": 749596,
+    "rank": 779812,
     "year": 1997
   },
   {
@@ -3965,7 +4100,7 @@
     "artist": "Helmet",
     "album": "Meantime",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5fbbcfc3c5febe45dbaeeef73f8a60a2/500x500-000000-80-0-0.jpg",
-    "rank": 456004,
+    "rank": 495838,
     "year": 1991
   },
   {
@@ -3984,7 +4119,7 @@
     "album": "Eight Arms To Hold You",
     "cover": "https://cdn-images.dzcdn.net/images/cover/58f1064942f1352305085258efbb57d1/500x500-000000-80-0-0.jpg",
     "rank": 509332,
-    "year": 1996
+    "year": 1997
   },
   {
     "id": 4197811,
@@ -3993,7 +4128,7 @@
     "album": "Slipknot (10th Anniversary Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/af615e003023c6f451a5c09bc0b62816/500x500-000000-80-0-0.jpg",
     "rank": 769763,
-    "year": 1998
+    "year": 1999
   },
   {
     "id": 821640,
@@ -4012,6 +4147,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e93c673f9acf0afa27432ae67dfad76b/500x500-000000-80-0-0.jpg",
     "rank": 576854,
     "year": 1991
+  },
+  {
+    "id": 68514166,
+    "title": "Walking in My Shoes",
+    "artist": "Depeche Mode",
+    "album": "The Best of Depeche Mode, Vol. 1 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
+    "rank": 553568,
+    "year": 1993
   },
   {
     "id": 1048702,
@@ -4046,7 +4190,7 @@
     "artist": "Boyz II Men",
     "album": "Legacy - The Greatest Hits Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5b0ff3a0b5738c0c163758e2829f9f54/500x500-000000-80-0-0.jpg",
-    "rank": 533111,
+    "rank": 569785,
     "year": 1994
   },
   {
@@ -4055,7 +4199,7 @@
     "artist": "Crowded House",
     "album": "The Very Very Best Of Crowded House (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ec4de8398cf3c42c56ecb190394bbe6/500x500-000000-80-0-0.jpg",
-    "rank": 447139,
+    "rank": 489109,
     "year": 1991
   },
   {
@@ -4110,7 +4254,7 @@
     "album": "Dookie",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/500x500-000000-80-0-0.jpg",
     "rank": 714307,
-    "year": 1992
+    "year": 1994
   },
   {
     "id": 910908,
@@ -4118,7 +4262,7 @@
     "artist": "Ronan Keating",
     "album": "90s Love Songs",
     "cover": "https://cdn-images.dzcdn.net/images/cover/447dbf905a9bc8113add6d914babe853/500x500-000000-80-0-0.jpg",
-    "rank": 548314,
+    "rank": 590765,
     "year": 1999
   },
   {
@@ -4155,7 +4299,7 @@
     "album": "The Annie Lennox Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/81db0f80824fa4ecf06308368e9de58e/500x500-000000-80-0-0.jpg",
     "rank": 703535,
-    "year": 1991
+    "year": 1992
   },
   {
     "id": 137234014,
@@ -4191,7 +4335,7 @@
     "album": "Greatest Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a1aeef41619907cc283d4eb1eac2fe6/500x500-000000-80-0-0.jpg",
     "rank": 779684,
-    "year": 1991
+    "year": 1993
   },
   {
     "id": 747766,
@@ -4210,6 +4354,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d3809a6bd8dd3b3c691b48ada7cc0691/500x500-000000-80-0-0.jpg",
     "rank": 516678,
     "year": 1995
+  },
+  {
+    "id": 706055,
+    "title": "World in Motion",
+    "artist": "New Order",
+    "album": "The Best of New Order",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d268853991f812087660bfc8d54ed518/500x500-000000-80-0-0.jpg",
+    "rank": 366677,
+    "year": 1990
+  },
+  {
+    "id": 136331372,
+    "title": "World In My Eyes",
+    "artist": "Depeche Mode",
+    "album": "Violator (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2632e326fac7c48c2fbef198f295995a/500x500-000000-80-0-0.jpg",
+    "rank": 577924,
+    "year": 1990
   },
   {
     "id": 123789736,
@@ -4273,6 +4435,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6acb72dbe77413e92382067c94594800/500x500-000000-80-0-0.jpg",
     "rank": 215062,
     "year": 1994
+  },
+  {
+    "id": 3137055,
+    "title": "You Know My Steez",
+    "artist": "Gang Starr",
+    "album": "Moment Of Truth",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ba233a3b3f1162227714898935f70455/500x500-000000-80-0-0.jpg",
+    "rank": 482462,
+    "year": 1997
   },
   {
     "id": 561875132,

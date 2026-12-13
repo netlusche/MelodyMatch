@@ -1,62 +1,234 @@
 # Song pool review
 
-Generated 2026-12-10 21:18 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
+Generated 2026-12-13 14:04 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
 
 ## This run
 
-- Songs added: – (offline run)
+- Songs added: – (offline run; last online run 2026-12-13: 19, see [added-songs.md](reports/added-songs.md))
 - Songs removed: 0
-- Gone from playlists (kept): 0
+- Gone from playlists (kept): 45
 - Goldstücke: 46 of 46 found
 
 ## Reports
 
-- [Years to check](reports/years-to-check.md) — 1737 open (no-year: 0, no-mb: 909, mb-after-deezer: 235, mb-too-early: 589, pre-1950: 4)
-- [Held back from decade pools](reports/held-back.md) — 1914, of which 221 likely have a wrong year
-- [Gone from playlists](reports/gone-from-playlists.md) — 0
-- [Removed songs](reports/removed-songs.md) — 14 in total
+- [Genre outliers](reports/genre-outliers.md) — 380 songs whose artist mostly appears in other genres
+- [Songs added in the last online run](reports/added-songs.md) — 19 (2026-12-13), check their years before a release
+- [Years to check](reports/years-to-check.md) — 1702 open (no-year: 0, no-mb: 892, mb-after-deezer: 222, mb-too-early: 584, pre-1950: 4)
+- [Held back from decade pools](reports/held-back.md) — 1743, of which 203 likely have a wrong year
+- [Gone from playlists](reports/gone-from-playlists.md) — 45
+- [Removed songs](reports/removed-songs.md) — 59 in total
+
+## Einzelsongs
+
+From `src/data/einzelsongs.txt` — songs added although no playlist contains them. Check that the right version was found.
+
+| Genre | Line | Found on Deezer | Album | Rank |
+|---|---|---|---|---|
+| 80s | Billy Idol – Mony Mony | Billy Idol – Mony Mony (id 2983393701) | Don't Stop EP | 564k |
+| 80s | Billy Idol – Dancing with Myself | Billy Idol – Dancing with Myself (2001 Remaster) (id 1798939627) | Anthology | 455k |
+| 80s | Billy Idol – Hot in the City | Billy Idol – Hot In The City (Remastered 2001) (id 3874955) | Hot In The City | 512k |
+| 80s | Billy Idol – White Wedding | Billy Idol – White Wedding (Pt. 1) (id 355108531) | Billy Idol | 713k |
+| 80s | Billy Idol – Rebel Yell | Billy Idol – Rebel Yell (id 353398301) | Rebel Yell | 759k |
+| 80s | The Cure – Lovesong | The Cure – Lovesong (id 1143638) | Greatest Hits | 784k |
+| 80s | The Cure – Pictures of You | The Cure – Pictures Of You (Remastered) (id 6215171) | Disintegration (Deluxe Edition) | 689k |
+| 80s | The Cure – Lullaby | The Cure – Lullaby (id 1143637) | Greatest Hits | 805k |
+| 80s | The Cure – Fascination Street | The Cure – Fascination Street (Remastered) (id 6904535) | Disintegration (Remastered) | 565k |
+| 80s | The Cure – A Forest | The Cure – A Forest (id 2498167) | Seventeen Seconds | 918k |
+| 80s | The Cure – Charlotte Sometimes | The Cure – Charlotte Sometimes (Single 10/81) (id 908888) | Faith | 581k |
+| 80s | Depeche Mode – See You | Depeche Mode – See You (id 68513819) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 454k |
+| 80s | Depeche Mode – Leave in Silence | Depeche Mode – Leave in Silence (id 68512663) | A Broken Frame (Deluxe) | 395k |
+| 80s | Depeche Mode – Get the Balance Right! | Depeche Mode – Get the Balance Right (id 68515075) | The Singles 81-85 | 406k |
+| 80s | Depeche Mode – Love, in Itself | Depeche Mode – Love, In Itself (id 136332030) | Construction Time Again (Deluxe) | 312k |
+| 80s | Depeche Mode – Master and Servant | Depeche Mode – Master and Servant (id 68514297) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 539k |
+| 80s | Depeche Mode – Blasphemous Rumours | Depeche Mode – Blasphemous Rumours (id 68515284) | Some Great Reward (Deluxe) | 446k |
+| 80s | Depeche Mode – Somebody | Depeche Mode – Somebody (id 68515081) | The Singles 81-85 | 510k |
+| 80s | Depeche Mode – Shake the Disease | Depeche Mode – Shake the Disease (id 68513766) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 722k |
+| 80s | Depeche Mode – A Question of Lust | Depeche Mode – A Question of Lust (Single Version) (id 68515049) | The Singles 86-98 | 585k |
+| 80s | Depeche Mode – A Question of Time | Depeche Mode – A Question of Time (id 1441425652) | Black Celebration (Deluxe) | 489k |
+| 80s | Depeche Mode – Behind the Wheel | Depeche Mode – Behind the Wheel (id 136334632) | Music for the Masses (Deluxe) | 614k |
+| 80s | Depeche Mode – Never Let Me Down Again | Depeche Mode – Never Let Me Down Again (id 68515052) | The Singles 86-98 | 855k |
+| 80s | The Smiths – Heaven Knows I'm Miserable Now | The Smiths – Heaven Knows I'm Miserable Now (2008 Remaster) (id 5093607) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 739k |
+| 80s | The Smiths – Please, Please, Please, Let Me Get What I Want | The Smiths – Please, Please, Please, Let Me Get What I Want (2008 Remaster) (id 14934985) | The Sound of the Smiths (2008 Remaster) | 653k |
+| 80s | The Smiths – William, It Was Really Nothing | The Smiths – William, It Was Really Nothing (2011 Remaster) (id 13786032) | Hatful of Hollow | 432k |
+| 80s | The Smiths – The Queen Is Dead | The Smiths – The Queen Is Dead (2011 Remaster) (id 13785965) | The Queen Is Dead | 507k |
+| 80s | The Smiths – Cemetry Gates | The Smiths – Cemetry Gates (2011 Remaster) (id 13785969) | The Queen Is Dead | 555k |
+| 80s | The Smiths – Sheila Take a Bow | The Smiths – Sheila Take a Bow (2011 Remaster) (id 13786009) | Louder Than Bombs | 308k |
+| 80s | The Smiths – Shoplifters of the World Unite | The Smiths – Shoplifters of the World Unite (2011 Remaster) (id 13786010) | Louder Than Bombs | 328k |
+| 80s | New Order – Ceremony | New Order – Ceremony (id 1069047672) | Substance | 522k |
+| 80s | New Order – Temptation | New Order – Temptation (id 1069047692) | Substance | 589k |
+| 80s | New Order – Blue Monday | New Order – Blue Monday (2016 Remaster) (id 131744046) | Singles (2016 Remaster) | 702k |
+| 80s | New Order – Bizarre Love Triangle | New Order – Bizarre Love Triangle (id 2481156) | Brotherhood (Collector's Edition) | 573k |
+| 80s | New Order – True Faith | New Order – True Faith (id 1069047782) | Substance | 495k |
+| 90s | Billy Idol – Cradle of Love | Billy Idol – Cradle Of Love (id 354284151) | Charmed Life | 463k |
+| 90s | The Cure – High | The Cure – High (id 1143640) | Greatest Hits | 486k |
+| 90s | The Cure – A Letter to Elise | The Cure – A Letter To Elise (id 1123018) | Wish | 576k |
+| 90s | The Cure – Mint Car | The Cure – Mint Car (id 1143642) | Greatest Hits | 499k |
+| 90s | Depeche Mode – Policy of Truth | Depeche Mode – Policy of Truth (id 136331384) | Violator (Deluxe) | 690k |
+| 90s | Depeche Mode – World in My Eyes | Depeche Mode – World In My Eyes (id 136331372) | Violator (Deluxe) | 578k |
+| 90s | Depeche Mode – Halo | Depeche Mode – Halo (id 136331378) | Violator (Deluxe) | 569k |
+| 90s | Depeche Mode – I Feel You | Depeche Mode – I Feel You (id 68514212) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 548k |
+| 90s | Depeche Mode – Walking in My Shoes | Depeche Mode – Walking in My Shoes (id 68514166) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 554k |
+| 90s | Depeche Mode – In Your Room | Depeche Mode – In Your Room (id 68515194) | Songs of Faith and Devotion (Deluxe) | 481k |
+| 90s | Depeche Mode – Barrel of a Gun | Depeche Mode – Barrel of a Gun (id 136332074) | Ultra (Deluxe) | 379k |
+| 90s | Depeche Mode – It's No Good | Depeche Mode – It's No Good (id 68513907) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 646k |
+| 90s | Depeche Mode – Home | Depeche Mode – Home (id 68515064) | The Singles 86-98 | 430k |
+| 90s | New Order – World in Motion | New Order – World in Motion (id 706055) | The Best of New Order | 367k |
+| 90s | New Order – Regret | New Order – Regret (id 706007) | The Best of New Order | 556k |
+| 2000+ | New Order – Crystal | New Order – Crystal (id 697318) | Get Ready | 606k |
+| new wave | Billy Idol – Dancing with Myself | Billy Idol – Dancing with Myself (2001 Remaster) (id 1798939627) | Anthology | 455k |
+| new wave | The Cure – Pictures of You | The Cure – Pictures Of You (Remastered) (id 6215171) | Disintegration (Deluxe Edition) | 689k |
+| new wave | The Cure – Lovesong | The Cure – Lovesong (id 1143638) | Greatest Hits | 784k |
+| new wave | The Cure – Charlotte Sometimes | The Cure – Charlotte Sometimes (Single 10/81) (id 908888) | Faith | 581k |
+| new wave | Depeche Mode – Master and Servant | Depeche Mode – Master and Servant (id 68514297) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 539k |
+| new wave | Depeche Mode – A Question of Time | Depeche Mode – A Question of Time (id 1441425652) | Black Celebration (Deluxe) | 489k |
+| new wave | Depeche Mode – Policy of Truth | Depeche Mode – Policy of Truth (id 136331384) | Violator (Deluxe) | 690k |
+| new wave | Depeche Mode – Stripped | Depeche Mode – Stripped (id 1441425662) | Black Celebration (Deluxe) | 577k |
+| new wave | Depeche Mode – Strangelove | Depeche Mode – Strangelove (id 68513960) | The Best of Depeche Mode, Vol. 1 (Deluxe) | 675k |
+| new wave | The Smiths – There Is a Light That Never Goes Out | The Smiths – There Is a Light That Never Goes Out (2008 Remaster) (id 5093617) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 825k |
+| new wave | The Smiths – How Soon Is Now? | The Smiths – How Soon Is Now? (2008 Remaster) (id 5093609) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 724k |
+| new wave | The Smiths – Heaven Knows I'm Miserable Now | The Smiths – Heaven Knows I'm Miserable Now (2008 Remaster) (id 5093607) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 739k |
+| new wave | New Order – Ceremony | New Order – Ceremony (id 1069047672) | Substance | 522k |
+| new wave | New Order – Temptation | New Order – Temptation (id 1069047692) | Substance | 589k |
+| new wave | New Order – True Faith | New Order – True Faith (id 1069047782) | Substance | 495k |
+| new wave | New Order – Bizarre Love Triangle | New Order – Bizarre Love Triangle (id 2481156) | Brotherhood (Collector's Edition) | 573k |
+| new wave | New Order – Regret | New Order – Regret (id 706007) | The Best of New Order | 556k |
+| goth | The Cure – Pictures of You | The Cure – Pictures Of You (Remastered) (id 6215171) | Disintegration (Deluxe Edition) | 689k |
+| goth | The Cure – Charlotte Sometimes | The Cure – Charlotte Sometimes (Single 10/81) (id 908888) | Faith | 581k |
+| goth | The Cure – One Hundred Years | The Cure – One Hundred Years (id 931899) | Pornography | 512k |
+| goth | Clan of Xymox – Alex | **not found** |  | – |
+| goth | Alien Sex Fiend – Ignore the Machine | Alien Sex Fiend – Ignore the Machine (id 1461763312) | The Singles 1983-1995 | 261k |
+| goth | Clan of Xymox – A Day | Clan of Xymox – A Day (id 948593) | Clan Of Xymox | 321k |
+| indie | The Smiths – There Is a Light That Never Goes Out | The Smiths – There Is a Light That Never Goes Out (2008 Remaster) (id 5093617) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 825k |
+| indie | The Smiths – Heaven Knows I'm Miserable Now | The Smiths – Heaven Knows I'm Miserable Now (2008 Remaster) (id 5093607) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 739k |
+| indie | The Smiths – Panic | The Smiths – Panic (2008 Remaster) (id 5093618) | The Sound of the Smiths (Deluxe; 2008 Remaster) | 538k |
+| ndw | Trio – Da Da Da | Trio – Da Da Da ich lieb dich nicht du liebst mich nicht aha aha aha (id 2531310) | Triologie - The Best Of Trio | 542k |
+| ndw | Markus – Ich will Spaß | Markus – Ich will Spaß (id 663173602) | Stereo (2 Originale) | 429k |
+| ndw | DAF – Der Mussolini | DAF – Der Mussolini (id 652695592) | Dancing In Darkness | 337k |
+| ndw | Nena – Nur geträumt | Nena – Nur geträumt (id 3786035262) | Nena | 574k |
+| ndw | Nena – Irgendwie, irgendwo, irgendwann | Nena – Irgendwie, irgendwo, irgendwann (id 3806147312) | Einmal ist keinmal | 618k |
+| ndw | Nena – 99 Luftballons | Nena – 99 Luftballons (id 3786206112) | 99 Luftballons | 760k |
+| ndw | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| ndw | Nena – Fragezeichen | Nena – Fragezeichen (id 1574643) | Colour Collection | 22k |
+| ndw | Ideal – Keine Heimat | Ideal – Keine Heimat (id 118955902) | Bi Nuu | 229k |
+| ndw | Joachim Witt – Herbergsvater | Joachim Witt – Herbergsvater (Tri Tra Trullala) [Mix 90 Single Version] (2023 Remaster) (id 2224952007) | Herbergsvater Mix 90 (2023 Remaster) | 154k |
+| ndw | Peter Schilling – Die Wüste lebt | Peter Schilling – Die Wüste lebt (id 3605283) | Von Anfang An...Bis Jetzt ! | 223k |
+| ndw | Gänsehaut – Karl der Käfer | Gänsehaut – Karl der Käfer (80er-Version) (id 4145706022) | Karl der Käfer (Version 2026) | 130k |
+| ndw | Trio – Bum Bum | Trio – Bum Bum (Single Version) (id 1238290392) | Bye Bye | 127k |
+| ndw | Rheingold – FanFanFanatisch | Rheingold – FanFanFanatisch (Remastered 2005) (id 836538512) | R. - Die Musik zum Film "Der Fan" (Remastered 2005) | 152k |
+| ndw | Zaza – Zu spät | **not found** |  | – |
+| ndw | Falco – Ganz Wien | Falco – Ganz Wien (id 142334563) | FALCO 60 | 295k |
+| deutschpop | Peter Fox – Haus am See | Peter Fox – Haus am See (id 2200206) | Stadtaffe | 586k |
+| deutschpop | Silbermond – Das Beste | Silbermond – Das Beste (id 15478334) | Laut Gedacht (Re-Edition) | 466k |
+| deutschpop | Rosenstolz – Liebe ist alles | Rosenstolz – Liebe ist alles (id 134946088) | Das Beste | 434k |
+| deutschpop | Xavier Naidoo – Dieser Weg | Xavier Naidoo – Dieser Weg (id 2008975647) | Danke fürs Zuhören (Best Of) | 473k |
+| deutschpop | Adel Tawil – Lieder | Adel Tawil – Lieder (id 71688374) | Lieder (Deluxe Version) | 584k |
+| deutschpop | Revolverheld – Halt dich an mir fest | Revolverheld – Halt dich an mir fest (id 7664405) | In Farbe - ReEdition | 319k |
+| deutschpop | Clueso – Gewinner | Clueso – Gewinner (Single Version / Remastered 2014) (id 937040012) | So sehr dabei - Live (Remastered 2014) | 514k |
+| deutschpop | Annett Louisan – Das große Erwachen | Annett Louisan – Das große Erwachen (...und jetzt...) (id 2266412) | Unausgesprochen-2 Bonustracks | 120k |
+| deutschpop | Lena – Satellite | Lena – Satellite (id 6447685) | My Cassette Player | 525k |
+| deutschpop | Cro – Easy | CRO – Easy (id 3786097162) | Raop | 573k |
+| deutschpop | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| deutschrock | Rammstein – Du hast | Rammstein – Du hast (id 630595142) | Sehnsucht | 839k |
+| deutschrock | Rammstein – Engel | Rammstein – Engel (id 630595112) | Sehnsucht | 747k |
+| deutschrock | Die Ärzte – Männer sind Schweine | Die Ärzte – Männer sind Schweine (id 1006092782) | 13 | 556k |
+| deutschrock | Peter Maffay – Über sieben Brücken musst du gehn | Peter Maffay – Über sieben Brücken musst du geh'n (id 972035) | Heute vor dreissig Jahren | 368k |
+| deutschrock | Karat – Über sieben Brücken | Karat – Über sieben Brücken musst du gehn (id 987947) | 30 Jahre Karat | 385k |
+| deutschrock | Silly – Bataillon d'Amour | Silly – Bataillon D'Amour (id 15450770) | Best Of Silly | 305k |
+| deutschrock | City – Am Fenster | City – Am Fenster (id 1060585) | Das Beste aus der DDR - Teil 1 - Rock | 446k |
+| deutschrock | Ton Steine Scherben – Keine Macht für Niemand | Ton Steine Scherben – Keine Macht für niemand (id 115878040) | Keine Macht für niemand | 355k |
+| deutschrock | Die Toten Hosen – Hier kommt Alex | Die Toten Hosen – Hier kommt Alex (id 142393465) | All die ganzen Jahre: Ihre besten Lieder | 561k |
+| deutschrock | Die Ärzte – Westerland | Die Ärzte – Westerland (id 1095340122) | Das Ist Nicht Die Ganze Wahrheit... | 591k |
+| deutschrock | Westernhagen – Freiheit | Westernhagen – Freiheit (Remastered) (id 691693) | So Weit - Best Of | 448k |
+| deutschrock | Udo Lindenberg – Sonderzug nach Pankow | **not found** |  | – |
+| deutschrock | Puhdys – Alt wie ein Baum | Puhdys – Alt wie ein Baum (id 569144) | pur | 384k |
+| deutschrock | Die Toten Hosen – Bonnie & Clyde | Die Toten Hosen – Bonnie & Clyde (id 142393473) | All die ganzen Jahre: Ihre besten Lieder | 521k |
+| deutschrock | Die Toten Hosen – Steh auf, wenn du am Boden bist | Die Toten Hosen – Steh auf, wenn du am Boden bist (id 142393467) | All die ganzen Jahre: Ihre besten Lieder | 431k |
+| deutschrock | Rammstein – Ich will | Rammstein – Ich will (id 14381639) | Mutter | 725k |
+| deutschrock | Rammstein – Mein Herz brennt | Rammstein – Mein Herz brennt (id 14381636) | Mutter | 752k |
+| deutschrock | Westernhagen – Johnny Walker | Westernhagen – Johnny Walker (id 5478692) | Mit Pfefferminz bin ich dein Prinz | 237k |
+| deutschrock | Udo Lindenberg – Hinterm Horizont | Udo Lindenberg – Hinterm Horizont geht's weiter (id 620272332) | Belcanto (Remastered) | 267k |
+| deutschrock | Peter Maffay – Du | Peter Maffay – Du (id 1047103) | Für das Mädchen, das ich liebe | 382k |
+| deutschrock | Herbert Grönemeyer – Alkohol | Herbert Grönemeyer – Alkohol (id 3159924) | Was Muss Muss - Best Of | 426k |
+| deutschrock | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| deutschrock | Fury in the Slaughterhouse – Won't Forget These Days | Fury in the Slaughterhouse – Won't Forget These Days (id 143853878) | 30 - The Ultimate Best of Collection | 438k |
+| deutschrock | Wir sind Helden – Guten Tag | Wir sind Helden – Guten Tag (Die Reklamation) (id 3090904) | Die Reklamation | 367k |
+| deutschrock | Madsen – Lass die Musik an | Madsen – Lass die Musik an (id 2885210762) | Wo es beginnt | 479k |
+| deutschrock | Revolverheld – Freunde bleiben | Revolverheld – Freunde bleiben (id 574157) | Revolverheld | 345k |
+| deutschrock | Ton Steine Scherben – Macht kaputt, was euch kaputt macht | **not found** |  | – |
+| deutschrock | Puhdys – Wenn ein Mensch lebt | Puhdys – Wenn ein Mensch lebt (id 121592688) | Legenden des Ostrock (Die großen Vier: Puhdys - City - Karat - Silly) | 298k |
+| deutschrock | Karat – Albatros | Karat – Albatros (id 987948) | 30 Jahre Karat | 295k |
+| deutschrock | In Extremo – Küss mich | In Extremo – Küss mich (Remastered 2015) (id 404200732) | 40 wahre Lieder - The Best Of | 323k |
+| deutschrock | Subway to Sally – Julia und die Räuber | Subway To Sally – Julia und die Räuber (id 68094471) | Foppt den Dämon | 267k |
+| deutschrock | Tocotronic – Kapitulation | Tocotronic – Kapitulation (id 1148873) | Kapitulation | 171k |
+| deutschrock | Element of Crime – Delmenhorst | Element of Crime – Delmenhorst (id 111777552) | Essentials | 346k |
+| deutschrock | Selig – Sie hat geschrien | Selig – Sie hat geschrien (id 15383456) | Selig | 200k |
+| deutschrock | Die Toten Hosen – Zehn kleine Jägermeister | Die Toten Hosen – Zehn kleine Jägermeister (id 142393497) | All die ganzen Jahre: Ihre besten Lieder | 476k |
+| deutschrock | Die Ärzte – Schrei nach Liebe | Die Ärzte – Schrei nach Liebe (id 1006163552) | Bäst Of | 765k |
+| deutschrock | Rammstein – Sonne | Rammstein – Sonne (id 14381638) | Mutter | 870k |
+| deutschrock | Udo Lindenberg – Cello | Udo Lindenberg – Cello (id 699007) | Das Beste...mit und ohne Hut... | 211k |
+| deutschrock | BAP – Kristallnaach | BAP – Kristallnaach (id 3391003) | Wahnsinn - Die Hits Von '79 Bis '95 | 355k |
+| deutschpop | Nina Chuba – Mangos mit Chili | Nina Chuba – Mangos mit Chili (id 2077798437) | Mangos mit Chili | 515k |
+| deutschpop | Nina Chuba – Glatteis | Nina Chuba – Glatteis (id 2021809527) | Fieber / Glatteis | 580k |
+| deutschpop | Nina Chuba – Ich hass dich | Nina Chuba – Ich hass dich (id 1924761697) | Ich hass dich | 638k |
+| deutschpop | Nina Chuba – Fata Morgana | Nina Chuba – Fata Morgana (id 3055952371) | Fata Morgana | 641k |
+| deutschpop | Marteria – Lila Wolken | Marteria – Lila Wolken (id 3782857202) | Lila Wolken | 615k |
+| deutscher rap | Nina Chuba – Mangos mit Chili | Nina Chuba – Mangos mit Chili (id 2077798437) | Mangos mit Chili | 515k |
+| deutscher rap | Nina Chuba – Glatteis | Nina Chuba – Glatteis (id 2021809527) | Fieber / Glatteis | 580k |
+| deutscher rap | Casper – Im Ascheregen | Casper – Im Ascheregen (id 70267012) | Hinterland | 435k |
+| deutscher rap | Casper – Michael X | Casper – Michael X (id 12601517) | XOXO | 373k |
+| deutscher rap | Casper – Lang lebe der Tod | Casper – Lang lebe der Tod (feat. Blixa Bargeld, Dagobert & Sizarr) (id 399689482) | Lang lebe der Tod | 246k |
+| deutscher rap | Marteria – Lila Wolken | Marteria – Lila Wolken (id 3782857202) | Lila Wolken | 615k |
+| deutscher rap | Marteria – Kids (2 Finger an den Kopf) | Marteria – Kids (2 Finger an den Kopf) (id 2344531095) | Zum Glück in die Zukunft II (Deluxe Version) | 492k |
+| deutscher rap | Marteria – OMG! | Marteria – OMG! (id 2344531435) | Zum Glück in die Zukunft II | 432k |
+| deutscher rap | Marteria – Welt der Wunder | Marteria – Welt Der Wunder (id 2344531535) | Zum Glück in die Zukunft II | 362k |
+| deutscher rap | Marteria – Verstrahlt | Marteria – Verstrahlt (id 1761910167) | Zum Glück in die Zukunft | 400k |
+| deutschrock | Casper – Im Ascheregen | Casper – Im Ascheregen (id 70267012) | Hinterland | 435k |
+| deutschrock | Casper – Hinterland | Casper – Hinterland (id 70267013) | Hinterland | 381k |
+| deutschrock | Casper – Lang lebe der Tod | Casper – Lang lebe der Tod (feat. Blixa Bargeld, Dagobert & Sizarr) (id 399689482) | Lang lebe der Tod | 246k |
+| deutschrock | Casper – Alles ist erleuchtet | Casper – Alles ist erleuchtet (id 399689492) | Lang lebe der Tod | 241k |
+| 70s | Queen – Don't Stop Me Now | Queen – Don't Stop Me Now (id 4092329741) | Jazz | 942k |
 
 ## Genres
 
 | Genre | Songs | Held back | Gone (kept) | Playlists |
 |---|---|---|---|---|
 | [rock](reports/genres/rock.md) | 841 | – | – | 13 |
-| [pop](reports/genres/pop.md) | 556 | – | – | 10 |
-| [electronic](reports/genres/electronic.md) | 416 | – | – | 8 |
+| [pop](reports/genres/pop.md) | 561 | – | 5 | 10 |
+| [electronic](reports/genres/electronic.md) | 424 | – | 10 | 8 |
 | [r&b](reports/genres/r-and-b.md) | 504 | – | – | 10 |
-| [alternative](reports/genres/alternative.md) | 1282 | – | – | 11 |
-| [heavy metal](reports/genres/heavy-metal.md) | 645 | – | – | 10 |
-| [indie](reports/genres/indie.md) | 389 | – | – | 7 |
-| [classic rock](reports/genres/classic-rock.md) | 833 | – | – | 4 |
-| [schlager](reports/genres/schlager.md) | 389 | – | – | 5 |
-| [ndw](reports/genres/ndw.md) | 215 | – | – | 7 |
-| [deutschpop](reports/genres/deutschpop.md) | 172 | – | – | 3 |
-| [deutschrock](reports/genres/deutschrock.md) | 259 | – | – | 3 |
-| [deutscher rap](reports/genres/deutscher-rap.md) | 231 | – | – | 3 |
+| [alternative](reports/genres/alternative.md) | 1519 | – | 16 | 16 |
+| [heavy metal](reports/genres/heavy-metal.md) | 652 | – | – | 10 |
+| [indie](reports/genres/indie.md) | 392 | – | – | 7 |
+| [classic rock](reports/genres/classic-rock.md) | 832 | – | – | 4 |
+| [schlager](reports/genres/schlager.md) | 373 | – | – | 5 |
+| [ndw](reports/genres/ndw.md) | 225 | – | – | 7 |
+| [deutschpop](reports/genres/deutschpop.md) | 229 | – | – | 5 |
+| [deutschrock](reports/genres/deutschrock.md) | 292 | – | – | 3 |
+| [deutscher rap](reports/genres/deutscher-rap.md) | 299 | – | – | 5 |
 | [ballermann](reports/genres/ballermann.md) | 443 | – | – | 4 |
 | [partyhits](reports/genres/partyhits.md) | 538 | – | – | 6 |
-| [new wave](reports/genres/new-wave.md) | 341 | – | – | 5 |
-| [goth](reports/genres/goth.md) | 307 | – | – | 5 |
-| [k-pop](reports/genres/k-pop.md) | 257 | – | – | 6 |
-| [hip-hop](reports/genres/hip-hop.md) | 296 | – | – | 7 |
-| [xmas](reports/genres/xmas.md) | 318 | – | – | 5 |
+| [new wave](reports/genres/new-wave.md) | 357 | – | – | 5 |
+| [goth](reports/genres/goth.md) | 348 | – | – | 6 |
+| [k-pop](reports/genres/k-pop.md) | 342 | – | – | 10 |
+| [hip-hop](reports/genres/hip-hop.md) | 396 | – | 6 | 10 |
+| [xmas](reports/genres/xmas.md) | 319 | – | – | 5 |
 | [für kenner](reports/genres/fuer-kenner.md) | 700 | – | – | 17 |
-| [50s](reports/genres/50s.md) | 310 | 206 | – | 4 |
-| [60s](reports/genres/60s.md) | 375 | 171 | – | 7 |
-| [70s](reports/genres/70s.md) | 2098 | 967 | – | 7 |
-| [80s](reports/genres/80s.md) | 2640 | 741 | – | 7 |
-| [90s](reports/genres/90s.md) | 479 | 29 | – | 14 |
-| [2000+](reports/genres/2000-plus.md) | 977 | 17 | – | 22 |
-| **Total** | **16811** | | | |
+| [50s](reports/genres/50s.md) | 312 | 204 | – | 4 |
+| [60s](reports/genres/60s.md) | 378 | 168 | – | 7 |
+| [70s](reports/genres/70s.md) | 2099 | 964 | – | 7 |
+| [80s](reports/genres/80s.md) | 2686 | 738 | – | 7 |
+| [90s](reports/genres/90s.md) | 498 | 32 | 8 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 981 | 13 | – | 22 |
+| **Total** | **17540** | | | |
 
 ## Decade audit
 
-- **50s** — 516 songs, 60% in range (310/516, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 310, 1960s: 139, 1970s: 11, 1980s: 8, 1990s: 23, 2000s: 15, 2010s: 6
-- **60s** — 546 songs, 69% in range (375/546, 0 without year) — 1900s: 1, 1940s: 2, 1950s: 34, 1960s: 375, 1970s: 84, 1980s: 22, 1990s: 14, 2000s: 7, 2010s: 7
-- **70s** — 3065 songs, 68% in range (2098/3065, 0 without year) — 1900s: 1, 1950s: 5, 1960s: 37, 1970s: 2098, 1980s: 528, 1990s: 115, 2000s: 116, 2010s: 100, 2020s: 65
-- **80s** — 3381 songs, 78% in range (2640/3381, 0 without year) — 1900s: 1, 1960s: 2, 1970s: 88, 1980s: 2640, 1990s: 203, 2000s: 146, 2010s: 180, 2020s: 121
-- **90s** — 508 songs, 94% in range (479/508, 0 without year) — 1900s: 1, 1970s: 2, 1980s: 8, 1990s: 479, 2000s: 13, 2010s: 5
-- **2000+** — 994 songs, 98% in range (977/994, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 1, 1990s: 14, 2000s: 348, 2010s: 373, 2020s: 256
+- **50s** — 516 songs, 60% in range (312/516, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 1, 1950s: 312, 1960s: 139, 1970s: 11, 1980s: 8, 1990s: 22, 2000s: 15, 2010s: 6
+- **60s** — 546 songs, 69% in range (378/546, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 378, 1970s: 83, 1980s: 20, 1990s: 12, 2000s: 7, 2010s: 7
+- **70s** — 3063 songs, 69% in range (2099/3063, 0 without year) — 1900s: 1, 1950s: 5, 1960s: 35, 1970s: 2099, 1980s: 532, 1990s: 111, 2000s: 116, 2010s: 99, 2020s: 65
+- **80s** — 3424 songs, 78% in range (2686/3424, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 88, 1980s: 2686, 1990s: 203, 2000s: 146, 2010s: 178, 2020s: 121
+- **90s** — 530 songs, 94% in range (498/530, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 2, 1980s: 10, 1990s: 498, 2000s: 14, 2010s: 4
+- **2000+** — 994 songs, 99% in range (981/994, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 1, 1990s: 10, 2000s: 349, 2010s: 374, 2020s: 258
 
 ## Top 25 open checks by popularity
 
@@ -65,32 +237,32 @@ Years to check and held-back songs with a likely wrong year — the most popular
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
 | pop | Lana Del Rey – Crazy For You | **2015** | 2015 | 2026 | 2026 | 889k | `crazyforyou-lanadelrey` |
-| xmas | Nancy Wilson – The Christmas Waltz | **1967** | 1967 | 1997 | 2000 | 807k | `thechristmaswaltz-nancywilson` |
-| 2000+ | The Beatles – Now And Then | **1998** | 1998 | 1972 | 2023 | 769k | `nowandthen-thebeatles` |
-| 2000+ | Elton John – Sorry Seems To Be The Hardest Word | **1976** | 1976 | 1976 | 2007 | 767k | `sorryseemstobethehardestword-eltonjohn` |
+| xmas | Lawrence Welk – Hark! the Herald Angels Sing | **1969** | 1969 | 1987 | 2015 | 797k | `harktheheraldangelssing-lawrencewelk` |
+| pop | Post Malone – Free | **2026** | – | – | 2026 | 770k | `free-postmalone` |
+| xmas | Nancy Wilson – The Christmas Waltz | **1967** | 1967 | 1997 | 2000 | 769k | `thechristmaswaltz-nancywilson` |
 | k-pop | ATEEZ – UP | **2023** | 2023 | 2026 | 2026 | 756k | `up-ateez` |
-| xmas | Lawrence Welk – Hark! the Herald Angels Sing | **1969** | 1969 | 1987 | 2015 | 723k | `harktheheraldangelssing-lawrencewelk` |
 | electronic | HUGEL – H.O.U.S.E | **2019** | 2019 | 2026 | 2026 | 716k | `house-hugel` |
-| 60s | Elvis Presley – Let's Twist Again / The Twist / Move It / Dynamite / You Keep a Knocking / Long Tall Sally / King Creole / Great Balls of Fire / W | **2014** | – | – | 2014 | 700k | `letstwistagainthetwistmoveitdynamiteyoukeepaknockinglongtallsallykingcreolegreatballsoffirew-elvispresley` |
 | alternative | Jungle – Carry On | **1986** | 1986 | 2004 | 2026 | 700k | `carryon-jungle` |
 | r&b | Jacquees – B.E.D. | **2015** | 2015 | 2018 | 2018 | 691k | `bed-jacquees` |
-| pop | Florence + The Machine – Spectrum (Say My Name) | **2011** | – | 2011 | 2012 | 675k | `spectrum-florencethemachine` |
-| 70s | Roxy Music – Jealous Guy | **1981** | 1981 | 1971 | 2001 | 675k | `jealousguy-roxymusic` |
-| 70s | Lionel Richie – Endless Love (From "The Endless Love" Soundtrack) | **1981** | 2010 | 1981 | 2007 | 673k | `endlesslove-lionelrichie` |
-| hip-hop | Kid Ink – Show Me (feat. Chris Brown) | **2013** | – | 2013 | 2014 | 673k | `showme-kidink` |
-| xmas | Lionel Hampton – Boogie Woogie Santa Claus | **1950** | 1950 | 1955 | 2014 | 673k | `boogiewoogiesantaclaus-lionelhampton` |
-| new wave | New Order – Bizarre Love Triangle '94 | **1994** | 2001 | 1994 | 1994 | 673k | `bizarrelovetriangle94-neworder` |
-| hip-hop | Bobby Shmurda – Hot N*gga | **2014** | 2015 | – | 2014 | 672k | `hotngga-bobbyshmurda` |
+| xmas | Audrey Hannah – It's December | **1999** | 1999 | 2016 | 2019 | 679k | `itsdecember-audreyhannah` |
 | k-pop | I.N – NO RETURN | **1998** | 1998 | 2021 | 2026 | 670k | `noreturn-in` |
-| alternative | The Smashing Pumpkins – Black Stars (From The Hunger Games: Sunrise on the Reaping - The Album) | **2026** | – | – | 2026 | 669k | `blackstars-thesmashingpumpkins` |
-| classic rock | Bob Seger & The Silver Bullet Band – Old Time Rock & Roll | **1978** | – | 1978 | 2017 | 666k | `oldtimerockroll-bobsegerthesilverbulletband` |
-| partyhits | Silk City – Electricity (feat. Diplo & Mark Ronson) | **2017** | – | 2017 | 2018 | 660k | `electricity-silkcity` |
-| xmas | The Glenn Miller Orchestra – We Wish You a Merry Christmas | **1990** | 1990 | 1993 | 2012 | 659k | `wewishyouamerrychristmas-theglennmillerorchestra` |
-| r&b | Justin Timberlake – Suit & Tie (feat. JAY-Z) | **2013** | – | – | 2013 | 658k | `suittie-justintimberlake` |
-| hip-hop | Ol' Dirty Bastard – Got Your Money (feat. Kelis) | **1999** | – | 1999 | 2012 | 657k | `gotyourmoney-oldirtybastard` |
-| 2000+ | Fatman Scoop – Be Faithful | **1999** | 1999 | – | 2004 | 657k | `befaithful-fatmanscoop` |
+| xmas | Bing Crosby – Santa Claus Is Coming to Town | **1987** | 1987 | 1993 | 2016 | 657k | `santaclausiscomingtotown-bingcrosby` |
+| xmas | The Andrews Sisters with Orchestra – Merry Christmas Polka | **2016** | – | – | 2016 | 648k | `merrychristmaspolka-theandrewssisterswithorchestra` |
+| xmas | The Andrews Sisters with Orchestra – Here Comes Santa Claus | **2016** | – | – | 2016 | 646k | `herecomessantaclaus-theandrewssisterswithorchestra` |
+| heavy metal | Architects – Machine | **2017** | 2017 | 2026 | 2026 | 643k | `machine-architects` |
+| partyhits | Post Malone – Cooped Up / Return Of The Mack | **1996** | – | 1996 | 2022 | 627k | `coopedupreturnofthemack-postmalone` |
+| deutscher rap | Peter Fox – Zukunft Pink (feat. Inéz) | **2022** | – | – | 2022 | 621k | `zukunftpink-peterfox` |
+| 60s | Frankie Valli & The Four Seasons – Big Girls Don't Cry | **1962** | – | 1962 | 2003 | 620k | `biggirlsdontcry-frankievallithefourseasons` |
+| r&b | Ama – Need it Bad (feat. Brent Faiyaz) | **2026** | – | – | 2026 | 610k | `needitbad-ama` |
+| r&b | Drake – Classic | **2023** | 2023 | 2026 | 2026 | 610k | `classic-drake` |
+| xmas | Ella Fitzgerald & Bing Crosby – Jingle Bells | **1977** | – | 1977 | 2017 | 603k | `jinglebells-ellafitzgeraldbingcrosby` |
+| hip-hop | Future – Radio | **1992** | 1992 | 2026 | 2026 | 601k | `radio-future` |
+| hip-hop | MAC MILLER – Butterflies | **2016** | 2016 | 2026 | 2026 | 601k | `butterflies-macmiller` |
+| r&b | R. Kelly – Home Alone (feat. Keith Murray) | **1991** | – | 1991 | 1998 | 600k | `homealone-rkelly` |
+| xmas | Nancy Wilson – That's What I Want For Christmas | **1963** | 1963 | 2003 | 2006 | 600k | `thatswhatiwantforchristmas-nancywilson` |
+| 90s | Céline Dion – Beauty and the Beast (from the Soundtrack "Beauty and the Beast") | **1991** | – | 1991 | 1992 | 597k | `beautyandthebeast-clinedion` |
 
 **How to resolve an entry**
-- Year correct or corrected → add `"<key>": <year>` to `src/data/year-overrides.json` (also marks it as reviewed).
-- Song does not belong → add the key to `src/data/pool-exclude.json` (under `"*"` for all pools or under a genre id).
+- Year correct or corrected → add `Artist – Title = Year` to `src/data/year-corrections.txt` (also marks it as reviewed).
+- Song does not belong → add `Artist – Title` to `src/data/excludes.txt` (under `[*]` for all pools or under `[genre]`).
 - Then run `node scripts/build-pools.mjs --offline` to rewrite pools and reports.

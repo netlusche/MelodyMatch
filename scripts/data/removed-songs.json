@@ -138,5 +138,455 @@
     "year": 1961,
     "id": 3139804,
     "key": "morethanicansay-bobbyvee"
+  },
+  {
+    "date": "2026-12-12",
+    "genre": "90s",
+    "reason": "not playable",
+    "artist": "BBE",
+    "title": "Seven Days and One Week",
+    "year": 1996,
+    "id": 16499761,
+    "key": "sevendaysandoneweek-bbe"
+  },
+  {
+    "date": "2026-12-12",
+    "genre": "2000+",
+    "reason": "not playable",
+    "artist": "Busta Rhymes",
+    "title": "Break Ya Neck",
+    "year": 2001,
+    "id": 925151552,
+    "key": "breakyaneck-bustarhymes"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "hip-hop",
+    "reason": "not playable",
+    "artist": "Busta Rhymes",
+    "title": "Break Ya Neck",
+    "year": 2001,
+    "id": 925151552,
+    "key": "breakyaneck-bustarhymes"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "electronic",
+    "reason": "not playable",
+    "artist": "Alex Party",
+    "title": "Don't Give Me Your Life",
+    "year": 1995,
+    "id": 4955231,
+    "key": "dontgivemeyourlife-alexparty"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "electronic",
+    "reason": "excluded",
+    "artist": "The Notorious B.I.G.",
+    "title": "Notorious Thugs (feat. Bone Thugs-n-Harmony)",
+    "year": null,
+    "id": 4396457901,
+    "key": "notoriousthugs-thenotoriousbig"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "classic rock",
+    "reason": "excluded",
+    "artist": "Nina Hagen",
+    "title": "Du hast den Farbfilm vergessen",
+    "year": null,
+    "id": 13233341,
+    "key": "duhastdenfarbfilmvergessen-ninahagen"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Falco",
+    "title": "Der Kommissar",
+    "year": null,
+    "id": 142334565,
+    "key": "derkommissar-falco"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "BAP",
+    "title": "Kristallnaach",
+    "year": null,
+    "id": 3391003,
+    "key": "kristallnaach-bap"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Falco",
+    "title": "Vienna Calling",
+    "year": null,
+    "id": 139898633,
+    "key": "viennacalling-falco"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Trio",
+    "title": "Da Da Da ich lieb dich nicht du liebst mich nicht Aha Aha Aha",
+    "year": null,
+    "id": 2249099,
+    "key": "dadadaichliebdichnichtduliebstmichnichtahaahaaha-trio"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Geier Sturzflug",
+    "title": "Bruttosozialprodukt",
+    "year": null,
+    "id": 6417948,
+    "key": "bruttosozialprodukt-geiersturzflug"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Extrabreit",
+    "title": "Polizisten",
+    "year": null,
+    "id": 1140815,
+    "key": "polizisten-extrabreit"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Fehlfarben",
+    "title": "Ein Jahr (Es geht voran)",
+    "year": null,
+    "id": 357738071,
+    "key": "einjahr-fehlfarben"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Spider Murphy Gang",
+    "title": "Schickeria",
+    "year": null,
+    "id": 3123334,
+    "key": "schickeria-spidermurphygang"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Peter Schilling",
+    "title": "Major Tom",
+    "year": null,
+    "id": 122357172,
+    "key": "majortom-peterschilling"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Rheingold",
+    "title": "Dreiklangsdimensionen",
+    "year": null,
+    "id": 836330402,
+    "key": "dreiklangsdimensionen-rheingold"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Extrabreit",
+    "title": "Hurra, hurra, die Schule brennt",
+    "year": null,
+    "id": 1140801,
+    "key": "hurrahurradieschulebrennt-extrabreit"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Hubert Kah",
+    "title": "Sternenhimmel",
+    "year": null,
+    "id": 65461711,
+    "key": "sternenhimmel-hubertkah"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Markus",
+    "title": "Ich will Spass",
+    "year": null,
+    "id": 95661490,
+    "key": "ichwillspass-markus"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Ideal",
+    "title": "Monotonie",
+    "year": null,
+    "id": 662391,
+    "key": "monotonie-ideal"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Trio",
+    "title": "Anna - Lassmichreinlassmichraus",
+    "year": null,
+    "id": 2249100,
+    "key": "anna-trio"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "schlager",
+    "reason": "excluded",
+    "artist": "Ideal",
+    "title": "Berlin",
+    "year": null,
+    "id": 725907,
+    "key": "berlin-ideal"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Wolfgang Petry",
+    "title": "Wahnsinn",
+    "year": null,
+    "id": 120358320,
+    "key": "wahnsinn-wolfgangpetry"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Die Ärzte",
+    "title": "Westerland",
+    "year": null,
+    "id": 1095340122,
+    "key": "westerland-dierzte"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Juliane Werding",
+    "title": "Wenn du denkst du denkst dann denkst du nur du denkst",
+    "year": null,
+    "id": 1195330,
+    "key": "wenndudenkstdudenkstdanndenkstdunurdudenkst-julianewerding"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "ndw",
+    "reason": "excluded",
+    "artist": "Westernhagen",
+    "title": "Freiheit",
+    "year": null,
+    "id": 691693,
+    "key": "freiheit-westernhagen"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "Die Firma",
+    "title": "Die Eine 2005",
+    "year": null,
+    "id": 974881312,
+    "key": "dieeine2005-diefirma"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "Massive Töne",
+    "title": "Cruisen",
+    "year": null,
+    "id": 813978,
+    "key": "cruisen-massivetne"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "K.I.Z",
+    "title": "Hurra die Welt geht unter",
+    "year": null,
+    "id": 102597866,
+    "key": "hurradieweltgehtunter-kiz"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "Bonez MC",
+    "title": "Ohne mein Team",
+    "year": null,
+    "id": 138394775,
+    "key": "ohnemeinteam-bonezmc"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "Beginner",
+    "title": "Ahnma",
+    "year": null,
+    "id": 130850266,
+    "key": "ahnma-beginner"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschpop",
+    "reason": "excluded",
+    "artist": "Kontra K",
+    "title": "Erfolg ist kein Glück",
+    "year": null,
+    "id": 91855102,
+    "key": "erfolgistkeinglck-kontrak"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "SDP",
+    "title": "Männer und Frauen",
+    "year": null,
+    "id": 105387302,
+    "key": "mnnerundfrauen-sdp"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Die Firma",
+    "title": "Die Eine 2005",
+    "year": null,
+    "id": 974881312,
+    "key": "dieeine2005-diefirma"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Ich + Ich",
+    "title": "Vom selben Stern",
+    "year": null,
+    "id": 1278137272,
+    "key": "vomselbenstern-ichich"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Sarah Connor",
+    "title": "From Sarah With Love",
+    "year": null,
+    "id": 1590299362,
+    "key": "fromsarahwithlove-sarahconnor"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Rosenstolz",
+    "title": "Ich bin ich (Wir sind wir)",
+    "year": null,
+    "id": 2959568,
+    "key": "ichbinich-rosenstolz"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Jan Delay",
+    "title": "Oh Jonny",
+    "year": null,
+    "id": 10783574,
+    "key": "ohjonny-jandelay"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Die Fantastischen Vier",
+    "title": "Troy",
+    "year": null,
+    "id": 4300901,
+    "key": "troy-diefantastischenvier"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "deutschrock",
+    "reason": "excluded",
+    "artist": "Massive Töne",
+    "title": "Cruisen",
+    "year": null,
+    "id": 813978,
+    "key": "cruisen-massivetne"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "new wave",
+    "reason": "excluded",
+    "artist": "Mary J. Blige",
+    "title": "Harden My Heart",
+    "year": null,
+    "id": 31039141,
+    "key": "hardenmyheart-maryjblige"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "k-pop",
+    "reason": "excluded",
+    "artist": "Coco & Clair Clair",
+    "title": "Pop Star",
+    "year": null,
+    "id": 2445847485,
+    "key": "popstar-cococlairclair"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "70s",
+    "reason": "not playable",
+    "artist": "Queen",
+    "title": "Don't Stop Me Now",
+    "year": 1978,
+    "id": 635616882,
+    "key": "dontstopmenow-queen"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "70s",
+    "reason": "not playable",
+    "artist": "Alex Party",
+    "title": "Don't Give Me Your Life",
+    "year": 1995,
+    "id": 4955231,
+    "key": "dontgivemeyourlife-alexparty"
+  },
+  {
+    "date": "2026-12-13",
+    "genre": "70s",
+    "reason": "not playable",
+    "artist": "BBE",
+    "title": "Seven Days and One Week",
+    "year": 1996,
+    "id": 16499761,
+    "key": "sevendaysandoneweek-bbe"
   }
 ]

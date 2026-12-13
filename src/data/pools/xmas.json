@@ -5,7 +5,7 @@
     "artist": "Ava Max",
     "album": "1 Wish",
     "cover": "https://cdn-images.dzcdn.net/images/cover/76f0fbf64920e483e2b4447ba7ef49bb/500x500-000000-80-0-0.jpg",
-    "rank": 859346,
+    "rank": 928055,
     "year": 2024
   },
   {
@@ -14,7 +14,7 @@
     "artist": "Spice Girls",
     "album": "Spice",
     "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/500x500-000000-80-0-0.jpg",
-    "rank": 760484,
+    "rank": 819311,
     "year": 1996
   },
   {
@@ -24,7 +24,7 @@
     "album": "8 Days Of Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/201ed1f4ccb18fcdad768c1854b74d8b/500x500-000000-80-0-0.jpg",
     "rank": 800701,
-    "year": 1999
+    "year": 2001
   },
   {
     "id": 1558257872,
@@ -32,7 +32,7 @@
     "artist": "Swiss & Die Andern",
     "album": "Advent Advent ein Nazi brennt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a90f5fc99eea4a2a49ceaf87ef26c4f0/500x500-000000-80-0-0.jpg",
-    "rank": 419295,
+    "rank": 468999,
     "year": 2021
   },
   {
@@ -41,7 +41,7 @@
     "artist": "Celeste",
     "album": "A Little Love (From The John Lewis & Waitrose Christmas Advert 2020)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a33e18d23f7d95ac00d17b6056861eb/500x500-000000-80-0-0.jpg",
-    "rank": 755882,
+    "rank": 813364,
     "year": 2020
   },
   {
@@ -50,7 +50,7 @@
     "artist": "Die Toten Hosen",
     "album": "Wir warten auf's Christkind (Deluxe-Edition mit Bonus-Tracks)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b68528771d5764cee586fa7eb07fb4c/500x500-000000-80-0-0.jpg",
-    "rank": 453658,
+    "rank": 486344,
     "year": 1998
   },
   {
@@ -59,7 +59,7 @@
     "artist": "Saltatio Mortis",
     "album": "Zirkus Zeitgeist - Ohne Strom und Stecker",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e5c2eb1eaff2849fb2b04ce9a0f8c93b/500x500-000000-80-0-0.jpg",
-    "rank": 387495,
+    "rank": 317875,
     "year": 2015
   },
   {
@@ -68,7 +68,7 @@
     "artist": "Nat King Cole Trio",
     "album": "The Christmas Song",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ad4d23c0dfec21890ad50cceb913dcb6/500x500-000000-80-0-0.jpg",
-    "rank": 749549,
+    "rank": 717732,
     "year": 1954
   },
   {
@@ -95,7 +95,7 @@
     "artist": "Katy Perry",
     "album": "All You Need Is Love",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f5cf88b96653b879be5926c8a615e006/500x500-000000-80-0-0.jpg",
-    "rank": 659176,
+    "rank": 727126,
     "year": 2021
   },
   {
@@ -131,7 +131,7 @@
     "artist": "Sabrina Carpenter",
     "album": "fruitcake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6ede1a8e22f17e3af1b6b47caf5d635/500x500-000000-80-0-0.jpg",
-    "rank": 851522,
+    "rank": 900457,
     "year": 2022
   },
   {
@@ -149,7 +149,7 @@
     "artist": "CoCo Jones",
     "album": "A Timeless Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b77e2e384ab81a5e7321d80d369ba64/500x500-000000-80-0-0.jpg",
-    "rank": 475263,
+    "rank": 514277,
     "year": 2023
   },
   {
@@ -221,7 +221,7 @@
     "artist": "Lionel Hampton",
     "album": "100 Best of Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1c00a0a4c2a630b0fce8aab1e2fcb9f7/500x500-000000-80-0-0.jpg",
-    "rank": 672564,
+    "rank": 747388,
     "year": 1950
   },
   {
@@ -230,7 +230,7 @@
     "artist": "Lauren Spencer Smith",
     "album": "Broke Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dcda7dc048afbcda5ca9d98b26c69769/500x500-000000-80-0-0.jpg",
-    "rank": 634976,
+    "rank": 678222,
     "year": 2023
   },
   {
@@ -239,7 +239,7 @@
     "artist": "BTS",
     "album": "Butter (Holiday Remix)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ddbea2ac14d64351df54367871690b70/500x500-000000-80-0-0.jpg",
-    "rank": 649372,
+    "rank": 695065,
     "year": 2021
   },
   {
@@ -250,6 +250,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6ede1a8e22f17e3af1b6b47caf5d635/500x500-000000-80-0-0.jpg",
     "rank": 723627,
     "year": 2023
+  },
+  {
+    "id": 4452299201,
+    "title": "Calico Christmas",
+    "artist": "Lana Del Rey",
+    "album": "Calico Christmas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ba5dccd89bc694f1b5963d387618e0ab/500x500-000000-80-0-0.jpg",
+    "rank": 924982,
+    "year": 2026
   },
   {
     "id": 2456430595,
@@ -266,7 +275,7 @@
     "artist": "Chuck Berry",
     "album": "Back Home",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b14ada00a43e4ff0db2231ae7c7609c5/500x500-000000-80-0-0.jpg",
-    "rank": 608907,
+    "rank": 640248,
     "year": 1958
   },
   {
@@ -302,7 +311,7 @@
     "artist": "Olivia Holt",
     "album": "Christmas (Baby Please Come Home)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d85876b193b8dd0e56eb4aa7a590820f/500x500-000000-80-0-0.jpg",
-    "rank": 560868,
+    "rank": 602508,
     "year": 2017
   },
   {
@@ -329,7 +338,7 @@
     "artist": "The Goo Goo Dolls",
     "album": "It's Christmas All Over",
     "cover": "https://cdn-images.dzcdn.net/images/cover/101e77bc4b17929e9d8c351ee309048d/500x500-000000-80-0-0.jpg",
-    "rank": 552729,
+    "rank": 590639,
     "year": 2020
   },
   {
@@ -347,7 +356,7 @@
     "artist": "James Arthur",
     "album": "Christmas Bells",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a19b15f1f3622dfa5a61d35c8057b637/500x500-000000-80-0-0.jpg",
-    "rank": 587453,
+    "rank": 629903,
     "year": 2021
   },
   {
@@ -356,7 +365,7 @@
     "artist": "Mando Diao",
     "album": "Christmas Could Have Been Good",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8554676b96d7bf8f8ac0bfa0e42cd1d/500x500-000000-80-0-0.jpg",
-    "rank": 365742,
+    "rank": 331261,
     "year": 2011
   },
   {
@@ -383,7 +392,7 @@
     "artist": "Kelly Clarkson",
     "album": "Christmas Eve",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dc8e7724785cc9c05f538354c4d66f7b/500x500-000000-80-0-0.jpg",
-    "rank": 651283,
+    "rank": 695737,
     "year": 2017
   },
   {
@@ -392,7 +401,7 @@
     "artist": "Simple Plan",
     "album": "Christmas Every Day",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5890ae782844dfc4be3dbbe880f72a29/500x500-000000-80-0-0.jpg",
-    "rank": 530739,
+    "rank": 604873,
     "year": 2016
   },
   {
@@ -419,8 +428,8 @@
     "artist": "The Andrews Sisters with Orchestra",
     "album": "White Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b10c29322bec4edc6da7c2be5b91ba7b/500x500-000000-80-0-0.jpg",
-    "rank": 639151,
-    "year": 2016
+    "rank": 701891,
+    "year": 1946
   },
   {
     "id": 1496260512,
@@ -428,7 +437,7 @@
     "artist": "Kelly Clarkson",
     "album": "Christmas Isn't Canceled (Just You)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/edcec01e8c3daf5fdcb338083345b6b4/500x500-000000-80-0-0.jpg",
-    "rank": 585844,
+    "rank": 633298,
     "year": 2021
   },
   {
@@ -437,7 +446,7 @@
     "artist": "Bon Jovi",
     "album": "Christmas Isn’t Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/52e7588ebf4475ec7c6cbaa15fa87bac/500x500-000000-80-0-0.jpg",
-    "rank": 672899,
+    "rank": 715216,
     "year": 2023
   },
   {
@@ -464,7 +473,7 @@
     "artist": "Kakkmaddafakka",
     "album": "Christmas Miracle",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d5f572cb8b7afcabc8d1cf9cf159c304/500x500-000000-80-0-0.jpg",
-    "rank": 592413,
+    "rank": 675214,
     "year": 2024
   },
   {
@@ -527,7 +536,7 @@
     "artist": "Sarah Connor",
     "album": "Christmas Train (Destination Hope)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4a410b8e510f4b7924d80d6e10869b9d/500x500-000000-80-0-0.jpg",
-    "rank": 744231,
+    "rank": 780690,
     "year": 2023
   },
   {
@@ -536,7 +545,7 @@
     "artist": "Harry Simeone Chorale",
     "album": "The Little Drummer Boy",
     "cover": "https://cdn-images.dzcdn.net/images/cover/36dbd8ee59cc91add0633d17bd7bfc65/500x500-000000-80-0-0.jpg",
-    "rank": 557613,
+    "rank": 592544,
     "year": 1965
   },
   {
@@ -554,7 +563,7 @@
     "artist": "Ava Max",
     "album": "Christmas Without You",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a6ae66ef6f210bbdcbfca31f88e7ae06/500x500-000000-80-0-0.jpg",
-    "rank": 749853,
+    "rank": 789408,
     "year": 2020
   },
   {
@@ -563,7 +572,7 @@
     "artist": "Patricia Kelly",
     "album": "Christmas With You",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a8c690d647deec751ce2bef869dae043/500x500-000000-80-0-0.jpg",
-    "rank": 646621,
+    "rank": 710308,
     "year": 2023
   },
   {
@@ -608,7 +617,7 @@
     "artist": "OneRepublic",
     "album": "Dear Santa",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f419aa5742283056dd6c51a493e777e9/500x500-000000-80-0-0.jpg",
-    "rank": 716607,
+    "rank": 746835,
     "year": 2023
   },
   {
@@ -617,7 +626,7 @@
     "artist": "Charlie Puth",
     "album": "December 25th",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f4104ce30995d3df5e56ae6bb88d4eea/500x500-000000-80-0-0.jpg",
-    "rank": 835716,
+    "rank": 904759,
     "year": 2024
   },
   {
@@ -635,7 +644,7 @@
     "artist": "Saltatio Mortis",
     "album": "Don't Worry It's Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5a3d9b7304576deb60fbdccaff451f00/500x500-000000-80-0-0.jpg",
-    "rank": 404729,
+    "rank": 469615,
     "year": 2024
   },
   {
@@ -653,7 +662,7 @@
     "artist": "Band Aid 30",
     "album": "Do They Know It’s Christmas? (Deutsche Version / 2014)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e369211f1ab4983d61ee8ac8aee4bfd0/500x500-000000-80-0-0.jpg",
-    "rank": 488751,
+    "rank": 442673,
     "year": 2014
   },
   {
@@ -662,7 +671,7 @@
     "artist": "Johnny Mathis",
     "album": "Give Me Your Love For Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8558a3cff764f6b58e826ce7d0e503f8/500x500-000000-80-0-0.jpg",
-    "rank": 717726,
+    "rank": 680440,
     "year": 1969
   },
   {
@@ -671,7 +680,7 @@
     "artist": "Broilers",
     "album": "Santa Claus",
     "cover": "https://cdn-images.dzcdn.net/images/cover/916e0f6ab96cc8d50247c40af3802811/500x500-000000-80-0-0.jpg",
-    "rank": 448696,
+    "rank": 492280,
     "year": 2021
   },
   {
@@ -680,7 +689,7 @@
     "artist": "Chris Rea",
     "album": "Fairytale of New York",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3226e622a7d4b7fb566e206616ae632a/500x500-000000-80-0-0.jpg",
-    "rank": 767691,
+    "rank": 819556,
     "year": 1986
   },
   {
@@ -689,7 +698,7 @@
     "artist": "Dasha",
     "album": "Driving Home for Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/932e4db5a75a42e48dcf6098701238e7/500x500-000000-80-0-0.jpg",
-    "rank": 627277,
+    "rank": 692341,
     "year": 2024
   },
   {
@@ -698,7 +707,7 @@
     "artist": "SOPHIA",
     "album": "Ein bisschen Weihnachten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bbcbc627e4551a3081225cb09d28910c/500x500-000000-80-0-0.jpg",
-    "rank": 664509,
+    "rank": 727625,
     "year": 2025
   },
   {
@@ -716,7 +725,7 @@
     "artist": "William Bell",
     "album": "Stax/Volt - The Complete Singles 1959-1968 - Volume 8",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c98c25dfdca609d6b420468aed1a7a7c/500x500-000000-80-0-0.jpg",
-    "rank": 586993,
+    "rank": 628173,
     "year": 1968
   },
   {
@@ -743,7 +752,7 @@
     "artist": "Broilers",
     "album": "Santa Claus",
     "cover": "https://cdn-images.dzcdn.net/images/cover/916e0f6ab96cc8d50247c40af3802811/500x500-000000-80-0-0.jpg",
-    "rank": 434526,
+    "rank": 468477,
     "year": 2021
   },
   {
@@ -788,7 +797,7 @@
     "artist": "Deine Cousine",
     "album": "Gans und Chardonnay",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a7ee01e161c7d3ea2b059b7d3fca0cd6/500x500-000000-80-0-0.jpg",
-    "rank": 396333,
+    "rank": 481916,
     "year": 2025
   },
   {
@@ -797,7 +806,7 @@
     "artist": "Jackson 5",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 572468,
+    "rank": 609763,
     "year": 1970
   },
   {
@@ -833,7 +842,7 @@
     "artist": "The Linda Lindas",
     "album": "Groovy Xmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d8a7f814d2230dd553a51a940810c9e5/500x500-000000-80-0-0.jpg",
-    "rank": 312840,
+    "rank": 380498,
     "year": 2022
   },
   {
@@ -851,7 +860,7 @@
     "artist": "Andy Williams",
     "album": "The Andy Williams Christmas Album",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0f5666d1d64c5bfc3511d4967ebe6914/500x500-000000-80-0-0.jpg",
-    "rank": 734379,
+    "rank": 774766,
     "year": 1963
   },
   {
@@ -870,7 +879,7 @@
     "album": "A Very Special Christmas - Essential",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6a29b3e8b10596f7ef6a6b7d29ecce7/500x500-000000-80-0-0.jpg",
     "rank": 811668,
-    "year": 1975
+    "year": 1971
   },
   {
     "id": 605044622,
@@ -887,7 +896,7 @@
     "artist": "Lawrence Welk",
     "album": "It's Christmas Time",
     "cover": "https://cdn-images.dzcdn.net/images/cover/62609d77e489070e9984b55b4238cbaf/500x500-000000-80-0-0.jpg",
-    "rank": 722808,
+    "rank": 796521,
     "year": 1969
   },
   {
@@ -905,7 +914,7 @@
     "artist": "Eydie Gorme",
     "album": "That Holiday Feeling!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/be6a2cd29b7199f5a3a45e8fcdc6f31d/500x500-000000-80-0-0.jpg",
-    "rank": 663746,
+    "rank": 723771,
     "year": 2002
   },
   {
@@ -914,7 +923,7 @@
     "artist": "Sam Smith",
     "album": "Have Yourself A Merry Little Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9c3cd0455e99924d277ada386b3b3909/500x500-000000-80-0-0.jpg",
-    "rank": 909611,
+    "rank": 943221,
     "year": 2014
   },
   {
@@ -923,7 +932,7 @@
     "artist": "Lukas Graham",
     "album": "HERE (For Christmas)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b28fabb472b01243ad7de2c1620820ed/500x500-000000-80-0-0.jpg",
-    "rank": 635254,
+    "rank": 667897,
     "year": 2019
   },
   {
@@ -932,7 +941,7 @@
     "artist": "The Andrews Sisters with Orchestra",
     "album": "White Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b10c29322bec4edc6da7c2be5b91ba7b/500x500-000000-80-0-0.jpg",
-    "rank": 583687,
+    "rank": 646242,
     "year": 2016
   },
   {
@@ -941,7 +950,7 @@
     "artist": "The New Christy Minstrels",
     "album": "Columbia Christmas Collection ('63-'66)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bd45e0d3c4af7d02e30941d33deecc3/500x500-000000-80-0-0.jpg",
-    "rank": 629295,
+    "rank": 597132,
     "year": 1967
   },
   {
@@ -959,7 +968,7 @@
     "artist": "Picture This",
     "album": "It's Christmas Time",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1bf612564aab6d5b01ce6b6014eb42a7/500x500-000000-80-0-0.jpg",
-    "rank": 611637,
+    "rank": 686561,
     "year": 2025
   },
   {
@@ -968,7 +977,7 @@
     "artist": "Perry Como",
     "album": "A Perry Como Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bdb96e46b19e91a787d129a700163d0f/500x500-000000-80-0-0.jpg",
-    "rank": 826867,
+    "rank": 861962,
     "year": 1954
   },
   {
@@ -977,7 +986,7 @@
     "artist": "Leony",
     "album": "Home to Me",
     "cover": "https://cdn-images.dzcdn.net/images/cover/26662e3373f3ce1ef0b1a890a796f415/500x500-000000-80-0-0.jpg",
-    "rank": 719933,
+    "rank": 676907,
     "year": 2025
   },
   {
@@ -995,7 +1004,7 @@
     "artist": "Smokey Robinson & The Miracles",
     "album": "The Season For Miracles",
     "cover": "https://cdn-images.dzcdn.net/images/cover/692b4f6ac1125f9016bd4ee9f970c30f/500x500-000000-80-0-0.jpg",
-    "rank": 759758,
+    "rank": 710045,
     "year": 1970
   },
   {
@@ -1004,7 +1013,7 @@
     "artist": "Elvis Presley",
     "album": "Elvis Sings the Wonderful World of Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/286a9c953738d8f79cb1c793ecfd5264/500x500-000000-80-0-0.jpg",
-    "rank": 614634,
+    "rank": 646080,
     "year": 1971
   },
   {
@@ -1013,7 +1022,7 @@
     "artist": "Die Roten Rosen",
     "album": "Wir warten auf's Christkind (Deluxe-Edition mit Bonus-Tracks)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b68528771d5764cee586fa7eb07fb4c/500x500-000000-80-0-0.jpg",
-    "rank": 429457,
+    "rank": 465055,
     "year": 1998
   },
   {
@@ -1031,7 +1040,7 @@
     "artist": "Al Martino",
     "album": "A Merry Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb613dd8818cfcc983f90c80d948ec69/500x500-000000-80-0-0.jpg",
-    "rank": 579532,
+    "rank": 611215,
     "year": 1964
   },
   {
@@ -1040,7 +1049,7 @@
     "artist": "Doris Day",
     "album": "Personal Christmas Collection",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3acf574209fab81e9e1dc74cabbec65b/500x500-000000-80-0-0.jpg",
-    "rank": 876981,
+    "rank": 820364,
     "year": 1964
   },
   {
@@ -1058,7 +1067,7 @@
     "artist": "Kontrollverlust",
     "album": "In der Weihnachtsbäckerei / Weihnachtsmann & Co. Kg",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ee200d7cf1c0f821e7f16889440e1183/500x500-000000-80-0-0.jpg",
-    "rank": 366464,
+    "rank": 308270,
     "year": 2020
   },
   {
@@ -1067,7 +1076,7 @@
     "artist": "Jackson 5",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 838760,
+    "rank": 881799,
     "year": 1970
   },
   {
@@ -1076,7 +1085,7 @@
     "artist": "Tori Kelly",
     "album": "Sing 2 (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6cc244c49df2d43f5b5bf118752c7ee/500x500-000000-80-0-0.jpg",
-    "rank": 661111,
+    "rank": 629796,
     "year": 2021
   },
   {
@@ -1085,7 +1094,7 @@
     "artist": "The Wombats",
     "album": "Is This Christmas? (2-track DMD)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d19bb8b1a39359a23419a10940035816/500x500-000000-80-0-0.jpg",
-    "rank": 484700,
+    "rank": 532554,
     "year": 2007
   },
   {
@@ -1103,7 +1112,7 @@
     "artist": "Glen Campbell",
     "album": "That Christmas Feeling",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2752d56adc35e0fc800171c513898f8f/500x500-000000-80-0-0.jpg",
-    "rank": 745469,
+    "rank": 697778,
     "year": 1968
   },
   {
@@ -1121,7 +1130,7 @@
     "artist": "Michael Bublé",
     "album": "Christmas (Deluxe 10th Anniversary Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc3a2de2bf03a5d93ef0c7f3be3cc56a/500x500-000000-80-0-0.jpg",
-    "rank": 974362,
+    "rank": 932653,
     "year": 2011
   },
   {
@@ -1139,7 +1148,7 @@
     "artist": "The BossHoss",
     "album": "It's Christmas Again - EP",
     "cover": "https://cdn-images.dzcdn.net/images/cover/79de5b39bb7e7a5a7e9de3ef0681a129/500x500-000000-80-0-0.jpg",
-    "rank": 595475,
+    "rank": 668204,
     "year": 2024
   },
   {
@@ -1157,7 +1166,7 @@
     "artist": "Audrey Hannah",
     "album": "It's December (And I'll Be Missing You)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4cda6fb843a9a1273db06b526db39a53/500x500-000000-80-0-0.jpg",
-    "rank": 634924,
+    "rank": 679205,
     "year": 1999
   },
   {
@@ -1193,7 +1202,7 @@
     "artist": "Dean Martin",
     "album": "A Winter Romance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/60a9af08e7c9e975eed1191499526fe1/500x500-000000-80-0-0.jpg",
-    "rank": 654709,
+    "rank": 691436,
     "year": 1959
   },
   {
@@ -1202,7 +1211,7 @@
     "artist": "Marvin Gaye",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 594728,
+    "rank": 631490,
     "year": 1990
   },
   {
@@ -1211,7 +1220,7 @@
     "artist": "Wizzard",
     "album": "I Wish It Could Be Christmas Everyday",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a375d4dd3bb99ea2ca20c7f6ffe5d5e7/500x500-000000-80-0-0.jpg",
-    "rank": 804253,
+    "rank": 852926,
     "year": 1973
   },
   {
@@ -1220,7 +1229,7 @@
     "artist": "Wincent Weiss",
     "album": "Wincents Weisse Weihnachten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8e6bb9fb0cc2bd7144090e1f9246275/500x500-000000-80-0-0.jpg",
-    "rank": 669016,
+    "rank": 711210,
     "year": 2024
   },
   {
@@ -1229,7 +1238,7 @@
     "artist": "aespa",
     "album": "Jingle Bell Rock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/23b6944466310a0bb5a01d607e80a145/500x500-000000-80-0-0.jpg",
-    "rank": 682826,
+    "rank": 662570,
     "year": 2023
   },
   {
@@ -1247,7 +1256,7 @@
     "artist": "Bobby Helms",
     "album": "Ultimate Country Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f13786ae892ac1267c8212c5a41b7ce3/500x500-000000-80-0-0.jpg",
-    "rank": 806431,
+    "rank": 851847,
     "year": 1957
   },
   {
@@ -1256,7 +1265,7 @@
     "artist": "Daryl Hall & John Oates",
     "album": "How Cool Is That Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a03e010d14275390ef2004b7c433e818/500x500-000000-80-0-0.jpg",
-    "rank": 901616,
+    "rank": 943794,
     "year": 1983
   },
   {
@@ -1265,7 +1274,7 @@
     "artist": "Storm Orchestra",
     "album": "Jingle Bell Rock",
     "cover": "https://cdn-images.dzcdn.net/images/cover/07e070730fda161beb9bb20e72d444c5/500x500-000000-80-0-0.jpg",
-    "rank": 458338,
+    "rank": 560657,
     "year": 2025
   },
   {
@@ -1274,7 +1283,7 @@
     "artist": "Ella Fitzgerald",
     "album": "Ella At Christmas - [HD Digitally Re-Mastered 2011]",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b9bed3462483cc3b2f000cee10a6a67e/500x500-000000-80-0-0.jpg",
-    "rank": 742401,
+    "rank": 702113,
     "year": 1960
   },
   {
@@ -1283,7 +1292,7 @@
     "artist": "Ella Fitzgerald & Bing Crosby",
     "album": "A Wonderful Christmas With Ella Fitzgerald & Bing Crosby",
     "cover": "https://cdn-images.dzcdn.net/images/cover/350e5ea5c81f78e9607eae73bbbfd437/500x500-000000-80-0-0.jpg",
-    "rank": 567062,
+    "rank": 603460,
     "year": 1977
   },
   {
@@ -1319,7 +1328,7 @@
     "artist": "Alanis Morissette",
     "album": "Last Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bbb982f3dc056846bcf45ac89661dec6/500x500-000000-80-0-0.jpg",
-    "rank": 491569,
+    "rank": 529977,
     "year": 2023
   },
   {
@@ -1328,7 +1337,7 @@
     "artist": "Carly Rae Jepsen",
     "album": "Last Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/424694d88ae22703562dadf0f7c545a4/500x500-000000-80-0-0.jpg",
-    "rank": 617849,
+    "rank": 685686,
     "year": 2015
   },
   {
@@ -1337,7 +1346,7 @@
     "artist": "Future Islands",
     "album": "Last Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6edee1ba2b1acd9076a53d09bd693e98/500x500-000000-80-0-0.jpg",
-    "rank": 433650,
+    "rank": 506548,
     "year": 2022
   },
   {
@@ -1346,7 +1355,7 @@
     "artist": "Jimmy Eat World",
     "album": "Christmas EP",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6f69368eee1babd64cc7377f4f396908/500x500-000000-80-0-0.jpg",
-    "rank": 453725,
+    "rank": 489061,
     "year": 2001
   },
   {
@@ -1382,7 +1391,7 @@
     "artist": "Deine Cousine",
     "album": "Stille Nächte",
     "cover": "https://cdn-images.dzcdn.net/images/cover/72d0fbec0f4ce151b2309fb742c6a08b/500x500-000000-80-0-0.jpg",
-    "rank": 296859,
+    "rank": 347743,
     "year": 2023
   },
   {
@@ -1391,7 +1400,7 @@
     "artist": "Die Roten Rosen",
     "album": "Wir warten auf's Christkind (Deluxe-Edition mit Bonus-Tracks)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b68528771d5764cee586fa7eb07fb4c/500x500-000000-80-0-0.jpg",
-    "rank": 416643,
+    "rank": 459034,
     "year": 1992
   },
   {
@@ -1427,7 +1436,7 @@
     "artist": "James Brown",
     "album": "James Brown's Funky Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1199bc464a5dc423b654f65e14acaae0/500x500-000000-80-0-0.jpg",
-    "rank": 679444,
+    "rank": 648612,
     "year": 1966
   },
   {
@@ -1436,7 +1445,7 @@
     "artist": "Jonas Brothers",
     "album": "Like It's Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/78e89631814931e2364472d5884faf83/500x500-000000-80-0-0.jpg",
-    "rank": 855085,
+    "rank": 912467,
     "year": 2019
   },
   {
@@ -1445,7 +1454,7 @@
     "artist": "Michael Jackson",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 709670,
+    "rank": 738518,
     "year": 1973
   },
   {
@@ -1472,7 +1481,7 @@
     "artist": "Mabel",
     "album": "Loneliest Time Of Year",
     "cover": "https://cdn-images.dzcdn.net/images/cover/876da796d41f5abbf0b4e8bbce8d13f8/500x500-000000-80-0-0.jpg",
-    "rank": 582861,
+    "rank": 629469,
     "year": 2019
   },
   {
@@ -1481,7 +1490,7 @@
     "artist": "Griff",
     "album": "Love Is A Compass (Disney supporting Make-A-Wish)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/86a8f8ead16f563a1e82edefcd53ccd3/500x500-000000-80-0-0.jpg",
-    "rank": 769659,
+    "rank": 826797,
     "year": 2020
   },
   {
@@ -1499,7 +1508,7 @@
     "artist": "Alessia Cara",
     "album": "Make It To Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc2671dd569cd236053574f06e1cd3be/500x500-000000-80-0-0.jpg",
-    "rank": 791057,
+    "rank": 855450,
     "year": 2019
   },
   {
@@ -1508,7 +1517,7 @@
     "artist": "Pentatonix",
     "album": "That's Christmas To Me (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/500x500-000000-80-0-0.jpg",
-    "rank": 748077,
+    "rank": 785977,
     "year": 2014
   },
   {
@@ -1518,7 +1527,7 @@
     "album": "Christmas Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/606f180b6b239c79978e024775825c6e/500x500-000000-80-0-0.jpg",
     "rank": 792894,
-    "year": 1998
+    "year": 1978
   },
   {
     "id": 3091282191,
@@ -1526,7 +1535,7 @@
     "artist": "Michael Bublé",
     "album": "Maybe This Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd58dc1f0c76300adbc9cb3980d31c5c/500x500-000000-80-0-0.jpg",
-    "rank": 747039,
+    "rank": 789674,
     "year": 2024
   },
   {
@@ -1553,7 +1562,7 @@
     "artist": "Ramones",
     "album": "Brain Drain",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4af0ae467551c593b820c3c93d262302/500x500-000000-80-0-0.jpg",
-    "rank": 589415,
+    "rank": 655383,
     "year": 1989
   },
   {
@@ -1607,7 +1616,7 @@
     "artist": "All Time Low",
     "album": "Dirty Work",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8a3b057d9ca96a1ba6a3b260badc02c/500x500-000000-80-0-0.jpg",
-    "rank": 413442,
+    "rank": 449040,
     "year": 2011
   },
   {
@@ -1625,7 +1634,7 @@
     "artist": "The Andrews Sisters with Orchestra",
     "album": "White Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b10c29322bec4edc6da7c2be5b91ba7b/500x500-000000-80-0-0.jpg",
-    "rank": 613714,
+    "rank": 648157,
     "year": 2016
   },
   {
@@ -1634,7 +1643,7 @@
     "artist": "Die Roten Rosen",
     "album": "Wir warten auf's Christkind (Deluxe-Edition mit Bonus-Tracks)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b68528771d5764cee586fa7eb07fb4c/500x500-000000-80-0-0.jpg",
-    "rank": 456831,
+    "rank": 495106,
     "year": 1998
   },
   {
@@ -1661,7 +1670,7 @@
     "artist": "AC/DC",
     "album": "The Razors Edge",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/500x500-000000-80-0-0.jpg",
-    "rank": 586477,
+    "rank": 640428,
     "year": 1990
   },
   {
@@ -1679,7 +1688,7 @@
     "artist": "Keule",
     "album": "Ja Genau (Weihnachts-EP)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0a2d4804b76b7100efcc2c748c848252/500x500-000000-80-0-0.jpg",
-    "rank": 309326,
+    "rank": 354611,
     "year": 2013
   },
   {
@@ -1724,7 +1733,7 @@
     "artist": "The Supremes",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 580000,
+    "rank": 632737,
     "year": 1965
   },
   {
@@ -1751,7 +1760,7 @@
     "artist": "Sam Smith",
     "album": "Night Before Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7cf53005350ca4121fd66a3900df5a77/500x500-000000-80-0-0.jpg",
-    "rank": 601510,
+    "rank": 650451,
     "year": 2020
   },
   {
@@ -1760,7 +1769,7 @@
     "artist": "Percy Faith and his Orchestra",
     "album": "Music of Christmas (Original Album 1959)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7296dc426263093815d7ddfb694e4c17/500x500-000000-80-0-0.jpg",
-    "rank": 670636,
+    "rank": 736908,
     "year": 1954
   },
   {
@@ -1778,7 +1787,7 @@
     "artist": "Liberace",
     "album": "Santa Claus Is Coming to Town (The Christmas Series)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3287ec0fc28ae76f8e1d1d3012dd23b8/500x500-000000-80-0-0.jpg",
-    "rank": 616079,
+    "rank": 680266,
     "year": 1981
   },
   {
@@ -1788,7 +1797,7 @@
     "album": "O Holy Night",
     "cover": "https://cdn-images.dzcdn.net/images/cover/36c77f3f4104d04d0f2d281e47c32dff/500x500-000000-80-0-0.jpg",
     "rank": 605719,
-    "year": 1996
+    "year": 2024
   },
   {
     "id": 4364739011,
@@ -1796,7 +1805,7 @@
     "artist": "KATI K",
     "album": "Oh Weihnacht",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3263c0dcaf52e037252a58961cfa3ea0/500x500-000000-80-0-0.jpg",
-    "rank": 728485,
+    "rank": 648023,
     "year": 2026
   },
   {
@@ -1805,7 +1814,7 @@
     "artist": "Stevie Wonder",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 619842,
+    "rank": 657105,
     "year": 1967
   },
   {
@@ -1823,7 +1832,7 @@
     "artist": "Victoria Monét",
     "album": "A Jaguar II Christmas: The Orchestral Arrangements",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9afae85e16e95f418ed98c25fa81a8eb/500x500-000000-80-0-0.jpg",
-    "rank": 454263,
+    "rank": 504988,
     "year": 2024
   },
   {
@@ -1904,7 +1913,7 @@
     "artist": "Brenda Lee",
     "album": "Merry Christmas From Brenda Lee",
     "cover": "https://cdn-images.dzcdn.net/images/cover/521a754b5db13dc14c0e28dc3734b3a9/500x500-000000-80-0-0.jpg",
-    "rank": 912844,
+    "rank": 954897,
     "year": 1958
   },
   {
@@ -1913,7 +1922,7 @@
     "artist": "Justin Bieber",
     "album": "Rockin' Around The Christmas Tree",
     "cover": "https://cdn-images.dzcdn.net/images/cover/40c0ffe7c97eab95d98e658e58a9f30d/500x500-000000-80-0-0.jpg",
-    "rank": 539513,
+    "rank": 585950,
     "year": 2020
   },
   {
@@ -1931,7 +1940,7 @@
     "artist": "Ella Fitzgerald",
     "album": "75 Christmas Divas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/735735e0cfb5fd6bc0cf89e5eb214f9d/500x500-000000-80-0-0.jpg",
-    "rank": 750363,
+    "rank": 802183,
     "year": 1960
   },
   {
@@ -1949,7 +1958,7 @@
     "artist": "Helene Fischer",
     "album": "Rudolph The Red-Nosed Reindeer",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7470bbc10ee3f4c8a12b9b3f107b536a/500x500-000000-80-0-0.jpg",
-    "rank": 640027,
+    "rank": 676435,
     "year": 2015
   },
   {
@@ -1958,7 +1967,7 @@
     "artist": "The Temptations",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 743141,
+    "rank": 818094,
     "year": 1968
   },
   {
@@ -1976,7 +1985,7 @@
     "artist": "Foo Fighters",
     "album": "Run Rudolph Run",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2582805d392d2d2a24c6e0aab589b1b8/500x500-000000-80-0-0.jpg",
-    "rank": 573285,
+    "rank": 624468,
     "year": 2020
   },
   {
@@ -1994,7 +2003,7 @@
     "artist": "Kylie Minogue",
     "album": "Kylie Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/94889c53415f6b6257c1a310987b2f45/500x500-000000-80-0-0.jpg",
-    "rank": 812481,
+    "rank": 905570,
     "year": 2000
   },
   {
@@ -2012,7 +2021,7 @@
     "artist": "Bing Crosby",
     "album": "Die 100 schönsten Weihnachtssongs",
     "cover": "https://cdn-images.dzcdn.net/images/cover/172f7fd9a845ba0d168c0fc752003fb1/500x500-000000-80-0-0.jpg",
-    "rank": 586974,
+    "rank": 656606,
     "year": 1987
   },
   {
@@ -2057,7 +2066,7 @@
     "artist": "No Angels",
     "album": "It's Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab567fe207946d3124afee2e5fe20034/500x500-000000-80-0-0.jpg",
-    "rank": 761356,
+    "rank": 804424,
     "year": 2025
   },
   {
@@ -2066,7 +2075,7 @@
     "artist": "Sabrina Carpenter",
     "album": "fruitcake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6ede1a8e22f17e3af1b6b47caf5d635/500x500-000000-80-0-0.jpg",
-    "rank": 902414,
+    "rank": 957961,
     "year": 2023
   },
   {
@@ -2075,7 +2084,7 @@
     "artist": "Sia",
     "album": "Everyday Is Christmas (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/41213c7f0cc443663830556afdfda846/500x500-000000-80-0-0.jpg",
-    "rank": 772280,
+    "rank": 814611,
     "year": 2017
   },
   {
@@ -2120,7 +2129,7 @@
     "artist": "Peter Alexander",
     "album": "Schöne Weihnacht mit Peter Alexander (Originale)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d207603819c4c77584e0376fae789d9d/500x500-000000-80-0-0.jpg",
-    "rank": 526858,
+    "rank": 568596,
     "year": 1965
   },
   {
@@ -2130,7 +2139,7 @@
     "album": "Christmas Hits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/606f180b6b239c79978e024775825c6e/500x500-000000-80-0-0.jpg",
     "rank": 703925,
-    "year": 2018
+    "year": 2010
   },
   {
     "id": 14477650,
@@ -2138,7 +2147,7 @@
     "artist": "Natasha Bedingfield",
     "album": "Shake up Christmas 2011 (Official Coca-Cola Christmas Song)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bb3a76f22a5ce74e12117e135bb311cb/500x500-000000-80-0-0.jpg",
-    "rank": 581607,
+    "rank": 629272,
     "year": 2011
   },
   {
@@ -2147,7 +2156,7 @@
     "artist": "Duke Pearson",
     "album": "Merry Ole Soul",
     "cover": "https://cdn-images.dzcdn.net/images/cover/940bf85003579c7fdea6f089d5c941ec/500x500-000000-80-0-0.jpg",
-    "rank": 710684,
+    "rank": 783805,
     "year": 1969
   },
   {
@@ -2156,7 +2165,7 @@
     "artist": "Isaak",
     "album": "Silent Night",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8b52ad812f0fdbf7b183ba03bb419d1f/500x500-000000-80-0-0.jpg",
-    "rank": 692743,
+    "rank": 746444,
     "year": 2017
   },
   {
@@ -2165,7 +2174,7 @@
     "artist": "The Supremes",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 849118,
+    "rank": 724531,
     "year": 1965
   },
   {
@@ -2183,7 +2192,7 @@
     "artist": "Steve Lawrence",
     "album": "That Holiday Feeling!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/be6a2cd29b7199f5a3a45e8fcdc6f31d/500x500-000000-80-0-0.jpg",
-    "rank": 776564,
+    "rank": 847700,
     "year": 1965
   },
   {
@@ -2237,7 +2246,7 @@
     "artist": "East 17",
     "album": "Steam",
     "cover": "https://cdn-images.dzcdn.net/images/cover/520485bd34fb2a93d1fde7c76f1cc617/500x500-000000-80-0-0.jpg",
-    "rank": 757273,
+    "rank": 801795,
     "year": 1994
   },
   {
@@ -2255,7 +2264,7 @@
     "artist": "Die Roten Rosen",
     "album": "Wir warten auf's Christkind (Deluxe-Edition mit Bonus-Tracks)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b68528771d5764cee586fa7eb07fb4c/500x500-000000-80-0-0.jpg",
-    "rank": 490024,
+    "rank": 538503,
     "year": 1998
   },
   {
@@ -2264,7 +2273,7 @@
     "artist": "Deine Cousine",
     "album": "Stille Nächte",
     "cover": "https://cdn-images.dzcdn.net/images/cover/72d0fbec0f4ce151b2309fb742c6a08b/500x500-000000-80-0-0.jpg",
-    "rank": 346133,
+    "rank": 378816,
     "year": 2023
   },
   {
@@ -2337,7 +2346,7 @@
     "album": "The Christmas Song",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ad4d23c0dfec21890ad50cceb913dcb6/500x500-000000-80-0-0.jpg",
     "rank": 949544,
-    "year": 1964
+    "year": 1961
   },
   {
     "id": 1168101482,
@@ -2354,7 +2363,7 @@
     "artist": "Nancy Wilson",
     "album": "Ultra-Lounge/Christmas Cocktails (Vol. 2)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/586620a86741db4134d6aa1a528a86da/500x500-000000-80-0-0.jpg",
-    "rank": 807437,
+    "rank": 768534,
     "year": 1967
   },
   {
@@ -2372,7 +2381,7 @@
     "artist": "Percy Faith and his Orchestra",
     "album": "Music of Christmas (Original Album 1959)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7296dc426263093815d7ddfb694e4c17/500x500-000000-80-0-0.jpg",
-    "rank": 596035,
+    "rank": 561855,
     "year": 1954
   },
   {
@@ -2390,7 +2399,7 @@
     "artist": "Bing Crosby",
     "album": "I Wish You a Merry Christmas (Original Album)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba056f77c7f1dbf3e0bb1bca1acc961b/500x500-000000-80-0-0.jpg",
-    "rank": 662918,
+    "rank": 703870,
     "year": 1962
   },
   {
@@ -2408,7 +2417,7 @@
     "artist": "Darren Criss",
     "album": "A Very Darren Crissmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/23e56ade00ea167f66ae961d4d720936/500x500-000000-80-0-0.jpg",
-    "rank": 650747,
+    "rank": 694449,
     "year": 2021
   },
   {
@@ -2471,7 +2480,7 @@
     "artist": "Sekou",
     "album": "This Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/889998b1b81275236966b685c823849c/500x500-000000-80-0-0.jpg",
-    "rank": 716591,
+    "rank": 790986,
     "year": 2026
   },
   {
@@ -2507,7 +2516,7 @@
     "artist": "Kelly Clarkson",
     "album": "Under The Mistletoe",
     "cover": "https://cdn-images.dzcdn.net/images/cover/33a562290ee7901e8af678964cbd31f9/500x500-000000-80-0-0.jpg",
-    "rank": 576516,
+    "rank": 619643,
     "year": 2020
   },
   {
@@ -2516,7 +2525,7 @@
     "artist": "Ed Sheeran",
     "album": "Under the Tree (from “That Christmas”)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0e6f047ff8740cecd0a7c9f3b17eff91/500x500-000000-80-0-0.jpg",
-    "rank": 812529,
+    "rank": 857578,
     "year": 2024
   },
   {
@@ -2525,7 +2534,7 @@
     "artist": "Broilers",
     "album": "Santa Claus",
     "cover": "https://cdn-images.dzcdn.net/images/cover/916e0f6ab96cc8d50247c40af3802811/500x500-000000-80-0-0.jpg",
-    "rank": 424626,
+    "rank": 457632,
     "year": 2021
   },
   {
@@ -2534,7 +2543,7 @@
     "artist": "Deine Cousine",
     "album": "Wann schneit's mal wieder auf St. Pauli?",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f62f7bf0707c41838372eba861d9213b/500x500-000000-80-0-0.jpg",
-    "rank": 353582,
+    "rank": 409545,
     "year": 2024
   },
   {
@@ -2543,7 +2552,7 @@
     "artist": "Revelle",
     "album": "weihnachten mit dir (feat. Wilhelmine)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1c5f9c410dc8ecedbc6a0d78e7bac1bb/500x500-000000-80-0-0.jpg",
-    "rank": 662417,
+    "rank": 727893,
     "year": 2025
   },
   {
@@ -2552,7 +2561,7 @@
     "artist": "Wincent Weiss",
     "album": "Wincents Weisse Weihnachten",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8e6bb9fb0cc2bd7144090e1f9246275/500x500-000000-80-0-0.jpg",
-    "rank": 785593,
+    "rank": 821799,
     "year": 2024
   },
   {
@@ -2561,7 +2570,7 @@
     "artist": "In Extremo",
     "album": "Weihnachtskater",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c6764ed23a0359ac82d80706fbc1e45/500x500-000000-80-0-0.jpg",
-    "rank": 366394,
+    "rank": 423836,
     "year": 2021
   },
   {
@@ -2579,7 +2588,7 @@
     "artist": "Madsen",
     "album": "Die Weihnachtsplatte",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b68de569dc26c991e497fd1c02d454d4/500x500-000000-80-0-0.jpg",
-    "rank": 421884,
+    "rank": 495407,
     "year": 2024
   },
   {
@@ -2615,7 +2624,7 @@
     "artist": "The Glenn Miller Orchestra",
     "album": "In the Christmas Mood II",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b716dd857e1b0eaea92e4aa7066c20c7/500x500-000000-80-0-0.jpg",
-    "rank": 659162,
+    "rank": 722071,
     "year": 1990
   },
   {
@@ -2633,7 +2642,7 @@
     "artist": "Hämatom",
     "album": "We Wish You a Metal Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6bf1f566684e11897cf1d1da532ee82b/500x500-000000-80-0-0.jpg",
-    "rank": 409556,
+    "rank": 462998,
     "year": 2025
   },
   {
@@ -2652,7 +2661,7 @@
     "album": "Jazz #1's",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a7a471ea9f14193811d0af5ece533585/500x500-000000-80-0-0.jpg",
     "rank": 842802,
-    "year": 1988
+    "year": 1967
   },
   {
     "id": 2456430575,
@@ -2687,7 +2696,7 @@
     "artist": "Stevie Wonder",
     "album": "A Motown Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/500x500-000000-80-0-0.jpg",
-    "rank": 879636,
+    "rank": 939053,
     "year": 1967
   },
   {
@@ -2705,7 +2714,7 @@
     "artist": "Andy Williams",
     "album": "The Andy Williams Christmas Album",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0f5666d1d64c5bfc3511d4967ebe6914/500x500-000000-80-0-0.jpg",
-    "rank": 701022,
+    "rank": 728398,
     "year": 1963
   },
   {
@@ -2714,7 +2723,7 @@
     "artist": "Frank Sinatra",
     "album": "Christmas",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e98892c9e0ecf929aecfbeb11b6e2931/500x500-000000-80-0-0.jpg",
-    "rank": 912656,
+    "rank": 960700,
     "year": 1944
   },
   {
@@ -2723,7 +2732,7 @@
     "artist": "Straight No Chaser",
     "album": "Under the Influence: Holiday Edition",
     "cover": "https://cdn-images.dzcdn.net/images/cover/91ad5088db73c110943768a3da91d492/500x500-000000-80-0-0.jpg",
-    "rank": 534136,
+    "rank": 571775,
     "year": 2013
   },
   {
@@ -2732,7 +2741,7 @@
     "artist": "Sabrina Carpenter",
     "album": "fruitcake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6ede1a8e22f17e3af1b6b47caf5d635/500x500-000000-80-0-0.jpg",
-    "rank": 794115,
+    "rank": 851561,
     "year": 2023
   },
   {
@@ -2759,7 +2768,7 @@
     "artist": "Plain White T's",
     "album": "Winter Wonderland",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc2423a0ceed9cd3ac8068af48c5c405/500x500-000000-80-0-0.jpg",
-    "rank": 454773,
+    "rank": 448329,
     "year": 2021
   },
   {
@@ -2768,7 +2777,7 @@
     "artist": "The Glenn Miller Orchestra",
     "album": "In the Christmas Mood II",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b716dd857e1b0eaea92e4aa7066c20c7/500x500-000000-80-0-0.jpg",
-    "rank": 776492,
+    "rank": 845312,
     "year": 1991
   },
   {
@@ -2813,7 +2822,7 @@
     "artist": "Corey Taylor",
     "album": "X-M@$",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92ce7788c76ba30d0b43a9520ac85db6/500x500-000000-80-0-0.jpg",
-    "rank": 509652,
+    "rank": 564590,
     "year": 2010
   },
   {
@@ -2831,7 +2840,7 @@
     "artist": "Green Day",
     "album": "Xmas Time of the Year",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b754f369406dcb73fc33fd822853cbc4/500x500-000000-80-0-0.jpg",
-    "rank": 532090,
+    "rank": 602425,
     "year": 2016
   },
   {
@@ -2840,7 +2849,7 @@
     "artist": "Sam Fender",
     "album": "You Can’t Always Get What You Want",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4029b717be5a334da8c2ddc3fdfa0a9b/500x500-000000-80-0-0.jpg",
-    "rank": 744513,
+    "rank": 843585,
     "year": 2026
   },
   {

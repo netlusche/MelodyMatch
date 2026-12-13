@@ -54,9 +54,10 @@ src/
 ├── data/
 │   ├── playlists.ts           # PLAYLIST_MAP, GENRE_MAP, DECADE_RANGES, poolSlug (import-free, shared with the script)
 │   ├── pools/*.json           # Generated song pools, one per genre (do not edit — re-run the script)
-│   ├── year-overrides.json    # Manual year corrections (always win)
+│   ├── year-corrections.txt   # Manual year corrections, "Artist – Title = Year" (always win, = reviewed)
 │   ├── goldstuecke.txt        # Favourite songs ("Artist – Title" per line), drawn like a big hit
-│   └── pool-exclude.json      # Songs removed from all pools ("*") or a single genre
+│   ├── einzelsongs.txt        # Songs added to a genre although no playlist has them ([genre] + "Artist – Title")
+│   └── excludes.txt           # Songs removed from all pools ([*]) or a single genre ([genre] + "Artist – Title")
 ├── types/
 │   └── index.ts               # Shared TypeScript types (Song, Player, GameState, ...)
 ├── state/
@@ -238,6 +239,8 @@ See **[api.md — Section 1](api.md#1-initial-song-pool-fetch)** for the full re
 - **Order in `fetchSongs`**: `all` (Charts) → live global chart; otherwise pool if present → `GENRE_MAP` live chart → live playlist fallback → search.
 - **Weighted draw (difficulty medium)**: After dedupe (`songKey`), 90 % of each genre's share is drawn with `weightedSample(songs, n, rank³)` and 10 % (`surprise` in `DIFFICULTY_SETTINGS`) completely at random from the rest; the turn itself then picks uniformly from it. Measured (20-song game): 80s round median rank ≈ 710k (≈ 270k if drawn uniformly), ~2.8 songs below 300k and ~0.7 below 100k per game. Songs without rank count as 300k (`DEFAULT_RANK`).
 - **Goldstücke**: Entries of `src/data/goldstuecke.txt` get `gold: true` in the pool and are weighted like rank 700k (`GOLD_RANK`). Unmatched lines are reported in `pool-review.md` (0.8.0: 46 of 46 found).
+- **Einzelsongs** (since 0.8.2): `src/data/einzelsongs.txt`, sections `[genre id]` with `Artist – Title` lines. Online runs look each line up once via Deezer search (`artist:"…" track:"…"`, plain search as fallback), keep only hits by the same artist that are readable and have a preview, skip live/demo/acoustic/remix/cover versions unless the title asks for one, prefer an exact `songKey` match, then the highest rank. Results are cached in `scripts/data/einzelsongs.json` (misses are retried on the next online run). Found songs join the genre like playlist songs (year lookup, decade hold-back, excludes apply) and are never reported as gone. `pool-review.md` has an Einzelsongs table with the exact Deezer track.
+- **Year review by hand** (Dec 2026): all unreviewed songs ≥ 600k (2,487) were checked and written to the year corrections (201 corrected, rest confirmed); open cases are in `scripts/review-2026-12.md`. Lesson: MusicBrainz' earliest year is often a demo, leak or promo one year early, or a wrong recording (White Wedding 2008, Purple Rain 1987) — no automatic rule separates these from iTunes mismatches (same-title songs, cover originals), so popular songs are reviewed by hand.
 - **Unweighted genres**: `UNWEIGHTED_GENRES = ['für kenner']` — drawn completely at random in every difficulty (`drawFromGenre(…, unweighted = true)`).
 - **Pool sizes (0.8.0)**: 16,811 songs in 27 pools — e.g. 80s 2,640, 70s 2,098, Alternative 1,282, 2000+ 977, 90s 479, Indie 389, Goth 307, NDW 215, Deutschpop 172. Current numbers: genre table in `scripts/pool-review.md`.
 - **Equal share per genre**: `fetchSongs` keeps one list per selected genre (dedupe: the genre selected first wins), then fills the pool smallest genre first with `quota = round(left / genresLeft)`; whatever a genre can't fill is passed on. The chart fallback (pool too small) is added as an extra group.
@@ -245,11 +248,11 @@ See **[api.md — Section 1](api.md#1-initial-song-pool-fetch)** for the full re
 
   | | topShare / minTop | power | surprise |
   |---|---|---|---|
-  | easy | 0.25 / 100 (and ≥ quota) | 4 | 0 |
+  | easy | 0.25 / 150 (and ≥ quota) | 4 | 0 |
   | medium | 1 | 3 | 0.1 |
   | hard | 1 | 1 | 0.3 |
 
-  `topShare` keeps only the best-known part of a genre (sorted by effective rank: Goldstücke ≥ 700k, missing rank = 300k), so popularity is relative to the genre. Simulated mixed game (80s, New Wave, Goth, NDW, Rock; 20 songs): >700k easy 9.0 / medium 6.1 / hard 3.1; <300k 0.7 / 2.8 / 7.7; repeats vs. previous game 1.0 / 0.6 / 0.3. Goth-only on easy repeats ~4 of 20 → grow small pools (planned for 0.8.1).
+  `topShare` keeps only the best-known part of a genre (sorted by effective rank: Goldstücke ≥ 700k, missing rank = 300k), so popularity is relative to the genre. Simulated mixed game (80s, New Wave, Goth, NDW, Rock; 20 songs): >700k easy 9.0 / medium 6.1 / hard 3.1; <300k 0.7 / 2.8 / 7.7; repeats vs. previous game 1.0 / 0.6 / 0.3. Single-genre games on easy repeat about 3 of 20 (Goth 3.1, Deutschpop 2.9, NDW 3.6 with `minTop` 150; it was ~4 with 100, because below ~400 songs easy always used the same 100). Check with `node scripts/simulate-draw.mjs '["goth"]'`.
 - **Decade purity**: For keys in `DECADE_RANGES`, the script holds back songs whose year is outside the decade (`scripts/data/held-back.json`). They return automatically when an override moves them inside.
 - **Previews**: Pool songs have `previewUrl: ''`. `PassDeviceScreen` prefetches the next song via `prepareSongForPlayback()` (`/track/{id}`); unplayable tracks are remembered in `unavailableTrackIds` and skipped.
 - Pool size: `Math.max(100, players × rounds + 10)`. If the deduplicated result is smaller, the global top chart fills the gap.
@@ -259,8 +262,12 @@ See **[api.md — Section 1](api.md#1-initial-song-pool-fetch)** for the full re
 1. Edit playlists in `src/data/playlists.ts`.
 2. `node scripts/build-pools.mjs` (`--only=a,b` for some genres). Years come from `scripts/data/year-cache.json`; only new songs are looked up (MusicBrainz ~1 req/s with frequent 503s → ~3 s/song; iTunes ~20 req/min). Ctrl+C saves the cache; re-running continues.
 3. Open `scripts/pool-review.md` (start page) and the detail reports in `scripts/reports/`: years to check (no MusicBrainz match where iTunes and Deezer disagree, MusicBrainz later than Deezer, MusicBrainz more than 2 years earlier than both Deezer and iTunes, before 1950) and held-back songs — all sorted by Deezer rank. A held-back song counts as *likely wrong year* if any source puts it inside the decade. Songs with an override count as reviewed and disappear from the checks.
-4. Corrections: `"<key>": <year>` in `src/data/year-overrides.json`; unwanted songs into `src/data/pool-exclude.json`.
+4. Corrections: `Artist – Title = Year` in `src/data/year-corrections.txt`; unwanted songs as `Artist – Title` under `[*]` or `[genre]` in `src/data/excludes.txt`. Matching uses the same song key as everywhere (case, umlauts, punctuation and remaster/live suffixes don't matter). Unparseable lines and conflicting years for the same song are listed in `pool-review.md` ("This run") and in the console; for duplicates the later line wins. Until 0.8.1 these were JSON files keyed by song key (`year-overrides.json`, `pool-exclude.json`); they were converted 1:1 (pools identical before/after).
 5. `node scripts/build-pools.mjs --offline` rewrites the pools without network.
+
+**Genre outliers** (`scripts/reports/genre-outliers.md`, since 0.8.2): a song is listed if its artist has ≥ 3 songs across the style genres, at most 25 % in this genre, and another genre has ≥ 50 % (context genres — decades, Für Kenner, X-Mas, Partyhits, Ballermann — are skipped). Wrong ones go under `[genre]` into `excludes.txt`; cross-genre hits that fit (Eminem in Pop, Apache 207 in Deutschpop) simply stay listed. First review Dec 2026: 38 excludes, mainly NDW classics out of Schlager and rap out of Deutschpop/Deutschrock.
+
+**Before every release** run steps 2–5: the online run picks up new songs from all playlists, `scripts/reports/added-songs.md` lists them (most popular first, with MusicBrainz/iTunes/Deezer years and ⭐ ✏️ ⚠️ ⏸ notes). The list is stored in `scripts/data/last-added.json`, so the `--offline` run after the corrections still shows it — now with ✏️ on the reviewed songs. An online run with no new songs empties it.
 
 Songs whose MusicBrainz year is more than 2 years before Deezer's always get an iTunes second opinion (catches wrongly dated recordings like New Order – Krafty: MB 1994, real 2005).
 
@@ -274,7 +281,7 @@ See **[api.md — Section 2](api.md#2-on-the-fly-year-lookup)** for the full cas
 
 **Pool songs** already carry their verified year (see [Section 6](#6-song-pool--genre-system)); no lookup happens in the app.
 
-**Live songs (Charts)**: MusicBrainz (earliest `first-release-date` across 100 results) → iTunes (via proxy cascade, minimum year across filtered candidates) → Deezer track metadata (last resort). The lookup runs during `PASS_DEVICE` with a 4 s timeout. The helpers are shared with the pool script via `src/utils/stringUtils.ts`.
+**Live songs (Charts)**: MusicBrainz (earliest `first-release-date` across 100 results) → iTunes (via proxy cascade, minimum year across candidates with the same title **and a matching artist** — `artistsMatch` splits credits at feat./ft./&/and/with/x/vs./comma/slash and needs one whole name in common, so same-titled songs by other artists no longer win) → Deezer track metadata. Since 0.8.2 the lookup starts as soon as the song is prepared in `PASS_DEVICE` (while the device is passed on); if it isn't done 4 s after "Begin Turn", the Deezer release date of the track is used (`fetchDeezerReleaseYear`), the current year only if even that fails. The helpers are shared with the pool script via `src/utils/stringUtils.ts` (the script's iTunes second opinion uses the same artist check; cached iTunes years from before 0.8.2 are not recomputed).
 
 ---
 
@@ -460,6 +467,10 @@ MelodyMatch is a fully installable Progressive Web App, implemented with `vite-p
 | `theme_color` | `#ae35ff` (Purple — matches Default theme) |
 | `background_color` | `#0f0f1a` (matches default dark background) |
 | `start_url` | `.` |
+
+### Social Preview (Open Graph)
+
+`index.html` carries `og:*` and `twitter:*` meta tags. `og:image` / `twitter:image` must be absolute URLs; the repository keeps the placeholder `https://deinedomain.de/og-image.png`, which has to be replaced with the real URL of `og-image.jpg` on the server after deploying. `public/og-image.jpg` (1024×1024, ~185 KB, white background) is the share image since 0.8.2 — the original `og-image.png` (1.2 MB, transparent) is too large for WhatsApp previews and is only the source for the icons below. Descriptions say "using preview snippets from Deezer". After fixing the URL, test with a fresh link (`?v=2`) because messengers cache previews.
 
 ### Icons
 
