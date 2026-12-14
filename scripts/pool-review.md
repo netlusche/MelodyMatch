@@ -1,23 +1,23 @@
 # Song pool review
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` (--only=80s,90s,2000+). Do not edit — re-run the script instead.
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
 
 ## This run
 
-- Songs added: 21 — see [added-songs.md](reports/added-songs.md)
-- Songs removed: 15 (The Polecats – Make a Circuit with Me [80s, excluded]; Jimmy Somerville – Smalltown Boy [80s, excluded]; Go-Go's – Head Over Heels [80s, excluded]; Run DMC – Christmas In Hollis [80s, excluded]; Run-DMC – Christmas Is [90s, excluded]; Snoop Dogg – Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) [2000+, excluded]; Snoop Dogg – Green Christmas (feat. Jenn Em) [2000+, excluded]; Snoop Dogg – A Pimp's Christmas Song [2000+, excluded]; JAY Z – Dirt Off Your Shoulder / Lying From You [2000+, excluded]; JAY Z – Points of Authority / 99 Problems / One Step Closer [2000+, excluded]; JAY Z – Izzo / In the End [2000+, excluded]; JAY Z – Jigga What / Faint [2000+, excluded]; Daft Punk – Around the World / Harder, Better, Faster, Stronger [2000+, excluded]; Faithless – God Is a DJ 2.0 [2000+, excluded]; Faithless – Necesito a alguien (I Need Someone) [2000+, excluded])
+- Songs added: – (offline run; last online run 2026-12-14: 313, see [added-songs.md](reports/added-songs.md))
+- Songs removed: 0
 - Gone from playlists (kept): 42
 - Goldstücke: 46 of 46 found
 
 ## Reports
 
-- [Possible duplicates](reports/duplicates.md) — 355 titles twice in one genre (1 with a shared artist)
-- [Genre outliers](reports/genre-outliers.md) — 447 songs whose artist mostly appears in other genres
-- [Songs added in the last online run](reports/added-songs.md) — 329 (2026-12-14), check their years before a release
-- [Years to check](reports/years-to-check.md) — 1653 open (no-year: 0, no-mb: 869, mb-after-deezer: 217, mb-too-early: 564, pre-1950: 3)
-- [Held back from decade pools](reports/held-back.md) — 1531, of which 26 likely have a wrong year
+- [Possible duplicates](reports/duplicates.md) — 357 titles twice in one genre (2 with a shared artist)
+- [Genre outliers](reports/genre-outliers.md) — 456 songs whose artist mostly appears in other genres
+- [Songs added in the last online run](reports/added-songs.md) — 313 (2026-12-14), check their years before a release
+- [Years to check](reports/years-to-check.md) — 1644 open (no-year: 0, no-mb: 867, mb-after-deezer: 216, mb-too-early: 558, pre-1950: 3)
+- [Held back from decade pools](reports/held-back.md) — 1525, of which 26 likely have a wrong year
 - [Gone from playlists](reports/gone-from-playlists.md) — 42
-- [Removed songs](reports/removed-songs.md) — 191 in total
+- [Removed songs](reports/removed-songs.md) — 206 in total
 
 ## Einzelsongs
 
@@ -3752,6 +3752,448 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | 2000+ | Snoop Dogg – Beautiful | Snoop Dogg – Beautiful (id 429125242) | Hip Hop 2000 | 478k |
 | 2000+ | Eminem – The Way I Am | Eminem – The Way I Am (id 1109727) | Curtain Call: The Hits | 689k |
 | 2000+ | Missy Elliott – Ching A Ling | Missy Elliott – Ching A Ling (id 610416962) | RnB Summertime, Vol. 2 | 315k |
+| deutschrock | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| deutschrock | Herbert Grönemeyer – Bochum | Herbert Grönemeyer – Bochum (id 3159923) | Was Muss Muss - Best Of | 484k |
+| deutschrock | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| deutschrock | Herbert Grönemeyer – Alkohol | Herbert Grönemeyer – Alkohol (id 3159924) | Was Muss Muss - Best Of | 426k |
+| deutschrock | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| deutschrock | Herbert Grönemeyer – Kinder an die Macht | Herbert Grönemeyer – Kinder an die Macht (id 3159914) | Was Muss Muss - Best Of | 418k |
+| deutschrock | Herbert Grönemeyer – Mensch | Herbert Grönemeyer – Mensch (id 3159895) | Was Muss Muss - Best Of | 515k |
+| deutschrock | Herbert Grönemeyer – Der Weg | Herbert Grönemeyer – Der Weg (id 3159902) | Was Muss Muss - Best Of | 490k |
+| deutschrock | Westernhagen – Freiheit | Westernhagen – Freiheit (Remastered) (id 691693) | So Weit - Best Of | 448k |
+| deutschrock | Westernhagen – Sexy | Westernhagen – Sexy (2000 Remaster) (id 691663) | So Weit - Best Of | 444k |
+| deutschrock | Westernhagen – Willenlos | Westernhagen – Willenlos (2000 Remaster) (id 691677) | So Weit - Best Of | 445k |
+| deutschrock | Westernhagen – Johnny Walker | Westernhagen – Johnny Walker (id 5478692) | Mit Pfefferminz bin ich dein Prinz | 237k |
+| deutschrock | Westernhagen – Mit 18 | Westernhagen – Mit 18 (2000 Remaster) (id 691667) | So Weit - Best Of | 341k |
+| deutschrock | Westernhagen – Wieder hier | Westernhagen – Wieder hier (Remastered) (id 691707) | So Weit - Best Of | 380k |
+| deutschrock | Westernhagen – Weil ich dich liebe | Westernhagen – Weil ich dich liebe (2000 Remaster) (id 691722) | So Weit - Best Of | 433k |
+| deutschrock | Westernhagen – Lass uns leben | Westernhagen – Lass uns leben (2000 Remaster) (id 691672) | So Weit - Best Of | 388k |
+| deutschrock | Udo Lindenberg – Alles klar auf der Andrea Doria | Udo Lindenberg – Alles klar auf der Andrea Doria (id 1365730032) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| deutschrock | Udo Lindenberg – Mädchen aus Ost-Berlin | Udo Lindenberg – Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein) (id 1365730052) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| deutschrock | Udo Lindenberg – Wozu sind Kriege da? | Udo Lindenberg – Wozu sind Kriege da? (Remastered) (id 662088) | Alles Klar | 333k |
+| deutschrock | Udo Lindenberg – Stark wie Zwei | Udo Lindenberg – Stark wie zwei (id 801116) | Stark wie Zwei | 212k |
+| deutschrock | Udo Lindenberg – Mein Ding | Udo Lindenberg – Mein Ding (id 801109) | Stark wie Zwei | 417k |
+| deutschrock | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| deutschrock | Peter Maffay – Über sieben Brücken musst du geh'n | Peter Maffay – Über sieben Brücken musst du geh'n (id 972035) | Heute vor dreissig Jahren | 368k |
+| deutschrock | Peter Maffay – Du | Peter Maffay – Du (id 1047103) | Für das Mädchen, das ich liebe | 382k |
+| deutschrock | Peter Maffay – So bist du | Peter Maffay – So bist du (id 1049001) | Steppenwolf | 440k |
+| deutschrock | Peter Maffay – Sonne in der Nacht | Peter Maffay – Sonne in der Nacht Digitally Remastered (id 567205) | Sonne in der Nacht | 399k |
+| deutschrock | Peter Maffay – Nessaja | Peter Maffay – Nessaja (id 1049363) | Tabaluga oder die Reise zur Vernunft | 467k |
+| deutschrock | Die Ärzte – Schrei nach Liebe | Die Ärzte – Schrei nach Liebe (id 1006163552) | Bäst Of | 765k |
+| deutschrock | Die Ärzte – Junge | Die Ärzte – Junge (id 1006111382) | Jazz ist anders | 693k |
+| deutschrock | Die Ärzte – Männer sind Schweine | Die Ärzte – Männer sind Schweine (id 1006092782) | 13 | 556k |
+| deutschrock | Die Ärzte – Westerland | Die Ärzte – Westerland (id 1095340122) | Das Ist Nicht Die Ganze Wahrheit... | 591k |
+| deutschrock | Die Ärzte – Zu spät | Die Ärzte – Zu spät (id 1095340722) | Devil (Debil Re-Release) | 563k |
+| deutschrock | Die Ärzte – Lasse redn | Die Ärzte – Lasse redn (id 1006111362) | Jazz ist anders | 607k |
+| deutschrock | Die Ärzte – Unrockbar | Die Ärzte – Unrockbar (id 3619019242) | Geräusch (Bonus Track Version) | 395k |
+| deutschrock | Die Ärzte – Hurra | Die Ärzte – Hurra (id 1006163612) | Bäst Of | 363k |
+| deutschrock | Die Ärzte – Deine Schuld | Die Ärzte – Deine Schuld (id 1006163782) | Bäst Of | 576k |
+| deutschrock | Die Ärzte – Rebell | Die Ärzte – Rebell (id 1006092742) | 13 | 426k |
+| deutschrock | Die Toten Hosen – Hier kommt Alex | Die Toten Hosen – Hier kommt Alex (id 142393465) | All die ganzen Jahre: Ihre besten Lieder | 561k |
+| deutschrock | Die Toten Hosen – Tage wie diese | Die Toten Hosen – Tage wie diese (id 142393383) | Tage wie diese | 603k |
+| deutschrock | Die Toten Hosen – Zehn kleine Jägermeister | Die Toten Hosen – Zehn kleine Jägermeister (id 142393497) | All die ganzen Jahre: Ihre besten Lieder | 476k |
+| deutschrock | Die Toten Hosen – Steh auf, wenn du am Boden bist | Die Toten Hosen – Steh auf, wenn du am Boden bist (id 142393467) | All die ganzen Jahre: Ihre besten Lieder | 431k |
+| deutschrock | Die Toten Hosen – Alles aus Liebe | Die Toten Hosen – Alles aus Liebe (id 747742) | Reich & Sexy (Deluxe-Edition mit Bonus-Tracks) | 549k |
+| deutschrock | Die Toten Hosen – Bonnie & Clyde | Die Toten Hosen – Bonnie & Clyde (id 142393473) | All die ganzen Jahre: Ihre besten Lieder | 521k |
+| deutschrock | Die Toten Hosen – Wünsch dir was | Die Toten Hosen – Wünsch dir was (id 747766) | Reich & Sexy (Deluxe-Edition mit Bonus-Tracks) | 443k |
+| deutschrock | Die Toten Hosen – Paradies | Die Toten Hosen – Paradies (id 142608108) | Opium für's Volk (Deluxe-Edition mit Bonus-Tracks) | 374k |
+| deutschrock | Die Toten Hosen – Altes Fieber | Die Toten Hosen – Altes Fieber (id 1749459077) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 511k |
+| deutschrock | Die Toten Hosen – Pushed Again | Die Toten Hosen – Pushed Again (id 1749459157) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 348k |
+| deutschrock | BAP – Verdamp lang her | BAP – Verdamp lang her (id 3390998) | Wahnsinn - Die Hits Von '79 Bis '95 | 449k |
+| deutschrock | BAP – Kristallnaach | BAP – Kristallnaach (id 3391003) | Wahnsinn - Die Hits Von '79 Bis '95 | 355k |
+| deutschrock | BAP – Do kanns zaubere | BAP – Do Kanns Zaubere (id 3391018) | Vun Drinne Noh Drusse | 217k |
+| deutschrock | BAP – Alexandra, nit nur do | BAP – Alexandra, nit nur do (id 3391007) | Wahnsinn - Die Hits Von '79 Bis '95 | 251k |
+| deutschrock | BAP – Jraaduss | BAP – Jraaduss (id 3389930) | Für Usszeschnigge | 290k |
+| deutschrock | Rammstein – Du hast | Rammstein – Du hast (id 630595142) | Sehnsucht | 839k |
+| deutschrock | Rammstein – Engel | Rammstein – Engel (id 630595112) | Sehnsucht | 747k |
+| deutschrock | Rammstein – Sonne | Rammstein – Sonne (id 14381638) | Mutter | 870k |
+| deutschrock | Rammstein – Ich will | Rammstein – Ich will (id 14381639) | Mutter | 725k |
+| deutschrock | Rammstein – Feuer frei! | Rammstein – Feuer frei! (id 14381640) | Mutter | 740k |
+| deutschrock | Rammstein – Mutter | Rammstein – Mutter (id 14381641) | Mutter | 660k |
+| deutschrock | Rammstein – Amerika | Rammstein – Amerika (id 630594512) | Reise, Reise | 771k |
+| deutschrock | Rammstein – Links 2 3 4 | Rammstein – Links 2 3 4 (id 14381637) | Mutter | 670k |
+| deutschrock | Rammstein – Ohne dich | Rammstein – Ohne dich (id 630594552) | Reise, Reise | 651k |
+| deutschrock | Rammstein – Deutschland | Rammstein – Deutschland (id 678687242) | Rammstein | 835k |
+| deutschrock | Rammstein – Mein Herz brennt | Rammstein – Mein Herz brennt (id 14381636) | Mutter | 752k |
+| deutschrock | Rammstein – Seemann | Rammstein – Seemann (id 1157017142) | Herzeleid (Remastered 2020) | 493k |
+| deutschpop | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| deutschpop | Herbert Grönemeyer – Der Weg | Herbert Grönemeyer – Der Weg (id 3159902) | Was Muss Muss - Best Of | 490k |
+| deutschpop | Herbert Grönemeyer – Halt mich | Herbert Grönemeyer – Halt mich (id 3159918) | Was Muss Muss - Best Of | 451k |
+| deutschpop | Herbert Grönemeyer – Mensch | Herbert Grönemeyer – Mensch (id 3159895) | Was Muss Muss - Best Of | 515k |
+| deutschpop | Udo Lindenberg – Cello | Udo Lindenberg – Cello (id 699007) | Das Beste...mit und ohne Hut... | 211k |
+| deutschpop | Udo Lindenberg – Hinterm Horizont geht's weiter | Udo Lindenberg – Hinterm Horizont geht's weiter (id 620272332) | Belcanto (Remastered) | 267k |
+| deutschpop | Udo Lindenberg – Stark wie Zwei | Udo Lindenberg – Stark wie zwei (id 801116) | Stark wie Zwei | 212k |
+| deutschpop | Nena – 99 Luftballons | Nena – 99 Luftballons (id 3786206112) | 99 Luftballons | 760k |
+| deutschpop | Nena – Nur geträumt | Nena – Nur geträumt (id 3786035262) | Nena | 574k |
+| deutschpop | Nena – Irgendwie, irgendwo, irgendwann | Nena – Irgendwie, irgendwo, irgendwann (id 3806147312) | Einmal ist keinmal | 618k |
+| deutschpop | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| deutschpop | Nena – Wunder gescheh'n | Nena – Wunder gescheh'n (id 3786037112) | Wunder gescheh'n | 428k |
+| deutschpop | Nena – Anyplace, Anywhere, Anytime | Nena – Anyplace, Anywhere, Anytime (Special 12" Dance Mix) (id 3750646842) | It's All in the Game | 330k |
+| deutschpop | Falco – Rock Me Amadeus | Falco – Rock Me Amadeus (id 542016) | The Definitive 80's (eighties) | 573k |
+| deutschpop | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| deutschpop | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| deutschpop | Falco – Vienna Calling | Falco – Vienna Calling (id 139898633) | Falco 3 | 494k |
+| deutschpop | Falco – Coming Home (Jeanny Part 2, Ein Jahr danach) | Falco – Coming Home (Jeanny, Pt. 2, Ein Jahr danach) (id 6469180) | Emotional (New) | 366k |
+| deutschpop | Falco – Out of the Dark | Falco – Out Of The Dark (id 13569299) | Essential | 563k |
+| deutschpop | PUR – Abenteuerland | Pur – Abenteuerland (id 99127316) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 511k |
+| deutschpop | PUR – Lena | Pur – Lena (id 99127332) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 428k |
+| deutschpop | PUR – Funkelperlenaugen | Pur – Funkelperlenaugen (Remastered 2002) (id 3302336) | Wie im Film | 278k |
+| deutschpop | PUR – Prinzessin | Pur – Prinzessin (Remastered 2002) (id 4226610) | Unendlich Mehr | 212k |
+| deutschpop | PUR – Wenn sie diesen Tango hört | Pur – Wenn Sie diesen Tango hört (id 3302499) | Live | 272k |
+| deutschpop | PUR – Hör gut zu | Pur – Hör gut zu (id 99127338) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 404k |
+| deutschpop | PUR – Ich lieb dich | Pur – Ich lieb' Dich (id 99127320) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 350k |
+| deutschpop | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| deutschpop | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| deutschpop | Die Fantastischen Vier – MfG | Die Fantastischen Vier – MfG - Mit freundlichen Grüßen (2022) (id 2814638752) | The Liechtenstein Tapes (Best Of Re-Recordings) | 311k |
+| deutschpop | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| deutschpop | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| deutschpop | Die Ärzte – Junge | Die Ärzte – Junge (id 1006111382) | Jazz ist anders | 693k |
+| deutschpop | Die Ärzte – Lasse redn | Die Ärzte – Lasse redn (id 1006111362) | Jazz ist anders | 607k |
+| deutschpop | Die Toten Hosen – Tage wie diese | Die Toten Hosen – Tage wie diese (id 142393383) | Tage wie diese | 603k |
+| deutscher rap | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| deutscher rap | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| deutscher rap | Die Fantastischen Vier – MfG | Die Fantastischen Vier – MfG - Mit freundlichen Grüßen (2022) (id 2814638752) | The Liechtenstein Tapes (Best Of Re-Recordings) | 311k |
+| deutscher rap | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| deutscher rap | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| deutscher rap | Die Fantastischen Vier – Was geht | Die Fantastischen Vier – Was geht (id 4300850) | Lauschgift - Jubiläums-Edition | 300k |
+| deutscher rap | Die Fantastischen Vier – Populär | Die Fantastischen Vier – Populär (id 4300846) | Lauschgift - Jubiläums-Edition | 243k |
+| deutscher rap | Die Fantastischen Vier – Krieger | Die Fantastischen Vier – Krieger (id 4300865) | Lauschgift - Jubiläums-Edition | 267k |
+| deutscher rap | Die Fantastischen Vier – Zusammen | Die Fantastischen Vier – Zusammen feat. Clueso (feat. Clueso) (id 1769351447) | Sommerhits 2022 | 487k |
+| ndw | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| ndw | Nena – Nur geträumt | Nena – Nur geträumt (id 3786035262) | Nena | 574k |
+| ndw | Nena – Irgendwie, irgendwo, irgendwann | Nena – Irgendwie, irgendwo, irgendwann (id 3806147312) | Einmal ist keinmal | 618k |
+| ndw | Nena – Rette mich | Nena – Rette mich (id 3786206092) | 99 Luftballons | 340k |
+| ndw | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| ndw | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| ndw | Falco – Junge Roemer | Falco – Junge Roemer (id 142334575) | FALCO 60 | 375k |
+| ndw | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| ndw | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| ndw | BAP – Verdamp lang her | BAP – Verdamp lang her (id 3390998) | Wahnsinn - Die Hits Von '79 Bis '95 | 449k |
+| ndw | Peter Maffay – Über sieben Brücken musst du geh'n | Peter Maffay – Über sieben Brücken musst du geh'n (id 972035) | Heute vor dreissig Jahren | 368k |
+| heavy metal | Rammstein – Du hast | Rammstein – Du hast (id 630595142) | Sehnsucht | 839k |
+| heavy metal | Rammstein – Engel | Rammstein – Engel (id 630595112) | Sehnsucht | 747k |
+| heavy metal | Rammstein – Ich will | Rammstein – Ich will (id 14381639) | Mutter | 725k |
+| heavy metal | Rammstein – Feuer frei! | Rammstein – Feuer frei! (id 14381640) | Mutter | 740k |
+| heavy metal | Rammstein – Mein Herz brennt | Rammstein – Mein Herz brennt (id 14381636) | Mutter | 752k |
+| heavy metal | Rammstein – Mutter | Rammstein – Mutter (id 14381641) | Mutter | 660k |
+| heavy metal | Rammstein – Amerika | Rammstein – Amerika (id 630594512) | Reise, Reise | 771k |
+| heavy metal | Rammstein – Deutschland | Rammstein – Deutschland (id 678687242) | Rammstein | 835k |
+| heavy metal | Rammstein – Sonne | Rammstein – Sonne (id 14381638) | Mutter | 870k |
+| heavy metal | Rammstein – Radio | Rammstein – Radio (id 678687252) | Rammstein | 685k |
+| heavy metal | Rammstein – Zeit | Rammstein – Zeit (id 1728067467) | Zeit | 625k |
+| schlager | Udo Jürgens – Griechischer Wein | Udo Jürgens – Griechischer Wein (id 584325) | Vielen Dank für die Blumen | 591k |
+| schlager | Udo Jürgens – Aber bitte mit Sahne | Udo Jürgens – Aber bitte mit Sahne (id 602247) | Aber bitte mit Sahne - Jubiläumsedition | 433k |
+| schlager | Udo Jürgens – Ich war noch niemals in New York | Udo Jürgens – Ich war noch niemals in New York (id 602261) | Aber bitte mit Sahne - Jubiläumsedition | 516k |
+| schlager | Udo Jürgens – Mit 66 Jahren | Udo Jürgens – Mit 66 Jahren (id 4253149) | Best Of | 382k |
+| schlager | Udo Jürgens – Merci Chérie | Udo Jürgens – Merci Chérie (id 13211055) | Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick | 233k |
+| schlager | Udo Jürgens – Siebzehn Jahr, blondes Haar | Udo Jürgens – Siebzehn Jahr, blondes Haar (id 4253142) | Best Of | 355k |
+| schlager | Udo Jürgens – Ein ehrenwertes Haus | Udo Jürgens – Ein ehrenwertes Haus (id 4253146) | Best Of | 397k |
+| schlager | Udo Jürgens – Immer wieder geht die Sonne auf | Udo Jürgens – Immer wieder geht die Sonne auf (id 4253144) | Best Of | 345k |
+| schlager | Udo Jürgens – Vielen Dank für die Blumen | Udo Jürgens – Vielen Dank für die Blumen (id 584340) | Vielen Dank für die Blumen | 345k |
+| schlager | Roland Kaiser – Santa Maria | Roland Kaiser – Santa Maria (id 66506378) | Santa Maria | 408k |
+| schlager | Roland Kaiser – Joana | Roland Kaiser – Joana (id 15743479) | Hit Collection | 417k |
+| schlager | Roland Kaiser – Dich zu lieben | Roland Kaiser – Dich zu lieben (id 64949074) | Melodien für Millionen | 416k |
+| schlager | Roland Kaiser – Manchmal möchte ich schon mit dir | Roland Kaiser – Manchmal möchte ich schon mit dir (id 1131784) | Gefühle sind frei | 238k |
+| schlager | Roland Kaiser – Schachmatt | Roland Kaiser – Schachmatt (id 1723527557) | Meine Playlist - Alles was Du willst | 337k |
+| schlager | Roland Kaiser – Sieben Fässer Wein | Roland Kaiser – Sieben Fässer Wein (id 67040987) | Lebenslänglich | 327k |
+| schlager | Roland Kaiser – Extreme | Roland Kaiser – Extreme (id 1051878) | Grenzenlos 2 | 454k |
+| schlager | Helene Fischer – Atemlos durch die Nacht | Helene Fischer – Atemlos durch die Nacht (id 72761680) | Atemlos durch die Nacht (The Radio Mixes) | 591k |
+| schlager | Helene Fischer – Herzbeben | Helene Fischer – Herzbeben (id 376483341) | Herzbeben (The Mixes) | 532k |
+| schlager | Helene Fischer – Phänomen | Helene Fischer – Phänomen (id 14066100) | Phänomen | 238k |
+| schlager | Helene Fischer – Fehlerfrei | Helene Fischer – Fehlerfrei (id 70697233) | Farbenspiel | 385k |
+| schlager | Helene Fischer – Von hier bis unendlich | Helene Fischer – Von hier bis unendlich (id 584246452) | Best Of (Bonus Edition) | 299k |
+| schlager | Andrea Berg – Du hast mich tausendmal belogen | Andrea Berg – Du hast mich tausendmal belogen (id 1008665) | Wo liegt das Paradies | 442k |
+| schlager | Andrea Berg – Kilimandscharo | Andrea Berg – Kilimandscharo (id 2557049) | Best Of | 255k |
+| schlager | Andrea Berg – Die Gefühle haben Schweigepflicht | Andrea Berg – Die Gefühle haben Schweigepflicht (id 3828536231) | Gefühle | 351k |
+| schlager | Andrea Berg – Diese Nacht ist jede Sünde wert | Andrea Berg – Diese Nacht ist jede Sünde wert (id 122495206) | Seelenbeben | 212k |
+| schlager | Andrea Berg – Ich sterbe nicht nochmal | Andrea Berg – Ich sterbe nicht noch mal (id 2557055) | Best Of | 197k |
+| schlager | PUR – Abenteuerland | Pur – Abenteuerland (id 99127316) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 511k |
+| schlager | PUR – Funkelperlenaugen | Pur – Funkelperlenaugen (Remastered 2002) (id 3302336) | Wie im Film | 278k |
+| partyhits | Udo Jürgens – Griechischer Wein | Udo Jürgens – Griechischer Wein (id 584325) | Vielen Dank für die Blumen | 591k |
+| partyhits | Udo Jürgens – Aber bitte mit Sahne | Udo Jürgens – Aber bitte mit Sahne (id 602247) | Aber bitte mit Sahne - Jubiläumsedition | 433k |
+| partyhits | Udo Jürgens – Ich war noch niemals in New York | Udo Jürgens – Ich war noch niemals in New York (id 602261) | Aber bitte mit Sahne - Jubiläumsedition | 516k |
+| partyhits | Roland Kaiser – Santa Maria | Roland Kaiser – Santa Maria (id 66506378) | Santa Maria | 408k |
+| partyhits | Helene Fischer – Atemlos durch die Nacht | Helene Fischer – Atemlos durch die Nacht (id 72761680) | Atemlos durch die Nacht (The Radio Mixes) | 591k |
+| partyhits | Andrea Berg – Du hast mich tausendmal belogen | Andrea Berg – Du hast mich tausendmal belogen (id 1008665) | Wo liegt das Paradies | 442k |
+| partyhits | Westernhagen – Sexy | Westernhagen – Sexy (2000 Remaster) (id 691663) | So Weit - Best Of | 444k |
+| partyhits | Die Toten Hosen – Tage wie diese | Die Toten Hosen – Tage wie diese (id 142393383) | Tage wie diese | 603k |
+| partyhits | Die Ärzte – Westerland | Die Ärzte – Westerland (id 1095340122) | Das Ist Nicht Die Ganze Wahrheit... | 591k |
+| 60s | Udo Jürgens – Merci Chérie | Udo Jürgens – Merci Chérie (id 13211055) | Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick | 233k |
+| 60s | Udo Jürgens – Siebzehn Jahr, blondes Haar | Udo Jürgens – Siebzehn Jahr, blondes Haar (id 4253142) | Best Of | 355k |
+| 60s | Udo Jürgens – Immer wieder geht die Sonne auf | Udo Jürgens – Immer wieder geht die Sonne auf (id 4253144) | Best Of | 345k |
+| 60s | Udo Jürgens – Warum nur warum | Udo Jürgens – Warum nur, warum (id 2999009511) | udo 90 | 119k |
+| 70s | Udo Jürgens – Griechischer Wein | Udo Jürgens – Griechischer Wein (id 584325) | Vielen Dank für die Blumen | 591k |
+| 70s | Udo Jürgens – Aber bitte mit Sahne | Udo Jürgens – Aber bitte mit Sahne (id 602247) | Aber bitte mit Sahne - Jubiläumsedition | 433k |
+| 70s | Udo Jürgens – Mit 66 Jahren | Udo Jürgens – Mit 66 Jahren (id 4253149) | Best Of | 382k |
+| 70s | Udo Jürgens – Ein ehrenwertes Haus | Udo Jürgens – Ein ehrenwertes Haus (id 4253146) | Best Of | 397k |
+| 70s | Udo Lindenberg – Alles klar auf der Andrea Doria | Udo Lindenberg – Alles klar auf der Andrea Doria (id 1365730032) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| 70s | Udo Lindenberg – Cello | Udo Lindenberg – Cello (id 699007) | Das Beste...mit und ohne Hut... | 211k |
+| 70s | Udo Lindenberg – Mädchen aus Ost-Berlin | Udo Lindenberg – Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein) (id 1365730052) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| 70s | Udo Lindenberg – Reeperbahn | Udo Lindenberg – Reeperbahn (id 620269832) | Bunte Republik Deutschland (Remastered) | 266k |
+| 70s | Udo Lindenberg – Bodo Ballermann | Udo Lindenberg – Bodo Ballermann (id 699062) | Das Beste...mit und ohne Hut... | 166k |
+| 70s | Westernhagen – Mit 18 | Westernhagen – Mit 18 (2000 Remaster) (id 691667) | So Weit - Best Of | 341k |
+| 70s | Westernhagen – Johnny Walker | Westernhagen – Johnny Walker (id 5478692) | Mit Pfefferminz bin ich dein Prinz | 237k |
+| 70s | Westernhagen – Dicke | Westernhagen – Dicke (2000 Remaster) (id 5612317) | Mit Pfefferminz bin ich dein Prinz (2000 Remaster) | 333k |
+| 70s | Westernhagen – Taximann | Westernhagen – Taximann (2000 Remaster) (id 691179) | Das erste Mal (2000 Remaster) | 308k |
+| 70s | Peter Maffay – Du | Peter Maffay – Du (id 1047103) | Für das Mädchen, das ich liebe | 382k |
+| 70s | Peter Maffay – So bist du | Peter Maffay – So bist du (id 1049001) | Steppenwolf | 440k |
+| 70s | Peter Maffay – Josie | Peter Maffay – Josie (id 1047281) | Meine Freiheit | 265k |
+| 80s | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| 80s | Herbert Grönemeyer – Bochum | Herbert Grönemeyer – Bochum (id 3159923) | Was Muss Muss - Best Of | 484k |
+| 80s | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| 80s | Herbert Grönemeyer – Alkohol | Herbert Grönemeyer – Alkohol (id 3159924) | Was Muss Muss - Best Of | 426k |
+| 80s | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| 80s | Herbert Grönemeyer – Kinder an die Macht | Herbert Grönemeyer – Kinder an die Macht (id 3159914) | Was Muss Muss - Best Of | 418k |
+| 80s | Herbert Grönemeyer – Currywurst | Herbert Grönemeyer – Currywurst (id 3159927) | Was Muss Muss - Best Of | 336k |
+| 80s | Herbert Grönemeyer – Musik nur, wenn sie laut ist | Herbert Grönemeyer – Musik nur, wenn sie laut ist (id 3159916) | Was Muss Muss - Best Of | 463k |
+| 80s | Westernhagen – Freiheit | Westernhagen – Freiheit (Remastered) (id 691693) | So Weit - Best Of | 448k |
+| 80s | Westernhagen – Sexy | Westernhagen – Sexy (2000 Remaster) (id 691663) | So Weit - Best Of | 444k |
+| 80s | Westernhagen – Lass uns leben | Westernhagen – Lass uns leben (2000 Remaster) (id 691672) | So Weit - Best Of | 388k |
+| 80s | Westernhagen – Weil ich dich liebe | Westernhagen – Weil ich dich liebe (2000 Remaster) (id 691722) | So Weit - Best Of | 433k |
+| 80s | Udo Lindenberg – Wozu sind Kriege da? | Udo Lindenberg – Wozu sind Kriege da? (Remastered) (id 662088) | Alles Klar | 333k |
+| 80s | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| 80s | Udo Lindenberg – Bunte Republik Deutschland | Udo Lindenberg – Bunte Republik Deutschland (id 620269862) | Bunte Republik Deutschland (Remastered) | 96k |
+| 80s | Nena – Nur geträumt | Nena – Nur geträumt (id 3786035262) | Nena | 574k |
+| 80s | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| 80s | Nena – Irgendwie, irgendwo, irgendwann | Nena – Irgendwie, irgendwo, irgendwann (id 3806147312) | Einmal ist keinmal | 618k |
+| 80s | Nena – Fragezeichen | Nena – Fragezeichen (id 1574643) | Colour Collection | 22k |
+| 80s | Nena – Rette mich | Nena – Rette mich (id 3786206092) | 99 Luftballons | 340k |
+| 80s | Nena – Wunder gescheh'n | Nena – Wunder gescheh'n (id 3786037112) | Wunder gescheh'n | 428k |
+| 80s | Nena – Haus der drei Sonnen | Nena – Haus der drei Sonnen (id 3750646422) | Feuer und Flamme | 343k |
+| 80s | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| 80s | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| 80s | Falco – Coming Home (Jeanny Part 2, Ein Jahr danach) | Falco – Coming Home (Jeanny, Pt. 2, Ein Jahr danach) (id 6469180) | Emotional (New) | 366k |
+| 80s | Falco – Junge Roemer | Falco – Junge Roemer (id 142334575) | FALCO 60 | 375k |
+| 80s | Falco – Emotional | Falco – Emotional (id 6469176) | Emotional (New) | 237k |
+| 80s | Falco – The Sound of Musik | Falco – The Sound of Musik (Single Edit) (2021 Remaster) (id 1526401372) | Emotional (Deluxe Version) (2021 Remaster) | 282k |
+| 80s | Falco – Wiener Blut | Falco – Wiener Blut (id 661823) | Wiener Blut | 274k |
+| 80s | Peter Maffay – Über sieben Brücken musst du geh'n | Peter Maffay – Über sieben Brücken musst du geh'n (id 972035) | Heute vor dreissig Jahren | 368k |
+| 80s | Peter Maffay – Sonne in der Nacht | Peter Maffay – Sonne in der Nacht Digitally Remastered (id 567205) | Sonne in der Nacht | 399k |
+| 80s | Peter Maffay – Eiszeit | Peter Maffay – Eiszeit (id 972029) | Heute vor dreissig Jahren | 278k |
+| 80s | Peter Maffay – Nessaja | Peter Maffay – Nessaja (id 1049363) | Tabaluga oder die Reise zur Vernunft | 467k |
+| 80s | Peter Maffay – Liebe wird verboten | Peter Maffay – Liebe wird verboten (id 972407) | Heute vor dreissig Jahren | 76k |
+| 80s | Die Ärzte – Zu spät | Die Ärzte – Zu spät (id 1095340722) | Devil (Debil Re-Release) | 563k |
+| 80s | Die Ärzte – Westerland | Die Ärzte – Westerland (id 1095340122) | Das Ist Nicht Die Ganze Wahrheit... | 591k |
+| 80s | Die Ärzte – Radio brennt | Die Ärzte – Radio Brennt (id 1095340282) | Ist Das Alles? - 13 Höhepunkte Mit Den Ärzten | 295k |
+| 80s | Die Toten Hosen – Hier kommt Alex | Die Toten Hosen – Hier kommt Alex (id 142393465) | All die ganzen Jahre: Ihre besten Lieder | 561k |
+| 80s | Die Toten Hosen – Eisgekühlter Bommerlunder | Die Toten Hosen – Eisgekühlter Bommerlunder (id 1749459447) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 335k |
+| 80s | Die Toten Hosen – Opel-Gang | Die Toten Hosen – Opel-Gang (id 748418) | Opel-Gang (Deluxe-Edition mit Bonus-Tracks) | 235k |
+| 80s | BAP – Verdamp lang her | BAP – Verdamp lang her (id 3390998) | Wahnsinn - Die Hits Von '79 Bis '95 | 449k |
+| 80s | BAP – Kristallnaach | BAP – Kristallnaach (id 3391003) | Wahnsinn - Die Hits Von '79 Bis '95 | 355k |
+| 80s | BAP – Do kanns zaubere | BAP – Do Kanns Zaubere (id 3391018) | Vun Drinne Noh Drusse | 217k |
+| 80s | BAP – Waschsalon | BAP – Waschsalon (id 3389931) | Für Usszeschnigge | 228k |
+| 80s | BAP – Alexandra, nit nur do | BAP – Alexandra, nit nur do (id 3391007) | Wahnsinn - Die Hits Von '79 Bis '95 | 251k |
+| 80s | Udo Jürgens – Ich war noch niemals in New York | Udo Jürgens – Ich war noch niemals in New York (id 602261) | Aber bitte mit Sahne - Jubiläumsedition | 516k |
+| 80s | Udo Jürgens – Vielen Dank für die Blumen | Udo Jürgens – Vielen Dank für die Blumen (id 584340) | Vielen Dank für die Blumen | 345k |
+| 80s | Udo Jürgens – Gehet hin und vermehret euch | Udo Jürgens – Gehet hin und vermehret Euch (id 1020157) | Ihr von morgen | 49k |
+| 80s | Udo Jürgens – Liebe ohne Leiden | Udo Jürgens – Liebe ohne Leiden (id 136859460) | Merci, Udo! | 466k |
+| 80s | Roland Kaiser – Santa Maria | Roland Kaiser – Santa Maria (id 66506378) | Santa Maria | 408k |
+| 80s | Roland Kaiser – Dich zu lieben | Roland Kaiser – Dich zu lieben (id 64949074) | Melodien für Millionen | 416k |
+| 80s | Roland Kaiser – Joana | Roland Kaiser – Joana (id 15743479) | Hit Collection | 417k |
+| 80s | Roland Kaiser – Manchmal möchte ich schon mit dir | Roland Kaiser – Manchmal möchte ich schon mit dir (id 1131784) | Gefühle sind frei | 238k |
+| 80s | Roland Kaiser – Schachmatt | Roland Kaiser – Schachmatt (id 1723527557) | Meine Playlist - Alles was Du willst | 337k |
+| 80s | Roland Kaiser – Sieben Fässer Wein | Roland Kaiser – Sieben Fässer Wein (id 67040987) | Lebenslänglich | 327k |
+| 80s | Roland Kaiser – Lieb mich ein letztes Mal | Roland Kaiser – Lieb mich ein letztes Mal (id 2908978811) | 50 Jahre - 50 Hits: Die Toursetlist von Roland Kaiser | 283k |
+| 90s | Herbert Grönemeyer – Halt mich | Herbert Grönemeyer – Halt mich (id 3159918) | Was Muss Muss - Best Of | 451k |
+| 90s | Herbert Grönemeyer – Land unter | Herbert Grönemeyer – Land unter (id 3159906) | Was Muss Muss - Best Of | 334k |
+| 90s | Herbert Grönemeyer – Bleibt alles anders | Herbert Grönemeyer – Bleibt alles anders (Remastered 2016) (id 566335322) | Bleibt alles anders (Remastered 2016) | 294k |
+| 90s | Herbert Grönemeyer – Chaos | Herbert Grönemeyer – Chaos (id 3159904) | Was Muss Muss - Best Of | 168k |
+| 90s | Westernhagen – Willenlos | Westernhagen – Willenlos (2000 Remaster) (id 691677) | So Weit - Best Of | 445k |
+| 90s | Westernhagen – Wieder hier | Westernhagen – Wieder hier (Remastered) (id 691707) | So Weit - Best Of | 380k |
+| 90s | Westernhagen – Jesus | Westernhagen – Jesus (id 5611210) | Radio Maria | 84k |
+| 90s | Falco – Titanic | Falco – Titanic (id 145428974) | Nachtflug | 256k |
+| 90s | Falco – Out of the Dark | Falco – Out Of The Dark (id 13569299) | Essential | 563k |
+| 90s | Die Ärzte – Schrei nach Liebe | Die Ärzte – Schrei nach Liebe (id 1006163552) | Bäst Of | 765k |
+| 90s | Die Ärzte – Mach die Augen zu | Die Ärzte – Mach die Augen zu (id 1006163562) | Bäst Of | 452k |
+| 90s | Die Ärzte – Männer sind Schweine | Die Ärzte – Männer sind Schweine (id 1006092782) | 13 | 556k |
+| 90s | Die Ärzte – Rebell | Die Ärzte – Rebell (id 1006092742) | 13 | 426k |
+| 90s | Die Ärzte – Hurra | Die Ärzte – Hurra (id 1006163612) | Bäst Of | 363k |
+| 90s | Die Ärzte – 1/2 Lovesong | Die Ärzte – 1/2 Lovesong (id 1006092712) | 13 | 395k |
+| 90s | Die Toten Hosen – Alles aus Liebe | Die Toten Hosen – Alles aus Liebe (id 747742) | Reich & Sexy (Deluxe-Edition mit Bonus-Tracks) | 549k |
+| 90s | Die Toten Hosen – Zehn kleine Jägermeister | Die Toten Hosen – Zehn kleine Jägermeister (id 142393497) | All die ganzen Jahre: Ihre besten Lieder | 476k |
+| 90s | Die Toten Hosen – Paradies | Die Toten Hosen – Paradies (id 142608108) | Opium für's Volk (Deluxe-Edition mit Bonus-Tracks) | 374k |
+| 90s | Die Toten Hosen – Kauf mich! | Die Toten Hosen – Kauf mich! (id 142608138) | Kauf mich! (Deluxe-Edition mit Bonus-Tracks) | 253k |
+| 90s | Die Toten Hosen – Bonnie & Clyde | Die Toten Hosen – Bonnie & Clyde (id 142393473) | All die ganzen Jahre: Ihre besten Lieder | 521k |
+| 90s | Die Toten Hosen – Unsterblich | Die Toten Hosen – Unsterblich (id 679204) | Unsterblich (Deluxe-Edition mit Bonus-Tracks) | 327k |
+| 90s | Rammstein – Du hast | Rammstein – Du hast (id 630595142) | Sehnsucht | 839k |
+| 90s | Rammstein – Engel | Rammstein – Engel (id 630595112) | Sehnsucht | 747k |
+| 90s | Rammstein – Seemann | Rammstein – Seemann (id 1157017142) | Herzeleid (Remastered 2020) | 493k |
+| 90s | Rammstein – Sehnsucht | Rammstein – Sehnsucht (id 630595102) | Sehnsucht | 592k |
+| 90s | Rammstein – Asche zu Asche | Rammstein – Asche zu Asche (id 1157017132) | Herzeleid (Remastered 2020) | 575k |
+| 90s | Rammstein – Rammstein | Rammstein – Rammstein (id 1157017212) | Herzeleid (Remastered 2020) | 528k |
+| 90s | Rammstein – Stripped | Rammstein – Stripped (id 630594802) | Raritäten (1994 - 2012) | 503k |
+| 90s | Rammstein – Du riechst so gut | Rammstein – Du riechst so gut (id 1157017152) | Herzeleid (Remastered 2020) | 614k |
+| 90s | PUR – Abenteuerland | Pur – Abenteuerland (id 99127316) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 511k |
+| 90s | PUR – Lena | Pur – Lena (id 99127332) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 428k |
+| 90s | PUR – Funkelperlenaugen | Pur – Funkelperlenaugen (Remastered 2002) (id 3302336) | Wie im Film | 278k |
+| 90s | PUR – Prinzessin | Pur – Prinzessin (Remastered 2002) (id 4226610) | Unendlich Mehr | 212k |
+| 90s | PUR – Hör gut zu | Pur – Hör gut zu (id 99127338) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 404k |
+| 90s | PUR – Indianer | Pur – Indianer (id 99127318) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 391k |
+| 90s | PUR – Ich lieb dich | Pur – Ich lieb' Dich (id 99127320) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 350k |
+| 90s | PUR – Wenn sie diesen Tango hört | Pur – Wenn Sie diesen Tango hört (id 3302499) | Live | 272k |
+| 90s | PUR – Kinder sind Tabu | Pur – Kinder sind tabu (id 99127362) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 208k |
+| 90s | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| 90s | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| 90s | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| 90s | Die Fantastischen Vier – Populär | Die Fantastischen Vier – Populär (id 4300846) | Lauschgift - Jubiläums-Edition | 243k |
+| 90s | Die Fantastischen Vier – Krieger | Die Fantastischen Vier – Krieger (id 4300865) | Lauschgift - Jubiläums-Edition | 267k |
+| 90s | Die Fantastischen Vier – MfG | Die Fantastischen Vier – MfG - Mit freundlichen Grüßen (2022) (id 2814638752) | The Liechtenstein Tapes (Best Of Re-Recordings) | 311k |
+| 90s | Die Fantastischen Vier – Le Smou | Die Fantastischen Vier – Le Smou (id 13213889) | 4:99 - Jubiläums-Edition | 189k |
+| 2000+ | Herbert Grönemeyer – Mensch | Herbert Grönemeyer – Mensch (id 3159895) | Was Muss Muss - Best Of | 515k |
+| 2000+ | Herbert Grönemeyer – Der Weg | Herbert Grönemeyer – Der Weg (id 3159902) | Was Muss Muss - Best Of | 490k |
+| 2000+ | Herbert Grönemeyer – Zeit, dass sich was dreht | Herbert Grönemeyer – Zeit, dass sich was dreht (Deutsche Version) (id 3159907) | Was Muss Muss - Best Of | 493k |
+| 2000+ | Herbert Grönemeyer – Ich dreh mich um dich | Herbert Grönemeyer – Ich dreh mich um dich (id 3946742881) | Grönemeyer - Alles bleibt anders (Soundtrack) | 194k |
+| 2000+ | Herbert Grönemeyer – Sekundenglück | Herbert Grönemeyer – Sekundenglück (id 581474442) | TUMULT (Deluxe) | 408k |
+| 2000+ | Udo Lindenberg – Stark wie Zwei | Udo Lindenberg – Stark wie zwei (id 801116) | Stark wie Zwei | 212k |
+| 2000+ | Udo Lindenberg – Mein Ding | Udo Lindenberg – Mein Ding (id 801109) | Stark wie Zwei | 417k |
+| 2000+ | Udo Lindenberg – Wenn du durchhängst | Udo Lindenberg – Wenn du durchhängst (id 801085) | Stark wie Zwei | 277k |
+| 2000+ | Udo Lindenberg – Durch die schweren Zeiten | Udo Lindenberg – Durch die schweren Zeiten (id 122802386) | Stärker als die Zeit | 401k |
+| 2000+ | Nena – Anyplace, Anywhere, Anytime | Nena – Anyplace, Anywhere, Anytime (Special 12" Dance Mix) (id 3750646842) | It's All in the Game | 330k |
+| 2000+ | Die Ärzte – Junge | Die Ärzte – Junge (id 1006111382) | Jazz ist anders | 693k |
+| 2000+ | Die Ärzte – Lasse redn | Die Ärzte – Lasse redn (id 1006111362) | Jazz ist anders | 607k |
+| 2000+ | Die Ärzte – Unrockbar | Die Ärzte – Unrockbar (id 3619019242) | Geräusch (Bonus Track Version) | 395k |
+| 2000+ | Die Ärzte – Deine Schuld | Die Ärzte – Deine Schuld (id 1006163782) | Bäst Of | 576k |
+| 2000+ | Die Ärzte – Ist das noch Punkrock? | Die Ärzte – Ist das noch Punkrock? (id 1006099702) | auch | 450k |
+| 2000+ | Die Toten Hosen – Tage wie diese | Die Toten Hosen – Tage wie diese (id 142393383) | Tage wie diese | 603k |
+| 2000+ | Die Toten Hosen – Steh auf, wenn du am Boden bist | Die Toten Hosen – Steh auf, wenn du am Boden bist (id 142393467) | All die ganzen Jahre: Ihre besten Lieder | 431k |
+| 2000+ | Die Toten Hosen – Altes Fieber | Die Toten Hosen – Altes Fieber (id 1749459077) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 511k |
+| 2000+ | Die Toten Hosen – Pushed Again | Die Toten Hosen – Pushed Again (id 1749459157) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 348k |
+| 2000+ | Die Toten Hosen – Laune der Natur | Die Toten Hosen – Laune der Natur (id 357434601) | Laune der Natur Spezialedition mit Learning English Lesson 2 | 332k |
+| 2000+ | Rammstein – Ich will | Rammstein – Ich will (id 14381639) | Mutter | 725k |
+| 2000+ | Rammstein – Feuer frei! | Rammstein – Feuer frei! (id 14381640) | Mutter | 740k |
+| 2000+ | Rammstein – Mutter | Rammstein – Mutter (id 14381641) | Mutter | 660k |
+| 2000+ | Rammstein – Amerika | Rammstein – Amerika (id 630594512) | Reise, Reise | 771k |
+| 2000+ | Rammstein – Keine Lust | Rammstein – Keine Lust (id 630594492) | Reise, Reise | 589k |
+| 2000+ | Rammstein – Ohne dich | Rammstein – Ohne dich (id 630594552) | Reise, Reise | 651k |
+| 2000+ | Rammstein – Rosenrot | Rammstein – Rosenrot (id 630594292) | Rosenrot | 592k |
+| 2000+ | Rammstein – Mann gegen Mann | Rammstein – Mann gegen Mann (id 630594282) | Rosenrot | 580k |
+| 2000+ | Rammstein – Benzin | Rammstein – Benzin (id 630594272) | Rosenrot | 567k |
+| 2000+ | Rammstein – Haifisch | Rammstein – Haifisch (id 4585796) | Liebe ist für alle da (Special Edition) | 521k |
+| 2000+ | Rammstein – Mein Herz brennt | Rammstein – Mein Herz brennt (id 14381636) | Mutter | 752k |
+| 2000+ | Rammstein – Deutschland | Rammstein – Deutschland (id 678687242) | Rammstein | 835k |
+| 2000+ | Rammstein – Radio | Rammstein – Radio (id 678687252) | Rammstein | 685k |
+| 2000+ | Rammstein – Zeit | Rammstein – Zeit (id 1728067467) | Zeit | 625k |
+| 2000+ | Rammstein – Ausländer | Rammstein – Ausländer (id 678687272) | Rammstein | 726k |
+| 2000+ | Rammstein – Reise, Reise | Rammstein – Reise, Reise (id 630594462) | Reise, Reise | 623k |
+| 2000+ | Rammstein – Adieu | Rammstein – Adieu (id 1728067587) | Zeit | 669k |
+| 2000+ | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| 2000+ | Die Fantastischen Vier – Was geht | Die Fantastischen Vier – Was geht (id 4300850) | Lauschgift - Jubiläums-Edition | 300k |
+| 2000+ | Die Fantastischen Vier – Einfach sein | Die Fantastischen Vier – Einfach Sein (id 551958) | Einfach sein | 377k |
+| 2000+ | Die Fantastischen Vier – Ernten was wir säen | Die Fantastischen Vier – Ernten was wir säen (id 580534) | Ernten was wir säen | 332k |
+| 2000+ | Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten) | Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten) (id 6082092) | Für Dich Immer Noch Fanta Sie | 330k |
+| 2000+ | Roland Kaiser – Extreme | Roland Kaiser – Extreme (id 1051878) | Grenzenlos 2 | 454k |
+| 2000+ | Helene Fischer – Atemlos durch die Nacht | Helene Fischer – Atemlos durch die Nacht (id 72761680) | Atemlos durch die Nacht (The Radio Mixes) | 591k |
+| 2000+ | Helene Fischer – Herzbeben | Helene Fischer – Herzbeben (id 376483341) | Herzbeben (The Mixes) | 532k |
+| 2000+ | Andrea Berg – Du hast mich tausendmal belogen | Andrea Berg – Du hast mich tausendmal belogen (id 1008665) | Wo liegt das Paradies | 442k |
+| für kenner | Herbert Grönemeyer – Land unter | Herbert Grönemeyer – Land unter (id 3159906) | Was Muss Muss - Best Of | 334k |
+| für kenner | Herbert Grönemeyer – Chaos | Herbert Grönemeyer – Chaos (id 3159904) | Was Muss Muss - Best Of | 168k |
+| für kenner | Herbert Grönemeyer – Bleibt alles anders | Herbert Grönemeyer – Bleibt alles anders (Remastered 2016) (id 566335322) | Bleibt alles anders (Remastered 2016) | 294k |
+| für kenner | Herbert Grönemeyer – Ich dreh mich um dich | Herbert Grönemeyer – Ich dreh mich um dich (id 3946742881) | Grönemeyer - Alles bleibt anders (Soundtrack) | 194k |
+| für kenner | Herbert Grönemeyer – Sekundenglück | Herbert Grönemeyer – Sekundenglück (id 581474442) | TUMULT (Deluxe) | 408k |
+| für kenner | Herbert Grönemeyer – Musik nur, wenn sie laut ist | Herbert Grönemeyer – Musik nur, wenn sie laut ist (id 3159916) | Was Muss Muss - Best Of | 463k |
+| für kenner | Herbert Grönemeyer – Currywurst | Herbert Grönemeyer – Currywurst (id 3159927) | Was Muss Muss - Best Of | 336k |
+| für kenner | Herbert Grönemeyer – Halt mich | Herbert Grönemeyer – Halt mich (id 3159918) | Was Muss Muss - Best Of | 451k |
+| für kenner | Westernhagen – Dicke | Westernhagen – Dicke (2000 Remaster) (id 5612317) | Mit Pfefferminz bin ich dein Prinz (2000 Remaster) | 333k |
+| für kenner | Westernhagen – Taximann | Westernhagen – Taximann (2000 Remaster) (id 691179) | Das erste Mal (2000 Remaster) | 308k |
+| für kenner | Westernhagen – Jesus | Westernhagen – Jesus (id 5611210) | Radio Maria | 84k |
+| für kenner | Westernhagen – Ganz und gar | Westernhagen – Ganz und gar (id 5478722) | Westernhagen | 216k |
+| für kenner | Udo Lindenberg – Bodo Ballermann | Udo Lindenberg – Bodo Ballermann (id 699062) | Das Beste...mit und ohne Hut... | 166k |
+| für kenner | Udo Lindenberg – Reeperbahn | Udo Lindenberg – Reeperbahn (id 620269832) | Bunte Republik Deutschland (Remastered) | 266k |
+| für kenner | Udo Lindenberg – Bunte Republik Deutschland | Udo Lindenberg – Bunte Republik Deutschland (id 620269862) | Bunte Republik Deutschland (Remastered) | 96k |
+| für kenner | Udo Lindenberg – Wenn du durchhängst | Udo Lindenberg – Wenn du durchhängst (id 801085) | Stark wie Zwei | 277k |
+| für kenner | Udo Lindenberg – Durch die schweren Zeiten | Udo Lindenberg – Durch die schweren Zeiten (id 122802386) | Stärker als die Zeit | 401k |
+| für kenner | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| für kenner | Nena – Fragezeichen | Nena – Fragezeichen (id 1574643) | Colour Collection | 22k |
+| für kenner | Nena – Rette mich | Nena – Rette mich (id 3786206092) | 99 Luftballons | 340k |
+| für kenner | Nena – Haus der drei Sonnen | Nena – Haus der drei Sonnen (id 3750646422) | Feuer und Flamme | 343k |
+| für kenner | Nena – Wunder gescheh'n | Nena – Wunder gescheh'n (id 3786037112) | Wunder gescheh'n | 428k |
+| für kenner | Falco – Junge Roemer | Falco – Junge Roemer (id 142334575) | FALCO 60 | 375k |
+| für kenner | Falco – Emotional | Falco – Emotional (id 6469176) | Emotional (New) | 237k |
+| für kenner | Falco – Titanic | Falco – Titanic (id 145428974) | Nachtflug | 256k |
+| für kenner | Falco – The Sound of Musik | Falco – The Sound of Musik (Single Edit) (2021 Remaster) (id 1526401372) | Emotional (Deluxe Version) (2021 Remaster) | 282k |
+| für kenner | Falco – Wiener Blut | Falco – Wiener Blut (id 661823) | Wiener Blut | 274k |
+| für kenner | Falco – Nachtflug | Falco – Nachtflug (id 145429010) | Nachtflug | 185k |
+| für kenner | Peter Maffay – Eiszeit | Peter Maffay – Eiszeit (id 972029) | Heute vor dreissig Jahren | 278k |
+| für kenner | Peter Maffay – Josie | Peter Maffay – Josie (id 1047281) | Meine Freiheit | 265k |
+| für kenner | Peter Maffay – Liebe wird verboten | Peter Maffay – Liebe wird verboten (id 972407) | Heute vor dreissig Jahren | 76k |
+| für kenner | Peter Maffay – So bist du | Peter Maffay – So bist du (id 1049001) | Steppenwolf | 440k |
+| für kenner | Die Ärzte – Radio brennt | Die Ärzte – Radio Brennt (id 1095340282) | Ist Das Alles? - 13 Höhepunkte Mit Den Ärzten | 295k |
+| für kenner | Die Ärzte – 1/2 Lovesong | Die Ärzte – 1/2 Lovesong (id 1006092712) | 13 | 395k |
+| für kenner | Die Ärzte – Hurra | Die Ärzte – Hurra (id 1006163612) | Bäst Of | 363k |
+| für kenner | Die Ärzte – Rebell | Die Ärzte – Rebell (id 1006092742) | 13 | 426k |
+| für kenner | Die Ärzte – Unrockbar | Die Ärzte – Unrockbar (id 3619019242) | Geräusch (Bonus Track Version) | 395k |
+| für kenner | Die Ärzte – Deine Schuld | Die Ärzte – Deine Schuld (id 1006163782) | Bäst Of | 576k |
+| für kenner | Die Ärzte – Mach die Augen zu | Die Ärzte – Mach die Augen zu (id 1006163562) | Bäst Of | 452k |
+| für kenner | Die Toten Hosen – Paradies | Die Toten Hosen – Paradies (id 142608108) | Opium für's Volk (Deluxe-Edition mit Bonus-Tracks) | 374k |
+| für kenner | Die Toten Hosen – Altes Fieber | Die Toten Hosen – Altes Fieber (id 1749459077) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 511k |
+| für kenner | Die Toten Hosen – Pushed Again | Die Toten Hosen – Pushed Again (id 1749459157) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 348k |
+| für kenner | Die Toten Hosen – Unsterblich | Die Toten Hosen – Unsterblich (id 679204) | Unsterblich (Deluxe-Edition mit Bonus-Tracks) | 327k |
+| für kenner | Die Toten Hosen – Kauf mich! | Die Toten Hosen – Kauf mich! (id 142608138) | Kauf mich! (Deluxe-Edition mit Bonus-Tracks) | 253k |
+| für kenner | Die Toten Hosen – Eisgekühlter Bommerlunder | Die Toten Hosen – Eisgekühlter Bommerlunder (id 1749459447) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 335k |
+| für kenner | Die Toten Hosen – Opel-Gang | Die Toten Hosen – Opel-Gang (id 748418) | Opel-Gang (Deluxe-Edition mit Bonus-Tracks) | 235k |
+| für kenner | Die Toten Hosen – Laune der Natur | Die Toten Hosen – Laune der Natur (id 357434601) | Laune der Natur Spezialedition mit Learning English Lesson 2 | 332k |
+| für kenner | BAP – Waschsalon | BAP – Waschsalon (id 3389931) | Für Usszeschnigge | 228k |
+| für kenner | BAP – Jraaduss | BAP – Jraaduss (id 3389930) | Für Usszeschnigge | 290k |
+| für kenner | BAP – Alexandra, nit nur do | BAP – Alexandra, nit nur do (id 3391007) | Wahnsinn - Die Hits Von '79 Bis '95 | 251k |
+| für kenner | Rammstein – Seemann | Rammstein – Seemann (id 1157017142) | Herzeleid (Remastered 2020) | 493k |
+| für kenner | Rammstein – Sehnsucht | Rammstein – Sehnsucht (id 630595102) | Sehnsucht | 592k |
+| für kenner | Rammstein – Asche zu Asche | Rammstein – Asche zu Asche (id 1157017132) | Herzeleid (Remastered 2020) | 575k |
+| für kenner | Rammstein – Stripped | Rammstein – Stripped (id 630594802) | Raritäten (1994 - 2012) | 503k |
+| für kenner | Rammstein – Keine Lust | Rammstein – Keine Lust (id 630594492) | Reise, Reise | 589k |
+| für kenner | Rammstein – Rosenrot | Rammstein – Rosenrot (id 630594292) | Rosenrot | 592k |
+| für kenner | Rammstein – Mann gegen Mann | Rammstein – Mann gegen Mann (id 630594282) | Rosenrot | 580k |
+| für kenner | Rammstein – Benzin | Rammstein – Benzin (id 630594272) | Rosenrot | 567k |
+| für kenner | Rammstein – Haifisch | Rammstein – Haifisch (id 4585796) | Liebe ist für alle da (Special Edition) | 521k |
+| für kenner | Rammstein – Reise, Reise | Rammstein – Reise, Reise (id 630594462) | Reise, Reise | 623k |
+| für kenner | Rammstein – Adieu | Rammstein – Adieu (id 1728067587) | Zeit | 669k |
+| für kenner | Rammstein – Du riechst so gut | Rammstein – Du riechst so gut (id 1157017152) | Herzeleid (Remastered 2020) | 614k |
+| für kenner | PUR – Indianer | Pur – Indianer (id 99127318) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 391k |
+| für kenner | PUR – Kinder sind Tabu | Pur – Kinder sind tabu (id 99127362) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 208k |
+| für kenner | PUR – Hör gut zu | Pur – Hör gut zu (id 99127338) | Hits Pur - 20 Jahre Eine Band (Fan Edition) | 404k |
+| für kenner | Die Fantastischen Vier – Populär | Die Fantastischen Vier – Populär (id 4300846) | Lauschgift - Jubiläums-Edition | 243k |
+| für kenner | Die Fantastischen Vier – Krieger | Die Fantastischen Vier – Krieger (id 4300865) | Lauschgift - Jubiläums-Edition | 267k |
+| für kenner | Die Fantastischen Vier – Le Smou | Die Fantastischen Vier – Le Smou (id 13213889) | 4:99 - Jubiläums-Edition | 189k |
+| für kenner | Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten) | Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten) (id 6082092) | Für Dich Immer Noch Fanta Sie | 330k |
+| für kenner | Die Fantastischen Vier – Einfach sein | Die Fantastischen Vier – Einfach Sein (id 551958) | Einfach sein | 377k |
+| für kenner | Udo Jürgens – Gehet hin und vermehret euch | Udo Jürgens – Gehet hin und vermehret Euch (id 1020157) | Ihr von morgen | 49k |
+| für kenner | Udo Jürgens – Liebe ohne Leiden | Udo Jürgens – Liebe ohne Leiden (id 136859460) | Merci, Udo! | 466k |
+| für kenner | Udo Jürgens – Warum nur warum | Udo Jürgens – Warum nur, warum (id 2999009511) | udo 90 | 119k |
+| für kenner | Udo Jürgens – Ein ehrenwertes Haus | Udo Jürgens – Ein ehrenwertes Haus (id 4253146) | Best Of | 397k |
+| für kenner | Roland Kaiser – Schachmatt | Roland Kaiser – Schachmatt (id 1723527557) | Meine Playlist - Alles was Du willst | 337k |
+| für kenner | Roland Kaiser – Sieben Fässer Wein | Roland Kaiser – Sieben Fässer Wein (id 67040987) | Lebenslänglich | 327k |
+| für kenner | Roland Kaiser – Lieb mich ein letztes Mal | Roland Kaiser – Lieb mich ein letztes Mal (id 2908978811) | 50 Jahre - 50 Hits: Die Toursetlist von Roland Kaiser | 283k |
+| für kenner | Helene Fischer – Von hier bis unendlich | Helene Fischer – Von hier bis unendlich (id 584246452) | Best Of (Bonus Edition) | 299k |
+| für kenner | Helene Fischer – Phänomen | Helene Fischer – Phänomen (id 14066100) | Phänomen | 238k |
+| für kenner | Andrea Berg – Die Gefühle haben Schweigepflicht | Andrea Berg – Die Gefühle haben Schweigepflicht (id 3828536231) | Gefühle | 351k |
+| für kenner | Andrea Berg – Ich sterbe nicht nochmal | Andrea Berg – Ich sterbe nicht noch mal (id 2557055) | Best Of | 197k |
+| ndw | Nina Hagen – TV-Glotzer | Nina Hagen – TV-Glotzer (White Punks On Dope) (id 3081799721) | Nina Hagen Band | 339k |
+| ndw | Nina Hagen – Unbeschreiblich weiblich | Nina Hagen – Unbeschreiblich Weiblich (id 3081799741) | Nina Hagen Band | 352k |
+| ndw | Nina Hagen – Auf'm Bahnhof Zoo | Nina Hagen – Auf'm Bahnhof Zoo (id 3081799751) | Nina Hagen Band | 303k |
+| ndw | Nina Hagen – Rangehn | Nina Hagen – Rangehn (id 3081799731) | Nina Hagen Band | 302k |
+| ndw | Nina Hagen – Naturträne | Nina Hagen – Naturträne (id 3081799761) | Nina Hagen Band | 455k |
+| ndw | Spliff – Heut' Nacht | Spliff – Heut' Nacht (id 3019046131) | 85555 | 121k |
+| ndw | Spliff – Radio | Spliff – Radio (id 582492) | The Best Of | 164k |
+| ndw | Spliff – Duett komplett | Spliff – Duett Komplett (id 3019046181) | 85555 | 94k |
+| deutschrock | Nina Hagen – TV-Glotzer | Nina Hagen – TV-Glotzer (White Punks On Dope) (id 3081799721) | Nina Hagen Band | 339k |
+| deutschrock | Nina Hagen – Unbeschreiblich weiblich | Nina Hagen – Unbeschreiblich Weiblich (id 3081799741) | Nina Hagen Band | 352k |
+| deutschrock | Nina Hagen – Auf'm Bahnhof Zoo | Nina Hagen – Auf'm Bahnhof Zoo (id 3081799751) | Nina Hagen Band | 303k |
+| deutschrock | Spliff – Heut' Nacht | Spliff – Heut' Nacht (id 3019046131) | 85555 | 121k |
+| deutschrock | Spliff – Carbonara | Spliff – Carbonara (id 582479) | The Best Of | 450k |
+| 70s | Nina Hagen – TV-Glotzer | Nina Hagen – TV-Glotzer (White Punks On Dope) (id 3081799721) | Nina Hagen Band | 339k |
+| 70s | Nina Hagen – Unbeschreiblich weiblich | Nina Hagen – Unbeschreiblich Weiblich (id 3081799741) | Nina Hagen Band | 352k |
+| 70s | Nina Hagen – Auf'm Bahnhof Zoo | Nina Hagen – Auf'm Bahnhof Zoo (id 3081799751) | Nina Hagen Band | 303k |
+| 70s | Nina Hagen – Naturträne | Nina Hagen – Naturträne (id 3081799761) | Nina Hagen Band | 455k |
+| 80s | Nina Hagen – Rangehn | Nina Hagen – Rangehn (id 3081799731) | Nina Hagen Band | 302k |
+| 80s | Nina Hagen – African Reggae | Nina Hagen – African Reggae (id 46716751) | Nunsexmonkrock | 539k |
+| 80s | Spliff – Heut' Nacht | Spliff – Heut' Nacht (id 3019046131) | 85555 | 121k |
+| 80s | Spliff – Carbonara | Spliff – Carbonara (id 582479) | The Best Of | 450k |
+| 80s | Spliff – Das Blech | Spliff – Das Blech (id 582491) | The Best Of | 222k |
+| für kenner | Nina Hagen – Rangehn | Nina Hagen – Rangehn (id 3081799731) | Nina Hagen Band | 302k |
+| für kenner | Nina Hagen – Naturträne | Nina Hagen – Naturträne (id 3081799761) | Nina Hagen Band | 455k |
+| für kenner | Nina Hagen – Wir leben immer ... noch (Lucky Number) | Nina Hagen – Wir leben immer ... noch (Lucky Number) (id 46716761) | Nunsexmonkrock | 276k |
+| für kenner | Spliff – Radio | Spliff – Radio (id 582492) | The Best Of | 164k |
+| für kenner | Spliff – Duett komplett | Spliff – Duett Komplett (id 3019046181) | 85555 | 94k |
+| für kenner | Spliff – Das Blech | Spliff – Das Blech (id 582491) | The Best Of | 222k |
 
 ## Genres
 
@@ -3762,38 +4204,38 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | [electronic](reports/genres/electronic.md) | 480 | – | 9 | 8 |
 | [r&b](reports/genres/r-and-b.md) | 572 | – | – | 10 |
 | [alternative](reports/genres/alternative.md) | 1658 | – | 16 | 16 |
-| [heavy metal](reports/genres/heavy-metal.md) | 741 | – | – | 10 |
+| [heavy metal](reports/genres/heavy-metal.md) | 751 | – | – | 10 |
 | [indie](reports/genres/indie.md) | 450 | – | – | 7 |
 | [classic rock](reports/genres/classic-rock.md) | 928 | – | – | 4 |
-| [schlager](reports/genres/schlager.md) | 364 | – | – | 5 |
-| [ndw](reports/genres/ndw.md) | 198 | – | – | 7 |
-| [deutschpop](reports/genres/deutschpop.md) | 229 | – | – | 5 |
-| [deutschrock](reports/genres/deutschrock.md) | 292 | – | – | 3 |
-| [deutscher rap](reports/genres/deutscher-rap.md) | 299 | – | – | 5 |
+| [schlager](reports/genres/schlager.md) | 387 | – | – | 5 |
+| [ndw](reports/genres/ndw.md) | 211 | – | – | 7 |
+| [deutschpop](reports/genres/deutschpop.md) | 258 | – | – | 5 |
+| [deutschrock](reports/genres/deutschrock.md) | 322 | – | – | 3 |
+| [deutscher rap](reports/genres/deutscher-rap.md) | 305 | – | – | 5 |
 | [ballermann](reports/genres/ballermann.md) | 432 | – | – | 4 |
-| [partyhits](reports/genres/partyhits.md) | 551 | – | – | 6 |
+| [partyhits](reports/genres/partyhits.md) | 559 | – | – | 6 |
 | [new wave](reports/genres/new-wave.md) | 366 | – | – | 5 |
 | [goth](reports/genres/goth.md) | 348 | – | – | 6 |
 | [k-pop](reports/genres/k-pop.md) | 342 | – | – | 10 |
 | [hip-hop](reports/genres/hip-hop.md) | 465 | – | 5 | 10 |
 | [xmas](reports/genres/xmas.md) | 319 | – | – | 5 |
-| [für kenner](reports/genres/fuer-kenner.md) | 1411 | – | – | 17 |
+| [für kenner](reports/genres/fuer-kenner.md) | 1498 | – | – | 17 |
 | [50s](reports/genres/50s.md) | 344 | 182 | – | 4 |
-| [60s](reports/genres/60s.md) | 494 | 152 | – | 7 |
-| [70s](reports/genres/70s.md) | 2234 | 951 | – | 7 |
-| [80s](reports/genres/80s.md) | 2969 | 710 | – | 7 |
-| [90s](reports/genres/90s.md) | 996 | 34 | 7 | 14 |
-| [2000+](reports/genres/2000-plus.md) | 1613 | 18 | – | 22 |
-| **Total** | **20923** | | | |
+| [60s](reports/genres/60s.md) | 498 | 152 | – | 7 |
+| [70s](reports/genres/70s.md) | 2254 | 951 | – | 7 |
+| [80s](reports/genres/80s.md) | 3026 | 714 | – | 7 |
+| [90s](reports/genres/90s.md) | 1035 | 36 | 7 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 1656 | 21 | – | 22 |
+| **Total** | **21292** | | | |
 
 ## Decade audit
 
 - **50s** — 526 songs, 65% in range (344/526, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 344, 1960s: 125, 1970s: 8, 1980s: 7, 1990s: 19, 2000s: 14, 2010s: 5
-- **60s** — 646 songs, 76% in range (494/646, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 494, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
-- **70s** — 3185 songs, 70% in range (2234/3185, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2234, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
-- **80s** — 3679 songs, 81% in range (2969/3679, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 79, 1980s: 2969, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
-- **90s** — 1030 songs, 97% in range (996/1030, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 996, 2000s: 17, 2010s: 4
-- **2000+** — 1631 songs, 99% in range (1613/1631, 0 without year) — 1970s: 1, 1990s: 17, 2000s: 740, 2010s: 554, 2020s: 319
+- **60s** — 650 songs, 77% in range (498/650, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 498, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
+- **70s** — 3205 songs, 70% in range (2254/3205, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2254, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
+- **80s** — 3740 songs, 81% in range (3026/3740, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 83, 1980s: 3026, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
+- **90s** — 1071 songs, 97% in range (1035/1071, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 13, 1990s: 1035, 2000s: 17, 2010s: 4
+- **2000+** — 1677 songs, 99% in range (1656/1677, 0 without year) — 1970s: 1, 1980s: 1, 1990s: 19, 2000s: 769, 2010s: 566, 2020s: 321
 
 ## Top 25 open checks by popularity
 

@@ -473,7 +473,7 @@
     "artist": "Memphis Slim",
     "album": "Barrelhouse, Blues & Boogie Woogie Vol. 5",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f26171e67c319250921e0b1ac6a864d4/500x500-000000-80-0-0.jpg",
-    "rank": 71524,
+    "rank": 38543,
     "year": 1963
   },
   {
@@ -815,7 +815,7 @@
     "artist": "Gerry & The Pacemakers",
     "album": "You'll Never Walk Alone (The EMI Years 1963-1966)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f2d956930d3fee8ebf127ac88a855e64/500x500-000000-80-0-0.jpg",
-    "rank": 304214,
+    "rank": 266840,
     "year": 1964
   },
   {
@@ -1499,7 +1499,7 @@
     "artist": "Joe Tex",
     "album": "The Very Best of, Volume 1",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d20c32202daaa0297876c2c729ee0a64/500x500-000000-80-0-0.jpg",
-    "rank": 347498,
+    "rank": 383740,
     "year": 1964
   },
   {
@@ -1562,7 +1562,7 @@
     "artist": "Gerry & The Pacemakers",
     "album": "You'll Never Walk Alone (The EMI Years 1963-1966)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f2d956930d3fee8ebf127ac88a855e64/500x500-000000-80-0-0.jpg",
-    "rank": 265154,
+    "rank": 244383,
     "year": 1963
   },
   {
@@ -1798,6 +1798,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/93f4ab6d46cc9d96afa34c871123f69d/500x500-000000-80-0-0.jpg",
     "rank": 434118,
     "year": 1969
+  },
+  {
+    "id": 4253144,
+    "title": "Immer wieder geht die Sonne auf",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 344904,
+    "year": 1967
   },
   {
     "id": 1055732,
@@ -2437,6 +2446,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
     "rank": 217873,
     "year": 1965
+  },
+  {
+    "id": 13211055,
+    "title": "Merci Chérie",
+    "artist": "Udo Jürgens",
+    "album": "Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce130ed2f2d6f453a8a5f93776b93eac/500x500-000000-80-0-0.jpg",
+    "rank": 232639,
+    "year": 1966
   },
   {
     "id": 116348264,
@@ -3147,6 +3165,15 @@
     "album": "The Motown Story",
     "cover": "https://cdn-images.dzcdn.net/images/cover/18b4eeac942cf8f4e4fee33fd954ff17/500x500-000000-80-0-0.jpg",
     "rank": 361363,
+    "year": 1965
+  },
+  {
+    "id": 4253142,
+    "title": "Siebzehn Jahr, blondes Haar",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 354736,
     "year": 1965
   },
   {
@@ -4005,6 +4032,15 @@
     "year": 1964
   },
   {
+    "id": 2999009511,
+    "title": "Warum nur, warum",
+    "artist": "Udo Jürgens",
+    "album": "udo 90",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc0897407971172d60d5e905a2dff11f/500x500-000000-80-0-0.jpg",
+    "rank": 119495,
+    "year": 1964
+  },
+  {
     "id": 3802993412,
     "title": "Waterloo Sunset",
     "artist": "The Kinks",
@@ -4064,7 +4100,7 @@
     "artist": "Dionne Warwick",
     "album": "Here Where There Is Love",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fd7ea7d5a28f01acc93ca05331414f8c/500x500-000000-80-0-0.jpg",
-    "rank": 464168,
+    "rank": 495090,
     "year": 1967
   },
   {

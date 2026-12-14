@@ -1,6 +1,6 @@
 # Removed songs (permanent log)
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).
 
@@ -8,10 +8,25 @@ Every song ever removed from a pool — newest first. Source: `scripts/data/remo
 - **excluded** — listed in `src/data/excludes.txt`
 - **karaoke** — karaoke / sound-alike version (artist or title says "karaoke", "made popular by", "originally performed by" …)
 
-**191** entries.
+**206** entries.
 
 | Date | Genre | Artist | Title | Year | Reason | Key |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | deutschrock | Frei.Wild | Weil Du mich nur verarscht hast | – | excluded | `weildumichnurverarschthast-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Niemand | – | excluded | `niemand-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Volle Pulle in die Fresse dieser Zeit | – | excluded | `vollepulleindiefressedieserzeit-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Ich bin nicht heilig | – | excluded | `ichbinnichtheilig-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Alles, alles was mir fehlt | – | excluded | `allesalleswasmirfehlt-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Attacke ins Glück | – | excluded | `attackeinsglck-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Nicht zu viel denken und einfach machen | – | excluded | `nichtzuvieldenkenundeinfachmachen-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Du bist sie (Die Einzige für mich) | – | excluded | `dubistsie-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Schrei nach Liebe | – | excluded | `schreinachliebe-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Halbstark, laut und jung | – | excluded | `halbstarklautundjung-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Das Land der Vollidioten | – | excluded | `daslanddervollidioten-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Fick dich und verpiss dich | – | excluded | `fickdichundverpissdich-freiwild` |
+| 2026-12-14 | deutschrock | Frei.Wild | Planet voller Affen | – | excluded | `planetvolleraffen-freiwild` |
+| 2026-12-14 | 70s | Westernhagen | Pfefferminzblues | 2011 | excluded | `pfefferminzblues-westernhagen` |
+| 2026-12-14 | für kenner | Westernhagen | Pfefferminzblues | 2011 | excluded | `pfefferminzblues-westernhagen` |
 | 2026-12-14 | 2000+ | Snoop Dogg | Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) | 2015 | excluded | `winterwonderlandherecomessantaclaus-snoopdogg` |
 | 2026-12-14 | 2000+ | JAY Z | Points of Authority / 99 Problems / One Step Closer | 2004 | excluded | `pointsofauthority99problemsonestepcloser-jayz` |
 | 2026-12-14 | 2000+ | Faithless | Necesito a alguien (I Need Someone) | 2026 | excluded | `necesitoaalguien-faithless` |

@@ -255,3 +255,23 @@ JAY Z – Jigga What / Faint
 Daft Punk – Around the World / Harder, Better, Faster, Stronger
 Faithless – God Is a DJ 2.0
 Faithless – Necesito a alguien (I Need Someone)
+
+# Block 0.8.8: wrong match (Pfefferminzblues 2011 instead of the 1978 album)
+[*]
+Westernhagen – Pfefferminzblues
+
+# Frei.Wild: politically controversial like Böhse Onkelz — user decision 2026-12-14
+[*]
+Frei.Wild – Alles, alles was mir fehlt
+Frei.Wild – Attacke ins Glück
+Frei.Wild – Das Land der Vollidioten
+Frei.Wild – Du bist sie (Die Einzige für mich)
+Frei.Wild – Fick dich und verpiss dich
+Frei.Wild – Halbstark, laut und jung
+Frei.Wild – Ich bin nicht heilig
+Frei.Wild – Nicht zu viel denken und einfach machen
+Frei.Wild – Niemand
+Frei.Wild – Planet voller Affen
+Frei.Wild – Schrei nach Liebe
+Frei.Wild – Volle Pulle in die Fresse dieser Zeit
+Frei.Wild – Weil Du mich nur verarscht hast

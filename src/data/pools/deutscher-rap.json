@@ -707,7 +707,7 @@
     "artist": "Die Fantastischen Vier",
     "album": "Ernten was wir säen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b1753e58bf87bb6cd383d3c229e7ea7a/500x500-000000-80-0-0.jpg",
-    "rank": 383206,
+    "rank": 331816,
     "year": 2007
   },
   {
@@ -1332,6 +1332,15 @@
     "year": 2002
   },
   {
+    "id": 4300865,
+    "title": "Krieger",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 267472,
+    "year": 1995
+  },
+  {
     "id": 740400832,
     "title": "Kuck auf die Goldkette",
     "artist": "Kollegah",
@@ -1573,6 +1582,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7434135305e3af066a8a2076fca457e7/500x500-000000-80-0-0.jpg",
     "rank": 410983,
     "year": 2018
+  },
+  {
+    "id": 2814638752,
+    "title": "MfG - Mit freundlichen Grüßen (2022)",
+    "artist": "Die Fantastischen Vier",
+    "album": "The Liechtenstein Tapes (Best Of Re-Recordings)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95f25021a9e3ce25c1da8d5d9a6a1396/500x500-000000-80-0-0.jpg",
+    "rank": 311122,
+    "year": 1999
   },
   {
     "id": 12601517,
@@ -1935,12 +1953,21 @@
     "year": 2025
   },
   {
+    "id": 4300846,
+    "title": "Populär",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 243264,
+    "year": 1995
+  },
+  {
     "id": 4017882531,
     "title": "Prada Sport",
     "artist": "Pashanim",
     "album": "Prada Sport",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd7a4687c7a5f48fb514ff74eff17d19/500x500-000000-80-0-0.jpg",
-    "rank": 587397,
+    "rank": 555332,
     "year": 2026
   },
   {
@@ -2210,7 +2237,7 @@
     "artist": "Bushido",
     "album": "Von der Skyline zum Bordstein zurück",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc59119d54de1c5c7aa092a1ff22ded7/500x500-000000-80-0-0.jpg",
-    "rank": 391270,
+    "rank": 358802,
     "year": 2006
   },
   {
@@ -2338,6 +2365,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2a43bd41f67d2078b8f73699b50c8fa/500x500-000000-80-0-0.jpg",
     "rank": 233195,
     "year": 1999
+  },
+  {
+    "id": 4300827,
+    "title": "Tag am Meer",
+    "artist": "Die Fantastischen Vier",
+    "album": "Die 4. Dimension - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb81b5a703ac0d873fcea39ae1b3ea3b/500x500-000000-80-0-0.jpg",
+    "rank": 423042,
+    "year": 1993
   },
   {
     "id": 531941511,
@@ -2547,6 +2583,15 @@
     "year": 2017
   },
   {
+    "id": 4300850,
+    "title": "Was geht",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 300238,
+    "year": 1995
+  },
+  {
     "id": 3283333,
     "title": "Weck mich auf",
     "artist": "Samy Deluxe",
@@ -2689,5 +2734,14 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4a6250145a5db94aa53bddf849239aad/500x500-000000-80-0-0.jpg",
     "rank": 355336,
     "year": 2003
+  },
+  {
+    "id": 1769351447,
+    "title": "Zusammen feat. Clueso (feat. Clueso)",
+    "artist": "Die Fantastischen Vier",
+    "album": "Sommerhits 2022",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad0a78e42077a189e7847cd5b798585c/500x500-000000-80-0-0.jpg",
+    "rank": 487245,
+    "year": 2018
   }
 ]

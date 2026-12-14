@@ -1,6 +1,6 @@
 # rock — 1009 songs
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 13 · sorted by Deezer popularity (Rank).
 
@@ -654,7 +654,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 644 | Franz Ferdinand | Night Or Day | 2024 | 550k | musicbrainz |  |
 | 645 | The War On Drugs | Red Eyes | 2013 | 549k | override | ✏️ |
 | 646 | Nine Days | Absolutely | 2000 | 549k | override | ✏️ |
-| 647 | Die Toten Hosen | Alles aus Liebe | 1993 | 549k | musicbrainz |  |
+| 647 | Die Toten Hosen | Alles aus Liebe | 1993 | 549k | override | ✏️ |
 | 648 | Neil Young | White Line | 1990 | 548k | musicbrainz |  |
 | 649 | Soul Asylum | Runaway Train | 1992 | 547k | override | ✏️ |
 | 650 | Loverboy | Working For The Weekend | 1981 | 547k | musicbrainz |  |
@@ -797,7 +797,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 787 | Jane's Addiction | Jane Says | 1987 | 451k | musicbrainz |  |
 | 788 | HIM | Killing Loneliness | 2005 | 451k | override | ✏️ |
 | 789 | Oasis | Slide Away | 1994 | 450k | musicbrainz |  |
-| 790 | Die Ärzte | Ist das noch Punkrock? | 2012 | 450k | musicbrainz |  |
+| 790 | Die Ärzte | Ist das noch Punkrock? | 2012 | 450k | override | ✏️ |
 | 791 | Green Day | The American Dream Is Killing Me | 2023 | 449k | musicbrainz |  |
 | 792 | Greta Van Fleet | Built By Nations | 2021 | 449k | musicbrainz |  |
 | 793 | Creedence Clearwater Revival | Green River | 1969 | 447k | override | ✏️ |

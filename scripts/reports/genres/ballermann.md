@@ -1,6 +1,6 @@
 # ballermann — 432 songs
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -58,7 +58,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 48 | Die Draufgänger | Cordula Grün | 2018 | 537k | musicbrainz |  |
 | 49 | Julian Sommer | Peter Pan | 2023 | 533k | musicbrainz |  |
 | 50 | Mätropolis | Rakete | 2024 | 533k | musicbrainz |  |
-| 51 | Helene Fischer | Herzbeben | 2017 | 532k | musicbrainz |  |
+| 51 | Helene Fischer | Herzbeben | 2017 | 532k | override | ✏️ |
 | 52 | Champs | Tequila | 1973 | 527k | musicbrainz |  |
 | 53 | Isi Glück | Delfin | 2023 | 527k | musicbrainz |  |
 | 54 | Roy Bianco & Die Abbrunzati Boys | Bella Napoli | 2022 | 526k | itunes |  |
@@ -240,7 +240,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 230 | HBZ | Blockflötenunterricht | 2023 | 280k | musicbrainz |  |
 | 231 | Isi Glück | Knicklicht | 2022 | 280k | musicbrainz |  |
 | 232 | Norman Langen | Ich bau dir ein Schloss (Duett) | 2011 | 279k | itunes |  |
-| 233 | Andrea Berg | Du hast mich tausendmal belogen | 2001 | 279k | musicbrainz |  |
+| 233 | Andrea Berg | Du hast mich tausendmal belogen | 2001 | 279k | override | ✏️ |
 | 234 | Ikke Hüftgold | Sauftourist | 2023 | 279k | musicbrainz |  |
 | 235 | Kreisligalegende | Malle ohne Grund | 2026 | 276k | deezer | ⚠️ |
 | 236 | DJ Robin | Eins Zwei Polizei | 2024 | 276k | deezer | ⚠️ |
@@ -298,7 +298,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 288 | Ikke Hüftgold | Bumsbar | 2023 | 228k | musicbrainz |  |
 | 289 | Mickie Krause | 10 Liter Bier (und dann geht das) | 2020 | 228k | musicbrainz |  |
 | 290 | Stefan Stürmer | Willst du mit mir gehn | 2017 | 225k | musicbrainz |  |
-| 291 | Helene Fischer | Atemlos durch die Nacht | 2013 | 224k | musicbrainz |  |
+| 291 | Helene Fischer | Atemlos durch die Nacht | 2013 | 224k | override | ✏️ |
 | 292 | Tobee | Westerland | 2008 | 223k | musicbrainz |  |
 | 293 | Isi Glück | OMG (Ober Malle Geil) | 2025 | 221k | musicbrainz |  |
 | 294 | FiNCH | Zukunft | 2022 | 218k | musicbrainz |  |

@@ -402,7 +402,7 @@
     "artist": "Mory Kanté",
     "album": "Akwaba Beach",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f04631ded8ded838a57c41c22d9dafc7/500x500-000000-80-0-0.jpg",
-    "rank": 110281,
+    "rank": 74213,
     "year": 1987
   },
   {
@@ -604,6 +604,15 @@
     "year": 1987
   },
   {
+    "id": 3391007,
+    "title": "Alexandra, nit nur do",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 251055,
+    "year": 1984
+  },
+  {
     "id": 3539103,
     "title": "Algo Tan Moderno",
     "artist": "Los Prisioneros",
@@ -630,6 +639,15 @@
     "rank": 468414,
     "year": 1985,
     "gold": true
+  },
+  {
+    "id": 3159924,
+    "title": "Alkohol",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 425830,
+    "year": 1984
   },
   {
     "id": 921945642,
@@ -1511,7 +1529,7 @@
     "artist": "Jethro Tull",
     "album": "Under Wraps (2005 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e28c543fc5a4a712937a1d6c7b40760/500x500-000000-80-0-0.jpg",
-    "rank": 93194,
+    "rank": 62714,
     "year": 1984
   },
   {
@@ -1997,7 +2015,7 @@
     "artist": "Burning Sensations",
     "album": "Belly of the Whale (80's Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/af81b0d256d690c9ae3cb1dbbd2fbacf/500x500-000000-80-0-0.jpg",
-    "rank": 133601,
+    "rank": 103391,
     "year": 1983
   },
   {
@@ -2017,6 +2035,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0ea86cf7e9f2c676395cb139d85aa7c9/500x500-000000-80-0-0.jpg",
     "rank": 219701,
     "year": 1987
+  },
+  {
+    "id": 972035,
+    "title": "Über sieben Brücken musst du geh'n",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 367828,
+    "year": 1980
   },
   {
     "id": 2522653851,
@@ -2533,6 +2560,15 @@
     "year": 1988
   },
   {
+    "id": 3159923,
+    "title": "Bochum",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 483580,
+    "year": 1984
+  },
+  {
     "id": 91182685,
     "title": "Bodyguard",
     "artist": "George Clinton",
@@ -2866,12 +2902,21 @@
     "year": 1987
   },
   {
+    "id": 620269862,
+    "title": "Bunte Republik Deutschland",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 96227,
+    "year": 1989
+  },
+  {
     "id": 707339732,
     "title": "Burglary",
     "artist": "Eric Serra",
     "album": "Subway (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/607f1893993438539ab72ad1e9832ab0/500x500-000000-80-0-0.jpg",
-    "rank": 201139,
+    "rank": 239288,
     "year": 1985
   },
   {
@@ -2880,7 +2925,7 @@
     "artist": "INXS",
     "album": "The Very Best",
     "cover": "https://cdn-images.dzcdn.net/images/cover/70e4f0f5d43e0793b5ca99a2fe6cec10/500x500-000000-80-0-0.jpg",
-    "rank": 195341,
+    "rank": 242254,
     "year": 1984
   },
   {
@@ -3152,6 +3197,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df1fb3627e219a95302ad0264f9818be/500x500-000000-80-0-0.jpg",
     "rank": 48858,
     "year": 1987
+  },
+  {
+    "id": 582479,
+    "title": "Carbonara",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 449606,
+    "year": 1982
   },
   {
     "id": 3125801,
@@ -3776,6 +3830,15 @@
     "year": 1986
   },
   {
+    "id": 6469180,
+    "title": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 365916,
+    "year": 1986
+  },
+  {
     "id": 521135262,
     "title": "Common Ground",
     "artist": "IQ",
@@ -3997,7 +4060,7 @@
     "artist": "Mike Oldfield",
     "album": "Crises",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e07b185becbe0b6ab014c36748efe0c3/500x500-000000-80-0-0.jpg",
-    "rank": 248522,
+    "rank": 251659,
     "year": 1983
   },
   {
@@ -4152,6 +4215,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/80ae0eb358decc11d401154df997e3a5/500x500-000000-80-0-0.jpg",
     "rank": 607966,
     "year": 1988
+  },
+  {
+    "id": 3159927,
+    "title": "Currywurst",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 335652,
+    "year": 1982
   },
   {
     "id": 6809505,
@@ -4469,6 +4541,15 @@
     "year": 1984
   },
   {
+    "id": 582491,
+    "title": "Das Blech",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 222138,
+    "year": 1982
+  },
+  {
     "id": 8165067,
     "title": "Day at the Beach (New Rays from an Ancient Sun)",
     "artist": "Joe Satriani",
@@ -4622,6 +4703,15 @@
     "year": 1987
   },
   {
+    "id": 142334565,
+    "title": "Der Kommissar",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 637817,
+    "year": 1982
+  },
+  {
     "id": 13179889,
     "title": "Der Kommissar 7\" Version",
     "artist": "After The Fire",
@@ -4719,6 +4809,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f04631ded8ded838a57c41c22d9dafc7/500x500-000000-80-0-0.jpg",
     "rank": 107345,
     "year": 1987
+  },
+  {
+    "id": 64949074,
+    "title": "Dich zu lieben",
+    "artist": "Roland Kaiser",
+    "album": "Melodien für Millionen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb49d61c939b7ba47a0fa900bc754f1/500x500-000000-80-0-0.jpg",
+    "rank": 415855,
+    "year": 1981
   },
   {
     "id": 74113857,
@@ -4944,6 +5043,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4253584d6f6d14c5e535d269e60dbed3/500x500-000000-80-0-0.jpg",
     "rank": 158961,
     "year": 1986
+  },
+  {
+    "id": 3391018,
+    "title": "Do Kanns Zaubere",
+    "artist": "BAP",
+    "album": "Vun Drinne Noh Drusse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9683d9445f927e9669c9c97edcd9b2c/500x500-000000-80-0-0.jpg",
+    "rank": 217377,
+    "year": 1982
   },
   {
     "id": 707339822,
@@ -5473,7 +5581,7 @@
     "artist": "Eloy",
     "album": "Ra",
     "cover": "https://cdn-images.dzcdn.net/images/cover/614bebc505bb41be21f2b3f7c095a7ee/500x500-000000-80-0-0.jpg",
-    "rank": 107926,
+    "rank": 72628,
     "year": 1988
   },
   {
@@ -5774,6 +5882,24 @@
     "year": 1988
   },
   {
+    "id": 1749459447,
+    "title": "Eisgekühlter Bommerlunder",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 335068,
+    "year": 1987
+  },
+  {
+    "id": 972029,
+    "title": "Eiszeit",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 277762,
+    "year": 1982
+  },
+  {
     "id": 462617592,
     "title": "El Angel Caído",
     "artist": "Danza Invisible",
@@ -5878,7 +6004,7 @@
     "artist": "La Frontera",
     "album": "La Rosa De Los Vientos",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bb1d3a3acdb2319830819fbef5680649/500x500-000000-80-0-0.jpg",
-    "rank": 222460,
+    "rank": 264467,
     "year": 1989
   },
   {
@@ -5934,6 +6060,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1820cb976fb43492c42b2fd9a4d55439/500x500-000000-80-0-0.jpg",
     "rank": 591578,
     "year": 1982
+  },
+  {
+    "id": 6469176,
+    "title": "Emotional",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 237283,
+    "year": 1986
   },
   {
     "id": 4124752,
@@ -6662,7 +6797,7 @@
     "artist": "Harold Faltermeyer",
     "album": "The Running Man (Original Motion Picture Soundtrack / The Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/df1fb3627e219a95302ad0264f9818be/500x500-000000-80-0-0.jpg",
-    "rank": 92487,
+    "rank": 62237,
     "year": 1987
   },
   {
@@ -6954,6 +7089,15 @@
     "year": 1984
   },
   {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "year": 1984
+  },
+  {
     "id": 3106954,
     "title": "Flying Colours",
     "artist": "Jethro Tull",
@@ -7143,6 +7287,15 @@
     "year": 1987
   },
   {
+    "id": 1574643,
+    "title": "Fragezeichen",
+    "artist": "Nena",
+    "album": "Colour Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7d54b2768ed8abb8a26527963b304c38/500x500-000000-80-0-0.jpg",
+    "rank": 21769,
+    "year": 1984
+  },
+  {
     "id": 119239886,
     "title": "Fragmentary Aura",
     "artist": "Ozric Tentacles",
@@ -7222,6 +7375,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e788bfe512f589bfe32fc339ac92f1d9/500x500-000000-80-0-0.jpg",
     "rank": 108720,
     "year": 1981
+  },
+  {
+    "id": 691693,
+    "title": "Freiheit",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 447875,
+    "year": 1987
   },
   {
     "id": 569075,
@@ -7366,6 +7528,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c476dc8a5a3aac9241daa888860c99cd/500x500-000000-80-0-0.jpg",
     "rank": 287872,
     "year": 1983
+  },
+  {
+    "id": 1020157,
+    "title": "Gehet hin und vermehret Euch",
+    "artist": "Udo Jürgens",
+    "album": "Ihr von morgen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/590455bf25b82b8d39b9f4c757926f88/500x500-000000-80-0-0.jpg",
+    "rank": 49144,
+    "year": 1988
   },
   {
     "id": 3505481,
@@ -7868,7 +8039,7 @@
     "artist": "Johnny Clegg",
     "album": "Third World Child",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0ea86cf7e9f2c676395cb139d85aa7c9/500x500-000000-80-0-0.jpg",
-    "rank": 202846,
+    "rank": 254253,
     "year": 1987
   },
   {
@@ -8151,6 +8322,15 @@
     "year": 1982
   },
   {
+    "id": 3750646422,
+    "title": "Haus der drei Sonnen",
+    "artist": "Nena",
+    "album": "Feuer und Flamme",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68ffebff60e5ebaac8495055d967d295/500x500-000000-80-0-0.jpg",
+    "rank": 343019,
+    "year": 1985
+  },
+  {
     "id": 4508961,
     "title": "Have In Mind",
     "artist": "Cetu Javu",
@@ -8399,7 +8579,7 @@
     "artist": "Jethro Tull",
     "album": "Under Wraps (2005 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e28c543fc5a4a712937a1d6c7b40760/500x500-000000-80-0-0.jpg",
-    "rank": 105449,
+    "rank": 70959,
     "year": 1984
   },
   {
@@ -8619,6 +8799,15 @@
     "year": 1988
   },
   {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "year": 1982
+  },
+  {
     "id": 91182665,
     "title": "Hey Good Lookin'",
     "artist": "George Clinton",
@@ -8662,6 +8851,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d874cbe00baeb314899469b3b95af3f6/500x500-000000-80-0-0.jpg",
     "rank": 88051,
     "year": 1989
+  },
+  {
+    "id": 142393465,
+    "title": "Hier kommt Alex",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 560526,
+    "year": 1988
   },
   {
     "id": 785270,
@@ -8916,6 +9114,15 @@
     "year": 1986
   },
   {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "year": 1987
+  },
+  {
     "id": 1175094892,
     "title": "Horror Movies",
     "artist": "The Bollock Brothers",
@@ -9075,7 +9282,7 @@
     "artist": "ABC",
     "album": "How To Be A Zillionaire",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ac4800cbb03a5a2c2c5380e95e061ef6/500x500-000000-80-0-0.jpg",
-    "rank": 72792,
+    "rank": 40182,
     "year": 1985
   },
   {
@@ -9338,6 +9545,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc40cd8326a46d0925320e7df17486f3/500x500-000000-80-0-0.jpg",
     "rank": 308594,
     "year": 1987
+  },
+  {
+    "id": 602261,
+    "title": "Ich war noch niemals in New York",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 515884,
+    "year": 1982
   },
   {
     "id": 2523687341,
@@ -10308,7 +10524,7 @@
     "artist": "Benny Mardones",
     "album": "Ultimate Wedding Hits, Vol 2.",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6b67d56d5850dc29121aa525767e1cc/500x500-000000-80-0-0.jpg",
-    "rank": 519674,
+    "rank": 486978,
     "year": 1980
   },
   {
@@ -10456,6 +10672,15 @@
     "year": 1988
   },
   {
+    "id": 3806147312,
+    "title": "Irgendwie, irgendwo, irgendwann",
+    "artist": "Nena",
+    "album": "Einmal ist keinmal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/675f18e893ed4471b301bddca3b1f35c/500x500-000000-80-0-0.jpg",
+    "rank": 618251,
+    "year": 1984
+  },
+  {
     "id": 3801681692,
     "title": "Iron Fist",
     "artist": "Motörhead",
@@ -10488,7 +10713,7 @@
     "artist": "INXS",
     "album": "The Very Best",
     "cover": "https://cdn-images.dzcdn.net/images/cover/70e4f0f5d43e0793b5ca99a2fe6cec10/500x500-000000-80-0-0.jpg",
-    "rank": 159228,
+    "rank": 173218,
     "year": 1984
   },
   {
@@ -11023,6 +11248,15 @@
     "year": 1982
   },
   {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "year": 1985
+  },
+  {
     "id": 1129805,
     "title": "Jean Pierre/You're Under/ Then There Were None",
     "artist": "Miles Davis",
@@ -11075,6 +11309,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1d3ef38d53769aeb4b26795062c9d28d/500x500-000000-80-0-0.jpg",
     "rank": 73764,
     "year": 1982
+  },
+  {
+    "id": 15743479,
+    "title": "Joana",
+    "artist": "Roland Kaiser",
+    "album": "Hit Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2da59b847aed2bf5b3eff046b78b717/500x500-000000-80-0-0.jpg",
+    "rank": 417074,
+    "year": 1984
   },
   {
     "id": 68908972,
@@ -11174,6 +11417,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/14d5c3db9c147bf332342b4d0f2059ea/500x500-000000-80-0-0.jpg",
     "rank": 154590,
     "year": 1987
+  },
+  {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "year": 1984
   },
   {
     "id": 3098937,
@@ -11402,6 +11654,15 @@
     "year": 1984
   },
   {
+    "id": 3159914,
+    "title": "Kinder an die Macht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 417822,
+    "year": 1986
+  },
+  {
     "id": 461045202,
     "title": "Kingdom Come",
     "artist": "David Bowie",
@@ -11416,7 +11677,7 @@
     "artist": "The Police",
     "album": "Synchronicity (Remastered 2003)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9d3dbc325eebdaf6bc442c2f9a05daa/500x500-000000-80-0-0.jpg",
-    "rank": 376074,
+    "rank": 419607,
     "year": 1983
   },
   {
@@ -11524,7 +11785,7 @@
     "artist": "Steve Hillage",
     "album": "For To Next - And Not Or",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f6c25de7eddcd9d0716a34855870653/500x500-000000-80-0-0.jpg",
-    "rank": 24441,
+    "rank": 57345,
     "year": 1982
   },
   {
@@ -11555,6 +11816,15 @@
     "year": 1988
   },
   {
+    "id": 3391003,
+    "title": "Kristallnaach",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 354831,
+    "year": 1982
+  },
+  {
     "id": 3427241,
     "title": "La Cancion De Guerra",
     "artist": "Culture Club",
@@ -11569,7 +11839,7 @@
     "artist": "The Vandals",
     "album": "Slippery When Ill",
     "cover": "https://cdn-images.dzcdn.net/images/cover/26cc3d6f0d82596baa813dfeeedee9f0/500x500-000000-80-0-0.jpg",
-    "rank": 2759,
+    "rank": 52118,
     "year": 1988
   },
   {
@@ -11623,7 +11893,7 @@
     "artist": "Madonna",
     "album": "True Blue (35th Anniversary Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a4bb14781b3fc763718d25ea689a9c06/500x500-000000-80-0-0.jpg",
-    "rank": 220043,
+    "rank": 180508,
     "year": 1986
   },
   {
@@ -11706,6 +11976,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d4526ade9d0823216a19c03f30a4a20f/500x500-000000-80-0-0.jpg",
     "rank": 274349,
     "year": 1986
+  },
+  {
+    "id": 691672,
+    "title": "Lass uns leben",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 388162,
+    "year": 1987
   },
   {
     "id": 1036586,
@@ -12194,6 +12473,15 @@
     "year": 1987
   },
   {
+    "id": 3786035362,
+    "title": "Leuchtturm",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 523647,
+    "year": 1983
+  },
+  {
     "id": 2268736,
     "title": "Lágrimas Al Suelo",
     "artist": "Nacha Pop",
@@ -12210,6 +12498,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/500x500-000000-80-0-0.jpg",
     "rank": 835154,
     "year": 1987
+  },
+  {
+    "id": 136859460,
+    "title": "Liebe ohne Leiden",
+    "artist": "Udo Jürgens",
+    "album": "Merci, Udo!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a85babb9770238403ac0798df95269/500x500-000000-80-0-0.jpg",
+    "rank": 465917,
+    "year": 1984
+  },
+  {
+    "id": 972407,
+    "title": "Liebe wird verboten",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 76164,
+    "year": 1980
+  },
+  {
+    "id": 2908978811,
+    "title": "Lieb mich ein letztes Mal",
+    "artist": "Roland Kaiser",
+    "album": "50 Jahre - 50 Hits: Die Toursetlist von Roland Kaiser",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/44f4da83bc1f665ff0fc8bc31864787b/500x500-000000-80-0-0.jpg",
+    "rank": 283245,
+    "year": 1981
   },
   {
     "id": 3803534452,
@@ -12903,7 +13218,7 @@
     "artist": "Uriah Heep",
     "album": "Head First (Expanded Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f686272a75b2a296ccc49b2200f026c4/500x500-000000-80-0-0.jpg",
-    "rank": 92116,
+    "rank": 61988,
     "year": 1983
   },
   {
@@ -13229,7 +13544,7 @@
     "artist": "Makoto Matsushita",
     "album": "Quiet Skies (2019 Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0cfc809be248387f85049122ac4063a8/500x500-000000-80-0-0.jpg",
-    "rank": 40674,
+    "rank": 10654,
     "year": 1983
   },
   {
@@ -13377,6 +13692,15 @@
     "year": 1985
   },
   {
+    "id": 1131784,
+    "title": "Manchmal möchte ich schon mit dir",
+    "artist": "Roland Kaiser",
+    "album": "Gefühle sind frei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/444dea3f0d1749402c25f7251f3c656f/500x500-000000-80-0-0.jpg",
+    "rank": 237962,
+    "year": 1982
+  },
+  {
     "id": 65724651,
     "title": "Mandatory Suicide",
     "artist": "Slayer",
@@ -13490,7 +13814,7 @@
     "artist": "Mecano",
     "album": "Mecano",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5cdee367cca1ff013aaffaf8b6a12696/500x500-000000-80-0-0.jpg",
-    "rank": 395482,
+    "rank": 427404,
     "year": 1982
   },
   {
@@ -13535,7 +13859,7 @@
     "artist": "Sandra",
     "album": "So80s Presents Sandra - Curated By Blank & Jones",
     "cover": "https://cdn-images.dzcdn.net/images/cover/461f78e1e28bb32fb8fd34c0d1b58110/500x500-000000-80-0-0.jpg",
-    "rank": 240652,
+    "rank": 247320,
     "year": 1985,
     "gold": true
   },
@@ -14013,7 +14337,7 @@
     "artist": "Rush",
     "album": "Hold Your Fire",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ee02fc0e61bcb906c732e097b94fd6d/500x500-000000-80-0-0.jpg",
-    "rank": 283157,
+    "rank": 282226,
     "year": 1987
   },
   {
@@ -14069,6 +14393,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/037a82f003c8ab1688dd0724748dd2b9/500x500-000000-80-0-0.jpg",
     "rank": 95191,
     "year": 1986
+  },
+  {
+    "id": 3159913,
+    "title": "Männer",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 576646,
+    "year": 1984
   },
   {
     "id": 691921552,
@@ -14193,7 +14526,7 @@
     "artist": "Bi Kyo Ran",
     "album": "BI KYO RAN",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6c511f6c050e36c5ca065593da0bae9f/500x500-000000-80-0-0.jpg",
-    "rank": 56777,
+    "rank": 25709,
     "year": 1982
   },
   {
@@ -14238,7 +14571,7 @@
     "artist": "Mike Oldfield",
     "album": "Crises",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e07b185becbe0b6ab014c36748efe0c3/500x500-000000-80-0-0.jpg",
-    "rank": 344048,
+    "rank": 309984,
     "year": 1983
   },
   {
@@ -14467,6 +14800,15 @@
     "year": 1985
   },
   {
+    "id": 3159916,
+    "title": "Musik nur, wenn sie laut ist",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 463367,
+    "year": 1983
+  },
+  {
     "id": 661541292,
     "title": "Must Be Paradise",
     "artist": "Harold Faltermeyer",
@@ -14692,6 +15034,15 @@
     "year": 1980
   },
   {
+    "id": 1049363,
+    "title": "Nessaja",
+    "artist": "Peter Maffay",
+    "album": "Tabaluga oder die Reise zur Vernunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b71d90ac105a9f12c5c59324fd16ea96/500x500-000000-80-0-0.jpg",
+    "rank": 467278,
+    "year": 1983
+  },
+  {
     "id": 691922092,
     "title": "Neurotica",
     "artist": "King Crimson",
@@ -14832,7 +15183,7 @@
     "artist": "Andy Summers",
     "album": "I Advance Masked",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0bb6b6a3487dd47fe87401805a70b7e4/500x500-000000-80-0-0.jpg",
-    "rank": 98276,
+    "rank": 66133,
     "year": 1982
   },
   {
@@ -14949,7 +15300,7 @@
     "artist": "Saga",
     "album": "Behaviour",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d786ca393970f8dc81a2dfe135ba0a75/500x500-000000-80-0-0.jpg",
-    "rank": 91677,
+    "rank": 60929,
     "year": 1985
   },
   {
@@ -15129,7 +15480,7 @@
     "artist": "Righeira",
     "album": "The Singles 83/87",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ab69bde4b74b303eeb08169372cdacc7/500x500-000000-80-0-0.jpg",
-    "rank": 116712,
+    "rank": 211593,
     "year": 1983
   },
   {
@@ -15275,6 +15626,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe61312f377cacf3fdaa66176546b778/500x500-000000-80-0-0.jpg",
     "rank": 74070,
     "year": 1983
+  },
+  {
+    "id": 3786035262,
+    "title": "Nur geträumt",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 574018,
+    "year": 1982
   },
   {
     "id": 560004892,
@@ -15718,6 +16078,15 @@
     "year": 1986
   },
   {
+    "id": 748418,
+    "title": "Opel-Gang",
+    "artist": "Die Toten Hosen",
+    "album": "Opel-Gang (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/20148e71ffe4f3fe3e459bbc186bfc3c/500x500-000000-80-0-0.jpg",
+    "rank": 234684,
+    "year": 1983
+  },
+  {
     "id": 64104290,
     "title": "Opening Credits",
     "artist": "John Carpenter",
@@ -15777,7 +16146,7 @@
     "artist": "Madonna",
     "album": "True Blue (35th Anniversary Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a4bb14781b3fc763718d25ea689a9c06/500x500-000000-80-0-0.jpg",
-    "rank": 184897,
+    "rank": 153385,
     "year": 1986
   },
   {
@@ -16418,7 +16787,7 @@
     "artist": "It Bites",
     "album": "Once Around The World",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f9f418deb91168d99cf0144a47bde77f/500x500-000000-80-0-0.jpg",
-    "rank": 54587,
+    "rank": 22387,
     "year": 1988
   },
   {
@@ -16472,7 +16841,7 @@
     "artist": "Genesis",
     "album": "Duke (2007 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0c481e5f0cf6154db24630381927885/500x500-000000-80-0-0.jpg",
-    "rank": 314418,
+    "rank": 262000,
     "year": 1980
   },
   {
@@ -17138,8 +17507,17 @@
     "artist": "Latin Quarter",
     "album": "Modern Times (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e3c1335f74e7f5f31a12d8d794980a01/500x500-000000-80-0-0.jpg",
-    "rank": 294299,
+    "rank": 327777,
     "year": 1985
+  },
+  {
+    "id": 1095340282,
+    "title": "Radio Brennt",
+    "artist": "Die Ärzte",
+    "album": "Ist Das Alles? - 13 Höhepunkte Mit Den Ärzten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52a0465de0e53fa231b3832d9437ee4e/500x500-000000-80-0-0.jpg",
+    "rank": 294975,
+    "year": 1987
   },
   {
     "id": 2918290,
@@ -17183,7 +17561,7 @@
     "artist": "Dragon",
     "album": "Rain (40th Anniversary)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/23b5ac31ff42993c72b41cccab0696d0/500x500-000000-80-0-0.jpg",
-    "rank": 76119,
+    "rank": 144203,
     "year": 1983
   },
   {
@@ -17192,7 +17570,7 @@
     "artist": "Red Flag",
     "album": "Naïve Art [Special Edition]",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f14c617f97ab60f97bafe8c5f0aae992/500x500-000000-80-0-0.jpg",
-    "rank": 147020,
+    "rank": 109234,
     "year": 1989
   },
   {
@@ -17527,6 +17905,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cfe006a3afa28d07d352bf2418aff454/500x500-000000-80-0-0.jpg",
     "rank": 69344,
     "year": 1981
+  },
+  {
+    "id": 3786206092,
+    "title": "Rette mich",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 339736,
+    "year": 1984
   },
   {
     "id": 2504240751,
@@ -18002,7 +18389,7 @@
     "artist": "The Neville Brothers",
     "album": "Fiyo On The Bayou",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e55004a5b26d7693c449ff3aecc8e527/500x500-000000-80-0-0.jpg",
-    "rank": 33065,
+    "rank": 108088,
     "year": 1981
   },
   {
@@ -18155,7 +18542,7 @@
     "artist": "INXS",
     "album": "Listen Like Thieves (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/71b4f8e42b90b727df7091e68eae2e57/500x500-000000-80-0-0.jpg",
-    "rank": 168799,
+    "rank": 137265,
     "year": 1985
   },
   {
@@ -18193,6 +18580,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5304479c4fb1cb16bd88728c5b5ebc0f/500x500-000000-80-0-0.jpg",
     "rank": 318057,
     "year": 1982
+  },
+  {
+    "id": 66506378,
+    "title": "Santa Maria",
+    "artist": "Roland Kaiser",
+    "album": "Santa Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7517f567bc7f492172860b47cd37e7f/500x500-000000-80-0-0.jpg",
+    "rank": 408431,
+    "year": 1980
   },
   {
     "id": 636405,
@@ -18281,7 +18677,7 @@
     "artist": "Red Flag",
     "album": "Naïve Art [Special Edition]",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f14c617f97ab60f97bafe8c5f0aae992/500x500-000000-80-0-0.jpg",
-    "rank": 10223,
+    "rank": 115391,
     "year": 1989
   },
   {
@@ -18407,7 +18803,7 @@
     "artist": "It Bites",
     "album": "The Big Lad In The Windmill",
     "cover": "https://cdn-images.dzcdn.net/images/cover/68a24c07d95da36a86723204eb743aab/500x500-000000-80-0-0.jpg",
-    "rank": 96493,
+    "rank": 64933,
     "year": 1986
   },
   {
@@ -18771,6 +19167,15 @@
     "year": 1982
   },
   {
+    "id": 691663,
+    "title": "Sexy",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 444117,
+    "year": 1989
+  },
+  {
     "id": 1077843,
     "title": "(She's) Sexy and 17",
     "artist": "Stray Cats",
@@ -18803,7 +19208,7 @@
     "artist": "Mike Oldfield",
     "album": "Crises",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e07b185becbe0b6ab014c36748efe0c3/500x500-000000-80-0-0.jpg",
-    "rank": 192090,
+    "rank": 276479,
     "year": 1983
   },
   {
@@ -19316,7 +19721,7 @@
     "artist": "The Alarm",
     "album": "Standards",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5d46b8f04355a4b193715a9e16ce57d2/500x500-000000-80-0-0.jpg",
-    "rank": 64931,
+    "rank": 34472,
     "year": 1983
   },
   {
@@ -19848,6 +20253,15 @@
     "album": "Subway (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/607f1893993438539ab72ad1e9832ab0/500x500-000000-80-0-0.jpg",
     "rank": 256388,
+    "year": 1985
+  },
+  {
+    "id": 567205,
+    "title": "Sonne in der Nacht Digitally Remastered",
+    "artist": "Peter Maffay",
+    "album": "Sonne in der Nacht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8215954ac1a37511f4a43790d9b6aafe/500x500-000000-80-0-0.jpg",
+    "rank": 398805,
     "year": 1985
   },
   {
@@ -21074,7 +21488,7 @@
     "artist": "Wang Chung",
     "album": "The Warmer Side Of Cool",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4e8bbb728f283070da1c48ce50c4f678/500x500-000000-80-0-0.jpg",
-    "rank": 141492,
+    "rank": 105127,
     "year": 1989
   },
   {
@@ -21128,7 +21542,7 @@
     "artist": "Mike Oldfield",
     "album": "QE2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/030acdcd89652eadfb0b3c813d7eb07a/500x500-000000-80-0-0.jpg",
-    "rank": 211792,
+    "rank": 173740,
     "year": 1980
   },
   {
@@ -21434,7 +21848,7 @@
     "artist": "The Cure",
     "album": "The Head On The Door",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f3e96b541d484cbf551b7407687a4715/500x500-000000-80-0-0.jpg",
-    "rank": 306364,
+    "rank": 341020,
     "year": 1985
   },
   {
@@ -21704,7 +22118,7 @@
     "artist": "Ozric Tentacles",
     "album": "Pungent Effulgent",
     "cover": "https://cdn-images.dzcdn.net/images/cover/77cdcbfa989c2c77bbe49b674c57bba4/500x500-000000-80-0-0.jpg",
-    "rank": 19169,
+    "rank": 119787,
     "year": 1989
   },
   {
@@ -22218,7 +22632,7 @@
     "artist": "Eric Serra",
     "album": "The Big Blue (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7e7b0664ff642b10956be31d3ead474/500x500-000000-80-0-0.jpg",
-    "rank": 173914,
+    "rank": 174752,
     "year": 1988
   },
   {
@@ -22299,7 +22713,7 @@
     "artist": "INXS",
     "album": "Shabooh Shoobah (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/16eb6004c379ad632b85902241a28f80/500x500-000000-80-0-0.jpg",
-    "rank": 209705,
+    "rank": 162962,
     "year": 1982
   },
   {
@@ -22669,6 +23083,15 @@
     "album": "Not Of This Earth",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67a35e377e84ea561c4bbc1e96c60e79/500x500-000000-80-0-0.jpg",
     "rank": 112491,
+    "year": 1986
+  },
+  {
+    "id": 1526401372,
+    "title": "The Sound of Musik",
+    "artist": "Falco",
+    "album": "Emotional (Deluxe Version) (2021 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ae37f6275807de60b3c2d02a632e0e1/500x500-000000-80-0-0.jpg",
+    "rank": 282430,
     "year": 1986
   },
   {
@@ -23181,7 +23604,7 @@
     "artist": "John Carpenter",
     "album": "Prince of Darkness - Complete Original Motion Picture Soundtrack",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fc96dd825496968ac7efb6abba824fd6/500x500-000000-80-0-0.jpg",
-    "rank": 77942,
+    "rank": 45589,
     "year": 1987
   },
   {
@@ -23955,7 +24378,7 @@
     "artist": "Dire Straits",
     "album": "Making Movies",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b0f3464bdb5407626f0219471fe723b/500x500-000000-80-0-0.jpg",
-    "rank": 797019,
+    "rank": 830769,
     "year": 1980
   },
   {
@@ -24000,7 +24423,7 @@
     "artist": "George Benson",
     "album": "Give Me the Night",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f5ba2db8882ce303eccd3407620a82f1/500x500-000000-80-0-0.jpg",
-    "rank": 327506,
+    "rank": 363350,
     "year": 1980
   },
   {
@@ -24198,7 +24621,7 @@
     "artist": "It Bites",
     "album": "Eat Me In St. Louis",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5714ca8d234c1f428c197b423ce767f/500x500-000000-80-0-0.jpg",
-    "rank": 55880,
+    "rank": 104054,
     "year": 1989
   },
   {
@@ -24518,6 +24941,15 @@
     "year": 1986
   },
   {
+    "id": 3390998,
+    "title": "Verdamp lang her",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 448775,
+    "year": 1981
+  },
+  {
     "id": 68908942,
     "title": "Veteran of the Psychic Wars",
     "artist": "Blue Öyster Cult",
@@ -24543,6 +24975,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c0ffe7c9bf2ab53739de48d7f99ddc4b/500x500-000000-80-0-0.jpg",
     "rank": 25098,
     "year": 1982
+  },
+  {
+    "id": 584340,
+    "title": "Vielen Dank für die Blumen",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 345290,
+    "year": 1981
   },
   {
     "id": 1848029987,
@@ -24951,6 +25392,24 @@
     "year": 1989
   },
   {
+    "id": 3389931,
+    "title": "Waschsalon",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 228021,
+    "year": 1981
+  },
+  {
+    "id": 3159912,
+    "title": "Was soll das",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 468419,
+    "year": 1988
+  },
+  {
     "id": 585864292,
     "title": "Wasted Years",
     "artist": "Iron Maiden",
@@ -25104,6 +25563,15 @@
     "year": 1981
   },
   {
+    "id": 691722,
+    "title": "Weil ich dich liebe",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 433417,
+    "year": 1989
+  },
+  {
     "id": 7375443,
     "title": "Weird Science",
     "artist": "Oingo Boingo",
@@ -25210,6 +25678,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2fe9c9aa95c17d4f8f773fc16f9e012d/500x500-000000-80-0-0.jpg",
     "rank": 733863,
     "year": 1985
+  },
+  {
+    "id": 1095340122,
+    "title": "Westerland",
+    "artist": "Die Ärzte",
+    "album": "Das Ist Nicht Die Ganze Wahrheit...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a43c4d893bfa5e62db38a91ac0f38542/500x500-000000-80-0-0.jpg",
+    "rank": 590659,
+    "year": 1988
   },
   {
     "id": 3067423,
@@ -25380,7 +25857,7 @@
     "artist": "INXS",
     "album": "Listen Like Thieves (Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/71b4f8e42b90b727df7091e68eae2e57/500x500-000000-80-0-0.jpg",
-    "rank": 208162,
+    "rank": 246932,
     "year": 1985
   },
   {
@@ -25443,7 +25920,7 @@
     "artist": "Billy Ocean",
     "album": "The Very Best of Billy Ocean",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8ba46c9d4354710600f14508eaa76d8d/500x500-000000-80-0-0.jpg",
-    "rank": 644677,
+    "rank": 675901,
     "year": 1985
   },
   {
@@ -25871,12 +26348,21 @@
     "year": 1985
   },
   {
+    "id": 661823,
+    "title": "Wiener Blut",
+    "artist": "Falco",
+    "album": "Wiener Blut",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73b5e7da780e2e1f6d14832cdc541020/500x500-000000-80-0-0.jpg",
+    "rank": 274486,
+    "year": 1988
+  },
+  {
     "id": 3067421,
     "title": "Wildest Dreams",
     "artist": "Saga",
     "album": "Wildest Dreams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b1cc8eaa50192e3099b7dfada6d73866/500x500-000000-80-0-0.jpg",
-    "rank": 54208,
+    "rank": 129568,
     "year": 1987
   },
   {
@@ -25975,7 +26461,7 @@
     "artist": "Bette Midler",
     "album": "Experience The Divine (Greatest Hits)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d3d3ba16489252e38ff1bc15f10b7f8/500x500-000000-80-0-0.jpg",
-    "rank": 576545,
+    "rank": 534526,
     "year": 1988
   },
   {
@@ -26231,6 +26717,15 @@
     "year": 1985
   },
   {
+    "id": 662088,
+    "title": "Wozu sind Kriege da?",
+    "artist": "Udo Lindenberg",
+    "album": "Alles Klar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb890e303ddb7998749ff30157b86911/500x500-000000-80-0-0.jpg",
+    "rank": 333440,
+    "year": 1981
+  },
+  {
     "id": 665714282,
     "title": "Wrapped Around Your Finger",
     "artist": "The Police",
@@ -26246,6 +26741,15 @@
     "album": "The Bits Between the Bits",
     "cover": "https://cdn-images.dzcdn.net/images/cover/78dc5e42f0a8208b09941b3b54d76d1e/500x500-000000-80-0-0.jpg",
     "rank": 64958,
+    "year": 1989
+  },
+  {
+    "id": 3786037112,
+    "title": "Wunder gescheh'n",
+    "artist": "Nena",
+    "album": "Wunder gescheh'n",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f41f82fca29add85b83cda2e01fce763/500x500-000000-80-0-0.jpg",
+    "rank": 427783,
     "year": 1989
   },
   {
@@ -26344,7 +26848,7 @@
     "artist": "Morris Day",
     "album": "Daydreaming",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ef057869aa1e45977d569799379e0fb5/500x500-000000-80-0-0.jpg",
-    "rank": 66880,
+    "rank": 33438,
     "year": 1987
   },
   {
@@ -26741,6 +27245,15 @@
     "album": "Lo Que Faltaba",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ec4093d9961c771fa5f5dc35440ea9d/500x500-000000-80-0-0.jpg",
     "rank": 25090,
+    "year": 1984
+  },
+  {
+    "id": 1095340722,
+    "title": "Zu spät",
+    "artist": "Die Ärzte",
+    "album": "Devil (Debil Re-Release)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/193d9699d9d8b4b3ae458ebac836adbc/500x500-000000-80-0-0.jpg",
+    "rank": 563309,
     "year": 1984
   }
 ]

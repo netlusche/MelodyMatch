@@ -36,6 +36,15 @@
     "year": 1979
   },
   {
+    "id": 3391007,
+    "title": "Alexandra, nit nur do",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 251055,
+    "year": 1984
+  },
+  {
     "id": 3291553491,
     "title": "Alkohol",
     "artist": "Focus.",
@@ -81,13 +90,13 @@
     "year": 2022
   },
   {
-    "id": 2170127767,
-    "title": "Alles, alles was mir fehlt",
-    "artist": "Frei.Wild",
-    "album": "Corona Quarantäne Tape",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/0af5b7decc79b6c96a2b9a94236fbfe8/500x500-000000-80-0-0.jpg",
-    "rank": 190206,
-    "year": 2020
+    "id": 747742,
+    "title": "Alles aus Liebe",
+    "artist": "Die Toten Hosen",
+    "album": "Reich & Sexy (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
+    "rank": 548950,
+    "year": 1993
   },
   {
     "id": 399689492,
@@ -97,6 +106,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d2473713ea05d0f4b27c48f12c461545/500x500-000000-80-0-0.jpg",
     "rank": 240881,
     "year": 2017
+  },
+  {
+    "id": 1365730032,
+    "title": "Alles klar auf der Andrea Doria",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 212184,
+    "year": 1973
   },
   {
     "id": 1040049,
@@ -153,6 +171,15 @@
     "year": 2022
   },
   {
+    "id": 1749459077,
+    "title": "Altes Fieber",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 511045,
+    "year": 2012
+  },
+  {
     "id": 569144,
     "title": "Alt wie ein Baum",
     "artist": "Puhdys",
@@ -178,6 +205,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ec1f0effc85238b778445e1101b9cbe3/500x500-000000-80-0-0.jpg",
     "rank": 195369,
     "year": 2022
+  },
+  {
+    "id": 630594512,
+    "title": "Amerika",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 771404,
+    "year": 2004
   },
   {
     "id": 1060585,
@@ -207,15 +243,6 @@
     "year": 2020
   },
   {
-    "id": 2170127877,
-    "title": "Attacke ins Glück",
-    "artist": "Frei.Wild",
-    "album": "Corona Tape II, Attacke ins Glück",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/f284c3c507e1a228d9811ece878ea110/500x500-000000-80-0-0.jpg",
-    "rank": 268034,
-    "year": 2020
-  },
-  {
     "id": 101545630,
     "title": "Auf los!",
     "artist": "Rockwasser",
@@ -223,6 +250,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a5199d33ce0e45dcafdfad4a944456be/500x500-000000-80-0-0.jpg",
     "rank": 152524,
     "year": 2015
+  },
+  {
+    "id": 3081799751,
+    "title": "Auf'm Bahnhof Zoo",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302933,
+    "year": 1978
   },
   {
     "id": 567164,
@@ -275,7 +311,7 @@
     "artist": "Antiheld",
     "album": "Keine Legenden",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c433384c9aff5a81cd37e9f5ef71d8fd/500x500-000000-80-0-0.jpg",
-    "rank": 292880,
+    "rank": 248397,
     "year": 2017
   },
   {
@@ -441,6 +477,15 @@
     "year": 2011
   },
   {
+    "id": 582479,
+    "title": "Carbonara",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 449606,
+    "year": 1982
+  },
+  {
     "id": 699007,
     "title": "Cello",
     "artist": "Udo Lindenberg",
@@ -495,13 +540,13 @@
     "year": 2009
   },
   {
-    "id": 2196259177,
-    "title": "Das Land der Vollidioten",
-    "artist": "Frei.Wild",
-    "album": "Hart am Wind",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e574933ef2fce05c0eb3d4a2d5647002/500x500-000000-80-0-0.jpg",
-    "rank": 438675,
-    "year": 2006
+    "id": 1006163782,
+    "title": "Deine Schuld",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 575722,
+    "year": 2004
   },
   {
     "id": 599115122,
@@ -612,6 +657,15 @@
     "year": 1972
   },
   {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "year": 2002
+  },
+  {
     "id": 653672322,
     "title": "Deutschland",
     "artist": "Rammstein",
@@ -684,6 +738,15 @@
     "year": 2017
   },
   {
+    "id": 3391018,
+    "title": "Do Kanns Zaubere",
+    "artist": "BAP",
+    "album": "Vun Drinne Noh Drusse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9683d9445f927e9669c9c97edcd9b2c/500x500-000000-80-0-0.jpg",
+    "rank": 217377,
+    "year": 1982
+  },
+  {
     "id": 1047103,
     "title": "Du",
     "artist": "Peter Maffay",
@@ -709,15 +772,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/19ab91a9cf09103a72935cc7ef82b309/500x500-000000-80-0-0.jpg",
     "rank": 37046,
     "year": 2021
-  },
-  {
-    "id": 2170566417,
-    "title": "Du bist sie (Die Einzige für mich)",
-    "artist": "Frei.Wild",
-    "album": "Opposition (MGFB Edition)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/002f614a52c74ed02a6de3404aeede13/500x500-000000-80-0-0.jpg",
-    "rank": 287477,
-    "year": 2015
   },
   {
     "id": 630595142,
@@ -864,12 +918,21 @@
     "year": 2021
   },
   {
+    "id": 14381640,
+    "title": "Feuer frei!",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 739981,
+    "year": 2001
+  },
+  {
     "id": 3134570851,
     "title": "Fühl Nichts Mehr",
     "artist": "Strada",
     "album": "Fühl Nichts Mehr",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f83b25d5ab52435d7020bb1d87cea6ac/500x500-000000-80-0-0.jpg",
-    "rank": 101802,
+    "rank": 141666,
     "year": 2024
   },
   {
@@ -882,15 +945,6 @@
     "year": 2016
   },
   {
-    "id": 2170137247,
-    "title": "Fick dich und verpiss dich",
-    "artist": "Frei.Wild",
-    "album": "Rivalen und Rebellen",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e52ef76b0e253f5a562f864c4133140c/500x500-000000-80-0-0.jpg",
-    "rank": 505464,
-    "year": 2018
-  },
-  {
     "id": 2452602915,
     "title": "Flächenbrand",
     "artist": "Heldmaschine",
@@ -898,6 +952,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/571141f1bca3b1cfbca348d910d95bff/500x500-000000-80-0-0.jpg",
     "rank": 62148,
     "year": 2023
+  },
+  {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "year": 1984
   },
   {
     "id": 650817602,
@@ -968,7 +1031,7 @@
     "artist": "Unantastbar",
     "album": "Hand aufs Herz",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f9e3750d5352400443b489da7f4966bd/500x500-000000-80-0-0.jpg",
-    "rank": 321663,
+    "rank": 342180,
     "year": 2015
   },
   {
@@ -1006,15 +1069,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/507cb52f789c47b212a3b427f441c51d/500x500-000000-80-0-0.jpg",
     "rank": 194345,
     "year": 2016
-  },
-  {
-    "id": 2170128037,
-    "title": "Halbstark, laut und jung",
-    "artist": "Frei.Wild",
-    "album": "20 Jahre, Wir schaffen Deutsch.Land",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/9b024d41b4e8d98fe1d594012027e80b/500x500-000000-80-0-0.jpg",
-    "rank": 359776,
-    "year": 2021
   },
   {
     "id": 1758719567,
@@ -1069,6 +1123,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c969d21183699b4eed4234dc6e30d7ba/500x500-000000-80-0-0.jpg",
     "rank": 119649,
     "year": 2022
+  },
+  {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "year": 1982
   },
   {
     "id": 106828468,
@@ -1143,6 +1206,24 @@
     "year": 2024
   },
   {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "year": 1987
+  },
+  {
+    "id": 1006163612,
+    "title": "Hurra",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 362773,
+    "year": 1995
+  },
+  {
     "id": 129940630,
     "title": "Ich bin bei Dir",
     "artist": "Unantastbar",
@@ -1159,15 +1240,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/47b80118741f767b4e6167115ea1e2f5/500x500-000000-80-0-0.jpg",
     "rank": 103293,
     "year": 2024
-  },
-  {
-    "id": 2170137017,
-    "title": "Ich bin nicht heilig",
-    "artist": "Frei.Wild",
-    "album": "Rivalen und Rebellen",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e52ef76b0e253f5a562f864c4133140c/500x500-000000-80-0-0.jpg",
-    "rank": 236942,
-    "year": 2018
   },
   {
     "id": 599115082,
@@ -1267,6 +1339,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df854a26469f53c5dd6cee7a58facc9f/500x500-000000-80-0-0.jpg",
     "rank": 237305,
     "year": 1978
+  },
+  {
+    "id": 3389930,
+    "title": "Jraaduss",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 289907,
+    "year": 1981
   },
   {
     "id": 68094471,
@@ -1375,6 +1456,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5b78865f081a3072ad9a2a718c089b17/500x500-000000-80-0-0.jpg",
     "rank": 179769,
     "year": 2021
+  },
+  {
+    "id": 3159914,
+    "title": "Kinder an die Macht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 417822,
+    "year": 1986
   },
   {
     "id": 810558342,
@@ -1494,6 +1584,24 @@
     "year": 2012
   },
   {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "year": 2007
+  },
+  {
+    "id": 691672,
+    "title": "Lass uns leben",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 388162,
+    "year": 1987
+  },
+  {
     "id": 488486882,
     "title": "Laterne",
     "artist": "Monsters of Liedermaching",
@@ -1548,6 +1656,15 @@
     "year": 2019
   },
   {
+    "id": 14381637,
+    "title": "Links 2 3 4",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 670361,
+    "year": 2001
+  },
+  {
     "id": 548387912,
     "title": "Live Fast, Die Young",
     "artist": "ElbRebellen",
@@ -1584,6 +1701,24 @@
     "year": 2003
   },
   {
+    "id": 1365730052,
+    "title": "Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein)",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 211982,
+    "year": 1973
+  },
+  {
+    "id": 801109,
+    "title": "Mein Ding",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 417303,
+    "year": 2008
+  },
+  {
     "id": 14381636,
     "title": "Mein Herz brennt",
     "artist": "Rammstein",
@@ -1600,6 +1735,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f956deff5bbbef57a883d0039f30d1c6/500x500-000000-80-0-0.jpg",
     "rank": 201412,
     "year": 2020
+  },
+  {
+    "id": 3159895,
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 515225,
+    "year": 2002
   },
   {
     "id": 541193942,
@@ -1625,7 +1769,7 @@
     "artist": "Milliarden",
     "album": "Betrüger",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fb9f7e0fa89bb4269da74ce2f12b47c7/500x500-000000-80-0-0.jpg",
-    "rank": 282861,
+    "rank": 267782,
     "year": 2016
   },
   {
@@ -1638,6 +1782,15 @@
     "year": 2012
   },
   {
+    "id": 691667,
+    "title": "Mit 18",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 341005,
+    "year": 1978
+  },
+  {
     "id": 362926531,
     "title": "Mit meiner Simson",
     "artist": "Simson Gang",
@@ -1645,6 +1798,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4c87eda7106de67d7b49f1e1891eda6e/500x500-000000-80-0-0.jpg",
     "rank": 71020,
     "year": 2017
+  },
+  {
+    "id": 3159913,
+    "title": "Männer",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 576646,
+    "year": 1984
   },
   {
     "id": 1006092782,
@@ -1683,12 +1845,21 @@
     "year": 2014
   },
   {
+    "id": 14381641,
+    "title": "Mutter",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 659808,
+    "year": 2001
+  },
+  {
     "id": 2464270,
     "title": "My Man Is A Mean Man",
     "artist": "Stefanie Heinzmann",
     "album": "Masterplan",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0af2b3ca94158619ce136080f4b15605/500x500-000000-80-0-0.jpg",
-    "rank": 264138,
+    "rank": 310573,
     "year": 2007
   },
   {
@@ -1710,6 +1881,15 @@
     "year": 2018
   },
   {
+    "id": 1049363,
+    "title": "Nessaja",
+    "artist": "Peter Maffay",
+    "album": "Tabaluga oder die Reise zur Vernunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b71d90ac105a9f12c5c59324fd16ea96/500x500-000000-80-0-0.jpg",
+    "rank": 467278,
+    "year": 1983
+  },
+  {
     "id": 573458042,
     "title": "Nett war gestern",
     "artist": "ElbRebellen",
@@ -1728,24 +1908,6 @@
     "year": 2022
   },
   {
-    "id": 2170137067,
-    "title": "Nicht zu viel denken und einfach machen",
-    "artist": "Frei.Wild",
-    "album": "Rivalen und Rebellen",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e52ef76b0e253f5a562f864c4133140c/500x500-000000-80-0-0.jpg",
-    "rank": 349572,
-    "year": 2018
-  },
-  {
-    "id": 2196259267,
-    "title": "Niemand",
-    "artist": "Frei.Wild",
-    "album": "Hart am Wind",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/e574933ef2fce05c0eb3d4a2d5647002/500x500-000000-80-0-0.jpg",
-    "rank": 123808,
-    "year": 2009
-  },
-  {
     "id": 3137302,
     "title": "Nur ein Wort",
     "artist": "Wir sind Helden",
@@ -1753,6 +1915,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
     "rank": 684459,
     "year": 2005
+  },
+  {
+    "id": 630594552,
+    "title": "Ohne dich",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 651081,
+    "year": 2004
   },
   {
     "id": 15383491,
@@ -1782,6 +1953,15 @@
     "year": 2018
   },
   {
+    "id": 142608108,
+    "title": "Paradies",
+    "artist": "Die Toten Hosen",
+    "album": "Opium für's Volk (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd3174606d6ec3c7aae0d9d4076a51ff/500x500-000000-80-0-0.jpg",
+    "rank": 374472,
+    "year": 1996
+  },
+  {
     "id": 121926890,
     "title": "Perfekte Welle",
     "artist": "Juli",
@@ -1789,15 +1969,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e80f91407105f164a6dca786c3b4709f/500x500-000000-80-0-0.jpg",
     "rank": 568832,
     "year": 2004
-  },
-  {
-    "id": 2170328267,
-    "title": "Planet voller Affen",
-    "artist": "Frei.Wild",
-    "album": "Planet voller Affen",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c17f56046c44b29b386eb3ab4d820430/500x500-000000-80-0-0.jpg",
-    "rank": 30340,
-    "year": 2020
   },
   {
     "id": 121123256,
@@ -1827,13 +1998,31 @@
     "year": 2018
   },
   {
+    "id": 1749459157,
+    "title": "Pushed Again",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 347666,
+    "year": 2004
+  },
+  {
     "id": 668912322,
     "title": "Radio",
     "artist": "Rammstein",
     "album": "Radio",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b17b4deca52be1b69622e39f3b0db3f4/500x500-000000-80-0-0.jpg",
     "rank": 369086,
-    "year": 1997
+    "year": 2019
+  },
+  {
+    "id": 1006092742,
+    "title": "Rebell",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 425726,
+    "year": 1998
   },
   {
     "id": 80098104,
@@ -1906,15 +2095,6 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
     "rank": 765455,
     "year": 1993
-  },
-  {
-    "id": 2170130757,
-    "title": "Schrei nach Liebe",
-    "artist": "Frei.Wild",
-    "album": "Unsere Lieblingslieder",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/c667aec23d4e448c37bf34ab8611833a/500x500-000000-80-0-0.jpg",
-    "rank": 358216,
-    "year": 2019
   },
   {
     "id": 502261742,
@@ -1998,6 +2178,15 @@
     "year": 2020
   },
   {
+    "id": 1157017142,
+    "title": "Seemann",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 492843,
+    "year": 1995
+  },
+  {
     "id": 500165222,
     "title": "Segen oder Fluch",
     "artist": "Rockwasser",
@@ -2012,7 +2201,7 @@
     "artist": "Artefuckt",
     "album": "Gemini",
     "cover": "https://cdn-images.dzcdn.net/images/cover/30902ce55b16a36b3bfb70641034a1e6/500x500-000000-80-0-0.jpg",
-    "rank": 95849,
+    "rank": 64500,
     "year": 2020
   },
   {
@@ -2079,6 +2268,15 @@
     "year": 2015
   },
   {
+    "id": 1049001,
+    "title": "So bist du",
+    "artist": "Peter Maffay",
+    "album": "Steppenwolf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4725197f49cb8cefb098e493aaf06a29/500x500-000000-80-0-0.jpg",
+    "rank": 440484,
+    "year": 1979
+  },
+  {
     "id": 90592105,
     "title": "Soeldnerschwein",
     "artist": "Black Messiah",
@@ -2106,6 +2304,15 @@
     "year": 2001
   },
   {
+    "id": 567205,
+    "title": "Sonne in der Nacht Digitally Remastered",
+    "artist": "Peter Maffay",
+    "album": "Sonne in der Nacht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8215954ac1a37511f4a43790d9b6aafe/500x500-000000-80-0-0.jpg",
+    "rank": 398805,
+    "year": 1985
+  },
+  {
     "id": 1760513607,
     "title": "Sonne, Mond und Sterne",
     "artist": "Ost+Front",
@@ -2131,6 +2338,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d7566b0e43c8600e144eece6293b2d19/500x500-000000-80-0-0.jpg",
     "rank": 538503,
     "year": 2009
+  },
+  {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "year": 2008
   },
   {
     "id": 1330344042,
@@ -2223,6 +2439,24 @@
     "year": 2001
   },
   {
+    "id": 3081799721,
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 339292,
+    "year": 1978
+  },
+  {
+    "id": 3081799741,
+    "title": "Unbeschreiblich Weiblich",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 351745,
+    "year": 1978
+  },
+  {
     "id": 130032314,
     "title": "Unfickbar",
     "artist": "King Kongs Deoroller",
@@ -2230,6 +2464,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/67c243ce80353922700497bc236f5a47/500x500-000000-80-0-0.jpg",
     "rank": 100842,
     "year": 2016
+  },
+  {
+    "id": 3619019242,
+    "title": "Unrockbar",
+    "artist": "Die Ärzte",
+    "album": "Geräusch (Bonus Track Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7ce0c862bc009fe76c55cbb9a70b6a/500x500-000000-80-0-0.jpg",
+    "rank": 395356,
+    "year": 2003
   },
   {
     "id": 465326972,
@@ -2300,7 +2543,7 @@
     "artist": "Silbermond",
     "album": "Verschwende Deine Zeit",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8ae19d0a59b5c05fcd0f7e052eec9fc1/500x500-000000-80-0-0.jpg",
-    "rank": 300396,
+    "rank": 254138,
     "year": 2004
   },
   {
@@ -2328,15 +2571,6 @@
     "album": "Hier.Heute.Jetzt",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9402178577ed485b1dbe4a985da2175d/500x500-000000-80-0-0.jpg",
     "rank": 187014,
-    "year": 2018
-  },
-  {
-    "id": 2170130247,
-    "title": "Volle Pulle in die Fresse dieser Zeit",
-    "artist": "Frei.Wild",
-    "album": "Rivalen und Rebellen (Bonus Tracks)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/875d7cf242d274c2b7295a538b6455ac/500x500-000000-80-0-0.jpg",
-    "rank": 166120,
     "year": 2018
   },
   {
@@ -2394,13 +2628,13 @@
     "year": 2015
   },
   {
-    "id": 2170390147,
-    "title": "Weil Du mich nur verarscht hast",
-    "artist": "Frei.Wild",
-    "album": "Gegengift",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/1664abe6e77e930cf40f0248ebab3f37/500x500-000000-80-0-0.jpg",
-    "rank": 369916,
-    "year": 2010
+    "id": 691722,
+    "title": "Weil ich dich liebe",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 433417,
+    "year": 1989
   },
   {
     "id": 3417776741,
@@ -2511,6 +2745,15 @@
     "year": 2009
   },
   {
+    "id": 691707,
+    "title": "Wieder hier",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 379590,
+    "year": 1998
+  },
+  {
     "id": 106850488,
     "title": "Wieder mal geschafft",
     "artist": "Wilde Jungs",
@@ -2518,6 +2761,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/398cf85e1963015ab1d033a2852a1fc8/500x500-000000-80-0-0.jpg",
     "rank": 8790,
     "year": 2006
+  },
+  {
+    "id": 691677,
+    "title": "Willenlos",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 445020,
+    "year": 1992
   },
   {
     "id": 811962092,
@@ -2565,6 +2817,15 @@
     "year": 2005
   },
   {
+    "id": 747766,
+    "title": "Wünsch dir was",
+    "artist": "Die Toten Hosen",
+    "album": "Reich & Sexy (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
+    "rank": 443044,
+    "year": 1993
+  },
+  {
     "id": 143853878,
     "title": "Won't Forget These Days",
     "artist": "Fury in the Slaughterhouse",
@@ -2572,6 +2833,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b101c479011cae30f65649acd707b6d5/500x500-000000-80-0-0.jpg",
     "rank": 438154,
     "year": 1990
+  },
+  {
+    "id": 662088,
+    "title": "Wozu sind Kriege da?",
+    "artist": "Udo Lindenberg",
+    "album": "Alles Klar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb890e303ddb7998749ff30157b86911/500x500-000000-80-0-0.jpg",
+    "rank": 333440,
+    "year": 1981
   },
   {
     "id": 1759030237,

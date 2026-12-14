@@ -1,16 +1,17 @@
 # Possible duplicates
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs with the same title more than once in one genre — often an original plus a remix, re-release or a version with another credit (e.g. Kerstin Ott and Stereoact – *Die immer lacht*). Same-titled songs by unrelated artists are listed too (marked "different songs?") — usually fine.
 
 Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually keep the better-known one).
 
-**355** groups (1 with a shared artist).
+**357** groups (2 with a shared artist).
 
 | Genre | Versions (most popular first) | Shared artist |
 |---|---|---|
 | xmas | Ella Fitzgerald – Jingle Bells - [HD Digitally Re-Mastered 2011] (1960, 702k)<br>Ella Fitzgerald & Bing Crosby – Jingle Bells (1977, 603k) | yes |
+| schlager | Andrea Berg – Du hast mich tausendmal belogen (2001, 442k)<br>Andrea Berg – Du hast mich tausendmal belogen #2022 (2022, 301k) | yes |
 | xmas | Wham! – Last Christmas (1984, 999k)<br>Carly Rae Jepsen – Last Christmas (2015, 686k)<br>Meghan Trainor – Last Christmas (2020, 566k)<br>Alanis Morissette – Last Christmas (2023, 530k)<br>Future Islands – Last Christmas (2022, 507k)<br>Jimmy Eat World – Last Christmas (2001, 489k) | different songs? |
 | xmas | The Ronettes – Sleigh Ride (1963, 998k)<br>Steve Lawrence – Sleigh Ride (1965, 848k)<br>Spice Girls – Sleigh Ride (1996, 498k) | different songs? |
 | xmas | Dean Martin – Let It Snow Let It Snow Let It Snow (1959, 997k)<br>Rod Stewart – Let It Snow! Let It Snow! Let It Snow! (2012, 484k) | different songs? |
@@ -24,7 +25,7 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | indie | Tame Impala – Loser (2025, 973k)<br>Beck – Loser (1993, 734k) | different songs? |
 | xmas | Band Aid – Do They Know It's Christmas? (1984, 969k)<br>Band Aid 30 – Do They Know It's Christmas? (2014, 443k) | different songs? |
 | pop | Eurythmics – Sweet Dreams (1983, 966k)<br>Beyoncé – Sweet Dreams (2008, 605k) | different songs? |
-| 80s | Toto – Africa (1982, 964k)<br>Mory Kanté – Africa 2000 (1987, 110k) | different songs? |
+| 80s | Toto – Africa (1982, 964k)<br>Mory Kanté – Africa 2000 (1987, 74k) | different songs? |
 | xmas | Frank Sinatra – White Christmas (1944, 961k)<br>Andy Williams – White Christmas (1963, 728k)<br>Andrea Bocelli – White Christmas (2009, 702k)<br>Straight No Chaser – White Christmas (feat. CeeLo Green) (2013, 572k) | different songs? |
 | 2000+ | Rihanna – Stay (2012, 958k)<br>The Kid Laroi – STAY (2021, 944k) | different songs? |
 | xmas | Brenda Lee – Rockin' Around The Christmas Tree (1958, 955k)<br>Meghan Trainor – Rockin' Around The Christmas Tree (2021, 710k)<br>Justin Bieber – Rockin' Around The Christmas Tree (2020, 586k) | different songs? |
@@ -64,7 +65,7 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | 2000+ | Kanye West – Runaway (2010, 870k)<br>Linkin Park – Runaway (2000, 744k) | different songs? |
 | xmas | Donny Hathaway – This Christmas (1970, 867k)<br>Sekou – This Christmas (2026, 791k)<br>Cassandra Steen – This Christmas (2020, 596k) | different songs? |
 | classic rock | Lynyrd Skynyrd – Simple Man (1973, 863k)<br>Graham Nash – Simple Man (1971, 297k) | different songs? |
-| 2000+ | Eminem – Superman (2002, 863k)<br>Five for Fighting – Superman (2000, 403k) | different songs? |
+| 2000+ | Eminem – Superman (2002, 863k)<br>Five for Fighting – Superman (2000, 355k) | different songs? |
 | 90s | Cher – Believe (1998, 863k)<br>Elton John – Believe (1995, 506k) | different songs? |
 | partyhits | Mr. Belt & Wezol – It's Not Right But It's Okay (2024, 861k)<br>Felix Jaehn – It's Not Right But It's Okay (2025, 750k) | different songs? |
 | pop | Rihanna – SOS (2006, 852k)<br>ABBA – SOS (1975, 745k) | different songs? |
@@ -83,6 +84,7 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | 90s | The Cranberries – Dreams (1992, 836k)<br>2 Brothers on the 4th Floor – Dreams (1994, 695k) | different songs? |
 | 2000+ | Drowning Pool – Bodies (2001, 836k)<br>Robbie Williams – Bodies (2009, 454k) | different songs? |
 | 80s | The Cars – Drive (1984, 833k)<br>Nitzer Ebb – Drive (1989, 12k) | different songs? |
+| 80s | Dire Straits – Tunnel Of Love (1980, 831k)<br>Bruce Springsteen – Tunnel of Love (1987, 386k) | different songs? |
 | electronic | Daft Punk – Around the World (1997, 831k)<br>A Touch Of Class – Around the World (La La La La La) (2000, 797k) | different songs? |
 | 90s | Daft Punk – Around the World (1997, 831k)<br>Red Hot Chili Peppers – Around the World (1999, 725k) | different songs? |
 | rock | U2 – One (1991, 830k)<br>Metallica – One (1988, 811k)<br>Johnny Cash – One (2000, 710k) | different songs? |
@@ -107,7 +109,6 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | xmas | No Angels – Santa Claus Is Comin' to Town (2025, 804k)<br>Bruce Springsteen – Santa Claus Is Comin' to Town (1980, 763k) | different songs? |
 | 2000+ | Justin Bieber – Sorry (2015, 800k)<br>Madonna – Sorry (2005, 711k)<br>Nothing But Thieves – Sorry (2017, 601k) | different songs? |
 | 2000+ | Bryson Tiller – Don't (2015, 798k)<br>Ed Sheeran – Don't (2014, 705k) | different songs? |
-| 80s | Dire Straits – Tunnel Of Love (1980, 797k)<br>Bruce Springsteen – Tunnel of Love (1987, 386k) | different songs? |
 | alternative | Muse – Feeling Good (2001, 795k)<br>Crown Lands – Feeling Good (2020, 69k) | different songs? |
 | 2000+ | Kanye West – Heartless (2008, 794k)<br>The Weeknd – Heartless (2019, 771k) | different songs? |
 | alternative | Slayyyter – DANCE... (2026, 789k)<br>Justice – D.A.N.C.E (2007, 771k) | different songs? |
@@ -124,7 +125,6 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | 2000+ | Muse – Psycho (2015, 777k)<br>System of a Down – Psycho (2001, 670k) | different songs? |
 | classic rock | T. Rex – Get It On (1971, 770k)<br>The Power Station – Get It On (1985, 292k) | different songs? |
 | rock | Aerosmith – Walk This Way (1975, 767k)<br>Run-DMC – Walk This Way (1986, 60k) | different songs? |
-| deutschrock | Die Ärzte – Schrei nach Liebe (1993, 765k)<br>Frei.Wild – Schrei nach Liebe (2019, 358k) | different songs? |
 | 70s | Rod Stewart – Sailing (1975, 759k)<br>Christopher Cross – Sailing (1979, 346k) | different songs? |
 | rock | The Strokes – Someday (2001, 749k)<br>Nickelback – Someday (2003, 704k) | different songs? |
 | rock | Bruce Springsteen – The River (1980, 748k)<br>Daisy Jones & The Six – The River (2023, 576k) | different songs? |
@@ -155,7 +155,6 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | r&b | Jacquees – B.E.D. (2015, 691k)<br>J Holiday – Bed (2007, 237k) | different songs? |
 | hip-hop | Nas – The Message (1996, 688k)<br>Grandmaster Flash – The Message (1982, 440k) | different songs? |
 | 2000+ | Eminem – Beautiful (2009, 688k)<br>Snoop Dogg – Beautiful (2003, 478k) | different songs? |
-| heavy metal | Slayer – Raining Blood (1986, 682k)<br>Jeris Johnson – RAINING BLOOD (feat. ZillaKami) (2022, 248k) | different songs? |
 | 90s | Whitney Houston – Run to You (1992, 681k)<br>Roxette – Run to You (1994, 379k) | different songs? |
 | xmas | Liberace – O Holy Night (1981, 680k)<br>Raye – O Holy Night (2024, 606k) | different songs? |
 | classic rock | David Bowie – Changes (1971, 675k)<br>Donovan – Changes (1970, 412k)<br>Santana – Changes (1972, 305k) | different songs? |
@@ -168,10 +167,12 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | für kenner | Taylor Swift – Karma (2022, 653k)<br>Alicia Keys – Karma (2003, 546k) | different songs? |
 | 2000+ | Taylor Swift – Karma (2022, 653k)<br>Alicia Keys – Karma (2003, 546k) | different songs? |
 | rock | Stereophonics – Have A Nice Day (2001, 651k)<br>Bon Jovi – Have A Nice Day (2005, 650k) | different songs? |
+| deutschrock | Rammstein – Ohne dich (2004, 651k)<br>Selig – Ohne dich (1993, 400k) | different songs? |
 | 80s | Barbra Streisand – Guilty (feat. Barry Gibb) (1980, 648k)<br>Classix Nouveaux – Guilty (1981, 56k) | different songs? |
 | r&b | Brandy – Full Moon (2002, 645k)<br>Brent Faiyaz – full moon. (fall in tokyo) [bonus track] (2026, 597k) | different songs? |
 | 2000+ | Camila Cabello – Liar (2019, 645k)<br>Ill Niño – Liar (2001, 357k) | different songs? |
 | xmas | Tom Petty and the Heartbreakers – Christmas All Over Again (1992, 643k)<br>The Goo Goo Dolls – Christmas All Over Again (2020, 591k)<br>Jon Bon Jovi – Christmas All Over Again (2020, 448k) | different songs? |
+| heavy metal | Slayer – Raining Blood (1986, 642k)<br>Jeris Johnson – RAINING BLOOD (feat. ZillaKami) (2022, 248k) | different songs? |
 | alternative | Portishead – Numb (1994, 640k)<br>Underoath – Numb (2021, 32k) | different songs? |
 | deutschrock | Peter Fox – Alles neu (2008, 639k)<br>MIA. – Alles Neu (2002, 225k) | different songs? |
 | alternative | Black Sabbath – Paranoid (1970, 633k)<br>I Prevail – Paranoid (2018, 530k) | different songs? |
@@ -191,7 +192,7 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | 2000+ | The Black Keys – Fever (2013, 598k)<br>Bullet for My Valentine – Fever (2010, 470k) | different songs? |
 | 90s | 112 – Only You (1996, 598k)<br>Portishead – Only You (1997, 582k) | different songs? |
 | für kenner | Radiohead – Daydreaming (2016, 597k)<br>Aretha Franklin – Day Dreaming (1972, 476k) | different songs? |
-| heavy metal | Black Sabbath – Children of the Grave (1971, 594k)<br>Lamb of God – Children of the Grave (2025, 405k) | different songs? |
+| heavy metal | Black Sabbath – Children of the Grave (1971, 594k)<br>Lamb of God – Children of the Grave (2025, 372k) | different songs? |
 | r&b | Michael Jackson – Girlfriend (1979, 586k)<br>B2K – Girlfriend (2002, 542k) | different songs? |
 | alternative | I Prevail – Scars (2016, 585k)<br>Life of Agony – Scars (2019, 248k) | different songs? |
 | 70s | Electric Light Orchestra – Evil Woman (1975, 584k)<br>The Doobie Brothers – Evil Woman (1973, 120k) | different songs? |
@@ -222,11 +223,11 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | new wave | Alphaville – Dance With Me (1986, 512k)<br>Lords Of The New Church – Dance With Me (1983, 383k) | different songs? |
 | 80s | Depeche Mode – Somebody (1984, 510k)<br>Video – Somebody (1984, 113k) | different songs? |
 | für kenner | Spice Girls – Goodbye (1998, 508k)<br>Depeche Mode – Goodbye (2013, 268k) | different songs? |
-| deutschpop | SDP – Zusammen (2025, 504k)<br>Die Fantastischen Vier – Zusammen feat. Clueso (feat. Clueso) (2022, 487k) | different songs? |
+| deutschpop | SDP – Zusammen (2025, 504k)<br>Die Fantastischen Vier – Zusammen feat. Clueso (feat. Clueso) (2018, 487k) | different songs? |
 | alternative | Erika de Casier – Whispers (2026, 500k)<br>The Vintage Caravan – Whispers (2021, 210k) | different songs? |
 | classic rock | The Beatles – While My Guitar Gently Weeps (1968, 500k)<br>Phish – While My Guitar Gently Weeps (1994, 18k) | different songs? |
 | new wave | The Cult – Rain (1985, 496k)<br>Project Pitchfork – Rain (2013, 348k) | different songs? |
-| 80s | The Cult – Rain (1985, 496k)<br>Red Flag – Rain (1989, 147k)<br>Dragon – Rain (1983, 76k) | different songs? |
+| 80s | The Cult – Rain (1985, 496k)<br>Dragon – Rain (1983, 144k)<br>Red Flag – Rain (1989, 109k) | different songs? |
 | alternative | Grandson – Rain (from The Suicide Squad) (2021, 496k)<br>Unprocessed – Rain (2021, 262k) | different songs? |
 | alternative | Zach Bryan – Dog Days (2026, 493k)<br>Dehd – Dog Days (2024, 292k) | different songs? |
 | deutschpop | Rosenstolz – Ich bin ich (Wir sind wir) (2006, 493k)<br>Glasperlenspiel – Ich bin ich (2011, 305k) | different songs? |
@@ -289,7 +290,7 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | alternative | Beartooth – Free (2026, 378k)<br>Lena Scissorhands – Free (feat. Vervain St. Project) (2022, 229k)<br>HEADSEND – Free (2026, 128k) | different songs? |
 | alternative | Sorry – Echoes (2025, 369k)<br>Johnossi – Echoes (2020, 112k) | different songs? |
 | 70s | Fleetwood Mac – Angel (1974, 368k)<br>Aretha Franklin – Angel (1973, 290k) | different songs? |
-| 80s | Van Halen – Dreams (1986, 366k)<br>Eloy – Dreams (1988, 108k) | different songs? |
+| 80s | Van Halen – Dreams (1986, 366k)<br>Eloy – Dreams (1988, 73k) | different songs? |
 | 80s | Bon Jovi – Runaway (Broadcast 1984) (1984, 365k)<br>International Music System – Run Away (1983, 131k)<br>3 – Runaway (1988, 27k) | different songs? |
 | für kenner | Pet Shop Boys – So Hard (1990, 364k)<br>WC – So Hard (2002, 55k) | different songs? |
 | deutschpop | Chapo102 – Spinner (2026, 364k)<br>Revolverheld – Spinner (2010, 355k) | different songs? |
@@ -345,8 +346,9 @@ Keep one → add the others under `[genre]` to `src/data/excludes.txt` (usually 
 | 80s | The Beat – I Confess (1982, 195k)<br>Vicious Pink – I Confess (1986, 3k) | different songs? |
 | 80s | IQ – Promises (As The Years Go By) (1987, 192k)<br>Saga – Promises (1985, 66k) | different songs? |
 | 70s | Kansas – Paradox (1977, 188k)<br>Hawkwind – Paradox (1974, 82k) | different songs? |
-| 80s | Madonna – Open Your Heart (1986, 185k)<br>Christopher Cross – Open Your Heart (1985, 181k) | different songs? |
 | 50s | Domenico Modugno – Volare (1958, 184k)<br>Dean Martin – Volare (Nel Blu Di Pinto Di Blu) (1958, 12k) | different songs? |
+| 80s | Christopher Cross – Open Your Heart (1985, 181k)<br>Madonna – Open Your Heart (1986, 153k) | different songs? |
+| ndw | Spliff – Radio (1980, 164k)<br>Nichts – Radio (1981, 30k) | different songs? |
 | 80s | Toto – Live for Today (1981, 155k)<br>Lords Of The New Church – Live For Today (1983, 96k) | different songs? |
 | 70s | Camel – Breathless (1978, 144k)<br>Robert Fripp – Breathless (1979, 121k) | different songs? |
 | 80s | Alaska Y Los Pegamoides – Bailando (1982, 143k)<br>Maldita Vecindad y Los Hijos del 5to Patio – Bailando (1989, 118k) | different songs? |

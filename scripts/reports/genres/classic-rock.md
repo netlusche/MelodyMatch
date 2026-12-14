@@ -1,6 +1,6 @@
 # classic rock — 928 songs
 
-Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -488,7 +488,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 478 | The Beatles | I'm Happy Just To Dance With You | 1964 | 446k | musicbrainz |  |
 | 479 | Seven Mary Three | Cumbersome | 1994 | 445k | musicbrainz |  |
 | 480 | Bachman-Turner Overdrive | You Ain't Seen Nothing Yet | 1974 | 444k | musicbrainz |  |
-| 481 | Westernhagen | Sexy | 1989 | 444k | musicbrainz |  |
+| 481 | Westernhagen | Sexy | 1989 | 444k | override | ✏️ |
 | 482 | Paul Simon | Still Crazy After All These Years | 1975 | 441k | musicbrainz |  |
 | 483 | Led Zeppelin | When the Levee Breaks | 1971 | 440k | override | ✏️ |
 | 484 | Toto | St. George and the Dragon | 1979 | 439k | musicbrainz |  |

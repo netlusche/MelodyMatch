@@ -33499,5 +33499,3845 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a4653cd9dd4714a5bf6f0ac874dc5a6/500x500-000000-80-0-0.jpg",
     "rank": 314818,
     "matchedTitle": "Ching A Ling"
+  },
+  "heavy metal|duhast-rammstein": {
+    "id": 630595142,
+    "title": "Du hast",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 838743,
+    "matchedTitle": "Du hast"
+  },
+  "heavy metal|engel-rammstein": {
+    "id": 630595112,
+    "title": "Engel",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 747383,
+    "matchedTitle": "Engel"
+  },
+  "heavy metal|ichwill-rammstein": {
+    "id": 14381639,
+    "title": "Ich will",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 725039,
+    "matchedTitle": "Ich will"
+  },
+  "heavy metal|feuerfrei-rammstein": {
+    "id": 14381640,
+    "title": "Feuer frei!",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 739981,
+    "matchedTitle": "Feuer frei!"
+  },
+  "heavy metal|meinherzbrennt-rammstein": {
+    "id": 14381636,
+    "title": "Mein Herz brennt",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 752019,
+    "matchedTitle": "Mein Herz brennt"
+  },
+  "heavy metal|mutter-rammstein": {
+    "id": 14381641,
+    "title": "Mutter",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 659808,
+    "matchedTitle": "Mutter"
+  },
+  "heavy metal|amerika-rammstein": {
+    "id": 630594512,
+    "title": "Amerika",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 771404,
+    "matchedTitle": "Amerika"
+  },
+  "heavy metal|deutschland-rammstein": {
+    "id": 678687242,
+    "title": "Deutschland",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 834777,
+    "matchedTitle": "Deutschland"
+  },
+  "heavy metal|sonne-rammstein": {
+    "id": 14381638,
+    "title": "Sonne",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 869567,
+    "matchedTitle": "Sonne"
+  },
+  "heavy metal|radio-rammstein": {
+    "id": 678687252,
+    "title": "Radio",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 684821,
+    "matchedTitle": "Radio"
+  },
+  "heavy metal|zeit-rammstein": {
+    "id": 1728067467,
+    "title": "Zeit",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 624987,
+    "matchedTitle": "Zeit"
+  },
+  "schlager|griechischerwein-udojrgens": {
+    "id": 584325,
+    "title": "Griechischer Wein",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 590951,
+    "matchedTitle": "Griechischer Wein"
+  },
+  "schlager|aberbittemitsahne-udojrgens": {
+    "id": 602247,
+    "title": "Aber bitte mit Sahne",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 432706,
+    "matchedTitle": "Aber bitte mit Sahne"
+  },
+  "schlager|ichwarnochniemalsinnewyork-udojrgens": {
+    "id": 602261,
+    "title": "Ich war noch niemals in New York",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 515884,
+    "matchedTitle": "Ich war noch niemals in New York"
+  },
+  "schlager|mit66jahren-udojrgens": {
+    "id": 4253149,
+    "title": "Mit 66 Jahren",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 382046,
+    "matchedTitle": "Mit 66 Jahren"
+  },
+  "schlager|mercichrie-udojrgens": {
+    "id": 13211055,
+    "title": "Merci Chérie",
+    "artist": "Udo Jürgens",
+    "album": "Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce130ed2f2d6f453a8a5f93776b93eac/500x500-000000-80-0-0.jpg",
+    "rank": 232639,
+    "matchedTitle": "Merci Chérie"
+  },
+  "schlager|siebzehnjahrblondeshaar-udojrgens": {
+    "id": 4253142,
+    "title": "Siebzehn Jahr, blondes Haar",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 354736,
+    "matchedTitle": "Siebzehn Jahr, blondes Haar"
+  },
+  "schlager|einehrenwerteshaus-udojrgens": {
+    "id": 4253146,
+    "title": "Ein ehrenwertes Haus",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 397052,
+    "matchedTitle": "Ein ehrenwertes Haus"
+  },
+  "schlager|buenosdasargentina-udojrgens": null,
+  "schlager|immerwiedergehtdiesonneauf-udojrgens": {
+    "id": 4253144,
+    "title": "Immer wieder geht die Sonne auf",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 344904,
+    "matchedTitle": "Immer wieder geht die Sonne auf"
+  },
+  "schlager|vielendankfrdieblumen-udojrgens": {
+    "id": 584340,
+    "title": "Vielen Dank für die Blumen",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 345290,
+    "matchedTitle": "Vielen Dank für die Blumen"
+  },
+  "schlager|santamaria-rolandkaiser": {
+    "id": 66506378,
+    "title": "Santa Maria",
+    "artist": "Roland Kaiser",
+    "album": "Santa Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7517f567bc7f492172860b47cd37e7f/500x500-000000-80-0-0.jpg",
+    "rank": 408431,
+    "matchedTitle": "Santa Maria"
+  },
+  "schlager|joana-rolandkaiser": {
+    "id": 15743479,
+    "title": "Joana",
+    "artist": "Roland Kaiser",
+    "album": "Hit Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2da59b847aed2bf5b3eff046b78b717/500x500-000000-80-0-0.jpg",
+    "rank": 417074,
+    "matchedTitle": "Joana"
+  },
+  "schlager|dichzulieben-rolandkaiser": {
+    "id": 64949074,
+    "title": "Dich zu lieben",
+    "artist": "Roland Kaiser",
+    "album": "Melodien für Millionen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb49d61c939b7ba47a0fa900bc754f1/500x500-000000-80-0-0.jpg",
+    "rank": 415855,
+    "matchedTitle": "Dich zu lieben"
+  },
+  "schlager|manchmalmchteichschonmitdir-rolandkaiser": {
+    "id": 1131784,
+    "title": "Manchmal möchte ich schon mit dir",
+    "artist": "Roland Kaiser",
+    "album": "Gefühle sind frei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/444dea3f0d1749402c25f7251f3c656f/500x500-000000-80-0-0.jpg",
+    "rank": 237962,
+    "matchedTitle": "Manchmal möchte ich schon mit dir"
+  },
+  "schlager|schachmatt-rolandkaiser": {
+    "id": 1723527557,
+    "title": "Schachmatt",
+    "artist": "Roland Kaiser",
+    "album": "Meine Playlist - Alles was Du willst",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b816b67a32304ff1bbc31eac10d88467/500x500-000000-80-0-0.jpg",
+    "rank": 336520,
+    "matchedTitle": "Schachmatt"
+  },
+  "schlager|siebenfsserwein-rolandkaiser": {
+    "id": 67040987,
+    "title": "Sieben Fässer Wein",
+    "artist": "Roland Kaiser",
+    "album": "Lebenslänglich",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3aecd950ca643a55d15b2af9455e596/500x500-000000-80-0-0.jpg",
+    "rank": 327049,
+    "matchedTitle": "Sieben Fässer Wein"
+  },
+  "schlager|extreme-rolandkaiser": {
+    "id": 1051878,
+    "title": "Extreme",
+    "artist": "Roland Kaiser",
+    "album": "Grenzenlos 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63057a68ca0e2889a3a75f5ee0ef0a21/500x500-000000-80-0-0.jpg",
+    "rank": 453579,
+    "matchedTitle": "Extreme"
+  },
+  "schlager|atemlosdurchdienacht-helenefischer": {
+    "id": 72761680,
+    "title": "Atemlos durch die Nacht",
+    "artist": "Helene Fischer",
+    "album": "Atemlos durch die Nacht (The Radio Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92e52008dfe6c47c7b300393041ae4ce/500x500-000000-80-0-0.jpg",
+    "rank": 590585,
+    "matchedTitle": "Atemlos durch die Nacht"
+  },
+  "schlager|herzbeben-helenefischer": {
+    "id": 376483341,
+    "title": "Herzbeben",
+    "artist": "Helene Fischer",
+    "album": "Herzbeben (The Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/646a5126971d830790f861be114e3354/500x500-000000-80-0-0.jpg",
+    "rank": 532024,
+    "matchedTitle": "Herzbeben"
+  },
+  "schlager|phnomen-helenefischer": {
+    "id": 14066100,
+    "title": "Phänomen",
+    "artist": "Helene Fischer",
+    "album": "Phänomen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/97abacd7a23723c09b687f9644477e5a/500x500-000000-80-0-0.jpg",
+    "rank": 238015,
+    "matchedTitle": "Phänomen"
+  },
+  "schlager|fehlerfrei-helenefischer": {
+    "id": 70697233,
+    "title": "Fehlerfrei",
+    "artist": "Helene Fischer",
+    "album": "Farbenspiel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8750d6f2960fdc90f47e4c7db718403f/500x500-000000-80-0-0.jpg",
+    "rank": 385269,
+    "matchedTitle": "Fehlerfrei"
+  },
+  "schlager|vonhierbisunendlich-helenefischer": {
+    "id": 584246452,
+    "title": "Von hier bis unendlich",
+    "artist": "Helene Fischer",
+    "album": "Best Of (Bonus Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec5a88c806bc554f96dea3d5b4d463d2/500x500-000000-80-0-0.jpg",
+    "rank": 299414,
+    "matchedTitle": "Von hier bis unendlich"
+  },
+  "schlager|duhastmichtausendmalbelogen-andreaberg": {
+    "id": 1008665,
+    "title": "Du hast mich tausendmal belogen",
+    "artist": "Andrea Berg",
+    "album": "Wo liegt das Paradies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a77ab06de06916fca3523ab5a033b487/500x500-000000-80-0-0.jpg",
+    "rank": 441600,
+    "matchedTitle": "Du hast mich tausendmal belogen"
+  },
+  "schlager|kilimandscharo-andreaberg": {
+    "id": 2557049,
+    "title": "Kilimandscharo",
+    "artist": "Andrea Berg",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5666fcb4f23e3f854bc3a46affd56c79/500x500-000000-80-0-0.jpg",
+    "rank": 255157,
+    "matchedTitle": "Kilimandscharo"
+  },
+  "schlager|diegefhlehabenschweigepflicht-andreaberg": {
+    "id": 3828536231,
+    "title": "Die Gefühle haben Schweigepflicht",
+    "artist": "Andrea Berg",
+    "album": "Gefühle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f2f65b3ca59f0008d6f615005b97a28/500x500-000000-80-0-0.jpg",
+    "rank": 350902,
+    "matchedTitle": "Die Gefühle haben Schweigepflicht"
+  },
+  "schlager|diesenachtistjedesndewert-andreaberg": {
+    "id": 122495206,
+    "title": "Diese Nacht ist jede Sünde wert",
+    "artist": "Andrea Berg",
+    "album": "Seelenbeben",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d647c64773b1c9ed6699532ffc63f9d8/500x500-000000-80-0-0.jpg",
+    "rank": 211577,
+    "matchedTitle": "Diese Nacht ist jede Sünde wert"
+  },
+  "schlager|ichsterbenichtnochmal-andreaberg": {
+    "id": 2557055,
+    "title": "Ich sterbe nicht noch mal",
+    "artist": "Andrea Berg",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5666fcb4f23e3f854bc3a46affd56c79/500x500-000000-80-0-0.jpg",
+    "rank": 196539,
+    "matchedTitle": "Ich sterbe nicht noch mal"
+  },
+  "schlager|lassmichindeinleben-andreaberg": null,
+  "schlager|abenteuerland-pur": {
+    "id": 99127316,
+    "title": "Abenteuerland",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 511197,
+    "matchedTitle": "Abenteuerland"
+  },
+  "schlager|funkelperlenaugen-pur": {
+    "id": 3302336,
+    "title": "Funkelperlenaugen",
+    "artist": "Pur",
+    "album": "Wie im Film",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42ddc4b83f8016c38e21da70b317aa55/500x500-000000-80-0-0.jpg",
+    "rank": 277531,
+    "matchedTitle": "Funkelperlenaugen (Remastered 2002)"
+  },
+  "ndw|rettemich-nena": {
+    "id": 3786206092,
+    "title": "Rette mich",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 339736,
+    "matchedTitle": "Rette mich"
+  },
+  "ndw|derkommissar-falco": {
+    "id": 142334565,
+    "title": "Der Kommissar",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 637817,
+    "matchedTitle": "Der Kommissar"
+  },
+  "ndw|jeanny-falco": {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "matchedTitle": "Jeanny"
+  },
+  "ndw|jungermer-falco": null,
+  "ndw|mnner-herbertgrnemeyer": {
+    "id": 3159913,
+    "title": "Männer",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 576646,
+    "matchedTitle": "Männer"
+  },
+  "ndw|flugzeugeimbauch-herbertgrnemeyer": {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "matchedTitle": "Flugzeuge im Bauch"
+  },
+  "ndw|sonderzugnachpankow-udolindenberg": null,
+  "ndw|verdamplangher-bap": {
+    "id": 3390998,
+    "title": "Verdamp lang her",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 448775,
+    "matchedTitle": "Verdamp lang her"
+  },
+  "ndw|bersiebenbrckenmusstdugehn-petermaffay": {
+    "id": 972035,
+    "title": "Über sieben Brücken musst du geh'n",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 367828,
+    "matchedTitle": "Über sieben Brücken musst du geh'n"
+  },
+  "deutschpop|flugzeugeimbauch-herbertgrnemeyer": {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "matchedTitle": "Flugzeuge im Bauch"
+  },
+  "deutschpop|derweg-herbertgrnemeyer": {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "matchedTitle": "Der Weg"
+  },
+  "deutschpop|haltmich-herbertgrnemeyer": {
+    "id": 3159918,
+    "title": "Halt mich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 450941,
+    "matchedTitle": "Halt mich"
+  },
+  "deutschpop|mensch-herbertgrnemeyer": {
+    "id": 3159895,
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 515225,
+    "matchedTitle": "Mensch"
+  },
+  "deutschpop|cello-udolindenberg": {
+    "id": 699007,
+    "title": "Cello",
+    "artist": "Udo Lindenberg",
+    "album": "Das Beste...mit und ohne Hut...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34e1f218ca7d6e9f7c882501a4a45d91/500x500-000000-80-0-0.jpg",
+    "rank": 210653,
+    "matchedTitle": "Cello"
+  },
+  "deutschpop|hintermhorizontgehtsweiter-udolindenberg": {
+    "id": 620272332,
+    "title": "Hinterm Horizont geht's weiter",
+    "artist": "Udo Lindenberg",
+    "album": "Belcanto (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79741d8f01d59f0b56852986fbafebfb/500x500-000000-80-0-0.jpg",
+    "rank": 266826,
+    "matchedTitle": "Hinterm Horizont geht's weiter"
+  },
+  "deutschpop|starkwiezwei-udolindenberg": {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "matchedTitle": "Stark wie zwei"
+  },
+  "deutschpop|99luftballons-nena": {
+    "id": 3786206112,
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 759618,
+    "matchedTitle": "99 Luftballons"
+  },
+  "deutschpop|nurgetrumt-nena": {
+    "id": 3786035262,
+    "title": "Nur geträumt",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 574018,
+    "matchedTitle": "Nur geträumt"
+  },
+  "deutschpop|irgendwieirgendwoirgendwann-nena": {
+    "id": 3806147312,
+    "title": "Irgendwie, irgendwo, irgendwann",
+    "artist": "Nena",
+    "album": "Einmal ist keinmal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/675f18e893ed4471b301bddca3b1f35c/500x500-000000-80-0-0.jpg",
+    "rank": 618251,
+    "matchedTitle": "Irgendwie, irgendwo, irgendwann"
+  },
+  "deutschpop|leuchtturm-nena": {
+    "id": 3786035362,
+    "title": "Leuchtturm",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 523647,
+    "matchedTitle": "Leuchtturm"
+  },
+  "deutschpop|wundergeschehen-nena": null,
+  "deutschpop|liebeist-nena": null,
+  "deutschpop|willstdumitmirgehn-nena": null,
+  "deutschpop|anyplaceanywhereanytime-nena": {
+    "id": 3750646842,
+    "title": "Anyplace, Anywhere, Anytime",
+    "artist": "Nena",
+    "album": "It's All in the Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1a2b26169898b9a6e6f60d72044ca02/500x500-000000-80-0-0.jpg",
+    "rank": 329629,
+    "matchedTitle": "Anyplace, Anywhere, Anytime (Special 12\" Dance Mix)"
+  },
+  "deutschpop|rockmeamadeus-falco": {
+    "id": 542016,
+    "title": "Rock Me Amadeus",
+    "artist": "Falco",
+    "album": "The Definitive 80's (eighties)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f968d862e01e51594337e8e64e939e1b/500x500-000000-80-0-0.jpg",
+    "rank": 572835,
+    "matchedTitle": "Rock Me Amadeus"
+  },
+  "deutschpop|derkommissar-falco": {
+    "id": 142334565,
+    "title": "Der Kommissar",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 637817,
+    "matchedTitle": "Der Kommissar"
+  },
+  "deutschpop|jeanny-falco": {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "matchedTitle": "Jeanny"
+  },
+  "deutschpop|viennacalling-falco": {
+    "id": 139898633,
+    "title": "Vienna Calling",
+    "artist": "Falco",
+    "album": "Falco 3",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/50ad9fdcf65e42ea19c916a474f20a18/500x500-000000-80-0-0.jpg",
+    "rank": 493808,
+    "matchedTitle": "Vienna Calling"
+  },
+  "deutschpop|cominghome-falco": {
+    "id": 6469180,
+    "title": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 365916,
+    "matchedTitle": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)"
+  },
+  "deutschpop|outofthedark-falco": {
+    "id": 13569299,
+    "title": "Out Of The Dark",
+    "artist": "Falco",
+    "album": "Essential",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce857515b6285c7d08d4d264a52fc5e/500x500-000000-80-0-0.jpg",
+    "rank": 563126,
+    "matchedTitle": "Out Of The Dark"
+  },
+  "deutschpop|abenteuerland-pur": {
+    "id": 99127316,
+    "title": "Abenteuerland",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 511197,
+    "matchedTitle": "Abenteuerland"
+  },
+  "deutschpop|lena-pur": {
+    "id": 99127332,
+    "title": "Lena",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 427862,
+    "matchedTitle": "Lena"
+  },
+  "deutschpop|funkelperlenaugen-pur": {
+    "id": 3302336,
+    "title": "Funkelperlenaugen",
+    "artist": "Pur",
+    "album": "Wie im Film",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42ddc4b83f8016c38e21da70b317aa55/500x500-000000-80-0-0.jpg",
+    "rank": 277531,
+    "matchedTitle": "Funkelperlenaugen (Remastered 2002)"
+  },
+  "deutschpop|prinzessin-pur": {
+    "id": 4226610,
+    "title": "Prinzessin",
+    "artist": "Pur",
+    "album": "Unendlich Mehr",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a09ed0b4b2eede04bc3f869a61c5610a/500x500-000000-80-0-0.jpg",
+    "rank": 212386,
+    "matchedTitle": "Prinzessin (Remastered 2002)"
+  },
+  "deutschpop|wennsiediesentangohrt-pur": {
+    "id": 3302499,
+    "title": "Wenn Sie diesen Tango hört",
+    "artist": "Pur",
+    "album": "Live",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c116b1875fa1b7e77924e3d5cb016056/500x500-000000-80-0-0.jpg",
+    "rank": 272225,
+    "matchedTitle": "Wenn Sie diesen Tango hört"
+  },
+  "deutschpop|hrgutzu-pur": {
+    "id": 99127338,
+    "title": "Hör gut zu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 404330,
+    "matchedTitle": "Hör gut zu"
+  },
+  "deutschpop|ichliebdich-pur": {
+    "id": 99127320,
+    "title": "Ich lieb' Dich",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 350431,
+    "matchedTitle": "Ich lieb' Dich"
+  },
+  "deutschpop|dieda-diefantastischenvier": {
+    "id": 4300806,
+    "title": "Die Da!?!",
+    "artist": "Die Fantastischen Vier",
+    "album": "Vier gewinnt - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ca37d00362c60393f18c5dfb6bb37a3/500x500-000000-80-0-0.jpg",
+    "rank": 484710,
+    "matchedTitle": "Die Da!?!"
+  },
+  "deutschpop|sieistweg-diefantastischenvier": {
+    "id": 4300847,
+    "title": "Sie ist weg",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 466921,
+    "matchedTitle": "Sie ist weg"
+  },
+  "deutschpop|mfg-diefantastischenvier": {
+    "id": 2814638752,
+    "title": "MfG - Mit freundlichen Grüßen (2022)",
+    "artist": "Die Fantastischen Vier",
+    "album": "The Liechtenstein Tapes (Best Of Re-Recordings)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95f25021a9e3ce25c1da8d5d9a6a1396/500x500-000000-80-0-0.jpg",
+    "rank": 311122,
+    "matchedTitle": "MfG - Mit freundlichen Grüßen (2022)"
+  },
+  "deutschpop|tagammeer-diefantastischenvier": {
+    "id": 4300827,
+    "title": "Tag am Meer",
+    "artist": "Die Fantastischen Vier",
+    "album": "Die 4. Dimension - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb81b5a703ac0d873fcea39ae1b3ea3b/500x500-000000-80-0-0.jpg",
+    "rank": 423042,
+    "matchedTitle": "Tag am Meer"
+  },
+  "deutschpop|troy-diefantastischenvier": {
+    "id": 4300901,
+    "title": "Troy",
+    "artist": "Die Fantastischen Vier",
+    "album": "Viel - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/317a747faa270854734aa0816bc95efa/500x500-000000-80-0-0.jpg",
+    "rank": 459527,
+    "matchedTitle": "Troy"
+  },
+  "deutschpop|junge-dierzte": {
+    "id": 1006111382,
+    "title": "Junge",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 692737,
+    "matchedTitle": "Junge"
+  },
+  "deutschpop|lasseredn-dierzte": {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "matchedTitle": "Lasse redn"
+  },
+  "deutschpop|tagewiediese-dietotenhosen": {
+    "id": 142393383,
+    "title": "Tage wie diese",
+    "artist": "Die Toten Hosen",
+    "album": "Tage wie diese",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/991f71e16ea750880a1400ba118c0886/500x500-000000-80-0-0.jpg",
+    "rank": 602542,
+    "matchedTitle": "Tage wie diese"
+  },
+  "deutschrock|mnner-herbertgrnemeyer": {
+    "id": 3159913,
+    "title": "Männer",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 576646,
+    "matchedTitle": "Männer"
+  },
+  "deutschrock|bochum-herbertgrnemeyer": {
+    "id": 3159923,
+    "title": "Bochum",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 483580,
+    "matchedTitle": "Bochum"
+  },
+  "deutschrock|flugzeugeimbauch-herbertgrnemeyer": {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "matchedTitle": "Flugzeuge im Bauch"
+  },
+  "deutschrock|kinderandiemacht-herbertgrnemeyer": {
+    "id": 3159914,
+    "title": "Kinder an die Macht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 417822,
+    "matchedTitle": "Kinder an die Macht"
+  },
+  "deutschrock|mensch-herbertgrnemeyer": {
+    "id": 3159895,
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 515225,
+    "matchedTitle": "Mensch"
+  },
+  "deutschrock|derweg-herbertgrnemeyer": {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "matchedTitle": "Der Weg"
+  },
+  "deutschrock|sexy-westernhagen": {
+    "id": 691663,
+    "title": "Sexy",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 444117,
+    "matchedTitle": "Sexy (2000 Remaster)"
+  },
+  "deutschrock|willenlos-westernhagen": {
+    "id": 691677,
+    "title": "Willenlos",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 445020,
+    "matchedTitle": "Willenlos (2000 Remaster)"
+  },
+  "deutschrock|mit18-westernhagen": {
+    "id": 691667,
+    "title": "Mit 18",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 341005,
+    "matchedTitle": "Mit 18 (2000 Remaster)"
+  },
+  "deutschrock|wiederhier-westernhagen": {
+    "id": 691707,
+    "title": "Wieder hier",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 379590,
+    "matchedTitle": "Wieder hier (Remastered)"
+  },
+  "deutschrock|weilichdichliebe-westernhagen": {
+    "id": 691722,
+    "title": "Weil ich dich liebe",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 433417,
+    "matchedTitle": "Weil ich dich liebe (2000 Remaster)"
+  },
+  "deutschrock|lassunsleben-westernhagen": {
+    "id": 691672,
+    "title": "Lass uns leben",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 388162,
+    "matchedTitle": "Lass uns leben (2000 Remaster)"
+  },
+  "deutschrock|allesklaraufderandreadoria-udolindenberg": {
+    "id": 1365730032,
+    "title": "Alles klar auf der Andrea Doria",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 212184,
+    "matchedTitle": "Alles klar auf der Andrea Doria"
+  },
+  "deutschrock|mdchenausostberlin-udolindenberg": {
+    "id": 1365730052,
+    "title": "Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein)",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 211982,
+    "matchedTitle": "Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein)"
+  },
+  "deutschrock|wozusindkriegeda-udolindenberg": {
+    "id": 662088,
+    "title": "Wozu sind Kriege da?",
+    "artist": "Udo Lindenberg",
+    "album": "Alles Klar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb890e303ddb7998749ff30157b86911/500x500-000000-80-0-0.jpg",
+    "rank": 333440,
+    "matchedTitle": "Wozu sind Kriege da? (Remastered)"
+  },
+  "deutschrock|starkwiezwei-udolindenberg": {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "matchedTitle": "Stark wie zwei"
+  },
+  "deutschrock|ichmachmeinding-udolindenberg": null,
+  "deutschrock|horizont-udolindenberg": {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "matchedTitle": "Horizont"
+  },
+  "deutschrock|sobistdu-petermaffay": {
+    "id": 1049001,
+    "title": "So bist du",
+    "artist": "Peter Maffay",
+    "album": "Steppenwolf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4725197f49cb8cefb098e493aaf06a29/500x500-000000-80-0-0.jpg",
+    "rank": 440484,
+    "matchedTitle": "So bist du"
+  },
+  "deutschrock|sonneindernacht-petermaffay": {
+    "id": 567205,
+    "title": "Sonne in der Nacht Digitally Remastered",
+    "artist": "Peter Maffay",
+    "album": "Sonne in der Nacht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8215954ac1a37511f4a43790d9b6aafe/500x500-000000-80-0-0.jpg",
+    "rank": 398805,
+    "matchedTitle": "Sonne in der Nacht Digitally Remastered"
+  },
+  "deutschrock|ichwolltenieerwachsensein-petermaffay": null,
+  "deutschrock|junge-dierzte": {
+    "id": 1006111382,
+    "title": "Junge",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 692737,
+    "matchedTitle": "Junge"
+  },
+  "deutschrock|zuspt-dierzte": {
+    "id": 1095340722,
+    "title": "Zu spät",
+    "artist": "Die Ärzte",
+    "album": "Devil (Debil Re-Release)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/193d9699d9d8b4b3ae458ebac836adbc/500x500-000000-80-0-0.jpg",
+    "rank": 563309,
+    "matchedTitle": "Zu spät"
+  },
+  "deutschrock|lasseredn-dierzte": {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "matchedTitle": "Lasse redn"
+  },
+  "deutschrock|unrockbar-dierzte": {
+    "id": 3619019242,
+    "title": "Unrockbar",
+    "artist": "Die Ärzte",
+    "album": "Geräusch (Bonus Track Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7ce0c862bc009fe76c55cbb9a70b6a/500x500-000000-80-0-0.jpg",
+    "rank": 395356,
+    "matchedTitle": "Unrockbar"
+  },
+  "deutschrock|hurra-dierzte": {
+    "id": 1006163612,
+    "title": "Hurra",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 362773,
+    "matchedTitle": "Hurra"
+  },
+  "deutschrock|deineschuld-dierzte": {
+    "id": 1006163782,
+    "title": "Deine Schuld",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 575722,
+    "matchedTitle": "Deine Schuld"
+  },
+  "deutschrock|rebell-dierzte": {
+    "id": 1006092742,
+    "title": "Rebell",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 425726,
+    "matchedTitle": "Rebell"
+  },
+  "deutschrock|tagewiediese-dietotenhosen": {
+    "id": 142393383,
+    "title": "Tage wie diese",
+    "artist": "Die Toten Hosen",
+    "album": "Tage wie diese",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/991f71e16ea750880a1400ba118c0886/500x500-000000-80-0-0.jpg",
+    "rank": 602542,
+    "matchedTitle": "Tage wie diese"
+  },
+  "deutschrock|allesausliebe-dietotenhosen": {
+    "id": 747742,
+    "title": "Alles aus Liebe",
+    "artist": "Die Toten Hosen",
+    "album": "Reich & Sexy (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
+    "rank": 548950,
+    "matchedTitle": "Alles aus Liebe"
+  },
+  "deutschrock|wnschdirwas-dietotenhosen": {
+    "id": 747766,
+    "title": "Wünsch dir was",
+    "artist": "Die Toten Hosen",
+    "album": "Reich & Sexy (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
+    "rank": 443044,
+    "matchedTitle": "Wünsch dir was"
+  },
+  "deutschrock|paradies-dietotenhosen": {
+    "id": 142608108,
+    "title": "Paradies",
+    "artist": "Die Toten Hosen",
+    "album": "Opium für's Volk (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd3174606d6ec3c7aae0d9d4076a51ff/500x500-000000-80-0-0.jpg",
+    "rank": 374472,
+    "matchedTitle": "Paradies"
+  },
+  "deutschrock|altesfieber-dietotenhosen": {
+    "id": 1749459077,
+    "title": "Altes Fieber",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 511045,
+    "matchedTitle": "Altes Fieber"
+  },
+  "deutschrock|pushedagain-dietotenhosen": {
+    "id": 1749459157,
+    "title": "Pushed Again",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 347666,
+    "matchedTitle": "Pushed Again"
+  },
+  "deutschrock|verdamplangher-bap": {
+    "id": 3390998,
+    "title": "Verdamp lang her",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 448775,
+    "matchedTitle": "Verdamp lang her"
+  },
+  "deutschrock|dokannszaubere-bap": {
+    "id": 3391018,
+    "title": "Do Kanns Zaubere",
+    "artist": "BAP",
+    "album": "Vun Drinne Noh Drusse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9683d9445f927e9669c9c97edcd9b2c/500x500-000000-80-0-0.jpg",
+    "rank": 217377,
+    "matchedTitle": "Do Kanns Zaubere"
+  },
+  "deutschrock|alexandranitnurdo-bap": {
+    "id": 3391007,
+    "title": "Alexandra, nit nur do",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 251055,
+    "matchedTitle": "Alexandra, nit nur do"
+  },
+  "deutschrock|jraaduss-bap": {
+    "id": 3389930,
+    "title": "Jraaduss",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 289907,
+    "matchedTitle": "Jraaduss"
+  },
+  "deutschrock|feuerfrei-rammstein": {
+    "id": 14381640,
+    "title": "Feuer frei!",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 739981,
+    "matchedTitle": "Feuer frei!"
+  },
+  "deutschrock|mutter-rammstein": {
+    "id": 14381641,
+    "title": "Mutter",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 659808,
+    "matchedTitle": "Mutter"
+  },
+  "deutschrock|amerika-rammstein": {
+    "id": 630594512,
+    "title": "Amerika",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 771404,
+    "matchedTitle": "Amerika"
+  },
+  "deutschrock|links234-rammstein": {
+    "id": 14381637,
+    "title": "Links 2 3 4",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 670361,
+    "matchedTitle": "Links 2 3 4"
+  },
+  "deutschrock|ohnedich-rammstein": {
+    "id": 630594552,
+    "title": "Ohne dich",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 651081,
+    "matchedTitle": "Ohne dich"
+  },
+  "deutschrock|deutschland-rammstein": {
+    "id": 678687242,
+    "title": "Deutschland",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 834777,
+    "matchedTitle": "Deutschland"
+  },
+  "deutschrock|seemann-rammstein": {
+    "id": 1157017142,
+    "title": "Seemann",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 492843,
+    "matchedTitle": "Seemann"
+  },
+  "deutscher rap|dieda-diefantastischenvier": {
+    "id": 4300806,
+    "title": "Die Da!?!",
+    "artist": "Die Fantastischen Vier",
+    "album": "Vier gewinnt - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ca37d00362c60393f18c5dfb6bb37a3/500x500-000000-80-0-0.jpg",
+    "rank": 484710,
+    "matchedTitle": "Die Da!?!"
+  },
+  "deutscher rap|sieistweg-diefantastischenvier": {
+    "id": 4300847,
+    "title": "Sie ist weg",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 466921,
+    "matchedTitle": "Sie ist weg"
+  },
+  "deutscher rap|mfg-diefantastischenvier": {
+    "id": 2814638752,
+    "title": "MfG - Mit freundlichen Grüßen (2022)",
+    "artist": "Die Fantastischen Vier",
+    "album": "The Liechtenstein Tapes (Best Of Re-Recordings)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95f25021a9e3ce25c1da8d5d9a6a1396/500x500-000000-80-0-0.jpg",
+    "rank": 311122,
+    "matchedTitle": "MfG - Mit freundlichen Grüßen (2022)"
+  },
+  "deutscher rap|tagammeer-diefantastischenvier": {
+    "id": 4300827,
+    "title": "Tag am Meer",
+    "artist": "Die Fantastischen Vier",
+    "album": "Die 4. Dimension - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb81b5a703ac0d873fcea39ae1b3ea3b/500x500-000000-80-0-0.jpg",
+    "rank": 423042,
+    "matchedTitle": "Tag am Meer"
+  },
+  "deutscher rap|troy-diefantastischenvier": {
+    "id": 4300901,
+    "title": "Troy",
+    "artist": "Die Fantastischen Vier",
+    "album": "Viel - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/317a747faa270854734aa0816bc95efa/500x500-000000-80-0-0.jpg",
+    "rank": 459527,
+    "matchedTitle": "Troy"
+  },
+  "deutscher rap|wasgeht-diefantastischenvier": {
+    "id": 4300850,
+    "title": "Was geht",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 300238,
+    "matchedTitle": "Was geht"
+  },
+  "deutscher rap|populr-diefantastischenvier": {
+    "id": 4300846,
+    "title": "Populär",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 243264,
+    "matchedTitle": "Populär"
+  },
+  "deutscher rap|krieger-diefantastischenvier": {
+    "id": 4300865,
+    "title": "Krieger",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 267472,
+    "matchedTitle": "Krieger"
+  },
+  "deutscher rap|zusammen-diefantastischenvier": {
+    "id": 1769351447,
+    "title": "Zusammen feat. Clueso (feat. Clueso)",
+    "artist": "Die Fantastischen Vier",
+    "album": "Sommerhits 2022",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad0a78e42077a189e7847cd5b798585c/500x500-000000-80-0-0.jpg",
+    "rank": 487245,
+    "matchedTitle": "Zusammen feat. Clueso (feat. Clueso)"
+  },
+  "partyhits|griechischerwein-udojrgens": {
+    "id": 584325,
+    "title": "Griechischer Wein",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 590951,
+    "matchedTitle": "Griechischer Wein"
+  },
+  "partyhits|aberbittemitsahne-udojrgens": {
+    "id": 602247,
+    "title": "Aber bitte mit Sahne",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 432706,
+    "matchedTitle": "Aber bitte mit Sahne"
+  },
+  "partyhits|ichwarnochniemalsinnewyork-udojrgens": {
+    "id": 602261,
+    "title": "Ich war noch niemals in New York",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 515884,
+    "matchedTitle": "Ich war noch niemals in New York"
+  },
+  "partyhits|santamaria-rolandkaiser": {
+    "id": 66506378,
+    "title": "Santa Maria",
+    "artist": "Roland Kaiser",
+    "album": "Santa Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7517f567bc7f492172860b47cd37e7f/500x500-000000-80-0-0.jpg",
+    "rank": 408431,
+    "matchedTitle": "Santa Maria"
+  },
+  "partyhits|atemlosdurchdienacht-helenefischer": {
+    "id": 72761680,
+    "title": "Atemlos durch die Nacht",
+    "artist": "Helene Fischer",
+    "album": "Atemlos durch die Nacht (The Radio Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92e52008dfe6c47c7b300393041ae4ce/500x500-000000-80-0-0.jpg",
+    "rank": 590585,
+    "matchedTitle": "Atemlos durch die Nacht"
+  },
+  "partyhits|duhastmichtausendmalbelogen-andreaberg": {
+    "id": 1008665,
+    "title": "Du hast mich tausendmal belogen",
+    "artist": "Andrea Berg",
+    "album": "Wo liegt das Paradies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a77ab06de06916fca3523ab5a033b487/500x500-000000-80-0-0.jpg",
+    "rank": 441600,
+    "matchedTitle": "Du hast mich tausendmal belogen"
+  },
+  "partyhits|sexy-westernhagen": {
+    "id": 691663,
+    "title": "Sexy",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 444117,
+    "matchedTitle": "Sexy (2000 Remaster)"
+  },
+  "partyhits|tagewiediese-dietotenhosen": {
+    "id": 142393383,
+    "title": "Tage wie diese",
+    "artist": "Die Toten Hosen",
+    "album": "Tage wie diese",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/991f71e16ea750880a1400ba118c0886/500x500-000000-80-0-0.jpg",
+    "rank": 602542,
+    "matchedTitle": "Tage wie diese"
+  },
+  "partyhits|westerland-dierzte": {
+    "id": 1095340122,
+    "title": "Westerland",
+    "artist": "Die Ärzte",
+    "album": "Das Ist Nicht Die Ganze Wahrheit...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a43c4d893bfa5e62db38a91ac0f38542/500x500-000000-80-0-0.jpg",
+    "rank": 590659,
+    "matchedTitle": "Westerland"
+  },
+  "für kenner|landunter-herbertgrnemeyer": {
+    "id": 3159906,
+    "title": "Land unter",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 333707,
+    "matchedTitle": "Land unter"
+  },
+  "für kenner|chaos-herbertgrnemeyer": {
+    "id": 3159904,
+    "title": "Chaos",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 167703,
+    "matchedTitle": "Chaos"
+  },
+  "für kenner|bleibtallesanders-herbertgrnemeyer": {
+    "id": 566335322,
+    "title": "Bleibt alles anders",
+    "artist": "Herbert Grönemeyer",
+    "album": "Bleibt alles anders (Remastered 2016)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c735263d66081ef1deeac9fc73bb27ce/500x500-000000-80-0-0.jpg",
+    "rank": 293720,
+    "matchedTitle": "Bleibt alles anders (Remastered 2016)"
+  },
+  "für kenner|ichdrehmichumdich-herbertgrnemeyer": {
+    "id": 3946742881,
+    "title": "Ich dreh mich um dich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Grönemeyer - Alles bleibt anders (Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4266772e855148954af15a009dc99ee0/500x500-000000-80-0-0.jpg",
+    "rank": 194437,
+    "matchedTitle": "Ich dreh mich um dich"
+  },
+  "für kenner|sekundenglck-herbertgrnemeyer": {
+    "id": 581474442,
+    "title": "Sekundenglück",
+    "artist": "Herbert Grönemeyer",
+    "album": "TUMULT (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/40ab27e9c8bb528d0ebc170e94899ba6/500x500-000000-80-0-0.jpg",
+    "rank": 407843,
+    "matchedTitle": "Sekundenglück"
+  },
+  "für kenner|musiknurwennsielautist-herbertgrnemeyer": {
+    "id": 3159916,
+    "title": "Musik nur, wenn sie laut ist",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 463367,
+    "matchedTitle": "Musik nur, wenn sie laut ist"
+  },
+  "für kenner|currywurst-herbertgrnemeyer": {
+    "id": 3159927,
+    "title": "Currywurst",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 335652,
+    "matchedTitle": "Currywurst"
+  },
+  "für kenner|haltmich-herbertgrnemeyer": {
+    "id": 3159918,
+    "title": "Halt mich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 450941,
+    "matchedTitle": "Halt mich"
+  },
+  "für kenner|dicke-westernhagen": {
+    "id": 5612317,
+    "title": "Dicke",
+    "artist": "Westernhagen",
+    "album": "Mit Pfefferminz bin ich dein Prinz (2000 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df854a26469f53c5dd6cee7a58facc9f/500x500-000000-80-0-0.jpg",
+    "rank": 332771,
+    "matchedTitle": "Dicke (2000 Remaster)"
+  },
+  "für kenner|taximann-westernhagen": {
+    "id": 691179,
+    "title": "Taximann",
+    "artist": "Westernhagen",
+    "album": "Das erste Mal (2000 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c19e9fc8327a5dfd9957079e8232776/500x500-000000-80-0-0.jpg",
+    "rank": 307954,
+    "matchedTitle": "Taximann (2000 Remaster)"
+  },
+  "für kenner|pfefferminz-westernhagen": {
+    "id": 777116832,
+    "title": "Pfefferminzblues",
+    "artist": "Westernhagen",
+    "album": "Hottentottenmusik",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b991720db6e722c2aaebe88e28ef0d06/500x500-000000-80-0-0.jpg",
+    "rank": 84905,
+    "matchedTitle": "Pfefferminzblues"
+  },
+  "für kenner|jesus-westernhagen": {
+    "id": 5611210,
+    "title": "Jesus",
+    "artist": "Westernhagen",
+    "album": "Radio Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d54531365e0e2de1bb2d2aadb542534/500x500-000000-80-0-0.jpg",
+    "rank": 84041,
+    "matchedTitle": "Jesus"
+  },
+  "für kenner|ganzundgar-westernhagen": {
+    "id": 5478722,
+    "title": "Ganz und gar",
+    "artist": "Westernhagen",
+    "album": "Westernhagen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6294775a650f522a56c087d27b74b99d/500x500-000000-80-0-0.jpg",
+    "rank": 216012,
+    "matchedTitle": "Ganz und gar"
+  },
+  "für kenner|bodoballermann-udolindenberg": {
+    "id": 699062,
+    "title": "Bodo Ballermann",
+    "artist": "Udo Lindenberg",
+    "album": "Das Beste...mit und ohne Hut...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34e1f218ca7d6e9f7c882501a4a45d91/500x500-000000-80-0-0.jpg",
+    "rank": 165592,
+    "matchedTitle": "Bodo Ballermann"
+  },
+  "für kenner|reeperbahn-udolindenberg": {
+    "id": 620269832,
+    "title": "Reeperbahn",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 266405,
+    "matchedTitle": "Reeperbahn"
+  },
+  "für kenner|bunterepublikdeutschland-udolindenberg": {
+    "id": 620269862,
+    "title": "Bunte Republik Deutschland",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 96227,
+    "matchedTitle": "Bunte Republik Deutschland"
+  },
+  "für kenner|wenndudurchhngst-udolindenberg": {
+    "id": 801085,
+    "title": "Wenn du durchhängst",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 276575,
+    "matchedTitle": "Wenn du durchhängst"
+  },
+  "für kenner|durchdieschwerenzeiten-udolindenberg": {
+    "id": 122802386,
+    "title": "Durch die schweren Zeiten",
+    "artist": "Udo Lindenberg",
+    "album": "Stärker als die Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a82fc6c8a088a05954217554d99cf97e/500x500-000000-80-0-0.jpg",
+    "rank": 400907,
+    "matchedTitle": "Durch die schweren Zeiten"
+  },
+  "für kenner|horizont-udolindenberg": {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "matchedTitle": "Horizont"
+  },
+  "für kenner|fragezeichen-nena": {
+    "id": 1574643,
+    "title": "Fragezeichen",
+    "artist": "Nena",
+    "album": "Colour Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7d54b2768ed8abb8a26527963b304c38/500x500-000000-80-0-0.jpg",
+    "rank": 21769,
+    "matchedTitle": "Fragezeichen"
+  },
+  "für kenner|rettemich-nena": {
+    "id": 3786206092,
+    "title": "Rette mich",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 339736,
+    "matchedTitle": "Rette mich"
+  },
+  "für kenner|hausderdreisonnen-nena": {
+    "id": 3750646422,
+    "title": "Haus der drei Sonnen",
+    "artist": "Nena",
+    "album": "Feuer und Flamme",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68ffebff60e5ebaac8495055d967d295/500x500-000000-80-0-0.jpg",
+    "rank": 343019,
+    "matchedTitle": "Haus der drei Sonnen"
+  },
+  "für kenner|wundergeschehen-nena": null,
+  "für kenner|jungermer-falco": null,
+  "für kenner|emotional-falco": {
+    "id": 6469176,
+    "title": "Emotional",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 237283,
+    "matchedTitle": "Emotional"
+  },
+  "für kenner|titanic-falco": {
+    "id": 145428974,
+    "title": "Titanic",
+    "artist": "Falco",
+    "album": "Nachtflug",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64c60d0321a4aeb15b22bde90513bdb5/500x500-000000-80-0-0.jpg",
+    "rank": 255628,
+    "matchedTitle": "Titanic"
+  },
+  "für kenner|thesoundofmusik-falco": {
+    "id": 1526401372,
+    "title": "The Sound of Musik",
+    "artist": "Falco",
+    "album": "Emotional (Deluxe Version) (2021 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ae37f6275807de60b3c2d02a632e0e1/500x500-000000-80-0-0.jpg",
+    "rank": 282430,
+    "matchedTitle": "The Sound of Musik (Single Edit) (2021 Remaster)"
+  },
+  "für kenner|wienerblut-falco": {
+    "id": 661823,
+    "title": "Wiener Blut",
+    "artist": "Falco",
+    "album": "Wiener Blut",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73b5e7da780e2e1f6d14832cdc541020/500x500-000000-80-0-0.jpg",
+    "rank": 274486,
+    "matchedTitle": "Wiener Blut"
+  },
+  "für kenner|nachtflug-falco": {
+    "id": 145429010,
+    "title": "Nachtflug",
+    "artist": "Falco",
+    "album": "Nachtflug",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64c60d0321a4aeb15b22bde90513bdb5/500x500-000000-80-0-0.jpg",
+    "rank": 184927,
+    "matchedTitle": "Nachtflug"
+  },
+  "für kenner|eiszeit-petermaffay": {
+    "id": 972029,
+    "title": "Eiszeit",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 277762,
+    "matchedTitle": "Eiszeit"
+  },
+  "für kenner|josie-petermaffay": {
+    "id": 1047281,
+    "title": "Josie",
+    "artist": "Peter Maffay",
+    "album": "Meine Freiheit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a21d0c1999517cebfec7dc9abc46bfa/500x500-000000-80-0-0.jpg",
+    "rank": 264820,
+    "matchedTitle": "Josie"
+  },
+  "für kenner|liebewirdverboten-petermaffay": {
+    "id": 972407,
+    "title": "Liebe wird verboten",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 76164,
+    "matchedTitle": "Liebe wird verboten"
+  },
+  "für kenner|sobistdu-petermaffay": {
+    "id": 1049001,
+    "title": "So bist du",
+    "artist": "Peter Maffay",
+    "album": "Steppenwolf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4725197f49cb8cefb098e493aaf06a29/500x500-000000-80-0-0.jpg",
+    "rank": 440484,
+    "matchedTitle": "So bist du"
+  },
+  "für kenner|radiobrennt-dierzte": {
+    "id": 1095340282,
+    "title": "Radio Brennt",
+    "artist": "Die Ärzte",
+    "album": "Ist Das Alles? - 13 Höhepunkte Mit Den Ärzten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52a0465de0e53fa231b3832d9437ee4e/500x500-000000-80-0-0.jpg",
+    "rank": 294975,
+    "matchedTitle": "Radio Brennt"
+  },
+  "für kenner|ichessblumen-dierzte": null,
+  "für kenner|12lovesong-dierzte": {
+    "id": 1006092712,
+    "title": "1/2 Lovesong",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 394631,
+    "matchedTitle": "1/2 Lovesong"
+  },
+  "für kenner|hurra-dierzte": {
+    "id": 1006163612,
+    "title": "Hurra",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 362773,
+    "matchedTitle": "Hurra"
+  },
+  "für kenner|rebell-dierzte": {
+    "id": 1006092742,
+    "title": "Rebell",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 425726,
+    "matchedTitle": "Rebell"
+  },
+  "für kenner|unrockbar-dierzte": {
+    "id": 3619019242,
+    "title": "Unrockbar",
+    "artist": "Die Ärzte",
+    "album": "Geräusch (Bonus Track Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7ce0c862bc009fe76c55cbb9a70b6a/500x500-000000-80-0-0.jpg",
+    "rank": 395356,
+    "matchedTitle": "Unrockbar"
+  },
+  "für kenner|deineschuld-dierzte": {
+    "id": 1006163782,
+    "title": "Deine Schuld",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 575722,
+    "matchedTitle": "Deine Schuld"
+  },
+  "für kenner|machdieaugenzu-dierzte": {
+    "id": 1006163562,
+    "title": "Mach die Augen zu",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 451706,
+    "matchedTitle": "Mach die Augen zu"
+  },
+  "für kenner|paradies-dietotenhosen": {
+    "id": 142608108,
+    "title": "Paradies",
+    "artist": "Die Toten Hosen",
+    "album": "Opium für's Volk (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd3174606d6ec3c7aae0d9d4076a51ff/500x500-000000-80-0-0.jpg",
+    "rank": 374472,
+    "matchedTitle": "Paradies"
+  },
+  "für kenner|altesfieber-dietotenhosen": {
+    "id": 1749459077,
+    "title": "Altes Fieber",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 511045,
+    "matchedTitle": "Altes Fieber"
+  },
+  "für kenner|pushedagain-dietotenhosen": {
+    "id": 1749459157,
+    "title": "Pushed Again",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 347666,
+    "matchedTitle": "Pushed Again"
+  },
+  "für kenner|unsterblich-dietotenhosen": {
+    "id": 679204,
+    "title": "Unsterblich",
+    "artist": "Die Toten Hosen",
+    "album": "Unsterblich (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/570b448a5a7755f3d61fe1098d075f5a/500x500-000000-80-0-0.jpg",
+    "rank": 326984,
+    "matchedTitle": "Unsterblich"
+  },
+  "für kenner|kaufmich-dietotenhosen": {
+    "id": 142608138,
+    "title": "Kauf mich!",
+    "artist": "Die Toten Hosen",
+    "album": "Kauf mich! (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e801244698e3507d625fad76bf1c4110/500x500-000000-80-0-0.jpg",
+    "rank": 252560,
+    "matchedTitle": "Kauf mich!"
+  },
+  "für kenner|eisgekhlterbommerlunder-dietotenhosen": {
+    "id": 1749459447,
+    "title": "Eisgekühlter Bommerlunder",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 335068,
+    "matchedTitle": "Eisgekühlter Bommerlunder"
+  },
+  "für kenner|opelgang-dietotenhosen": {
+    "id": 748418,
+    "title": "Opel-Gang",
+    "artist": "Die Toten Hosen",
+    "album": "Opel-Gang (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/20148e71ffe4f3fe3e459bbc186bfc3c/500x500-000000-80-0-0.jpg",
+    "rank": 234684,
+    "matchedTitle": "Opel-Gang"
+  },
+  "für kenner|launedernatur-dietotenhosen": {
+    "id": 357434601,
+    "title": "Laune der Natur",
+    "artist": "Die Toten Hosen",
+    "album": "Laune der Natur Spezialedition mit Learning English Lesson 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a3c572999387c7525ed0954dbebdee06/500x500-000000-80-0-0.jpg",
+    "rank": 332109,
+    "matchedTitle": "Laune der Natur"
+  },
+  "für kenner|waschsalon-bap": {
+    "id": 3389931,
+    "title": "Waschsalon",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 228021,
+    "matchedTitle": "Waschsalon"
+  },
+  "für kenner|jraaduss-bap": {
+    "id": 3389930,
+    "title": "Jraaduss",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 289907,
+    "matchedTitle": "Jraaduss"
+  },
+  "für kenner|alexandranitnurdo-bap": {
+    "id": 3391007,
+    "title": "Alexandra, nit nur do",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 251055,
+    "matchedTitle": "Alexandra, nit nur do"
+  },
+  "für kenner|seemann-rammstein": {
+    "id": 1157017142,
+    "title": "Seemann",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 492843,
+    "matchedTitle": "Seemann"
+  },
+  "für kenner|sehnsucht-rammstein": {
+    "id": 630595102,
+    "title": "Sehnsucht",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 591543,
+    "matchedTitle": "Sehnsucht"
+  },
+  "für kenner|aschezuasche-rammstein": {
+    "id": 1157017132,
+    "title": "Asche zu Asche",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 575021,
+    "matchedTitle": "Asche zu Asche"
+  },
+  "für kenner|stripped-rammstein": {
+    "id": 630594802,
+    "title": "Stripped",
+    "artist": "Rammstein",
+    "album": "Raritäten (1994 - 2012)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bcd70a356dd3ce035ac69d0d6493722/500x500-000000-80-0-0.jpg",
+    "rank": 503401,
+    "matchedTitle": "Stripped"
+  },
+  "für kenner|keinelust-rammstein": {
+    "id": 630594492,
+    "title": "Keine Lust",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 588700,
+    "matchedTitle": "Keine Lust"
+  },
+  "für kenner|rosenrot-rammstein": {
+    "id": 630594292,
+    "title": "Rosenrot",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 591651,
+    "matchedTitle": "Rosenrot"
+  },
+  "für kenner|manngegenmann-rammstein": {
+    "id": 630594282,
+    "title": "Mann gegen Mann",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 580202,
+    "matchedTitle": "Mann gegen Mann"
+  },
+  "für kenner|benzin-rammstein": {
+    "id": 630594272,
+    "title": "Benzin",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 567231,
+    "matchedTitle": "Benzin"
+  },
+  "für kenner|haifisch-rammstein": {
+    "id": 4585796,
+    "title": "Haifisch",
+    "artist": "Rammstein",
+    "album": "Liebe ist für alle da (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ce27e55842f8f5eb1fe1100814fad0f/500x500-000000-80-0-0.jpg",
+    "rank": 520560,
+    "matchedTitle": "Haifisch"
+  },
+  "für kenner|reisereise-rammstein": {
+    "id": 630594462,
+    "title": "Reise, Reise",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 622852,
+    "matchedTitle": "Reise, Reise"
+  },
+  "für kenner|adieu-rammstein": {
+    "id": 1728067587,
+    "title": "Adieu",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 668661,
+    "matchedTitle": "Adieu"
+  },
+  "für kenner|duriechstsogut-rammstein": {
+    "id": 1157017152,
+    "title": "Du riechst so gut",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 614123,
+    "matchedTitle": "Du riechst so gut"
+  },
+  "für kenner|indianer-pur": {
+    "id": 99127318,
+    "title": "Indianer",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 390555,
+    "matchedTitle": "Indianer"
+  },
+  "für kenner|kindersindtabu-pur": {
+    "id": 99127362,
+    "title": "Kinder sind tabu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 207712,
+    "matchedTitle": "Kinder sind tabu"
+  },
+  "für kenner|hrgutzu-pur": {
+    "id": 99127338,
+    "title": "Hör gut zu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 404330,
+    "matchedTitle": "Hör gut zu"
+  },
+  "für kenner|populr-diefantastischenvier": {
+    "id": 4300846,
+    "title": "Populär",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 243264,
+    "matchedTitle": "Populär"
+  },
+  "für kenner|krieger-diefantastischenvier": {
+    "id": 4300865,
+    "title": "Krieger",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 267472,
+    "matchedTitle": "Krieger"
+  },
+  "für kenner|lesmou-diefantastischenvier": {
+    "id": 13213889,
+    "title": "Le Smou",
+    "artist": "Die Fantastischen Vier",
+    "album": "4:99 - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c45ffe375ed26b0498a98e2dd74123e7/500x500-000000-80-0-0.jpg",
+    "rank": 188611,
+    "matchedTitle": "Le Smou"
+  },
+  "für kenner|gebtunsruhigdieschuld-diefantastischenvier": {
+    "id": 6082092,
+    "title": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)",
+    "artist": "Die Fantastischen Vier",
+    "album": "Für Dich Immer Noch Fanta Sie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669b26e705c1cd59392dad3cc3160048/500x500-000000-80-0-0.jpg",
+    "rank": 329996,
+    "matchedTitle": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)"
+  },
+  "für kenner|einfachsein-diefantastischenvier": {
+    "id": 551958,
+    "title": "Einfach Sein",
+    "artist": "Die Fantastischen Vier",
+    "album": "Einfach sein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc0d29dcd7123d6e21afbc2ede4e177c/500x500-000000-80-0-0.jpg",
+    "rank": 376825,
+    "matchedTitle": "Einfach Sein"
+  },
+  "für kenner|gehethinundvermehreteuch-udojrgens": {
+    "id": 1020157,
+    "title": "Gehet hin und vermehret Euch",
+    "artist": "Udo Jürgens",
+    "album": "Ihr von morgen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/590455bf25b82b8d39b9f4c757926f88/500x500-000000-80-0-0.jpg",
+    "rank": 49144,
+    "matchedTitle": "Gehet hin und vermehret Euch"
+  },
+  "für kenner|liebeohneleiden-udojrgens": {
+    "id": 136859460,
+    "title": "Liebe ohne Leiden",
+    "artist": "Udo Jürgens",
+    "album": "Merci, Udo!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a85babb9770238403ac0798df95269/500x500-000000-80-0-0.jpg",
+    "rank": 465917,
+    "matchedTitle": "Liebe ohne Leiden"
+  },
+  "für kenner|warumnurwarum-udojrgens": {
+    "id": 2999009511,
+    "title": "Warum nur, warum",
+    "artist": "Udo Jürgens",
+    "album": "udo 90",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc0897407971172d60d5e905a2dff11f/500x500-000000-80-0-0.jpg",
+    "rank": 119495,
+    "matchedTitle": "Warum nur, warum"
+  },
+  "für kenner|einehrenwerteshaus-udojrgens": {
+    "id": 4253146,
+    "title": "Ein ehrenwertes Haus",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 397052,
+    "matchedTitle": "Ein ehrenwertes Haus"
+  },
+  "für kenner|schachmatt-rolandkaiser": {
+    "id": 1723527557,
+    "title": "Schachmatt",
+    "artist": "Roland Kaiser",
+    "album": "Meine Playlist - Alles was Du willst",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b816b67a32304ff1bbc31eac10d88467/500x500-000000-80-0-0.jpg",
+    "rank": 336520,
+    "matchedTitle": "Schachmatt"
+  },
+  "für kenner|siebenfsserwein-rolandkaiser": {
+    "id": 67040987,
+    "title": "Sieben Fässer Wein",
+    "artist": "Roland Kaiser",
+    "album": "Lebenslänglich",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3aecd950ca643a55d15b2af9455e596/500x500-000000-80-0-0.jpg",
+    "rank": 327049,
+    "matchedTitle": "Sieben Fässer Wein"
+  },
+  "für kenner|liebmicheinletztesmal-rolandkaiser": {
+    "id": 2908978811,
+    "title": "Lieb mich ein letztes Mal",
+    "artist": "Roland Kaiser",
+    "album": "50 Jahre - 50 Hits: Die Toursetlist von Roland Kaiser",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/44f4da83bc1f665ff0fc8bc31864787b/500x500-000000-80-0-0.jpg",
+    "rank": 283245,
+    "matchedTitle": "Lieb mich ein letztes Mal"
+  },
+  "für kenner|vonhierbisunendlich-helenefischer": {
+    "id": 584246452,
+    "title": "Von hier bis unendlich",
+    "artist": "Helene Fischer",
+    "album": "Best Of (Bonus Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec5a88c806bc554f96dea3d5b4d463d2/500x500-000000-80-0-0.jpg",
+    "rank": 299414,
+    "matchedTitle": "Von hier bis unendlich"
+  },
+  "für kenner|phnomen-helenefischer": {
+    "id": 14066100,
+    "title": "Phänomen",
+    "artist": "Helene Fischer",
+    "album": "Phänomen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/97abacd7a23723c09b687f9644477e5a/500x500-000000-80-0-0.jpg",
+    "rank": 238015,
+    "matchedTitle": "Phänomen"
+  },
+  "für kenner|diegefhlehabenschweigepflicht-andreaberg": {
+    "id": 3828536231,
+    "title": "Die Gefühle haben Schweigepflicht",
+    "artist": "Andrea Berg",
+    "album": "Gefühle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f2f65b3ca59f0008d6f615005b97a28/500x500-000000-80-0-0.jpg",
+    "rank": 350902,
+    "matchedTitle": "Die Gefühle haben Schweigepflicht"
+  },
+  "für kenner|ichsterbenichtnochmal-andreaberg": {
+    "id": 2557055,
+    "title": "Ich sterbe nicht noch mal",
+    "artist": "Andrea Berg",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5666fcb4f23e3f854bc3a46affd56c79/500x500-000000-80-0-0.jpg",
+    "rank": 196539,
+    "matchedTitle": "Ich sterbe nicht noch mal"
+  },
+  "60s|mercichrie-udojrgens": {
+    "id": 13211055,
+    "title": "Merci Chérie",
+    "artist": "Udo Jürgens",
+    "album": "Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce130ed2f2d6f453a8a5f93776b93eac/500x500-000000-80-0-0.jpg",
+    "rank": 232639,
+    "matchedTitle": "Merci Chérie"
+  },
+  "60s|siebzehnjahrblondeshaar-udojrgens": {
+    "id": 4253142,
+    "title": "Siebzehn Jahr, blondes Haar",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 354736,
+    "matchedTitle": "Siebzehn Jahr, blondes Haar"
+  },
+  "60s|immerwiedergehtdiesonneauf-udojrgens": {
+    "id": 4253144,
+    "title": "Immer wieder geht die Sonne auf",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 344904,
+    "matchedTitle": "Immer wieder geht die Sonne auf"
+  },
+  "60s|warumnurwarum-udojrgens": {
+    "id": 2999009511,
+    "title": "Warum nur, warum",
+    "artist": "Udo Jürgens",
+    "album": "udo 90",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc0897407971172d60d5e905a2dff11f/500x500-000000-80-0-0.jpg",
+    "rank": 119495,
+    "matchedTitle": "Warum nur, warum"
+  },
+  "70s|griechischerwein-udojrgens": {
+    "id": 584325,
+    "title": "Griechischer Wein",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 590951,
+    "matchedTitle": "Griechischer Wein"
+  },
+  "70s|aberbittemitsahne-udojrgens": {
+    "id": 602247,
+    "title": "Aber bitte mit Sahne",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 432706,
+    "matchedTitle": "Aber bitte mit Sahne"
+  },
+  "70s|mit66jahren-udojrgens": {
+    "id": 4253149,
+    "title": "Mit 66 Jahren",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 382046,
+    "matchedTitle": "Mit 66 Jahren"
+  },
+  "70s|einehrenwerteshaus-udojrgens": {
+    "id": 4253146,
+    "title": "Ein ehrenwertes Haus",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 397052,
+    "matchedTitle": "Ein ehrenwertes Haus"
+  },
+  "70s|buenosdasargentina-udojrgens": null,
+  "70s|allesklaraufderandreadoria-udolindenberg": {
+    "id": 1365730032,
+    "title": "Alles klar auf der Andrea Doria",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 212184,
+    "matchedTitle": "Alles klar auf der Andrea Doria"
+  },
+  "70s|cello-udolindenberg": {
+    "id": 699007,
+    "title": "Cello",
+    "artist": "Udo Lindenberg",
+    "album": "Das Beste...mit und ohne Hut...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34e1f218ca7d6e9f7c882501a4a45d91/500x500-000000-80-0-0.jpg",
+    "rank": 210653,
+    "matchedTitle": "Cello"
+  },
+  "70s|mdchenausostberlin-udolindenberg": {
+    "id": 1365730052,
+    "title": "Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein)",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 211982,
+    "matchedTitle": "Mädchen aus Ost-Berlin (Wir wollen doch einfach nur zusammen sein)"
+  },
+  "70s|reeperbahn-udolindenberg": {
+    "id": 620269832,
+    "title": "Reeperbahn",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 266405,
+    "matchedTitle": "Reeperbahn"
+  },
+  "70s|bodoballermann-udolindenberg": {
+    "id": 699062,
+    "title": "Bodo Ballermann",
+    "artist": "Udo Lindenberg",
+    "album": "Das Beste...mit und ohne Hut...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34e1f218ca7d6e9f7c882501a4a45d91/500x500-000000-80-0-0.jpg",
+    "rank": 165592,
+    "matchedTitle": "Bodo Ballermann"
+  },
+  "70s|mit18-westernhagen": {
+    "id": 691667,
+    "title": "Mit 18",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 341005,
+    "matchedTitle": "Mit 18 (2000 Remaster)"
+  },
+  "70s|johnnywalker-westernhagen": {
+    "id": 5478692,
+    "title": "Johnny Walker",
+    "artist": "Westernhagen",
+    "album": "Mit Pfefferminz bin ich dein Prinz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df854a26469f53c5dd6cee7a58facc9f/500x500-000000-80-0-0.jpg",
+    "rank": 237305,
+    "matchedTitle": "Johnny Walker"
+  },
+  "70s|dicke-westernhagen": {
+    "id": 5612317,
+    "title": "Dicke",
+    "artist": "Westernhagen",
+    "album": "Mit Pfefferminz bin ich dein Prinz (2000 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df854a26469f53c5dd6cee7a58facc9f/500x500-000000-80-0-0.jpg",
+    "rank": 332771,
+    "matchedTitle": "Dicke (2000 Remaster)"
+  },
+  "70s|taximann-westernhagen": {
+    "id": 691179,
+    "title": "Taximann",
+    "artist": "Westernhagen",
+    "album": "Das erste Mal (2000 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c19e9fc8327a5dfd9957079e8232776/500x500-000000-80-0-0.jpg",
+    "rank": 307954,
+    "matchedTitle": "Taximann (2000 Remaster)"
+  },
+  "70s|pfefferminz-westernhagen": {
+    "id": 777116832,
+    "title": "Pfefferminzblues",
+    "artist": "Westernhagen",
+    "album": "Hottentottenmusik",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b991720db6e722c2aaebe88e28ef0d06/500x500-000000-80-0-0.jpg",
+    "rank": 84905,
+    "matchedTitle": "Pfefferminzblues"
+  },
+  "70s|du-petermaffay": {
+    "id": 1047103,
+    "title": "Du",
+    "artist": "Peter Maffay",
+    "album": "Für das Mädchen, das ich liebe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14260761bebac9d0ac3323ea0b090201/500x500-000000-80-0-0.jpg",
+    "rank": 381815,
+    "matchedTitle": "Du"
+  },
+  "70s|sobistdu-petermaffay": {
+    "id": 1049001,
+    "title": "So bist du",
+    "artist": "Peter Maffay",
+    "album": "Steppenwolf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4725197f49cb8cefb098e493aaf06a29/500x500-000000-80-0-0.jpg",
+    "rank": 440484,
+    "matchedTitle": "So bist du"
+  },
+  "70s|josie-petermaffay": {
+    "id": 1047281,
+    "title": "Josie",
+    "artist": "Peter Maffay",
+    "album": "Meine Freiheit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a21d0c1999517cebfec7dc9abc46bfa/500x500-000000-80-0-0.jpg",
+    "rank": 264820,
+    "matchedTitle": "Josie"
+  },
+  "80s|mnner-herbertgrnemeyer": {
+    "id": 3159913,
+    "title": "Männer",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 576646,
+    "matchedTitle": "Männer"
+  },
+  "80s|bochum-herbertgrnemeyer": {
+    "id": 3159923,
+    "title": "Bochum",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 483580,
+    "matchedTitle": "Bochum"
+  },
+  "80s|flugzeugeimbauch-herbertgrnemeyer": {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "matchedTitle": "Flugzeuge im Bauch"
+  },
+  "80s|alkohol-herbertgrnemeyer": {
+    "id": 3159924,
+    "title": "Alkohol",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 425830,
+    "matchedTitle": "Alkohol"
+  },
+  "80s|wassolldas-herbertgrnemeyer": {
+    "id": 3159912,
+    "title": "Was soll das",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 468419,
+    "matchedTitle": "Was soll das"
+  },
+  "80s|kinderandiemacht-herbertgrnemeyer": {
+    "id": 3159914,
+    "title": "Kinder an die Macht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 417822,
+    "matchedTitle": "Kinder an die Macht"
+  },
+  "80s|currywurst-herbertgrnemeyer": {
+    "id": 3159927,
+    "title": "Currywurst",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 335652,
+    "matchedTitle": "Currywurst"
+  },
+  "80s|musiknurwennsielautist-herbertgrnemeyer": {
+    "id": 3159916,
+    "title": "Musik nur, wenn sie laut ist",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 463367,
+    "matchedTitle": "Musik nur, wenn sie laut ist"
+  },
+  "80s|freiheit-westernhagen": {
+    "id": 691693,
+    "title": "Freiheit",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 447875,
+    "matchedTitle": "Freiheit (Remastered)"
+  },
+  "80s|sexy-westernhagen": {
+    "id": 691663,
+    "title": "Sexy",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 444117,
+    "matchedTitle": "Sexy (2000 Remaster)"
+  },
+  "80s|lassunsleben-westernhagen": {
+    "id": 691672,
+    "title": "Lass uns leben",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 388162,
+    "matchedTitle": "Lass uns leben (2000 Remaster)"
+  },
+  "80s|weilichdichliebe-westernhagen": {
+    "id": 691722,
+    "title": "Weil ich dich liebe",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 433417,
+    "matchedTitle": "Weil ich dich liebe (2000 Remaster)"
+  },
+  "80s|sonderzugnachpankow-udolindenberg": null,
+  "80s|wozusindkriegeda-udolindenberg": {
+    "id": 662088,
+    "title": "Wozu sind Kriege da?",
+    "artist": "Udo Lindenberg",
+    "album": "Alles Klar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb890e303ddb7998749ff30157b86911/500x500-000000-80-0-0.jpg",
+    "rank": 333440,
+    "matchedTitle": "Wozu sind Kriege da? (Remastered)"
+  },
+  "80s|horizont-udolindenberg": {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "matchedTitle": "Horizont"
+  },
+  "80s|bunterepublikdeutschland-udolindenberg": {
+    "id": 620269862,
+    "title": "Bunte Republik Deutschland",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 96227,
+    "matchedTitle": "Bunte Republik Deutschland"
+  },
+  "80s|nurgetrumt-nena": {
+    "id": 3786035262,
+    "title": "Nur geträumt",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 574018,
+    "matchedTitle": "Nur geträumt"
+  },
+  "80s|leuchtturm-nena": {
+    "id": 3786035362,
+    "title": "Leuchtturm",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 523647,
+    "matchedTitle": "Leuchtturm"
+  },
+  "80s|irgendwieirgendwoirgendwann-nena": {
+    "id": 3806147312,
+    "title": "Irgendwie, irgendwo, irgendwann",
+    "artist": "Nena",
+    "album": "Einmal ist keinmal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/675f18e893ed4471b301bddca3b1f35c/500x500-000000-80-0-0.jpg",
+    "rank": 618251,
+    "matchedTitle": "Irgendwie, irgendwo, irgendwann"
+  },
+  "80s|fragezeichen-nena": {
+    "id": 1574643,
+    "title": "Fragezeichen",
+    "artist": "Nena",
+    "album": "Colour Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7d54b2768ed8abb8a26527963b304c38/500x500-000000-80-0-0.jpg",
+    "rank": 21769,
+    "matchedTitle": "Fragezeichen"
+  },
+  "80s|rettemich-nena": {
+    "id": 3786206092,
+    "title": "Rette mich",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 339736,
+    "matchedTitle": "Rette mich"
+  },
+  "80s|wundergeschehen-nena": null,
+  "80s|hausderdreisonnen-nena": {
+    "id": 3750646422,
+    "title": "Haus der drei Sonnen",
+    "artist": "Nena",
+    "album": "Feuer und Flamme",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68ffebff60e5ebaac8495055d967d295/500x500-000000-80-0-0.jpg",
+    "rank": 343019,
+    "matchedTitle": "Haus der drei Sonnen"
+  },
+  "80s|derkommissar-falco": {
+    "id": 142334565,
+    "title": "Der Kommissar",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 637817,
+    "matchedTitle": "Der Kommissar"
+  },
+  "80s|jeanny-falco": {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "matchedTitle": "Jeanny"
+  },
+  "80s|cominghome-falco": {
+    "id": 6469180,
+    "title": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 365916,
+    "matchedTitle": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)"
+  },
+  "80s|jungermer-falco": null,
+  "80s|emotional-falco": {
+    "id": 6469176,
+    "title": "Emotional",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 237283,
+    "matchedTitle": "Emotional"
+  },
+  "80s|thesoundofmusik-falco": {
+    "id": 1526401372,
+    "title": "The Sound of Musik",
+    "artist": "Falco",
+    "album": "Emotional (Deluxe Version) (2021 Remaster)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ae37f6275807de60b3c2d02a632e0e1/500x500-000000-80-0-0.jpg",
+    "rank": 282430,
+    "matchedTitle": "The Sound of Musik (Single Edit) (2021 Remaster)"
+  },
+  "80s|wienerblut-falco": {
+    "id": 661823,
+    "title": "Wiener Blut",
+    "artist": "Falco",
+    "album": "Wiener Blut",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73b5e7da780e2e1f6d14832cdc541020/500x500-000000-80-0-0.jpg",
+    "rank": 274486,
+    "matchedTitle": "Wiener Blut"
+  },
+  "80s|bersiebenbrckenmusstdugehn-petermaffay": {
+    "id": 972035,
+    "title": "Über sieben Brücken musst du geh'n",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 367828,
+    "matchedTitle": "Über sieben Brücken musst du geh'n"
+  },
+  "80s|sonneindernacht-petermaffay": {
+    "id": 567205,
+    "title": "Sonne in der Nacht Digitally Remastered",
+    "artist": "Peter Maffay",
+    "album": "Sonne in der Nacht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8215954ac1a37511f4a43790d9b6aafe/500x500-000000-80-0-0.jpg",
+    "rank": 398805,
+    "matchedTitle": "Sonne in der Nacht Digitally Remastered"
+  },
+  "80s|eiszeit-petermaffay": {
+    "id": 972029,
+    "title": "Eiszeit",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 277762,
+    "matchedTitle": "Eiszeit"
+  },
+  "80s|ichwolltenieerwachsensein-petermaffay": null,
+  "80s|liebewirdverboten-petermaffay": {
+    "id": 972407,
+    "title": "Liebe wird verboten",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 76164,
+    "matchedTitle": "Liebe wird verboten"
+  },
+  "80s|zuspt-dierzte": {
+    "id": 1095340722,
+    "title": "Zu spät",
+    "artist": "Die Ärzte",
+    "album": "Devil (Debil Re-Release)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/193d9699d9d8b4b3ae458ebac836adbc/500x500-000000-80-0-0.jpg",
+    "rank": 563309,
+    "matchedTitle": "Zu spät"
+  },
+  "80s|westerland-dierzte": {
+    "id": 1095340122,
+    "title": "Westerland",
+    "artist": "Die Ärzte",
+    "album": "Das Ist Nicht Die Ganze Wahrheit...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a43c4d893bfa5e62db38a91ac0f38542/500x500-000000-80-0-0.jpg",
+    "rank": 590659,
+    "matchedTitle": "Westerland"
+  },
+  "80s|radiobrennt-dierzte": {
+    "id": 1095340282,
+    "title": "Radio Brennt",
+    "artist": "Die Ärzte",
+    "album": "Ist Das Alles? - 13 Höhepunkte Mit Den Ärzten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52a0465de0e53fa231b3832d9437ee4e/500x500-000000-80-0-0.jpg",
+    "rank": 294975,
+    "matchedTitle": "Radio Brennt"
+  },
+  "80s|ichessblumen-dierzte": null,
+  "80s|hierkommtalex-dietotenhosen": {
+    "id": 142393465,
+    "title": "Hier kommt Alex",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 560526,
+    "matchedTitle": "Hier kommt Alex"
+  },
+  "80s|eisgekhlterbommerlunder-dietotenhosen": {
+    "id": 1749459447,
+    "title": "Eisgekühlter Bommerlunder",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 335068,
+    "matchedTitle": "Eisgekühlter Bommerlunder"
+  },
+  "80s|opelgang-dietotenhosen": {
+    "id": 748418,
+    "title": "Opel-Gang",
+    "artist": "Die Toten Hosen",
+    "album": "Opel-Gang (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/20148e71ffe4f3fe3e459bbc186bfc3c/500x500-000000-80-0-0.jpg",
+    "rank": 234684,
+    "matchedTitle": "Opel-Gang"
+  },
+  "80s|verdamplangher-bap": {
+    "id": 3390998,
+    "title": "Verdamp lang her",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 448775,
+    "matchedTitle": "Verdamp lang her"
+  },
+  "80s|kristallnaach-bap": {
+    "id": 3391003,
+    "title": "Kristallnaach",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 354831,
+    "matchedTitle": "Kristallnaach"
+  },
+  "80s|dokannszaubere-bap": {
+    "id": 3391018,
+    "title": "Do Kanns Zaubere",
+    "artist": "BAP",
+    "album": "Vun Drinne Noh Drusse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9683d9445f927e9669c9c97edcd9b2c/500x500-000000-80-0-0.jpg",
+    "rank": 217377,
+    "matchedTitle": "Do Kanns Zaubere"
+  },
+  "80s|waschsalon-bap": {
+    "id": 3389931,
+    "title": "Waschsalon",
+    "artist": "BAP",
+    "album": "Für Usszeschnigge",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5296cf92e6bf7a228d24b2e311fba5a/500x500-000000-80-0-0.jpg",
+    "rank": 228021,
+    "matchedTitle": "Waschsalon"
+  },
+  "80s|alexandranitnurdo-bap": {
+    "id": 3391007,
+    "title": "Alexandra, nit nur do",
+    "artist": "BAP",
+    "album": "Wahnsinn - Die Hits Von '79 Bis '95",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/111112c90587e80254bf96a59918866a/500x500-000000-80-0-0.jpg",
+    "rank": 251055,
+    "matchedTitle": "Alexandra, nit nur do"
+  },
+  "80s|ichwarnochniemalsinnewyork-udojrgens": {
+    "id": 602261,
+    "title": "Ich war noch niemals in New York",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 515884,
+    "matchedTitle": "Ich war noch niemals in New York"
+  },
+  "80s|vielendankfrdieblumen-udojrgens": {
+    "id": 584340,
+    "title": "Vielen Dank für die Blumen",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 345290,
+    "matchedTitle": "Vielen Dank für die Blumen"
+  },
+  "80s|gehethinundvermehreteuch-udojrgens": {
+    "id": 1020157,
+    "title": "Gehet hin und vermehret Euch",
+    "artist": "Udo Jürgens",
+    "album": "Ihr von morgen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/590455bf25b82b8d39b9f4c757926f88/500x500-000000-80-0-0.jpg",
+    "rank": 49144,
+    "matchedTitle": "Gehet hin und vermehret Euch"
+  },
+  "80s|liebeohneleiden-udojrgens": {
+    "id": 136859460,
+    "title": "Liebe ohne Leiden",
+    "artist": "Udo Jürgens",
+    "album": "Merci, Udo!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a85babb9770238403ac0798df95269/500x500-000000-80-0-0.jpg",
+    "rank": 465917,
+    "matchedTitle": "Liebe ohne Leiden"
+  },
+  "80s|santamaria-rolandkaiser": {
+    "id": 66506378,
+    "title": "Santa Maria",
+    "artist": "Roland Kaiser",
+    "album": "Santa Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7517f567bc7f492172860b47cd37e7f/500x500-000000-80-0-0.jpg",
+    "rank": 408431,
+    "matchedTitle": "Santa Maria"
+  },
+  "80s|dichzulieben-rolandkaiser": {
+    "id": 64949074,
+    "title": "Dich zu lieben",
+    "artist": "Roland Kaiser",
+    "album": "Melodien für Millionen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb49d61c939b7ba47a0fa900bc754f1/500x500-000000-80-0-0.jpg",
+    "rank": 415855,
+    "matchedTitle": "Dich zu lieben"
+  },
+  "80s|joana-rolandkaiser": {
+    "id": 15743479,
+    "title": "Joana",
+    "artist": "Roland Kaiser",
+    "album": "Hit Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2da59b847aed2bf5b3eff046b78b717/500x500-000000-80-0-0.jpg",
+    "rank": 417074,
+    "matchedTitle": "Joana"
+  },
+  "80s|manchmalmchteichschonmitdir-rolandkaiser": {
+    "id": 1131784,
+    "title": "Manchmal möchte ich schon mit dir",
+    "artist": "Roland Kaiser",
+    "album": "Gefühle sind frei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/444dea3f0d1749402c25f7251f3c656f/500x500-000000-80-0-0.jpg",
+    "rank": 237962,
+    "matchedTitle": "Manchmal möchte ich schon mit dir"
+  },
+  "80s|schachmatt-rolandkaiser": {
+    "id": 1723527557,
+    "title": "Schachmatt",
+    "artist": "Roland Kaiser",
+    "album": "Meine Playlist - Alles was Du willst",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b816b67a32304ff1bbc31eac10d88467/500x500-000000-80-0-0.jpg",
+    "rank": 336520,
+    "matchedTitle": "Schachmatt"
+  },
+  "80s|siebenfsserwein-rolandkaiser": {
+    "id": 67040987,
+    "title": "Sieben Fässer Wein",
+    "artist": "Roland Kaiser",
+    "album": "Lebenslänglich",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3aecd950ca643a55d15b2af9455e596/500x500-000000-80-0-0.jpg",
+    "rank": 327049,
+    "matchedTitle": "Sieben Fässer Wein"
+  },
+  "80s|liebmicheinletztesmal-rolandkaiser": {
+    "id": 2908978811,
+    "title": "Lieb mich ein letztes Mal",
+    "artist": "Roland Kaiser",
+    "album": "50 Jahre - 50 Hits: Die Toursetlist von Roland Kaiser",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/44f4da83bc1f665ff0fc8bc31864787b/500x500-000000-80-0-0.jpg",
+    "rank": 283245,
+    "matchedTitle": "Lieb mich ein letztes Mal"
+  },
+  "90s|haltmich-herbertgrnemeyer": {
+    "id": 3159918,
+    "title": "Halt mich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 450941,
+    "matchedTitle": "Halt mich"
+  },
+  "90s|landunter-herbertgrnemeyer": {
+    "id": 3159906,
+    "title": "Land unter",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 333707,
+    "matchedTitle": "Land unter"
+  },
+  "90s|bleibtallesanders-herbertgrnemeyer": {
+    "id": 566335322,
+    "title": "Bleibt alles anders",
+    "artist": "Herbert Grönemeyer",
+    "album": "Bleibt alles anders (Remastered 2016)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c735263d66081ef1deeac9fc73bb27ce/500x500-000000-80-0-0.jpg",
+    "rank": 293720,
+    "matchedTitle": "Bleibt alles anders (Remastered 2016)"
+  },
+  "90s|chaos-herbertgrnemeyer": {
+    "id": 3159904,
+    "title": "Chaos",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 167703,
+    "matchedTitle": "Chaos"
+  },
+  "90s|willenlos-westernhagen": {
+    "id": 691677,
+    "title": "Willenlos",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 445020,
+    "matchedTitle": "Willenlos (2000 Remaster)"
+  },
+  "90s|wiederhier-westernhagen": {
+    "id": 691707,
+    "title": "Wieder hier",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 379590,
+    "matchedTitle": "Wieder hier (Remastered)"
+  },
+  "90s|jesus-westernhagen": {
+    "id": 5611210,
+    "title": "Jesus",
+    "artist": "Westernhagen",
+    "album": "Radio Maria",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d54531365e0e2de1bb2d2aadb542534/500x500-000000-80-0-0.jpg",
+    "rank": 84041,
+    "matchedTitle": "Jesus"
+  },
+  "90s|titanic-falco": {
+    "id": 145428974,
+    "title": "Titanic",
+    "artist": "Falco",
+    "album": "Nachtflug",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64c60d0321a4aeb15b22bde90513bdb5/500x500-000000-80-0-0.jpg",
+    "rank": 255628,
+    "matchedTitle": "Titanic"
+  },
+  "90s|outofthedark-falco": {
+    "id": 13569299,
+    "title": "Out Of The Dark",
+    "artist": "Falco",
+    "album": "Essential",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce857515b6285c7d08d4d264a52fc5e/500x500-000000-80-0-0.jpg",
+    "rank": 563126,
+    "matchedTitle": "Out Of The Dark"
+  },
+  "90s|schreinachliebe-dierzte": {
+    "id": 1006163552,
+    "title": "Schrei nach Liebe",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 765455,
+    "matchedTitle": "Schrei nach Liebe"
+  },
+  "90s|machdieaugenzu-dierzte": {
+    "id": 1006163562,
+    "title": "Mach die Augen zu",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 451706,
+    "matchedTitle": "Mach die Augen zu"
+  },
+  "90s|mnnersindschweine-dierzte": {
+    "id": 1006092782,
+    "title": "Männer sind Schweine",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 556316,
+    "matchedTitle": "Männer sind Schweine"
+  },
+  "90s|rebell-dierzte": {
+    "id": 1006092742,
+    "title": "Rebell",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 425726,
+    "matchedTitle": "Rebell"
+  },
+  "90s|hurra-dierzte": {
+    "id": 1006163612,
+    "title": "Hurra",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 362773,
+    "matchedTitle": "Hurra"
+  },
+  "90s|12lovesong-dierzte": {
+    "id": 1006092712,
+    "title": "1/2 Lovesong",
+    "artist": "Die Ärzte",
+    "album": "13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26a5ec0d23f6de8b65da466d37d2edba/500x500-000000-80-0-0.jpg",
+    "rank": 394631,
+    "matchedTitle": "1/2 Lovesong"
+  },
+  "90s|allesausliebe-dietotenhosen": {
+    "id": 747742,
+    "title": "Alles aus Liebe",
+    "artist": "Die Toten Hosen",
+    "album": "Reich & Sexy (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/712eec7e0a60dbf5ef5f9f08d4b1d6a1/500x500-000000-80-0-0.jpg",
+    "rank": 548950,
+    "matchedTitle": "Alles aus Liebe"
+  },
+  "90s|zehnkleinejgermeister-dietotenhosen": {
+    "id": 142393497,
+    "title": "Zehn kleine Jägermeister",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 475618,
+    "matchedTitle": "Zehn kleine Jägermeister"
+  },
+  "90s|paradies-dietotenhosen": {
+    "id": 142608108,
+    "title": "Paradies",
+    "artist": "Die Toten Hosen",
+    "album": "Opium für's Volk (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd3174606d6ec3c7aae0d9d4076a51ff/500x500-000000-80-0-0.jpg",
+    "rank": 374472,
+    "matchedTitle": "Paradies"
+  },
+  "90s|kaufmich-dietotenhosen": {
+    "id": 142608138,
+    "title": "Kauf mich!",
+    "artist": "Die Toten Hosen",
+    "album": "Kauf mich! (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e801244698e3507d625fad76bf1c4110/500x500-000000-80-0-0.jpg",
+    "rank": 252560,
+    "matchedTitle": "Kauf mich!"
+  },
+  "90s|bonnieclyde-dietotenhosen": {
+    "id": 142393473,
+    "title": "Bonnie & Clyde",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 521431,
+    "matchedTitle": "Bonnie & Clyde"
+  },
+  "90s|unsterblich-dietotenhosen": {
+    "id": 679204,
+    "title": "Unsterblich",
+    "artist": "Die Toten Hosen",
+    "album": "Unsterblich (Deluxe-Edition mit Bonus-Tracks)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/570b448a5a7755f3d61fe1098d075f5a/500x500-000000-80-0-0.jpg",
+    "rank": 326984,
+    "matchedTitle": "Unsterblich"
+  },
+  "90s|duhast-rammstein": {
+    "id": 630595142,
+    "title": "Du hast",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 838743,
+    "matchedTitle": "Du hast"
+  },
+  "90s|engel-rammstein": {
+    "id": 630595112,
+    "title": "Engel",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 747383,
+    "matchedTitle": "Engel"
+  },
+  "90s|seemann-rammstein": {
+    "id": 1157017142,
+    "title": "Seemann",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 492843,
+    "matchedTitle": "Seemann"
+  },
+  "90s|sehnsucht-rammstein": {
+    "id": 630595102,
+    "title": "Sehnsucht",
+    "artist": "Rammstein",
+    "album": "Sehnsucht",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/500x500-000000-80-0-0.jpg",
+    "rank": 591543,
+    "matchedTitle": "Sehnsucht"
+  },
+  "90s|aschezuasche-rammstein": {
+    "id": 1157017132,
+    "title": "Asche zu Asche",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 575021,
+    "matchedTitle": "Asche zu Asche"
+  },
+  "90s|rammstein-rammstein": {
+    "id": 1157017212,
+    "title": "Rammstein",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 527578,
+    "matchedTitle": "Rammstein"
+  },
+  "90s|stripped-rammstein": {
+    "id": 630594802,
+    "title": "Stripped",
+    "artist": "Rammstein",
+    "album": "Raritäten (1994 - 2012)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bcd70a356dd3ce035ac69d0d6493722/500x500-000000-80-0-0.jpg",
+    "rank": 503401,
+    "matchedTitle": "Stripped"
+  },
+  "90s|duriechstsogut-rammstein": {
+    "id": 1157017152,
+    "title": "Du riechst so gut",
+    "artist": "Rammstein",
+    "album": "Herzeleid (Remastered 2020)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/500x500-000000-80-0-0.jpg",
+    "rank": 614123,
+    "matchedTitle": "Du riechst so gut"
+  },
+  "90s|abenteuerland-pur": {
+    "id": 99127316,
+    "title": "Abenteuerland",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 511197,
+    "matchedTitle": "Abenteuerland"
+  },
+  "90s|lena-pur": {
+    "id": 99127332,
+    "title": "Lena",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 427862,
+    "matchedTitle": "Lena"
+  },
+  "90s|funkelperlenaugen-pur": {
+    "id": 3302336,
+    "title": "Funkelperlenaugen",
+    "artist": "Pur",
+    "album": "Wie im Film",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42ddc4b83f8016c38e21da70b317aa55/500x500-000000-80-0-0.jpg",
+    "rank": 277531,
+    "matchedTitle": "Funkelperlenaugen (Remastered 2002)"
+  },
+  "90s|prinzessin-pur": {
+    "id": 4226610,
+    "title": "Prinzessin",
+    "artist": "Pur",
+    "album": "Unendlich Mehr",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a09ed0b4b2eede04bc3f869a61c5610a/500x500-000000-80-0-0.jpg",
+    "rank": 212386,
+    "matchedTitle": "Prinzessin (Remastered 2002)"
+  },
+  "90s|hrgutzu-pur": {
+    "id": 99127338,
+    "title": "Hör gut zu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 404330,
+    "matchedTitle": "Hör gut zu"
+  },
+  "90s|indianer-pur": {
+    "id": 99127318,
+    "title": "Indianer",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 390555,
+    "matchedTitle": "Indianer"
+  },
+  "90s|ichliebdich-pur": {
+    "id": 99127320,
+    "title": "Ich lieb' Dich",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 350431,
+    "matchedTitle": "Ich lieb' Dich"
+  },
+  "90s|wennsiediesentangohrt-pur": {
+    "id": 3302499,
+    "title": "Wenn Sie diesen Tango hört",
+    "artist": "Pur",
+    "album": "Live",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c116b1875fa1b7e77924e3d5cb016056/500x500-000000-80-0-0.jpg",
+    "rank": 272225,
+    "matchedTitle": "Wenn Sie diesen Tango hört"
+  },
+  "90s|kindersindtabu-pur": {
+    "id": 99127362,
+    "title": "Kinder sind tabu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 207712,
+    "matchedTitle": "Kinder sind tabu"
+  },
+  "90s|dieda-diefantastischenvier": {
+    "id": 4300806,
+    "title": "Die Da!?!",
+    "artist": "Die Fantastischen Vier",
+    "album": "Vier gewinnt - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ca37d00362c60393f18c5dfb6bb37a3/500x500-000000-80-0-0.jpg",
+    "rank": 484710,
+    "matchedTitle": "Die Da!?!"
+  },
+  "90s|tagammeer-diefantastischenvier": {
+    "id": 4300827,
+    "title": "Tag am Meer",
+    "artist": "Die Fantastischen Vier",
+    "album": "Die 4. Dimension - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb81b5a703ac0d873fcea39ae1b3ea3b/500x500-000000-80-0-0.jpg",
+    "rank": 423042,
+    "matchedTitle": "Tag am Meer"
+  },
+  "90s|sieistweg-diefantastischenvier": {
+    "id": 4300847,
+    "title": "Sie ist weg",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 466921,
+    "matchedTitle": "Sie ist weg"
+  },
+  "90s|populr-diefantastischenvier": {
+    "id": 4300846,
+    "title": "Populär",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 243264,
+    "matchedTitle": "Populär"
+  },
+  "90s|krieger-diefantastischenvier": {
+    "id": 4300865,
+    "title": "Krieger",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 267472,
+    "matchedTitle": "Krieger"
+  },
+  "90s|mfg-diefantastischenvier": {
+    "id": 2814638752,
+    "title": "MfG - Mit freundlichen Grüßen (2022)",
+    "artist": "Die Fantastischen Vier",
+    "album": "The Liechtenstein Tapes (Best Of Re-Recordings)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95f25021a9e3ce25c1da8d5d9a6a1396/500x500-000000-80-0-0.jpg",
+    "rank": 311122,
+    "matchedTitle": "MfG - Mit freundlichen Grüßen (2022)"
+  },
+  "90s|lesmou-diefantastischenvier": {
+    "id": 13213889,
+    "title": "Le Smou",
+    "artist": "Die Fantastischen Vier",
+    "album": "4:99 - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c45ffe375ed26b0498a98e2dd74123e7/500x500-000000-80-0-0.jpg",
+    "rank": 188611,
+    "matchedTitle": "Le Smou"
+  },
+  "2000+|mensch-herbertgrnemeyer": {
+    "id": 3159895,
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 515225,
+    "matchedTitle": "Mensch"
+  },
+  "2000+|derweg-herbertgrnemeyer": {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "matchedTitle": "Der Weg"
+  },
+  "2000+|zeitdasssichwasdreht-herbertgrnemeyer": {
+    "id": 3159907,
+    "title": "Zeit, dass sich was dreht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 492862,
+    "matchedTitle": "Zeit, dass sich was dreht (Deutsche Version)"
+  },
+  "2000+|ichdrehmichumdich-herbertgrnemeyer": {
+    "id": 3946742881,
+    "title": "Ich dreh mich um dich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Grönemeyer - Alles bleibt anders (Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4266772e855148954af15a009dc99ee0/500x500-000000-80-0-0.jpg",
+    "rank": 194437,
+    "matchedTitle": "Ich dreh mich um dich"
+  },
+  "2000+|sekundenglck-herbertgrnemeyer": {
+    "id": 581474442,
+    "title": "Sekundenglück",
+    "artist": "Herbert Grönemeyer",
+    "album": "TUMULT (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/40ab27e9c8bb528d0ebc170e94899ba6/500x500-000000-80-0-0.jpg",
+    "rank": 407843,
+    "matchedTitle": "Sekundenglück"
+  },
+  "2000+|starkwiezwei-udolindenberg": {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "matchedTitle": "Stark wie zwei"
+  },
+  "2000+|ichmachmeinding-udolindenberg": null,
+  "2000+|wenndudurchhngst-udolindenberg": {
+    "id": 801085,
+    "title": "Wenn du durchhängst",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 276575,
+    "matchedTitle": "Wenn du durchhängst"
+  },
+  "2000+|durchdieschwerenzeiten-udolindenberg": {
+    "id": 122802386,
+    "title": "Durch die schweren Zeiten",
+    "artist": "Udo Lindenberg",
+    "album": "Stärker als die Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a82fc6c8a088a05954217554d99cf97e/500x500-000000-80-0-0.jpg",
+    "rank": 400907,
+    "matchedTitle": "Durch die schweren Zeiten"
+  },
+  "2000+|liebeist-nena": null,
+  "2000+|willstdumitmirgehn-nena": null,
+  "2000+|anyplaceanywhereanytime-nena": {
+    "id": 3750646842,
+    "title": "Anyplace, Anywhere, Anytime",
+    "artist": "Nena",
+    "album": "It's All in the Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1a2b26169898b9a6e6f60d72044ca02/500x500-000000-80-0-0.jpg",
+    "rank": 329629,
+    "matchedTitle": "Anyplace, Anywhere, Anytime (Special 12\" Dance Mix)"
+  },
+  "2000+|junge-dierzte": {
+    "id": 1006111382,
+    "title": "Junge",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 692737,
+    "matchedTitle": "Junge"
+  },
+  "2000+|lasseredn-dierzte": {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "matchedTitle": "Lasse redn"
+  },
+  "2000+|unrockbar-dierzte": {
+    "id": 3619019242,
+    "title": "Unrockbar",
+    "artist": "Die Ärzte",
+    "album": "Geräusch (Bonus Track Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7ce0c862bc009fe76c55cbb9a70b6a/500x500-000000-80-0-0.jpg",
+    "rank": 395356,
+    "matchedTitle": "Unrockbar"
+  },
+  "2000+|deineschuld-dierzte": {
+    "id": 1006163782,
+    "title": "Deine Schuld",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 575722,
+    "matchedTitle": "Deine Schuld"
+  },
+  "2000+|istdasnochpunkrock-dierzte": {
+    "id": 1006099702,
+    "title": "Ist das noch Punkrock?",
+    "artist": "Die Ärzte",
+    "album": "auch",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a70aa0db3e8ecefe627efef6270f1beb/500x500-000000-80-0-0.jpg",
+    "rank": 449680,
+    "matchedTitle": "Ist das noch Punkrock?"
+  },
+  "2000+|tagewiediese-dietotenhosen": {
+    "id": 142393383,
+    "title": "Tage wie diese",
+    "artist": "Die Toten Hosen",
+    "album": "Tage wie diese",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/991f71e16ea750880a1400ba118c0886/500x500-000000-80-0-0.jpg",
+    "rank": 602542,
+    "matchedTitle": "Tage wie diese"
+  },
+  "2000+|stehaufwennduambodenbist-dietotenhosen": {
+    "id": 142393467,
+    "title": "Steh auf, wenn du am Boden bist",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 431036,
+    "matchedTitle": "Steh auf, wenn du am Boden bist"
+  },
+  "2000+|altesfieber-dietotenhosen": {
+    "id": 1749459077,
+    "title": "Altes Fieber",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 511045,
+    "matchedTitle": "Altes Fieber"
+  },
+  "2000+|pushedagain-dietotenhosen": {
+    "id": 1749459157,
+    "title": "Pushed Again",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 347666,
+    "matchedTitle": "Pushed Again"
+  },
+  "2000+|launedernatur-dietotenhosen": {
+    "id": 357434601,
+    "title": "Laune der Natur",
+    "artist": "Die Toten Hosen",
+    "album": "Laune der Natur Spezialedition mit Learning English Lesson 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a3c572999387c7525ed0954dbebdee06/500x500-000000-80-0-0.jpg",
+    "rank": 332109,
+    "matchedTitle": "Laune der Natur"
+  },
+  "2000+|ichwill-rammstein": {
+    "id": 14381639,
+    "title": "Ich will",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 725039,
+    "matchedTitle": "Ich will"
+  },
+  "2000+|feuerfrei-rammstein": {
+    "id": 14381640,
+    "title": "Feuer frei!",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 739981,
+    "matchedTitle": "Feuer frei!"
+  },
+  "2000+|mutter-rammstein": {
+    "id": 14381641,
+    "title": "Mutter",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 659808,
+    "matchedTitle": "Mutter"
+  },
+  "2000+|amerika-rammstein": {
+    "id": 630594512,
+    "title": "Amerika",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 771404,
+    "matchedTitle": "Amerika"
+  },
+  "2000+|keinelust-rammstein": {
+    "id": 630594492,
+    "title": "Keine Lust",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 588700,
+    "matchedTitle": "Keine Lust"
+  },
+  "2000+|ohnedich-rammstein": {
+    "id": 630594552,
+    "title": "Ohne dich",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 651081,
+    "matchedTitle": "Ohne dich"
+  },
+  "2000+|rosenrot-rammstein": {
+    "id": 630594292,
+    "title": "Rosenrot",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 591651,
+    "matchedTitle": "Rosenrot"
+  },
+  "2000+|manngegenmann-rammstein": {
+    "id": 630594282,
+    "title": "Mann gegen Mann",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 580202,
+    "matchedTitle": "Mann gegen Mann"
+  },
+  "2000+|benzin-rammstein": {
+    "id": 630594272,
+    "title": "Benzin",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 567231,
+    "matchedTitle": "Benzin"
+  },
+  "2000+|haifisch-rammstein": {
+    "id": 4585796,
+    "title": "Haifisch",
+    "artist": "Rammstein",
+    "album": "Liebe ist für alle da (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ce27e55842f8f5eb1fe1100814fad0f/500x500-000000-80-0-0.jpg",
+    "rank": 520560,
+    "matchedTitle": "Haifisch"
+  },
+  "2000+|meinherzbrennt-rammstein": {
+    "id": 14381636,
+    "title": "Mein Herz brennt",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 752019,
+    "matchedTitle": "Mein Herz brennt"
+  },
+  "2000+|deutschland-rammstein": {
+    "id": 678687242,
+    "title": "Deutschland",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 834777,
+    "matchedTitle": "Deutschland"
+  },
+  "2000+|radio-rammstein": {
+    "id": 678687252,
+    "title": "Radio",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 684821,
+    "matchedTitle": "Radio"
+  },
+  "2000+|zeit-rammstein": {
+    "id": 1728067467,
+    "title": "Zeit",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 624987,
+    "matchedTitle": "Zeit"
+  },
+  "2000+|auslnder-rammstein": {
+    "id": 678687272,
+    "title": "Ausländer",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 725585,
+    "matchedTitle": "Ausländer"
+  },
+  "2000+|reisereise-rammstein": {
+    "id": 630594462,
+    "title": "Reise, Reise",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 622852,
+    "matchedTitle": "Reise, Reise"
+  },
+  "2000+|adieu-rammstein": {
+    "id": 1728067587,
+    "title": "Adieu",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 668661,
+    "matchedTitle": "Adieu"
+  },
+  "2000+|troy-diefantastischenvier": {
+    "id": 4300901,
+    "title": "Troy",
+    "artist": "Die Fantastischen Vier",
+    "album": "Viel - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/317a747faa270854734aa0816bc95efa/500x500-000000-80-0-0.jpg",
+    "rank": 459527,
+    "matchedTitle": "Troy"
+  },
+  "2000+|wasgeht-diefantastischenvier": {
+    "id": 4300850,
+    "title": "Was geht",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 300238,
+    "matchedTitle": "Was geht"
+  },
+  "2000+|einfachsein-diefantastischenvier": {
+    "id": 551958,
+    "title": "Einfach Sein",
+    "artist": "Die Fantastischen Vier",
+    "album": "Einfach sein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc0d29dcd7123d6e21afbc2ede4e177c/500x500-000000-80-0-0.jpg",
+    "rank": 376825,
+    "matchedTitle": "Einfach Sein"
+  },
+  "2000+|erntenwaswirsen-diefantastischenvier": {
+    "id": 580534,
+    "title": "Ernten was wir säen",
+    "artist": "Die Fantastischen Vier",
+    "album": "Ernten was wir säen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1753e58bf87bb6cd383d3c229e7ea7a/500x500-000000-80-0-0.jpg",
+    "rank": 331816,
+    "matchedTitle": "Ernten was wir säen"
+  },
+  "2000+|gebtunsruhigdieschuld-diefantastischenvier": {
+    "id": 6082092,
+    "title": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)",
+    "artist": "Die Fantastischen Vier",
+    "album": "Für Dich Immer Noch Fanta Sie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669b26e705c1cd59392dad3cc3160048/500x500-000000-80-0-0.jpg",
+    "rank": 329996,
+    "matchedTitle": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)"
+  },
+  "2000+|extreme-rolandkaiser": {
+    "id": 1051878,
+    "title": "Extreme",
+    "artist": "Roland Kaiser",
+    "album": "Grenzenlos 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63057a68ca0e2889a3a75f5ee0ef0a21/500x500-000000-80-0-0.jpg",
+    "rank": 453579,
+    "matchedTitle": "Extreme"
+  },
+  "2000+|atemlosdurchdienacht-helenefischer": {
+    "id": 72761680,
+    "title": "Atemlos durch die Nacht",
+    "artist": "Helene Fischer",
+    "album": "Atemlos durch die Nacht (The Radio Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92e52008dfe6c47c7b300393041ae4ce/500x500-000000-80-0-0.jpg",
+    "rank": 590585,
+    "matchedTitle": "Atemlos durch die Nacht"
+  },
+  "2000+|herzbeben-helenefischer": {
+    "id": 376483341,
+    "title": "Herzbeben",
+    "artist": "Helene Fischer",
+    "album": "Herzbeben (The Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/646a5126971d830790f861be114e3354/500x500-000000-80-0-0.jpg",
+    "rank": 532024,
+    "matchedTitle": "Herzbeben"
+  },
+  "2000+|duhastmichtausendmalbelogen-andreaberg": {
+    "id": 1008665,
+    "title": "Du hast mich tausendmal belogen",
+    "artist": "Andrea Berg",
+    "album": "Wo liegt das Paradies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a77ab06de06916fca3523ab5a033b487/500x500-000000-80-0-0.jpg",
+    "rank": 441600,
+    "matchedTitle": "Du hast mich tausendmal belogen"
+  },
+  "ndw|jungeroemer-falco": {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "matchedTitle": "Junge Roemer"
+  },
+  "deutschpop|wundergeschehn-nena": {
+    "id": 3786037112,
+    "title": "Wunder gescheh'n",
+    "artist": "Nena",
+    "album": "Wunder gescheh'n",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f41f82fca29add85b83cda2e01fce763/500x500-000000-80-0-0.jpg",
+    "rank": 427783,
+    "matchedTitle": "Wunder gescheh'n"
+  },
+  "deutschrock|meinding-udolindenberg": {
+    "id": 801109,
+    "title": "Mein Ding",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 417303,
+    "matchedTitle": "Mein Ding"
+  },
+  "deutschrock|nessaja-petermaffay": {
+    "id": 1049363,
+    "title": "Nessaja",
+    "artist": "Peter Maffay",
+    "album": "Tabaluga oder die Reise zur Vernunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b71d90ac105a9f12c5c59324fd16ea96/500x500-000000-80-0-0.jpg",
+    "rank": 467278,
+    "matchedTitle": "Nessaja"
+  },
+  "für kenner|wundergeschehn-nena": {
+    "id": 3786037112,
+    "title": "Wunder gescheh'n",
+    "artist": "Nena",
+    "album": "Wunder gescheh'n",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f41f82fca29add85b83cda2e01fce763/500x500-000000-80-0-0.jpg",
+    "rank": 427783,
+    "matchedTitle": "Wunder gescheh'n"
+  },
+  "für kenner|jungeroemer-falco": {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "matchedTitle": "Junge Roemer"
+  },
+  "80s|wundergeschehn-nena": {
+    "id": 3786037112,
+    "title": "Wunder gescheh'n",
+    "artist": "Nena",
+    "album": "Wunder gescheh'n",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f41f82fca29add85b83cda2e01fce763/500x500-000000-80-0-0.jpg",
+    "rank": 427783,
+    "matchedTitle": "Wunder gescheh'n"
+  },
+  "80s|jungeroemer-falco": {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "matchedTitle": "Junge Roemer"
+  },
+  "80s|nessaja-petermaffay": {
+    "id": 1049363,
+    "title": "Nessaja",
+    "artist": "Peter Maffay",
+    "album": "Tabaluga oder die Reise zur Vernunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b71d90ac105a9f12c5c59324fd16ea96/500x500-000000-80-0-0.jpg",
+    "rank": 467278,
+    "matchedTitle": "Nessaja"
+  },
+  "2000+|meinding-udolindenberg": {
+    "id": 801109,
+    "title": "Mein Ding",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 417303,
+    "matchedTitle": "Mein Ding"
+  },
+  "ndw|tvglotzer-ninahagenband": null,
+  "ndw|unbeschreiblichweiblich-ninahagenband": null,
+  "ndw|aufmbahnhofzoo-ninahagenband": null,
+  "ndw|rangehn-ninahagenband": null,
+  "ndw|naturtrne-ninahagenband": null,
+  "ndw|newyorkny-ninahagen": null,
+  "ndw|heutnacht-spliff": {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "matchedTitle": "Heut' Nacht"
+  },
+  "ndw|computersinddochauchnurmenschen-spliff": null,
+  "ndw|radio-spliff": {
+    "id": 582492,
+    "title": "Radio",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 163648,
+    "matchedTitle": "Radio"
+  },
+  "ndw|duettkomplett-spliff": {
+    "id": 3019046181,
+    "title": "Duett Komplett",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 93807,
+    "matchedTitle": "Duett Komplett"
+  },
+  "deutschrock|tvglotzer-ninahagenband": null,
+  "deutschrock|unbeschreiblichweiblich-ninahagenband": null,
+  "deutschrock|aufmbahnhofzoo-ninahagenband": null,
+  "deutschrock|heutnacht-spliff": {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "matchedTitle": "Heut' Nacht"
+  },
+  "deutschrock|carbonara-spliff": {
+    "id": 582479,
+    "title": "Carbonara",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 449606,
+    "matchedTitle": "Carbonara"
+  },
+  "für kenner|rangehn-ninahagenband": null,
+  "für kenner|naturtrne-ninahagenband": null,
+  "für kenner|newyorkny-ninahagen": null,
+  "für kenner|wirlebenimmernoch-ninahagen": {
+    "id": 46716761,
+    "title": "Wir leben immer ... noch (Lucky Number)",
+    "artist": "Nina Hagen",
+    "album": "Nunsexmonkrock",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32972dc81b5c70e368d89ad240a827dd/500x500-000000-80-0-0.jpg",
+    "rank": 276404,
+    "matchedTitle": "Wir leben immer ... noch (Lucky Number)"
+  },
+  "für kenner|radio-spliff": {
+    "id": 582492,
+    "title": "Radio",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 163648,
+    "matchedTitle": "Radio"
+  },
+  "für kenner|duettkomplett-spliff": {
+    "id": 3019046181,
+    "title": "Duett Komplett",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 93807,
+    "matchedTitle": "Duett Komplett"
+  },
+  "für kenner|dasblech-spliff": {
+    "id": 582491,
+    "title": "Das Blech",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 222138,
+    "matchedTitle": "Das Blech"
+  },
+  "70s|tvglotzer-ninahagenband": null,
+  "70s|unbeschreiblichweiblich-ninahagenband": null,
+  "70s|aufmbahnhofzoo-ninahagenband": null,
+  "70s|naturtrne-ninahagenband": null,
+  "80s|rangehn-ninahagenband": null,
+  "80s|newyorkny-ninahagen": null,
+  "80s|africanreggae-ninahagen": {
+    "id": 46716751,
+    "title": "African Reggae",
+    "artist": "Nina Hagen",
+    "album": "Nunsexmonkrock",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32972dc81b5c70e368d89ad240a827dd/500x500-000000-80-0-0.jpg",
+    "rank": 539298,
+    "matchedTitle": "African Reggae"
+  },
+  "80s|heutnacht-spliff": {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "matchedTitle": "Heut' Nacht"
+  },
+  "80s|carbonara-spliff": {
+    "id": 582479,
+    "title": "Carbonara",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 449606,
+    "matchedTitle": "Carbonara"
+  },
+  "80s|dasblech-spliff": {
+    "id": 582491,
+    "title": "Das Blech",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 222138,
+    "matchedTitle": "Das Blech"
+  },
+  "80s|computersinddochauchnurmenschen-spliff": null,
+  "80s|djvu-spliff": null,
+  "ndw|tvglotzer-ninahagen": {
+    "id": 3081799721,
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 339292,
+    "matchedTitle": "TV-Glotzer (White Punks On Dope)"
+  },
+  "ndw|unbeschreiblichweiblich-ninahagen": {
+    "id": 3081799741,
+    "title": "Unbeschreiblich Weiblich",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 351745,
+    "matchedTitle": "Unbeschreiblich Weiblich"
+  },
+  "ndw|aufmbahnhofzoo-ninahagen": {
+    "id": 3081799751,
+    "title": "Auf'm Bahnhof Zoo",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302933,
+    "matchedTitle": "Auf'm Bahnhof Zoo"
+  },
+  "ndw|rangehn-ninahagen": {
+    "id": 3081799731,
+    "title": "Rangehn",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302400,
+    "matchedTitle": "Rangehn"
+  },
+  "ndw|naturtrne-ninahagen": {
+    "id": 3081799761,
+    "title": "Naturträne",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 455239,
+    "matchedTitle": "Naturträne"
+  },
+  "deutschrock|tvglotzer-ninahagen": {
+    "id": 3081799721,
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 339292,
+    "matchedTitle": "TV-Glotzer (White Punks On Dope)"
+  },
+  "deutschrock|unbeschreiblichweiblich-ninahagen": {
+    "id": 3081799741,
+    "title": "Unbeschreiblich Weiblich",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 351745,
+    "matchedTitle": "Unbeschreiblich Weiblich"
+  },
+  "deutschrock|aufmbahnhofzoo-ninahagen": {
+    "id": 3081799751,
+    "title": "Auf'm Bahnhof Zoo",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302933,
+    "matchedTitle": "Auf'm Bahnhof Zoo"
+  },
+  "für kenner|rangehn-ninahagen": {
+    "id": 3081799731,
+    "title": "Rangehn",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302400,
+    "matchedTitle": "Rangehn"
+  },
+  "für kenner|naturtrne-ninahagen": {
+    "id": 3081799761,
+    "title": "Naturträne",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 455239,
+    "matchedTitle": "Naturträne"
+  },
+  "70s|tvglotzer-ninahagen": {
+    "id": 3081799721,
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 339292,
+    "matchedTitle": "TV-Glotzer (White Punks On Dope)"
+  },
+  "70s|unbeschreiblichweiblich-ninahagen": {
+    "id": 3081799741,
+    "title": "Unbeschreiblich Weiblich",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 351745,
+    "matchedTitle": "Unbeschreiblich Weiblich"
+  },
+  "70s|aufmbahnhofzoo-ninahagen": {
+    "id": 3081799751,
+    "title": "Auf'm Bahnhof Zoo",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302933,
+    "matchedTitle": "Auf'm Bahnhof Zoo"
+  },
+  "70s|naturtrne-ninahagen": {
+    "id": 3081799761,
+    "title": "Naturträne",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 455239,
+    "matchedTitle": "Naturträne"
+  },
+  "80s|rangehn-ninahagen": {
+    "id": 3081799731,
+    "title": "Rangehn",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302400,
+    "matchedTitle": "Rangehn"
   }
 }

@@ -150,8 +150,17 @@
     "artist": "Zeltingerband",
     "album": "Voilá! Leck ens am Arsch ...",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a39b140b3d40cd8a4be28fdffa3057f/500x500-000000-80-0-0.jpg",
-    "rank": 25312,
+    "rank": 129591,
     "year": 1980
+  },
+  {
+    "id": 3081799751,
+    "title": "Auf'm Bahnhof Zoo",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302933,
+    "year": 1978
   },
   {
     "id": 3444759,
@@ -199,6 +208,15 @@
     "year": 1980
   },
   {
+    "id": 972035,
+    "title": "Über sieben Brücken musst du geh'n",
+    "artist": "Peter Maffay",
+    "album": "Heute vor dreissig Jahren",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8beb7c901609fc72e8d1c8460d76e51b/500x500-000000-80-0-0.jpg",
+    "rank": 367828,
+    "year": 1980
+  },
+  {
     "id": 725925,
     "title": "Blaue Augen",
     "artist": "Ideal",
@@ -213,7 +231,7 @@
     "artist": "Der Moderne Man",
     "album": "Unmodern",
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5e90ff886e1e8e700a01936d012f537/500x500-000000-80-0-0.jpg",
-    "rank": 62997,
+    "rank": 32860,
     "year": 1982
   },
   {
@@ -483,8 +501,17 @@
     "artist": "Stephan Remmler",
     "album": "Szene Stars",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd64081f2cd50c25a23ebbdba3346167/500x500-000000-80-0-0.jpg",
-    "rank": 34804,
+    "rank": 119312,
     "year": 1997
+  },
+  {
+    "id": 3019046181,
+    "title": "Duett Komplett",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 93807,
+    "year": 1982
   },
   {
     "id": 3458985,
@@ -501,7 +528,7 @@
     "artist": "Stephan Remmler",
     "album": "Szene Stars",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bd64081f2cd50c25a23ebbdba3346167/500x500-000000-80-0-0.jpg",
-    "rank": 115808,
+    "rank": 83670,
     "year": 1988
   },
   {
@@ -537,7 +564,7 @@
     "artist": "Ideal",
     "album": "Der Ernst des Lebens",
     "cover": "https://cdn-images.dzcdn.net/images/cover/dd5b3cbd88085df2f51882dba79648af/500x500-000000-80-0-0.jpg",
-    "rank": 302690,
+    "rank": 302550,
     "year": 1981
   },
   {
@@ -620,6 +647,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/36d2943ab3f75d4835cbd70a13b1f0e5/500x500-000000-80-0-0.jpg",
     "rank": 397675,
     "year": 1980
+  },
+  {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "year": 1984
   },
   {
     "id": 1574643,
@@ -764,6 +800,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bfc6ae8d433e8a05c798cf9b0631458e/500x500-000000-80-0-0.jpg",
     "rank": 281016,
     "year": 1983
+  },
+  {
+    "id": 3019046131,
+    "title": "Heut' Nacht",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 121219,
+    "year": 1982
   },
   {
     "id": 759650,
@@ -982,12 +1027,21 @@
     "year": 1994
   },
   {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "year": 1985
+  },
+  {
     "id": 1048689,
     "title": "Jede Stunde",
     "artist": "Karat",
     "album": "Der blaue Planet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ea4421e052202b7f0ee729aad80c4ea1/500x500-000000-80-0-0.jpg",
-    "rank": 391881,
+    "rank": 351226,
     "year": 1982
   },
   {
@@ -1007,6 +1061,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fae4bd97d495e8b63c2d74d0b543bfbb/500x500-000000-80-0-0.jpg",
     "rank": 144796,
     "year": 1983
+  },
+  {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "year": 1984
   },
   {
     "id": 473194142,
@@ -1225,6 +1288,15 @@
     "year": 1985
   },
   {
+    "id": 3081799761,
+    "title": "Naturträne",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 455239,
+    "year": 1978
+  },
+  {
     "id": 1156605,
     "title": "Neue Männer braucht das Land",
     "artist": "Ina Deter",
@@ -1360,6 +1432,15 @@
     "year": 1981
   },
   {
+    "id": 582492,
+    "title": "Radio",
+    "artist": "Spliff",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7def35caaae072abd5eb19742bea461/500x500-000000-80-0-0.jpg",
+    "rank": 163648,
+    "year": 1980
+  },
+  {
     "id": 71342912,
     "title": "Radio hör'n",
     "artist": "Relax",
@@ -1369,6 +1450,15 @@
     "year": 1982
   },
   {
+    "id": 3081799731,
+    "title": "Rangehn",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 302400,
+    "year": 1978
+  },
+  {
     "id": 2862099,
     "title": "Rendezvous - Ich hab' Dich seit langem nicht gesehen",
     "artist": "Jawoll",
@@ -1376,6 +1466,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/14455a4e5d257ca7812c5eb6bfaa56d8/500x500-000000-80-0-0.jpg",
     "rank": 326107,
     "year": 1997
+  },
+  {
+    "id": 3786206092,
+    "title": "Rette mich",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 339736,
+    "year": 1984
   },
   {
     "id": 542016,
@@ -1608,7 +1707,7 @@
     "artist": "Frl. Menke",
     "album": "Frl. Menke (Originale)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9c3bf3a29a7a252606c49884122c7087/500x500-000000-80-0-0.jpg",
-    "rank": 306539,
+    "rank": 301071,
     "year": 1983
   },
   {
@@ -1639,6 +1738,15 @@
     "year": 1982
   },
   {
+    "id": 3081799721,
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 339292,
+    "year": 1978
+  },
+  {
     "id": 559365,
     "title": "TV-Show",
     "artist": "Puhdys",
@@ -1646,6 +1754,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/67e264da0652a26a1d18d7201ff63753/500x500-000000-80-0-0.jpg",
     "rank": 39085,
     "year": 1982
+  },
+  {
+    "id": 3081799741,
+    "title": "Unbeschreiblich Weiblich",
+    "artist": "Nina Hagen",
+    "album": "Nina Hagen Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92b47686bda0b103dbac409fbecaa12d/500x500-000000-80-0-0.jpg",
+    "rank": 351745,
+    "year": 1978
   },
   {
     "id": 6982135,
@@ -1716,7 +1833,7 @@
     "artist": "F.S.K.",
     "album": "Bei Alfred (44 Exitos Populares 1980-1989)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/73dd5e664e72ce625b898e2f743002a7/500x500-000000-80-0-0.jpg",
-    "rank": 40146,
+    "rank": 100953,
     "year": 1981
   },
   {

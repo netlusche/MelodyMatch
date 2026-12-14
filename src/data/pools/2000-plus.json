@@ -234,6 +234,15 @@
     "year": 2008
   },
   {
+    "id": 1728067587,
+    "title": "Adieu",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 668661,
+    "year": 2022
+  },
+  {
     "id": 1098747,
     "title": "A Dios Le Pido",
     "artist": "Juanes",
@@ -585,6 +594,15 @@
     "year": 2021
   },
   {
+    "id": 1749459077,
+    "title": "Altes Fieber",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 511045,
+    "year": 2012
+  },
+  {
     "id": 2855882,
     "title": "Always On Time",
     "artist": "Ja Rule",
@@ -628,6 +646,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fe5574a48d2d32c98484bd42e8406c7c/500x500-000000-80-0-0.jpg",
     "rank": 894969,
     "year": 2008
+  },
+  {
+    "id": 630594512,
+    "title": "Amerika",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 771404,
+    "year": 2004
   },
   {
     "id": 2124739,
@@ -819,6 +846,15 @@
     "year": 2014
   },
   {
+    "id": 72761680,
+    "title": "Atemlos durch die Nacht",
+    "artist": "Helene Fischer",
+    "album": "Atemlos durch die Nacht (The Radio Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/92e52008dfe6c47c7b300393041ae4ce/500x500-000000-80-0-0.jpg",
+    "rank": 590585,
+    "year": 2013
+  },
+  {
     "id": 983832,
     "title": "A Thousand Miles",
     "artist": "Vanessa Carlton",
@@ -853,6 +889,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8d78c032c0d70e9298c9336ec84d3ac2/500x500-000000-80-0-0.jpg",
     "rank": 217684,
     "year": 2014
+  },
+  {
+    "id": 678687272,
+    "title": "Ausländer",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 725585,
+    "year": 2019
   },
   {
     "id": 2716396982,
@@ -1159,6 +1204,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/964acadabc2b6e286ce5e8e5add495a0/500x500-000000-80-0-0.jpg",
     "rank": 738346,
     "year": 2017
+  },
+  {
+    "id": 630594272,
+    "title": "Benzin",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 567231,
+    "year": 2005
   },
   {
     "id": 4311595,
@@ -2844,6 +2898,15 @@
     "year": 2007
   },
   {
+    "id": 1006163782,
+    "title": "Deine Schuld",
+    "artist": "Die Ärzte",
+    "album": "Bäst Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e08b750fe84f35d711357d46dc92c368/500x500-000000-80-0-0.jpg",
+    "rank": 575722,
+    "year": 2004
+  },
+  {
     "id": 2169145,
     "title": "Deja Vu",
     "artist": "Beyoncé",
@@ -2880,6 +2943,15 @@
     "year": 2012
   },
   {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "year": 2002
+  },
+  {
     "id": 143783500,
     "title": "Despacito",
     "artist": "Luis Fonsi",
@@ -2896,6 +2968,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3cd44e7420b88ced60beb8daea52b11a/500x500-000000-80-0-0.jpg",
     "rank": 795767,
     "year": 2007
+  },
+  {
+    "id": 678687242,
+    "title": "Deutschland",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 834777,
+    "year": 2019
   },
   {
     "id": 7667064,
@@ -3348,6 +3429,24 @@
     "year": 2004
   },
   {
+    "id": 1008665,
+    "title": "Du hast mich tausendmal belogen",
+    "artist": "Andrea Berg",
+    "album": "Wo liegt das Paradies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a77ab06de06916fca3523ab5a033b487/500x500-000000-80-0-0.jpg",
+    "rank": 441600,
+    "year": 2001
+  },
+  {
+    "id": 122802386,
+    "title": "Durch die schweren Zeiten",
+    "artist": "Udo Lindenberg",
+    "album": "Stärker als die Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a82fc6c8a088a05954217554d99cf97e/500x500-000000-80-0-0.jpg",
+    "rank": 400907,
+    "year": 2016
+  },
+  {
     "id": 403074632,
     "title": "Dusk Till Dawn",
     "artist": "ZAYN",
@@ -3438,6 +3537,15 @@
     "year": 2008
   },
   {
+    "id": 551958,
+    "title": "Einfach Sein",
+    "artist": "Die Fantastischen Vier",
+    "album": "Einfach sein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc0d29dcd7123d6e21afbc2ede4e177c/500x500-000000-80-0-0.jpg",
+    "rank": 376825,
+    "year": 2007
+  },
+  {
     "id": 585653922,
     "title": "El Dorado",
     "artist": "Iron Maiden",
@@ -3506,7 +3614,7 @@
     "artist": "Queens of the Stone Age",
     "album": "Emotion Sickness",
     "cover": "https://cdn-images.dzcdn.net/images/cover/accc9876bed83ca81edc3e41807a8623/500x500-000000-80-0-0.jpg",
-    "rank": 279642,
+    "rank": 320023,
     "year": 2023
   },
   {
@@ -3562,6 +3670,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d5a83a410e714772719de8007160220c/500x500-000000-80-0-0.jpg",
     "rank": 445751,
     "year": 2005
+  },
+  {
+    "id": 580534,
+    "title": "Ernten was wir säen",
+    "artist": "Die Fantastischen Vier",
+    "album": "Ernten was wir säen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1753e58bf87bb6cd383d3c229e7ea7a/500x500-000000-80-0-0.jpg",
+    "rank": 331816,
+    "year": 2007
   },
   {
     "id": 712049182,
@@ -3915,6 +4032,15 @@
     "year": 2001
   },
   {
+    "id": 14381640,
+    "title": "Feuer frei!",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 739981,
+    "year": 2001
+  },
+  {
     "id": 5786402,
     "title": "Fever",
     "artist": "Bullet for My Valentine",
@@ -4091,7 +4217,7 @@
     "artist": "KoЯn",
     "album": "Requiem",
     "cover": "https://cdn-images.dzcdn.net/images/cover/84eefcf43b9eac0da217408632c7a8c9/500x500-000000-80-0-0.jpg",
-    "rank": 500531,
+    "rank": 470090,
     "year": 2022
   },
   {
@@ -4273,6 +4399,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/500x500-000000-80-0-0.jpg",
     "rank": 840189,
     "year": 2017
+  },
+  {
+    "id": 6082092,
+    "title": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)",
+    "artist": "Die Fantastischen Vier",
+    "album": "Für Dich Immer Noch Fanta Sie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669b26e705c1cd59392dad3cc3160048/500x500-000000-80-0-0.jpg",
+    "rank": 329996,
+    "year": 2010
   },
   {
     "id": 1081136062,
@@ -4779,6 +4914,15 @@
     "year": 2016
   },
   {
+    "id": 4585796,
+    "title": "Haifisch",
+    "artist": "Rammstein",
+    "album": "Liebe ist für alle da (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ce27e55842f8f5eb1fe1100814fad0f/500x500-000000-80-0-0.jpg",
+    "rank": 520560,
+    "year": 2009
+  },
+  {
     "id": 70078209,
     "title": "Hail to the King",
     "artist": "Avenged Sevenfold",
@@ -5056,6 +5200,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3a436fc1dfb085581043417e1db3caad/500x500-000000-80-0-0.jpg",
     "rank": 796406,
     "year": 2014
+  },
+  {
+    "id": 376483341,
+    "title": "Herzbeben",
+    "artist": "Helene Fischer",
+    "album": "Herzbeben (The Mixes)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/646a5126971d830790f861be114e3354/500x500-000000-80-0-0.jpg",
+    "rank": 532024,
+    "year": 2017
   },
   {
     "id": 70266758,
@@ -5551,6 +5704,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9ca30300463f6b57084f7b6912dfce65/500x500-000000-80-0-0.jpg",
     "rank": 418553,
     "year": 2019
+  },
+  {
+    "id": 3946742881,
+    "title": "Ich dreh mich um dich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Grönemeyer - Alles bleibt anders (Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4266772e855148954af15a009dc99ee0/500x500-000000-80-0-0.jpg",
+    "rank": 194437,
+    "year": 2002
+  },
+  {
+    "id": 14381639,
+    "title": "Ich will",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 725039,
+    "year": 2001
   },
   {
     "id": 1092292672,
@@ -6228,6 +6399,15 @@
     "year": 2013
   },
   {
+    "id": 1006099702,
+    "title": "Ist das noch Punkrock?",
+    "artist": "Die Ärzte",
+    "album": "auch",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a70aa0db3e8ecefe627efef6270f1beb/500x500-000000-80-0-0.jpg",
+    "rank": 449680,
+    "year": 2012
+  },
+  {
     "id": 958106,
     "title": "Is This It",
     "artist": "The Strokes",
@@ -6453,6 +6633,15 @@
     "year": 2000
   },
   {
+    "id": 1006111382,
+    "title": "Junge",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 692737,
+    "year": 2007
+  },
+  {
     "id": 60722940,
     "title": "Just A Lil Bit",
     "artist": "50 Cent",
@@ -6523,6 +6712,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f6a05e003277bf4533df863476c1413e/500x500-000000-80-0-0.jpg",
     "rank": 653030,
     "year": 2022
+  },
+  {
+    "id": 630594492,
+    "title": "Keine Lust",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 588700,
+    "year": 2004
   },
   {
     "id": 536485,
@@ -6732,6 +6930,15 @@
     "year": 2024
   },
   {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "year": 2007
+  },
+  {
     "id": 3136766021,
     "title": "Last Dance With Mary Jane",
     "artist": "Snoop Dogg",
@@ -6766,6 +6973,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9797dfc8af8f1c08653f348b27202d93/500x500-000000-80-0-0.jpg",
     "rank": 760169,
     "year": 2020
+  },
+  {
+    "id": 357434601,
+    "title": "Laune der Natur",
+    "artist": "Die Toten Hosen",
+    "album": "Laune der Natur Spezialedition mit Learning English Lesson 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a3c572999387c7525ed0954dbebdee06/500x500-000000-80-0-0.jpg",
+    "rank": 332109,
+    "year": 2017
   },
   {
     "id": 1976903137,
@@ -7596,6 +7812,15 @@
     "year": 2006
   },
   {
+    "id": 630594282,
+    "title": "Mann gegen Mann",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 580202,
+    "year": 2005
+  },
+  {
     "id": 3590187,
     "title": "Map of the Problematique",
     "artist": "Muse",
@@ -7740,6 +7965,24 @@
     "year": 2009
   },
   {
+    "id": 801109,
+    "title": "Mein Ding",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 417303,
+    "year": 2008
+  },
+  {
+    "id": 14381636,
+    "title": "Mein Herz brennt",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 752019,
+    "year": 2001
+  },
+  {
     "id": 5400243,
     "title": "Memories (feat. Kid Cudi)",
     "artist": "David Guetta",
@@ -7765,6 +8008,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a2dd90b1ee529edf4768d40e187771b2/500x500-000000-80-0-0.jpg",
     "rank": 871504,
     "year": 2014
+  },
+  {
+    "id": 3159895,
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 515225,
+    "year": 2002
   },
   {
     "id": 3040368,
@@ -8017,6 +8269,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/500x500-000000-80-0-0.jpg",
     "rank": 302920,
     "year": 2000
+  },
+  {
+    "id": 14381641,
+    "title": "Mutter",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/500x500-000000-80-0-0.jpg",
+    "rank": 659808,
+    "year": 2001
   },
   {
     "id": 601626,
@@ -8528,7 +8789,7 @@
     "artist": "Bring Me the Horizon",
     "album": "Obey (with YUNGBLUD)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9352a4b8c843ece2afb5f9dda3ec58d0/500x500-000000-80-0-0.jpg",
-    "rank": 374011,
+    "rank": 376695,
     "year": 2020
   },
   {
@@ -8593,6 +8854,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/bfaa6999939ce7236b339f875a132f62/500x500-000000-80-0-0.jpg",
     "rank": 813212,
     "year": 2021
+  },
+  {
+    "id": 630594552,
+    "title": "Ohne dich",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 651081,
+    "year": 2004
   },
   {
     "id": 3654032962,
@@ -9378,6 +9648,15 @@
     "year": 2005
   },
   {
+    "id": 1749459157,
+    "title": "Pushed Again",
+    "artist": "Die Toten Hosen",
+    "album": "Alles aus Liebe: 40 Jahre Die Toten Hosen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c71504bed81933dea1824ec43412592/500x500-000000-80-0-0.jpg",
+    "rank": 347666,
+    "year": 2004
+  },
+  {
     "id": 1620996882,
     "title": "pushin P (feat. Young Thug)",
     "artist": "Gunna",
@@ -9448,6 +9727,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/76763b33422eb22b46ffa7c1d8bfe910/500x500-000000-80-0-0.jpg",
     "rank": 641173,
     "year": 2007
+  },
+  {
+    "id": 678687252,
+    "title": "Radio",
+    "artist": "Rammstein",
+    "album": "Rammstein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/500x500-000000-80-0-0.jpg",
+    "rank": 684821,
+    "year": 2019
   },
   {
     "id": 63510358,
@@ -9601,6 +9889,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d915277459f8a03cef6514f5de091732/500x500-000000-80-0-0.jpg",
     "rank": 562878,
     "year": 2016
+  },
+  {
+    "id": 630594462,
+    "title": "Reise, Reise",
+    "artist": "Rammstein",
+    "album": "Reise, Reise",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/500x500-000000-80-0-0.jpg",
+    "rank": 622852,
+    "year": 2004
   },
   {
     "id": 76494590,
@@ -9880,6 +10177,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/48da15ed620fda47423c3638bf6f39b8/500x500-000000-80-0-0.jpg",
     "rank": 506951,
     "year": 2011
+  },
+  {
+    "id": 630594292,
+    "title": "Rosenrot",
+    "artist": "Rammstein",
+    "album": "Rosenrot",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/500x500-000000-80-0-0.jpg",
+    "rank": 591651,
+    "year": 2005
   },
   {
     "id": 628267,
@@ -10224,6 +10530,15 @@
     "year": 2015
   },
   {
+    "id": 581474442,
+    "title": "Sekundenglück",
+    "artist": "Herbert Grönemeyer",
+    "album": "TUMULT (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/40ab27e9c8bb528d0ebc170e94899ba6/500x500-000000-80-0-0.jpg",
+    "rank": 407843,
+    "year": 2018
+  },
+  {
     "id": 138545997,
     "title": "Send My Love (To Your New Lover)",
     "artist": "Adele",
@@ -10409,7 +10724,7 @@
     "artist": "5 Seconds Of Summer",
     "album": "5 Seconds Of Summer (Deluxe)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/607edd6e04268585206f8f42ca760de0/500x500-000000-80-0-0.jpg",
-    "rank": 712100,
+    "rank": 680144,
     "year": 2014
   },
   {
@@ -11214,6 +11529,15 @@
     "year": 2015
   },
   {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "year": 2008
+  },
+  {
     "id": 3590185,
     "title": "Starlight",
     "artist": "Muse",
@@ -11266,6 +11590,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/231c66c0ed260c708163eff3bb8458da/500x500-000000-80-0-0.jpg",
     "rank": 634036,
     "year": 2014
+  },
+  {
+    "id": 142393467,
+    "title": "Steh auf, wenn du am Boden bist",
+    "artist": "Die Toten Hosen",
+    "album": "All die ganzen Jahre: Ihre besten Lieder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/771f6d3ab5d2495879b3fe3b3bb369ca/500x500-000000-80-0-0.jpg",
+    "rank": 431036,
+    "year": 2002
   },
   {
     "id": 14495564,
@@ -11561,7 +11894,7 @@
     "artist": "Five for Fighting",
     "album": "2 + 2 Makes 5",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4fc0e2a40aca34214511f5c64396d351/500x500-000000-80-0-0.jpg",
-    "rank": 402732,
+    "rank": 355280,
     "year": 2000
   },
   {
@@ -11698,6 +12031,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7e734f96bc9eb8e2bcf1a3a558afc5a7/500x500-000000-80-0-0.jpg",
     "rank": 258103,
     "year": 2020
+  },
+  {
+    "id": 142393383,
+    "title": "Tage wie diese",
+    "artist": "Die Toten Hosen",
+    "album": "Tage wie diese",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/991f71e16ea750880a1400ba118c0886/500x500-000000-80-0-0.jpg",
+    "rank": 602542,
+    "year": 2012
   },
   {
     "id": 925119,
@@ -12299,7 +12641,7 @@
     "artist": "Chevelle",
     "album": "Wonder What's Next (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/daa52bc8630b3516ae54646e258ab3b4/500x500-000000-80-0-0.jpg",
-    "rank": 652255,
+    "rank": 618704,
     "year": 2002
   },
   {
@@ -12960,6 +13302,15 @@
     "year": 2000
   },
   {
+    "id": 4300901,
+    "title": "Troy",
+    "artist": "Die Fantastischen Vier",
+    "album": "Viel - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/317a747faa270854734aa0816bc95efa/500x500-000000-80-0-0.jpg",
+    "rank": 459527,
+    "year": 2004
+  },
+  {
     "id": 1766880137,
     "title": "True Love",
     "artist": "Kanye West",
@@ -13131,6 +13482,15 @@
     "year": 2001
   },
   {
+    "id": 3619019242,
+    "title": "Unrockbar",
+    "artist": "Die Ärzte",
+    "album": "Geräusch (Bonus Track Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc7ce0c862bc009fe76c55cbb9a70b6a/500x500-000000-80-0-0.jpg",
+    "rank": 395356,
+    "year": 2003
+  },
+  {
     "id": 727923492,
     "title": "Unsainted",
     "artist": "Slipknot",
@@ -13208,7 +13568,7 @@
     "artist": "Deftones",
     "album": "Ohms",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f7d7a4a499eb046f454b7f94d53eed72/500x500-000000-80-0-0.jpg",
-    "rank": 396788,
+    "rank": 366444,
     "year": 2020
   },
   {
@@ -13298,7 +13658,7 @@
     "artist": "YoungBoy Never Broke Again",
     "album": "Vette Motors",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cbf274ddb06d777c359f684d181d7972/500x500-000000-80-0-0.jpg",
-    "rank": 406095,
+    "rank": 371322,
     "year": 2021
   },
   {
@@ -13694,7 +14054,7 @@
     "artist": "Coheed and Cambria",
     "album": "Good Apollo I'm Burning Star IV Volume One: From Fear Through The Eyes Of Madness",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc9cb581d85860abd9235d3a2d9daa49/500x500-000000-80-0-0.jpg",
-    "rank": 514520,
+    "rank": 477330,
     "year": 2005
   },
   {
@@ -13714,6 +14074,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ada2973cb75d10bfcc9a1666cffa5a5e/500x500-000000-80-0-0.jpg",
     "rank": 216107,
     "year": 2023
+  },
+  {
+    "id": 801085,
+    "title": "Wenn du durchhängst",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 276575,
+    "year": 2008
   },
   {
     "id": 1092293052,
@@ -14506,6 +14875,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e4975860d7e182195ec9fb1464676b94/500x500-000000-80-0-0.jpg",
     "rank": 819460,
     "year": 2008
+  },
+  {
+    "id": 1728067467,
+    "title": "Zeit",
+    "artist": "Rammstein",
+    "album": "Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/500x500-000000-80-0-0.jpg",
+    "rank": 624987,
+    "year": 2022
+  },
+  {
+    "id": 3159907,
+    "title": "Zeit, dass sich was dreht",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 492862,
+    "year": 2006
   },
   {
     "id": 566492922,

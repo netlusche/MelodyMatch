@@ -27,6 +27,25 @@
     "year": 2007
   },
   {
+    "id": 3786206112,
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "album": "99 Luftballons",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/500x500-000000-80-0-0.jpg",
+    "rank": 759618,
+    "year": 1983,
+    "gold": true
+  },
+  {
+    "id": 99127316,
+    "title": "Abenteuerland",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 511197,
+    "year": 1995
+  },
+  {
     "id": 2160808,
     "title": "Allein Allein",
     "artist": "Polarkreis 18",
@@ -113,8 +132,17 @@
     "artist": "Wincent Weiss",
     "album": "Irgendwie anders",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9b75f06e674dac1e3f34ce69facabc3b/500x500-000000-80-0-0.jpg",
-    "rank": 368464,
+    "rank": 407319,
     "year": 2018
+  },
+  {
+    "id": 3750646842,
+    "title": "Anyplace, Anywhere, Anytime",
+    "artist": "Nena",
+    "album": "It's All in the Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1a2b26169898b9a6e6f60d72044ca02/500x500-000000-80-0-0.jpg",
+    "rank": 329629,
+    "year": 1985
   },
   {
     "id": 1791078997,
@@ -297,6 +325,15 @@
     "year": 2016
   },
   {
+    "id": 6469180,
+    "title": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)",
+    "artist": "Falco",
+    "album": "Emotional (New)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
+    "rank": 365916,
+    "year": 1986
+  },
+  {
     "id": 15478334,
     "title": "Das Beste",
     "artist": "Silbermond",
@@ -367,6 +404,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0adb53f66dbe665b58424fc84af2f5b9/500x500-000000-80-0-0.jpg",
     "rank": 629310,
     "year": 2002
+  },
+  {
+    "id": 142334565,
+    "title": "Der Kommissar",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 637817,
+    "year": 1982
+  },
+  {
+    "id": 3159902,
+    "title": "Der Weg",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 490048,
+    "year": 2002
+  },
+  {
+    "id": 4300806,
+    "title": "Die Da!?!",
+    "artist": "Die Fantastischen Vier",
+    "album": "Vier gewinnt - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ca37d00362c60393f18c5dfb6bb37a3/500x500-000000-80-0-0.jpg",
+    "rank": 484710,
+    "year": 1992
   },
   {
     "id": 4028712011,
@@ -558,6 +622,15 @@
     "year": 2020
   },
   {
+    "id": 3159915,
+    "title": "Flugzeuge im Bauch",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 412597,
+    "year": 1984
+  },
+  {
     "id": 121488468,
     "title": "Fotzen im Club",
     "artist": "SXTN",
@@ -601,6 +674,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/21c73f0c407fb684840d5eca4147539f/500x500-000000-80-0-0.jpg",
     "rank": 425048,
     "year": 2001
+  },
+  {
+    "id": 3302336,
+    "title": "Funkelperlenaugen",
+    "artist": "Pur",
+    "album": "Wie im Film",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42ddc4b83f8016c38e21da70b317aa55/500x500-000000-80-0-0.jpg",
+    "rank": 277531,
+    "year": 1993
   },
   {
     "id": 75486189,
@@ -720,6 +802,15 @@
     "year": 2010
   },
   {
+    "id": 3159918,
+    "title": "Halt mich",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 450941,
+    "year": 1988
+  },
+  {
     "id": 3639489442,
     "title": "Hast du kurz Zeit",
     "artist": "Wincent Weiss",
@@ -783,6 +874,15 @@
     "year": 2012
   },
   {
+    "id": 620272332,
+    "title": "Hinterm Horizont geht's weiter",
+    "artist": "Udo Lindenberg",
+    "album": "Belcanto (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79741d8f01d59f0b56852986fbafebfb/500x500-000000-80-0-0.jpg",
+    "rank": 266826,
+    "year": 1987
+  },
+  {
     "id": 707810312,
     "title": "Hoch",
     "artist": "Tim Bendzko",
@@ -799,6 +899,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fed038e7299462315fb52ab80573ec98/500x500-000000-80-0-0.jpg",
     "rank": 380747,
     "year": 2026
+  },
+  {
+    "id": 99127338,
+    "title": "Hör gut zu",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 404330,
+    "year": 1993
   },
   {
     "id": 2404013495,
@@ -873,6 +982,15 @@
     "year": 2013
   },
   {
+    "id": 99127320,
+    "title": "Ich lieb' Dich",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 350431,
+    "year": 1995
+  },
+  {
     "id": 2506691341,
     "title": "Ich liebe dich so",
     "artist": "Bosse",
@@ -945,6 +1063,15 @@
     "year": 2026
   },
   {
+    "id": 3806147312,
+    "title": "Irgendwie, irgendwo, irgendwann",
+    "artist": "Nena",
+    "album": "Einmal ist keinmal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/675f18e893ed4471b301bddca3b1f35c/500x500-000000-80-0-0.jpg",
+    "rank": 618251,
+    "year": 1984
+  },
+  {
     "id": 1775793397,
     "title": "Ist da jemand",
     "artist": "Adel Tawil",
@@ -952,6 +1079,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c139d6b2a4a7ea66738f502b40c47d2c/500x500-000000-80-0-0.jpg",
     "rank": 520173,
     "year": 2017
+  },
+  {
+    "id": 142334591,
+    "title": "Jeanny",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 572412,
+    "year": 1985
   },
   {
     "id": 479680632,
@@ -1035,6 +1171,15 @@
     "year": 2024
   },
   {
+    "id": 1006111362,
+    "title": "Lasse redn",
+    "artist": "Die Ärzte",
+    "album": "Jazz ist anders",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84b8b9f4d730082452e5f14515a985f8/500x500-000000-80-0-0.jpg",
+    "rank": 606759,
+    "year": 2007
+  },
+  {
     "id": 109703918,
     "title": "Leichtes Gepäck",
     "artist": "Silbermond",
@@ -1053,6 +1198,15 @@
     "year": 2017
   },
   {
+    "id": 99127332,
+    "title": "Lena",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 427862,
+    "year": 1993
+  },
+  {
     "id": 3639489472,
     "title": "Letzte Liebe",
     "artist": "Wincent Weiss",
@@ -1060,6 +1214,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/203dc202ba8f5b3f9b91daaf785b259f/500x500-000000-80-0-0.jpg",
     "rank": 401234,
     "year": 2026
+  },
+  {
+    "id": 3786035362,
+    "title": "Leuchtturm",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 523647,
+    "year": 1983
   },
   {
     "id": 72370901,
@@ -1212,7 +1375,16 @@
     "album": "Mensch (Remastered 2016)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3ba8761d22ac318480ad79fce9630b38/500x500-000000-80-0-0.jpg",
     "rank": 340069,
-    "year": 1979
+    "year": 2002
+  },
+  {
+    "id": 2814638752,
+    "title": "MfG - Mit freundlichen Grüßen (2022)",
+    "artist": "Die Fantastischen Vier",
+    "album": "The Liechtenstein Tapes (Best Of Re-Recordings)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/95f25021a9e3ce25c1da8d5d9a6a1396/500x500-000000-80-0-0.jpg",
+    "rank": 311122,
+    "year": 1999
   },
   {
     "id": 65394779,
@@ -1274,7 +1446,7 @@
     "artist": "Stefanie Heinzmann",
     "album": "Masterplan",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0af2b3ca94158619ce136080f4b15605/500x500-000000-80-0-0.jpg",
-    "rank": 264138,
+    "rank": 310573,
     "year": 2007
   },
   {
@@ -1312,6 +1484,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
     "rank": 684459,
     "year": 2005
+  },
+  {
+    "id": 3786035262,
+    "title": "Nur geträumt",
+    "artist": "Nena",
+    "album": "Nena",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/500x500-000000-80-0-0.jpg",
+    "rank": 574018,
+    "year": 1982
   },
   {
     "id": 99127814,
@@ -1357,6 +1538,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d7e3a07c4326c4f5b77db6ac950d0472/500x500-000000-80-0-0.jpg",
     "rank": 478125,
     "year": 2009
+  },
+  {
+    "id": 13569299,
+    "title": "Out Of The Dark",
+    "artist": "Falco",
+    "album": "Essential",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce857515b6285c7d08d4d264a52fc5e/500x500-000000-80-0-0.jpg",
+    "rank": 563126,
+    "year": 1998
   },
   {
     "id": 2983282591,
@@ -1422,6 +1612,15 @@
     "year": 2024
   },
   {
+    "id": 4226610,
+    "title": "Prinzessin",
+    "artist": "Pur",
+    "album": "Unendlich Mehr",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a09ed0b4b2eede04bc3f869a61c5610a/500x500-000000-80-0-0.jpg",
+    "rank": 212386,
+    "year": 1990
+  },
+  {
     "id": 4331895812,
     "title": "PUZZLETEIL",
     "artist": "Sido",
@@ -1465,6 +1664,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4fbd82f9edaf905893a09753618d93e8/500x500-000000-80-0-0.jpg",
     "rank": 319985,
     "year": 2025
+  },
+  {
+    "id": 542016,
+    "title": "Rock Me Amadeus",
+    "artist": "Falco",
+    "album": "The Definitive 80's (eighties)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f968d862e01e51594337e8e64e939e1b/500x500-000000-80-0-0.jpg",
+    "rank": 572835,
+    "year": 1985
   },
   {
     "id": 1477143882,
@@ -1575,6 +1783,15 @@
     "year": 2023
   },
   {
+    "id": 4300847,
+    "title": "Sie ist weg",
+    "artist": "Die Fantastischen Vier",
+    "album": "Lauschgift - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e96c0b260cd678f17a72e19a9832da1/500x500-000000-80-0-0.jpg",
+    "rank": 466921,
+    "year": 1995
+  },
+  {
     "id": 484945972,
     "title": "Signal",
     "artist": "Joris",
@@ -1656,6 +1873,15 @@
     "year": 2007
   },
   {
+    "id": 801116,
+    "title": "Stark wie zwei",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 211829,
+    "year": 2008
+  },
+  {
     "id": 113983416,
     "title": "Stimme",
     "artist": "EFF",
@@ -1663,6 +1889,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f708109e22d5bfb57694de9c52d45886/500x500-000000-80-0-0.jpg",
     "rank": 454877,
     "year": 2015
+  },
+  {
+    "id": 4300827,
+    "title": "Tag am Meer",
+    "artist": "Die Fantastischen Vier",
+    "album": "Die 4. Dimension - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb81b5a703ac0d873fcea39ae1b3ea3b/500x500-000000-80-0-0.jpg",
+    "rank": 423042,
+    "year": 1993
   },
   {
     "id": 142393383,
@@ -1773,6 +2008,15 @@
     "year": 2024
   },
   {
+    "id": 139898633,
+    "title": "Vienna Calling",
+    "artist": "Falco",
+    "album": "Falco 3",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/50ad9fdcf65e42ea19c916a474f20a18/500x500-000000-80-0-0.jpg",
+    "rank": 493808,
+    "year": 1985
+  },
+  {
     "id": 657762512,
     "title": "Vincent",
     "artist": "Sarah Connor",
@@ -1879,6 +2123,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fd1f4cc99b32941c6e9fb11729e0d248/500x500-000000-80-0-0.jpg",
     "rank": 341516,
     "year": 2012
+  },
+  {
+    "id": 3302499,
+    "title": "Wenn Sie diesen Tango hört",
+    "artist": "Pur",
+    "album": "Live",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c116b1875fa1b7e77924e3d5cb016056/500x500-000000-80-0-0.jpg",
+    "rank": 272225,
+    "year": 1988
   },
   {
     "id": 16999985,
@@ -1998,6 +2251,15 @@
     "year": 2024
   },
   {
+    "id": 3786037112,
+    "title": "Wunder gescheh'n",
+    "artist": "Nena",
+    "album": "Wunder gescheh'n",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f41f82fca29add85b83cda2e01fce763/500x500-000000-80-0-0.jpg",
+    "rank": 427783,
+    "year": 1989
+  },
+  {
     "id": 3541584971,
     "title": "Wunderschön",
     "artist": "Unheilig",
@@ -2031,7 +2293,7 @@
     "album": "Sommerhits 2022",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ad0a78e42077a189e7847cd5b798585c/500x500-000000-80-0-0.jpg",
     "rank": 487245,
-    "year": 2022
+    "year": 2018
   },
   {
     "id": 3465930991,

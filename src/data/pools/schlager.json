@@ -72,6 +72,24 @@
     "year": 2006
   },
   {
+    "id": 99127316,
+    "title": "Abenteuerland",
+    "artist": "Pur",
+    "album": "Hits Pur - 20 Jahre Eine Band (Fan Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f53f85f7a2f70b7e560b48e37dedbba/500x500-000000-80-0-0.jpg",
+    "rank": 511197,
+    "year": 1995
+  },
+  {
+    "id": 602247,
+    "title": "Aber bitte mit Sahne",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 432706,
+    "year": 1976
+  },
+  {
     "id": 403484302,
     "title": "Achterbahn",
     "artist": "Helene Fischer",
@@ -149,7 +167,7 @@
     "artist": "Axel Fischer",
     "album": "Amsterdam",
     "cover": "https://cdn-images.dzcdn.net/images/cover/665de02267180b98a5b8d75f139bc76d/500x500-000000-80-0-0.jpg",
-    "rank": 346830,
+    "rank": 384081,
     "year": 2008
   },
   {
@@ -446,7 +464,7 @@
     "artist": "Jürgen Drews",
     "album": "Das ist der Moment",
     "cover": "https://cdn-images.dzcdn.net/images/cover/a841d7502362990c0df90267fa0d1381/500x500-000000-80-0-0.jpg",
-    "rank": 309121,
+    "rank": 238901,
     "year": 2015
   },
   {
@@ -576,6 +594,24 @@
     "year": 2022
   },
   {
+    "id": 64949074,
+    "title": "Dich zu lieben",
+    "artist": "Roland Kaiser",
+    "album": "Melodien für Millionen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb49d61c939b7ba47a0fa900bc754f1/500x500-000000-80-0-0.jpg",
+    "rank": 415855,
+    "year": 1981
+  },
+  {
+    "id": 3828536231,
+    "title": "Die Gefühle haben Schweigepflicht",
+    "artist": "Andrea Berg",
+    "album": "Gefühle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f2f65b3ca59f0008d6f615005b97a28/500x500-000000-80-0-0.jpg",
+    "rank": 350902,
+    "year": 1995
+  },
+  {
     "id": 677900372,
     "title": "Die geilste Zeit",
     "artist": "Pascal Krieger",
@@ -610,6 +646,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ee6516a1389607e5c2952d602a0166f1/500x500-000000-80-0-0.jpg",
     "rank": 420337,
     "year": 2015
+  },
+  {
+    "id": 122495206,
+    "title": "Diese Nacht ist jede Sünde wert",
+    "artist": "Andrea Berg",
+    "album": "Seelenbeben",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d647c64773b1c9ed6699532ffc63f9d8/500x500-000000-80-0-0.jpg",
+    "rank": 211577,
+    "year": 2016
   },
   {
     "id": 677090852,
@@ -720,6 +765,15 @@
     "year": 2019
   },
   {
+    "id": 1008665,
+    "title": "Du hast mich tausendmal belogen",
+    "artist": "Andrea Berg",
+    "album": "Wo liegt das Paradies",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a77ab06de06916fca3523ab5a033b487/500x500-000000-80-0-0.jpg",
+    "rank": 441600,
+    "year": 2001
+  },
+  {
     "id": 1835429847,
     "title": "Du hast mich tausendmal belogen #2022",
     "artist": "Andrea Berg",
@@ -761,8 +815,17 @@
     "artist": "Nicole",
     "album": "Mit Dir vielleicht",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f2cc88ec709be4b89e52f65d79fb2aa4/500x500-000000-80-0-0.jpg",
-    "rank": 153620,
+    "rank": 195681,
     "year": 1982
+  },
+  {
+    "id": 4253146,
+    "title": "Ein ehrenwertes Haus",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 397052,
+    "year": 1974
   },
   {
     "id": 1065582952,
@@ -918,6 +981,15 @@
     "year": 2021
   },
   {
+    "id": 1051878,
+    "title": "Extreme",
+    "artist": "Roland Kaiser",
+    "album": "Grenzenlos 2",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/63057a68ca0e2889a3a75f5ee0ef0a21/500x500-000000-80-0-0.jpg",
+    "rank": 453579,
+    "year": 1998
+  },
+  {
     "id": 1915383347,
     "title": "Ex von mir",
     "artist": "Tim Peters",
@@ -1033,6 +1105,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c34d931e4482710cea1b6e184ff7b929/500x500-000000-80-0-0.jpg",
     "rank": 228817,
     "year": 1968
+  },
+  {
+    "id": 3302336,
+    "title": "Funkelperlenaugen",
+    "artist": "Pur",
+    "album": "Wie im Film",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42ddc4b83f8016c38e21da70b317aa55/500x500-000000-80-0-0.jpg",
+    "rank": 277531,
+    "year": 1993
   },
   {
     "id": 494797292,
@@ -1377,6 +1458,15 @@
     "year": 2019
   },
   {
+    "id": 2557055,
+    "title": "Ich sterbe nicht noch mal",
+    "artist": "Andrea Berg",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5666fcb4f23e3f854bc3a46affd56c79/500x500-000000-80-0-0.jpg",
+    "rank": 196539,
+    "year": 2003
+  },
+  {
     "id": 123859078,
     "title": "Ich sterb für dich",
     "artist": "Vanessa Mai",
@@ -1393,6 +1483,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/277f2ecc2c88a256d7de4b115b6b6247/500x500-000000-80-0-0.jpg",
     "rank": 293823,
     "year": 2017
+  },
+  {
+    "id": 602261,
+    "title": "Ich war noch niemals in New York",
+    "artist": "Udo Jürgens",
+    "album": "Aber bitte mit Sahne - Jubiläumsedition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60eafbefe021c7623dc6fb3742ebf76f/500x500-000000-80-0-0.jpg",
+    "rank": 515884,
+    "year": 1982
   },
   {
     "id": 67154163,
@@ -1429,6 +1528,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7af85256919b1b958be67da12b2963d9/500x500-000000-80-0-0.jpg",
     "rank": 234199,
     "year": 2017
+  },
+  {
+    "id": 4253144,
+    "title": "Immer wieder geht die Sonne auf",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 344904,
+    "year": 1967
   },
   {
     "id": 1463298682,
@@ -1530,6 +1638,15 @@
     "year": 1982
   },
   {
+    "id": 15743479,
+    "title": "Joana",
+    "artist": "Roland Kaiser",
+    "album": "Hit Collection",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2da59b847aed2bf5b3eff046b78b717/500x500-000000-80-0-0.jpg",
+    "rank": 417074,
+    "year": 1984
+  },
+  {
     "id": 61542999,
     "title": "Jugendliebe",
     "artist": "Ute Freudenberg",
@@ -1609,6 +1726,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1b3e2bbb3844a2aadc07f44c51695ea4/500x500-000000-80-0-0.jpg",
     "rank": 298061,
     "year": 2016
+  },
+  {
+    "id": 2557049,
+    "title": "Kilimandscharo",
+    "artist": "Andrea Berg",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5666fcb4f23e3f854bc3a46affd56c79/500x500-000000-80-0-0.jpg",
+    "rank": 255157,
+    "year": 1992
   },
   {
     "id": 399606862,
@@ -1863,6 +1989,15 @@
     "year": 2024
   },
   {
+    "id": 1131784,
+    "title": "Manchmal möchte ich schon mit dir",
+    "artist": "Roland Kaiser",
+    "album": "Gefühle sind frei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/444dea3f0d1749402c25f7251f3c656f/500x500-000000-80-0-0.jpg",
+    "rank": 237962,
+    "year": 1982
+  },
+  {
     "id": 70697236,
     "title": "Marathon",
     "artist": "Helene Fischer",
@@ -1953,6 +2088,15 @@
     "year": 2018
   },
   {
+    "id": 13211055,
+    "title": "Merci Chérie",
+    "artist": "Udo Jürgens",
+    "album": "Lieder voller Poesie - ausgewählt und kommentiert von Bastian Sick",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce130ed2f2d6f453a8a5f93776b93eac/500x500-000000-80-0-0.jpg",
+    "rank": 232639,
+    "year": 1966
+  },
+  {
     "id": 2078127387,
     "title": "Millionen Optionen",
     "artist": "Charlien",
@@ -1969,6 +2113,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8a280b652bcebe4e36319ea9c2d54ab5/500x500-000000-80-0-0.jpg",
     "rank": 170653,
     "year": 2025
+  },
+  {
+    "id": 4253149,
+    "title": "Mit 66 Jahren",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 382046,
+    "year": 1977
   },
   {
     "id": 2226990027,
@@ -2277,6 +2430,15 @@
     "year": 2019
   },
   {
+    "id": 14066100,
+    "title": "Phänomen",
+    "artist": "Helene Fischer",
+    "album": "Phänomen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/97abacd7a23723c09b687f9644477e5a/500x500-000000-80-0-0.jpg",
+    "rank": 238015,
+    "year": 2011
+  },
+  {
     "id": 88278237,
     "title": "Polka, Polka, Polka",
     "artist": "Brings",
@@ -2448,6 +2610,15 @@
     "year": 2017
   },
   {
+    "id": 1723527557,
+    "title": "Schachmatt",
+    "artist": "Roland Kaiser",
+    "album": "Meine Playlist - Alles was Du willst",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b816b67a32304ff1bbc31eac10d88467/500x500-000000-80-0-0.jpg",
+    "rank": 336520,
+    "year": 1979
+  },
+  {
     "id": 3163019011,
     "title": "Schau mal herein",
     "artist": "Helene Fischer",
@@ -2500,6 +2671,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4c2e95a4404d7e8a75b3e1f12c629159/500x500-000000-80-0-0.jpg",
     "rank": 307395,
     "year": 2024
+  },
+  {
+    "id": 67040987,
+    "title": "Sieben Fässer Wein",
+    "artist": "Roland Kaiser",
+    "album": "Lebenslänglich",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3aecd950ca643a55d15b2af9455e596/500x500-000000-80-0-0.jpg",
+    "rank": 327049,
+    "year": 1977
+  },
+  {
+    "id": 4253142,
+    "title": "Siebzehn Jahr, blondes Haar",
+    "artist": "Udo Jürgens",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c869dde80f7929ae810d27c0cf77704/500x500-000000-80-0-0.jpg",
+    "rank": 354736,
+    "year": 1965
   },
   {
     "id": 569658522,
@@ -2705,7 +2894,7 @@
     "artist": "Big Tim",
     "album": "Steh auf, mach laut!",
     "cover": "https://cdn-images.dzcdn.net/images/cover/01eddff57626601ce68528a153a77273/500x500-000000-80-0-0.jpg",
-    "rank": 288448,
+    "rank": 248786,
     "year": 2014
   },
   {
@@ -2795,7 +2984,7 @@
     "artist": "Frl. Menke",
     "album": "Frl. Menke (Originale)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9c3bf3a29a7a252606c49884122c7087/500x500-000000-80-0-0.jpg",
-    "rank": 306539,
+    "rank": 301071,
     "year": 1983
   },
   {
@@ -2934,6 +3123,15 @@
     "year": 2019
   },
   {
+    "id": 584340,
+    "title": "Vielen Dank für die Blumen",
+    "artist": "Udo Jürgens",
+    "album": "Vielen Dank für die Blumen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39ba7b22fb052a341dbc71967f37b436/500x500-000000-80-0-0.jpg",
+    "rank": 345290,
+    "year": 1981
+  },
+  {
     "id": 2149258627,
     "title": "Viel zu schön um wahr zu sein Jojo Fox Mix",
     "artist": "Andrea Berg",
@@ -2968,6 +3166,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2da6329d1eb038731957a9237cf44dd5/500x500-000000-80-0-0.jpg",
     "rank": 368597,
     "year": 2022
+  },
+  {
+    "id": 584246452,
+    "title": "Von hier bis unendlich",
+    "artist": "Helene Fischer",
+    "album": "Best Of (Bonus Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec5a88c806bc554f96dea3d5b4d463d2/500x500-000000-80-0-0.jpg",
+    "rank": 299414,
+    "year": 2006
   },
   {
     "id": 1090972982,

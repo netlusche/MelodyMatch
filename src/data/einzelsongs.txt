@@ -3905,3 +3905,484 @@ Missy Elliott – Ching A Ling
 
 [80s]
 
+
+# Block 0.8.8 — Deutsche Größen A (2026-12-14): hits → German style genres + decade; fan songs → decade + Für Kenner
+
+[deutschrock]
+Herbert Grönemeyer – Männer
+Herbert Grönemeyer – Bochum
+Herbert Grönemeyer – Flugzeuge im Bauch
+Herbert Grönemeyer – Alkohol
+Herbert Grönemeyer – Was soll das
+Herbert Grönemeyer – Kinder an die Macht
+Herbert Grönemeyer – Mensch
+Herbert Grönemeyer – Der Weg
+Westernhagen – Freiheit
+Westernhagen – Sexy
+Westernhagen – Willenlos
+Westernhagen – Johnny Walker
+Westernhagen – Mit 18
+Westernhagen – Wieder hier
+Westernhagen – Weil ich dich liebe
+Westernhagen – Lass uns leben
+Udo Lindenberg – Alles klar auf der Andrea Doria
+Udo Lindenberg – Mädchen aus Ost-Berlin
+Udo Lindenberg – Wozu sind Kriege da?
+Udo Lindenberg – Stark wie Zwei
+Udo Lindenberg – Mein Ding
+Udo Lindenberg – Horizont
+Peter Maffay – Über sieben Brücken musst du geh'n
+Peter Maffay – Du
+Peter Maffay – So bist du
+Peter Maffay – Sonne in der Nacht
+Peter Maffay – Nessaja
+Die Ärzte – Schrei nach Liebe
+Die Ärzte – Junge
+Die Ärzte – Männer sind Schweine
+Die Ärzte – Westerland
+Die Ärzte – Zu spät
+Die Ärzte – Lasse redn
+Die Ärzte – Unrockbar
+Die Ärzte – Hurra
+Die Ärzte – Deine Schuld
+Die Ärzte – Rebell
+Die Toten Hosen – Hier kommt Alex
+Die Toten Hosen – Tage wie diese
+Die Toten Hosen – Zehn kleine Jägermeister
+Die Toten Hosen – Steh auf, wenn du am Boden bist
+Die Toten Hosen – Alles aus Liebe
+Die Toten Hosen – Bonnie & Clyde
+Die Toten Hosen – Wünsch dir was
+Die Toten Hosen – Paradies
+Die Toten Hosen – Altes Fieber
+Die Toten Hosen – Pushed Again
+BAP – Verdamp lang her
+BAP – Kristallnaach
+BAP – Do kanns zaubere
+BAP – Alexandra, nit nur do
+BAP – Jraaduss
+Rammstein – Du hast
+Rammstein – Engel
+Rammstein – Sonne
+Rammstein – Ich will
+Rammstein – Feuer frei!
+Rammstein – Mutter
+Rammstein – Amerika
+Rammstein – Links 2 3 4
+Rammstein – Ohne dich
+Rammstein – Deutschland
+Rammstein – Mein Herz brennt
+Rammstein – Seemann
+
+[deutschpop]
+Herbert Grönemeyer – Flugzeuge im Bauch
+Herbert Grönemeyer – Der Weg
+Herbert Grönemeyer – Halt mich
+Herbert Grönemeyer – Mensch
+Udo Lindenberg – Cello
+Udo Lindenberg – Hinterm Horizont geht's weiter
+Udo Lindenberg – Stark wie Zwei
+Nena – 99 Luftballons
+Nena – Nur geträumt
+Nena – Irgendwie, irgendwo, irgendwann
+Nena – Leuchtturm
+Nena – Wunder gescheh'n
+Nena – Anyplace, Anywhere, Anytime
+Falco – Rock Me Amadeus
+Falco – Der Kommissar
+Falco – Jeanny
+Falco – Vienna Calling
+Falco – Coming Home (Jeanny Part 2, Ein Jahr danach)
+Falco – Out of the Dark
+PUR – Abenteuerland
+PUR – Lena
+PUR – Funkelperlenaugen
+PUR – Prinzessin
+PUR – Wenn sie diesen Tango hört
+PUR – Hör gut zu
+PUR – Ich lieb dich
+Die Fantastischen Vier – Die Da!?!
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – MfG
+Die Fantastischen Vier – Tag am Meer
+Die Fantastischen Vier – Troy
+Die Ärzte – Junge
+Die Ärzte – Lasse redn
+Die Toten Hosen – Tage wie diese
+
+[deutscher rap]
+Die Fantastischen Vier – Die Da!?!
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – MfG
+Die Fantastischen Vier – Tag am Meer
+Die Fantastischen Vier – Troy
+Die Fantastischen Vier – Was geht
+Die Fantastischen Vier – Populär
+Die Fantastischen Vier – Krieger
+Die Fantastischen Vier – Zusammen
+
+[ndw]
+Nena – Leuchtturm
+Nena – Nur geträumt
+Nena – Irgendwie, irgendwo, irgendwann
+Nena – Rette mich
+Falco – Der Kommissar
+Falco – Jeanny
+Falco – Junge Roemer
+Herbert Grönemeyer – Männer
+Herbert Grönemeyer – Flugzeuge im Bauch
+BAP – Verdamp lang her
+Peter Maffay – Über sieben Brücken musst du geh'n
+
+[heavy metal]
+Rammstein – Du hast
+Rammstein – Engel
+Rammstein – Ich will
+Rammstein – Feuer frei!
+Rammstein – Mein Herz brennt
+Rammstein – Mutter
+Rammstein – Amerika
+Rammstein – Deutschland
+Rammstein – Sonne
+Rammstein – Radio
+Rammstein – Zeit
+
+[schlager]
+Udo Jürgens – Griechischer Wein
+Udo Jürgens – Aber bitte mit Sahne
+Udo Jürgens – Ich war noch niemals in New York
+Udo Jürgens – Mit 66 Jahren
+Udo Jürgens – Merci Chérie
+Udo Jürgens – Siebzehn Jahr, blondes Haar
+Udo Jürgens – Ein ehrenwertes Haus
+Udo Jürgens – Immer wieder geht die Sonne auf
+Udo Jürgens – Vielen Dank für die Blumen
+Roland Kaiser – Santa Maria
+Roland Kaiser – Joana
+Roland Kaiser – Dich zu lieben
+Roland Kaiser – Manchmal möchte ich schon mit dir
+Roland Kaiser – Schachmatt
+Roland Kaiser – Sieben Fässer Wein
+Roland Kaiser – Extreme
+Helene Fischer – Atemlos durch die Nacht
+Helene Fischer – Herzbeben
+Helene Fischer – Phänomen
+Helene Fischer – Fehlerfrei
+Helene Fischer – Von hier bis unendlich
+Andrea Berg – Du hast mich tausendmal belogen
+Andrea Berg – Kilimandscharo
+Andrea Berg – Die Gefühle haben Schweigepflicht
+Andrea Berg – Diese Nacht ist jede Sünde wert
+Andrea Berg – Ich sterbe nicht nochmal
+PUR – Abenteuerland
+PUR – Funkelperlenaugen
+
+[partyhits]
+Udo Jürgens – Griechischer Wein
+Udo Jürgens – Aber bitte mit Sahne
+Udo Jürgens – Ich war noch niemals in New York
+Roland Kaiser – Santa Maria
+Helene Fischer – Atemlos durch die Nacht
+Andrea Berg – Du hast mich tausendmal belogen
+Westernhagen – Sexy
+Die Toten Hosen – Tage wie diese
+Die Ärzte – Westerland
+
+[60s]
+Udo Jürgens – Merci Chérie
+Udo Jürgens – Siebzehn Jahr, blondes Haar
+Udo Jürgens – Immer wieder geht die Sonne auf
+Udo Jürgens – Warum nur warum
+
+[70s]
+Udo Jürgens – Griechischer Wein
+Udo Jürgens – Aber bitte mit Sahne
+Udo Jürgens – Mit 66 Jahren
+Udo Jürgens – Ein ehrenwertes Haus
+Udo Lindenberg – Alles klar auf der Andrea Doria
+Udo Lindenberg – Cello
+Udo Lindenberg – Mädchen aus Ost-Berlin
+Udo Lindenberg – Reeperbahn
+Udo Lindenberg – Bodo Ballermann
+Westernhagen – Mit 18
+Westernhagen – Johnny Walker
+Westernhagen – Dicke
+Westernhagen – Taximann
+Peter Maffay – Du
+Peter Maffay – So bist du
+Peter Maffay – Josie
+
+[80s]
+Herbert Grönemeyer – Männer
+Herbert Grönemeyer – Bochum
+Herbert Grönemeyer – Flugzeuge im Bauch
+Herbert Grönemeyer – Alkohol
+Herbert Grönemeyer – Was soll das
+Herbert Grönemeyer – Kinder an die Macht
+Herbert Grönemeyer – Currywurst
+Herbert Grönemeyer – Musik nur, wenn sie laut ist
+Westernhagen – Freiheit
+Westernhagen – Sexy
+Westernhagen – Lass uns leben
+Westernhagen – Weil ich dich liebe
+Udo Lindenberg – Wozu sind Kriege da?
+Udo Lindenberg – Horizont
+Udo Lindenberg – Bunte Republik Deutschland
+Nena – Nur geträumt
+Nena – Leuchtturm
+Nena – Irgendwie, irgendwo, irgendwann
+Nena – Fragezeichen
+Nena – Rette mich
+Nena – Wunder gescheh'n
+Nena – Haus der drei Sonnen
+Falco – Der Kommissar
+Falco – Jeanny
+Falco – Coming Home (Jeanny Part 2, Ein Jahr danach)
+Falco – Junge Roemer
+Falco – Emotional
+Falco – The Sound of Musik
+Falco – Wiener Blut
+Peter Maffay – Über sieben Brücken musst du geh'n
+Peter Maffay – Sonne in der Nacht
+Peter Maffay – Eiszeit
+Peter Maffay – Nessaja
+Peter Maffay – Liebe wird verboten
+Die Ärzte – Zu spät
+Die Ärzte – Westerland
+Die Ärzte – Radio brennt
+Die Toten Hosen – Hier kommt Alex
+Die Toten Hosen – Eisgekühlter Bommerlunder
+Die Toten Hosen – Opel-Gang
+BAP – Verdamp lang her
+BAP – Kristallnaach
+BAP – Do kanns zaubere
+BAP – Waschsalon
+BAP – Alexandra, nit nur do
+Udo Jürgens – Ich war noch niemals in New York
+Udo Jürgens – Vielen Dank für die Blumen
+Udo Jürgens – Gehet hin und vermehret euch
+Udo Jürgens – Liebe ohne Leiden
+Roland Kaiser – Santa Maria
+Roland Kaiser – Dich zu lieben
+Roland Kaiser – Joana
+Roland Kaiser – Manchmal möchte ich schon mit dir
+Roland Kaiser – Schachmatt
+Roland Kaiser – Sieben Fässer Wein
+Roland Kaiser – Lieb mich ein letztes Mal
+
+[90s]
+Herbert Grönemeyer – Halt mich
+Herbert Grönemeyer – Land unter
+Herbert Grönemeyer – Bleibt alles anders
+Herbert Grönemeyer – Chaos
+Westernhagen – Willenlos
+Westernhagen – Wieder hier
+Westernhagen – Jesus
+Falco – Titanic
+Falco – Out of the Dark
+Die Ärzte – Schrei nach Liebe
+Die Ärzte – Mach die Augen zu
+Die Ärzte – Männer sind Schweine
+Die Ärzte – Rebell
+Die Ärzte – Hurra
+Die Ärzte – 1/2 Lovesong
+Die Toten Hosen – Alles aus Liebe
+Die Toten Hosen – Zehn kleine Jägermeister
+Die Toten Hosen – Paradies
+Die Toten Hosen – Kauf mich!
+Die Toten Hosen – Bonnie & Clyde
+Die Toten Hosen – Unsterblich
+Rammstein – Du hast
+Rammstein – Engel
+Rammstein – Seemann
+Rammstein – Sehnsucht
+Rammstein – Asche zu Asche
+Rammstein – Rammstein
+Rammstein – Stripped
+Rammstein – Du riechst so gut
+PUR – Abenteuerland
+PUR – Lena
+PUR – Funkelperlenaugen
+PUR – Prinzessin
+PUR – Hör gut zu
+PUR – Indianer
+PUR – Ich lieb dich
+PUR – Wenn sie diesen Tango hört
+PUR – Kinder sind Tabu
+Die Fantastischen Vier – Die Da!?!
+Die Fantastischen Vier – Tag am Meer
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – Populär
+Die Fantastischen Vier – Krieger
+Die Fantastischen Vier – MfG
+Die Fantastischen Vier – Le Smou
+
+[2000+]
+Herbert Grönemeyer – Mensch
+Herbert Grönemeyer – Der Weg
+Herbert Grönemeyer – Zeit, dass sich was dreht
+Herbert Grönemeyer – Ich dreh mich um dich
+Herbert Grönemeyer – Sekundenglück
+Udo Lindenberg – Stark wie Zwei
+Udo Lindenberg – Mein Ding
+Udo Lindenberg – Wenn du durchhängst
+Udo Lindenberg – Durch die schweren Zeiten
+Nena – Anyplace, Anywhere, Anytime
+Die Ärzte – Junge
+Die Ärzte – Lasse redn
+Die Ärzte – Unrockbar
+Die Ärzte – Deine Schuld
+Die Ärzte – Ist das noch Punkrock?
+Die Toten Hosen – Tage wie diese
+Die Toten Hosen – Steh auf, wenn du am Boden bist
+Die Toten Hosen – Altes Fieber
+Die Toten Hosen – Pushed Again
+Die Toten Hosen – Laune der Natur
+Rammstein – Ich will
+Rammstein – Feuer frei!
+Rammstein – Mutter
+Rammstein – Amerika
+Rammstein – Keine Lust
+Rammstein – Ohne dich
+Rammstein – Rosenrot
+Rammstein – Mann gegen Mann
+Rammstein – Benzin
+Rammstein – Haifisch
+Rammstein – Mein Herz brennt
+Rammstein – Deutschland
+Rammstein – Radio
+Rammstein – Zeit
+Rammstein – Ausländer
+Rammstein – Reise, Reise
+Rammstein – Adieu
+Die Fantastischen Vier – Troy
+Die Fantastischen Vier – Was geht
+Die Fantastischen Vier – Einfach sein
+Die Fantastischen Vier – Ernten was wir säen
+Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)
+Roland Kaiser – Extreme
+Helene Fischer – Atemlos durch die Nacht
+Helene Fischer – Herzbeben
+Andrea Berg – Du hast mich tausendmal belogen
+
+[für kenner]
+Herbert Grönemeyer – Land unter
+Herbert Grönemeyer – Chaos
+Herbert Grönemeyer – Bleibt alles anders
+Herbert Grönemeyer – Ich dreh mich um dich
+Herbert Grönemeyer – Sekundenglück
+Herbert Grönemeyer – Musik nur, wenn sie laut ist
+Herbert Grönemeyer – Currywurst
+Herbert Grönemeyer – Halt mich
+Westernhagen – Dicke
+Westernhagen – Taximann
+Westernhagen – Jesus
+Westernhagen – Ganz und gar
+Udo Lindenberg – Bodo Ballermann
+Udo Lindenberg – Reeperbahn
+Udo Lindenberg – Bunte Republik Deutschland
+Udo Lindenberg – Wenn du durchhängst
+Udo Lindenberg – Durch die schweren Zeiten
+Udo Lindenberg – Horizont
+Nena – Fragezeichen
+Nena – Rette mich
+Nena – Haus der drei Sonnen
+Nena – Wunder gescheh'n
+Falco – Junge Roemer
+Falco – Emotional
+Falco – Titanic
+Falco – The Sound of Musik
+Falco – Wiener Blut
+Falco – Nachtflug
+Peter Maffay – Eiszeit
+Peter Maffay – Josie
+Peter Maffay – Liebe wird verboten
+Peter Maffay – So bist du
+Die Ärzte – Radio brennt
+Die Ärzte – 1/2 Lovesong
+Die Ärzte – Hurra
+Die Ärzte – Rebell
+Die Ärzte – Unrockbar
+Die Ärzte – Deine Schuld
+Die Ärzte – Mach die Augen zu
+Die Toten Hosen – Paradies
+Die Toten Hosen – Altes Fieber
+Die Toten Hosen – Pushed Again
+Die Toten Hosen – Unsterblich
+Die Toten Hosen – Kauf mich!
+Die Toten Hosen – Eisgekühlter Bommerlunder
+Die Toten Hosen – Opel-Gang
+Die Toten Hosen – Laune der Natur
+BAP – Waschsalon
+BAP – Jraaduss
+BAP – Alexandra, nit nur do
+Rammstein – Seemann
+Rammstein – Sehnsucht
+Rammstein – Asche zu Asche
+Rammstein – Stripped
+Rammstein – Keine Lust
+Rammstein – Rosenrot
+Rammstein – Mann gegen Mann
+Rammstein – Benzin
+Rammstein – Haifisch
+Rammstein – Reise, Reise
+Rammstein – Adieu
+Rammstein – Du riechst so gut
+PUR – Indianer
+PUR – Kinder sind Tabu
+PUR – Hör gut zu
+Die Fantastischen Vier – Populär
+Die Fantastischen Vier – Krieger
+Die Fantastischen Vier – Le Smou
+Die Fantastischen Vier – Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)
+Die Fantastischen Vier – Einfach sein
+Udo Jürgens – Gehet hin und vermehret euch
+Udo Jürgens – Liebe ohne Leiden
+Udo Jürgens – Warum nur warum
+Udo Jürgens – Ein ehrenwertes Haus
+Roland Kaiser – Schachmatt
+Roland Kaiser – Sieben Fässer Wein
+Roland Kaiser – Lieb mich ein letztes Mal
+Helene Fischer – Von hier bis unendlich
+Helene Fischer – Phänomen
+Andrea Berg – Die Gefühle haben Schweigepflicht
+Andrea Berg – Ich sterbe nicht nochmal
+
+# Block 0.8.8 addendum — Nina Hagen (Band) + Spliff (2026-12-14; Deezer credits the band albums to "Nina Hagen")
+[ndw]
+Nina Hagen – TV-Glotzer
+Nina Hagen – Unbeschreiblich weiblich
+Nina Hagen – Auf'm Bahnhof Zoo
+Nina Hagen – Rangehn
+Nina Hagen – Naturträne
+Spliff – Heut' Nacht
+Spliff – Radio
+Spliff – Duett komplett
+
+[deutschrock]
+Nina Hagen – TV-Glotzer
+Nina Hagen – Unbeschreiblich weiblich
+Nina Hagen – Auf'm Bahnhof Zoo
+Spliff – Heut' Nacht
+Spliff – Carbonara
+
+[70s]
+Nina Hagen – TV-Glotzer
+Nina Hagen – Unbeschreiblich weiblich
+Nina Hagen – Auf'm Bahnhof Zoo
+Nina Hagen – Naturträne
+
+[80s]
+Nina Hagen – Rangehn
+Nina Hagen – African Reggae
+Spliff – Heut' Nacht
+Spliff – Carbonara
+Spliff – Das Blech
+
+[für kenner]
+Nina Hagen – Rangehn
+Nina Hagen – Naturträne
+Nina Hagen – Wir leben immer ... noch (Lucky Number)
+Spliff – Radio
+Spliff – Duett komplett
+Spliff – Das Blech
