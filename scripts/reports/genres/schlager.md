@@ -1,6 +1,6 @@
 # schlager — 387 songs
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 5 · sorted by Deezer popularity (Rank).
 
@@ -11,7 +11,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 1 | Münchener Freiheit | Ohne Dich (schlaf' ich heut Nacht nicht ein) | 1985 | 600k | musicbrainz |  |
 | 2 | Udo Jürgens | Griechischer Wein | 1974 | 591k | override | ✏️ |
 | 3 | Mia Julia | Der Zug hat keine Bremse | 2022 | 584k | musicbrainz |  |
-| 4 | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | musicbrainz |  |
+| 4 | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | override | ✏️ |
 | 5 | Roland Kaiser | Warum hast Du nicht nein gesagt | 2014 | 564k | musicbrainz |  |
 | 6 | Julian Sommer | WENN ICH NÜCHTERN WÄR | 2026 | 559k | musicbrainz |  |
 | 7 | DJ Robin | Layla | 2022 | 558k | musicbrainz |  |
@@ -28,8 +28,8 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 18 | Pur | Abenteuerland | 1995 | 511k | override | ✏️ |
 | 19 | Wolfgang Petry | Verlieben, verloren, vergessen, verzeih'n | 1992 | 507k | musicbrainz |  |
 | 20 | Steinwolke | Katharine, Katharine | 1983 | 506k | musicbrainz |  |
-| 21 | Clowns & Helden | Ich liebe dich | 1986 | 506k | itunes |  |
-| 22 | Rio Reiser | König von Deutschland | 1986 | 505k | musicbrainz |  |
+| 21 | Clowns & Helden | Ich liebe dich | 1986 | 506k | override | ✏️ |
+| 22 | Rio Reiser | König von Deutschland | 1986 | 505k | override | ✏️ |
 | 23 | Kerstin Ott | Regenbogenfarben | 2018 | 503k | musicbrainz |  |
 | 24 | Vicky Leandros | Ich liebe das Leben | 1975 | 503k | override | ✏️ |
 | 25 | Wolfgang Petry | Weiß' der Geier Radio Version | 1997 | 501k | musicbrainz |  |
@@ -77,7 +77,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 67 | Juliane Werding | Wenn du denkst du denkst dann denkst du nur du denkst | 1975 | 422k | musicbrainz |  |
 | 68 | Maite Kelly | Heute Nacht für immer | 2018 | 421k | musicbrainz |  |
 | 69 | Peter Wackel | Die Nacht von Freitag auf Montag | 2015 | 420k | musicbrainz |  |
-| 70 | Ina Deter | Neue Männer braucht das Land | 1982 | 417k | musicbrainz | ⚠️ |
+| 70 | Ina Deter | Neue Männer braucht das Land | 1982 | 417k | override | ✏️ |
 | 71 | Andreas Gabalier | Hallihallo | 2018 | 417k | musicbrainz |  |
 | 72 | Roland Kaiser | Joana | 1984 | 417k | override | ✏️ |
 | 73 | Vincent Gross | Aperol Spritz | 2024 | 417k | musicbrainz |  |

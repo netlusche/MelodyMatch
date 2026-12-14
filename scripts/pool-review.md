@@ -1,22 +1,22 @@
 # Song pool review
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
 
 ## This run
 
-- Songs added: – (offline run; last online run 2026-12-14: 313, see [added-songs.md](reports/added-songs.md))
+- Songs added: – (offline run; last online run 2026-12-14: 516, see [added-songs.md](reports/added-songs.md))
 - Songs removed: 0
-- Gone from playlists (kept): 42
+- Gone from playlists (kept): 218
 - Goldstücke: 46 of 46 found
 
 ## Reports
 
-- [Possible duplicates](reports/duplicates.md) — 357 titles twice in one genre (2 with a shared artist)
-- [Genre outliers](reports/genre-outliers.md) — 456 songs whose artist mostly appears in other genres
-- [Songs added in the last online run](reports/added-songs.md) — 313 (2026-12-14), check their years before a release
-- [Years to check](reports/years-to-check.md) — 1644 open (no-year: 0, no-mb: 867, mb-after-deezer: 216, mb-too-early: 558, pre-1950: 3)
-- [Held back from decade pools](reports/held-back.md) — 1525, of which 26 likely have a wrong year
-- [Gone from playlists](reports/gone-from-playlists.md) — 42
+- [Possible duplicates](reports/duplicates.md) — 364 titles twice in one genre (2 with a shared artist)
+- [Genre outliers](reports/genre-outliers.md) — 471 songs whose artist mostly appears in other genres
+- [Songs added in the last online run](reports/added-songs.md) — 516 (2026-12-14), check their years before a release
+- [Years to check](reports/years-to-check.md) — 1670 open (no-year: 0, no-mb: 871, mb-after-deezer: 216, mb-too-early: 580, pre-1950: 3)
+- [Held back from decade pools](reports/held-back.md) — 1517, of which 26 likely have a wrong year
+- [Gone from playlists](reports/gone-from-playlists.md) — 218
 - [Removed songs](reports/removed-songs.md) — 206 in total
 
 ## Einzelsongs
@@ -4194,6 +4194,770 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | für kenner | Spliff – Radio | Spliff – Radio (id 582492) | The Best Of | 164k |
 | für kenner | Spliff – Duett komplett | Spliff – Duett Komplett (id 3019046181) | 85555 | 94k |
 | für kenner | Spliff – Das Blech | Spliff – Das Blech (id 582491) | The Best Of | 222k |
+| deutscher rap | Deichkind – Remmidemmi (Yippie Yippie Yeah) | Deichkind – Remmidemmi (Yippie Yippie Yeah) (id 80098104) | Aufstand im Schlaraffenland | 466k |
+| deutscher rap | Casper – Im Ascheregen | Casper – Im Ascheregen (id 70267012) | Hinterland | 435k |
+| deutscher rap | Casper – So perfekt | Casper – So perfekt (id 12601520) | XOXO | 435k |
+| deutscher rap | Alligatoah – Fick ihn doch | Alligatoah – Fick ihn doch (id 1755753787) | Triebwerke | 493k |
+| deutscher rap | Deichkind – Leider geil (Leider geil) | Deichkind – Leider geil (Leider geil) (id 82120542) | Befehl von ganz unten | 507k |
+| deutscher rap | Alligatoah – Willst du | Alligatoah – Willst du (id 1753937087) | Willst du | 587k |
+| deutscher rap | Deichkind – So'ne Musik | Deichkind – So'ne Musik (id 93218930) | Niveau Weshalb Warum | 450k |
+| deutscher rap | Marteria – Kids (2 Finger an den Kopf) | Marteria – Kids (2 Finger an den Kopf) (id 2344531095) | Zum Glück in die Zukunft II (Deluxe Version) | 492k |
+| deutscher rap | Deichkind – Bück dich hoch | Deichkind – Bück dich hoch (id 82120550) | Befehl von ganz unten | 428k |
+| deutscher rap | Casper – Hinterland | Casper – Hinterland (id 70267013) | Hinterland | 381k |
+| deutscher rap | Marteria – Lila Wolken | Marteria – Lila Wolken (id 3782857202) | Lila Wolken | 615k |
+| deutscher rap | Sido – Bilder im Kopf | Sido – Bilder im Kopf (id 62418971) | #Beste | 593k |
+| deutscher rap | Alligatoah – Rabenväter | Alligatoah – Rabenväter (id 1755753837) | Triebwerke | 262k |
+| deutscher rap | Deichkind – Like mich am Arsch | Deichkind – Like mich am Arsch (id 93218934) | Niveau Weshalb Warum | 352k |
+| deutscher rap | 257ers – Holland | 257ers – Holland (id 740404132) | Mikrokosmos | 430k |
+| deutscher rap | Deichkind – Denken Sie groß | Deichkind – Denken Sie groß (id 93218932) | Niveau Weshalb Warum | 393k |
+| deutscher rap | Trailerpark – Bleib in der Schule | Trailerpark – Bleib in der Schule (id 3992724981) | Bleib in der Schule | 473k |
+| deutscher rap | Trailerpark – Fledermausland | Trailerpark – Fledermausland (id 3992725741) | Crackstreet Boys 3 | 433k |
+| deutscher rap | 257ers – Holz | 257ers – Holz (id 740404252) | Mikrokosmos | 439k |
+| deutscher rap | Marteria – OMG! | Marteria – OMG! (id 2344531435) | Zum Glück in die Zukunft II | 432k |
+| deutscher rap | Sido – Astronaut | Sido – Astronaut (id 105710536) | VI (Deluxe) | 602k |
+| deutscher rap | Weekend – Schatz, du Arschloch! | Weekend – Schatz, du Arschloch! (id 3124461881) | Am Wochenende Rapper | 306k |
+| deutscher rap | CRO – Traum | CRO – Traum (id 3782844882) | Traum | 585k |
+| deutscher rap | CRO – Easy | CRO – Easy (id 3786097162) | Raop | 573k |
+| deutscher rap | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| deutscher rap | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| deutscher rap | Die Fantastischen Vier – Mit freundlichen Grüßen | Die Fantastischen Vier – Mit freundlichen Grüßen (id 4300871) | 4:99 - Jubiläums-Edition | 404k |
+| deutscher rap | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| deutscher rap | Die Fantastischen Vier – Danke | Die Fantastischen Vier – Danke (id 6082097) | Für Dich Immer Noch Fanta Sie | 360k |
+| deutscher rap | Thomas D – Rückenwind | Thomas D – Rückenwind (id 15198620) | Solo | 321k |
+| deutscher rap | Thomas D – Liebesbrief | Thomas D – Liebesbrief (Album Version) (id 15760121) | Liebesbrief | 348k |
+| deutscher rap | Thomas D – Wish (Komm zu mir) (feat. Franka Potente) | Thomas D – Wish (Komm zu mir) (feat. Franka Potente) (id 15313067) | Wish (Komm zu mir) | 248k |
+| deutscher rap | Thomas D – Uns trennt das Leben | Thomas D – Uns trennt das Leben (id 15278547) | Uns trennt das Leben | 200k |
+| deutscher rap | Fettes Brot – An Tagen wie diesen | Fettes Brot – An Tagen wie diesen (id 3558285141) | Am Wasser gebaut (Trockendock Edition) | 494k |
+| deutscher rap | Fettes Brot – Jein | Fettes Brot – Jein (id 3558361541) | Außen Top Hits, innen Geschmack (Gebäck in the Days 1992 - 2002) | 536k |
+| deutscher rap | Fettes Brot – Schwule Mädchen | Fettes Brot – Schwule Mädchen (id 3559371391) | Hitstory | 475k |
+| deutscher rap | Jan Delay – Oh Jonny | Jan Delay – Oh Jonny (id 10783574) | Wir Kinder vom Bahnhof Soul (Re-Release) | 478k |
+| deutscher rap | Jan Delay – St. Pauli | Jan Delay – St. Pauli (Single Edit) (id 75932084) | St. Pauli | 399k |
+| deutscher rap | Jan Delay – Klar | Jan Delay – Klar (id 2443031) | Mercedes Dance | 396k |
+| deutscher rap | Jan Delay – Sie kann nicht tanzen | Jan Delay – Sie kann nicht tanzen (id 76347111) | Hammer & Michel | 324k |
+| deutscher rap | CRO – Bye Bye | **not found** |  | – |
+| deutscher rap | CRO – Einmal um die Welt | CRO – Einmal um die Welt (id 3782843952) | Einmal um die Welt | 610k |
+| deutscher rap | Romano – Klaps auf den Po | Romano – Klaps auf den Po (id 106062316) | Jenseits von Köpenick | 248k |
+| deutscher rap | Irie Révoltés – Antifaschist | Irie Révoltés – Antifaschist (id 624264002) | Mouvement Mondial | 455k |
+| deutscher rap | Swiss & Die Andern – Schwarze Flagge | Swiss & Die Andern – Schwarze Flagge (id 529530451) | Randalieren für die Liebe | 216k |
+| deutscher rap | Swiss & Die Andern – Grosse Freiheit | Swiss & Die Andern – Grosse Freiheit (id 91074739) | Grosse Freiheit (Premium Edition) | 325k |
+| deutscher rap | Swiss & Die Andern – Vermisse Dich | Swiss & Die Andern – Vermisse dich (id 91074751) | Grosse Freiheit (Premium Edition) | 332k |
+| deutscher rap | Alligatoah – Wo kann man das kaufen | Alligatoah – Wo kann man das kaufen (id 1754150707) | Wo kann man das kaufen | 405k |
+| deutscher rap | Alligatoah – Alli-Alligatoah | Alligatoah – Alli-Alligatoah (id 1754176427) | Schlaftabletten, Rotwein V Zugabe | 409k |
+| deutscher rap | Marteria – Supernova | Marteria – Supernova (id 543930872) | 1982 | 266k |
+| deutscher rap | Marteria – Champion Sound | Marteria – Champion Sound (id 543930852) | 1982 | 246k |
+| deutscher rap | Fischmob – Susanne Zur Freiheit | Fischmob – Susanne Zur Freiheit (id 3461435) | Power | 322k |
+| deutscher rap | Frittenbude – Mindestens in 1000 Jahren | Frittenbude – Mindestens in 1000 Jahren (id 1996308657) | Nachtigall | 369k |
+| deutscher rap | Marteria – El Presidente | Marteria – El Presidente (id 4013721711) | Roswell | 236k |
+| deutscher rap | Juju – Vermissen (feat. Henning May) | Juju – Vermissen (id 672193282) | Vermissen | 598k |
+| deutscher rap | Thomas D – Solo (feat. Nina Hagen) | Thomas D – Solo (feat. Nina Hagen) (id 15198633) | Solo | 226k |
+| deutscher rap | Prinz Pi – 1,40m | Prinz Pi – 1,40m (id 1760614027) | 10 Jahre Prinz Pi | 342k |
+| deutscher rap | Prinz Pi – Willkommen zu Haus | Prinz Pi – Willkommen zu Haus (id 865508842) | Wahre Legenden | 247k |
+| deutscher rap | Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man) | Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man) (id 399689522) | Lang lebe der Tod | 204k |
+| deutscher rap | CRO – Fall Auf | CRO – Fall Auf (id 1046321732) | Fall Auf | 312k |
+| deutscher rap | Apache 207 – Roller | Apache 207 – Roller (id 735495312) | Roller | 626k |
+| deutscher rap | Apache 207 – 200 km/h | Apache 207 – 200 km/h (id 756890392) | 200 km/h | 542k |
+| deutscher rap | Casper – Keine Angst (feat. Drangsal) | Casper – Keine Angst (feat. Drangsal) (id 382340961) | Keine Angst (feat. Drangsal) | 343k |
+| deutscher rap | Alligatoah – Mein Gott hat den Längsten | Alligatoah – Mein Gott hat den Längsten (id 523966062) | In Gottes Namen | 277k |
+| deutscher rap | Fettes Brot – Für immer immer | Fettes Brot – Für immer Immer (id 3558284941) | 3 is ne Party | 313k |
+| deutscher rap | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| deutscher rap | Bausa – 2012 | Bausa – 2012 (id 1053953022) | 2012 | 396k |
+| deutscher rap | Juju – Kein Wort | Juju – Kein Wort (id 851311772) | Kein Wort | 490k |
+| deutscher rap | Bausa – Madonna | Bausa – Madonna (id 1235146302) | Madonna | 542k |
+| deutscher rap | KASIMIR1441 – Ohne Dich | Kasimir1441 – Ohne Dich (id 1199814512) | Ohne Dich | 484k |
+| deutscher rap | LUVRE47 – KEIN BOCK | LUVRE47 – KEIN BOCK (id 1575667762) | KEIN BOCK | 349k |
+| deutscher rap | Casper – Geboren weil du lebst | Casper – Geboren weil du lebst (id 1770935707) | Geboren weil du lebst | 343k |
+| deutscher rap | Alligatoah – Feinstaub | Alligatoah – Feinstaub (id 1755980717) | Rotz & Wasser | 344k |
+| deutscher rap | YAENNIVER – Ich ficke jeden | YAENNIVER – Ich ficke jeden (id 1642559712) | NACKT | 161k |
+| deutscher rap | Kontra K – Erfolg ist kein Glück | Kontra K – Erfolg ist kein Glück (id 91855102) | Aus dem Schatten ins Licht | 551k |
+| deutscher rap | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt (id 1270039832) | Das ist alles von der Kunstfreiheit gedeckt | 590k |
+| deutscher rap | Ikkimel – FUSSBALLMÄNNER | Ikkimel – FUSSBALLMÄNNER (id 2684816832) | FUSSBALLMÄNNER | 501k |
+| deutschpop | Deichkind – Remmidemmi (Yippie Yippie Yeah) | Deichkind – Remmidemmi (Yippie Yippie Yeah) (id 80098104) | Aufstand im Schlaraffenland | 466k |
+| deutschpop | Madsen – Du schreibst Geschichte | Madsen – Du schreibst Geschichte (id 2301016) | Goodbye Logik | 453k |
+| deutschpop | Casper – Im Ascheregen | Casper – Im Ascheregen (id 70267012) | Hinterland | 435k |
+| deutschpop | Von Wegen Lisbeth – Bitch | Von Wegen Lisbeth – Bitch (id 128548157) | Grande | 394k |
+| deutschpop | Wanda – Bologna | Wanda – Bologna (id 2857435452) | Amore | 461k |
+| deutschpop | Bilderbuch – Maschin | Bilderbuch – Maschin (id 94360330) | SCHICK SCHOCK | 414k |
+| deutschpop | Grossstadtgeflüster – Fickt-Euch-Allee | Grossstadtgeflüster – Fickt-Euch-Allee (id 3782845982) | Fickt-Euch-Allee | 469k |
+| deutschpop | Casper – So perfekt | Casper – So perfekt (id 12601520) | XOXO | 435k |
+| deutschpop | Kraftklub – Songs für Liam | Kraftklub – Songs für Liam (id 15914088) | Mit K | 556k |
+| deutschpop | Deichkind – Leider geil (Leider geil) | Deichkind – Leider geil (Leider geil) (id 82120542) | Befehl von ganz unten | 507k |
+| deutschpop | Schnipo Schranke – Pisse | Schnipo Schranke – Pisse (id 1330114002) | Pisse | 336k |
+| deutschpop | Von Wegen Lisbeth – Meine Kneipe | Von Wegen Lisbeth – Meine Kneipe (id 128548139) | Grande | 433k |
+| deutschpop | Schnipo Schranke – Cluburlaub | Schnipo Schranke – Cluburlaub (id 1330142262) | Satt | 315k |
+| deutschpop | Schnipo Schranke – Schnipo - Song | Schnipo Schranke – Schnipo - Song (id 1330142172) | Satt | 144k |
+| deutschpop | Bilderbuch – OM | Bilderbuch – OM (id 94360322) | SCHICK SCHOCK | 285k |
+| deutschpop | Deichkind – So'ne Musik | Deichkind – So'ne Musik (id 93218930) | Niveau Weshalb Warum | 450k |
+| deutschpop | Marteria – Kids (2 Finger an den Kopf) | Marteria – Kids (2 Finger an den Kopf) (id 2344531095) | Zum Glück in die Zukunft II (Deluxe Version) | 492k |
+| deutschpop | Kraftklub – Schüsse in die Luft | Kraftklub – Schüsse in die Luft (id 705597762) | In Schwarz (Deluxe) | 606k |
+| deutschpop | Deichkind – Bück dich hoch | Deichkind – Bück dich hoch (id 82120550) | Befehl von ganz unten | 428k |
+| deutschpop | Casper – Hinterland | Casper – Hinterland (id 70267013) | Hinterland | 381k |
+| deutschpop | Marteria – Lila Wolken | Marteria – Lila Wolken (id 3782857202) | Lila Wolken | 615k |
+| deutschpop | Mark Forster – Au Revoir (feat. Sido) | Mark Forster – Au Revoir (feat. Sido) (id 77834654) | Bauch und Kopf | 564k |
+| deutschpop | Kraftklub – Kein Liebeslied | Kraftklub – Kein Liebeslied (id 15914089) | Mit K | 511k |
+| deutschpop | Deichkind – Like mich am Arsch | Deichkind – Like mich am Arsch (id 93218934) | Niveau Weshalb Warum | 352k |
+| deutschpop | Deichkind – Denken Sie groß | Deichkind – Denken Sie groß (id 93218932) | Niveau Weshalb Warum | 393k |
+| deutschpop | Marteria – OMG! | Marteria – OMG! (id 2344531435) | Zum Glück in die Zukunft II | 432k |
+| deutschpop | Mark Forster – Flash Mich | Mark Forster – Flash Mich (id 77834658) | Bauch und Kopf | 438k |
+| deutschpop | Peter Fox – Haus am See | Peter Fox – Haus am See (id 2200206) | Stadtaffe | 586k |
+| deutschpop | Peter Fox – Stadtaffe | Peter Fox – Stadtaffe (id 2200212) | Stadtaffe | 511k |
+| deutschpop | Madsen – Sirenen | Madsen – Sirenen (id 2896110521) | Kompass | 394k |
+| deutschpop | Jupiter Jones – Still | Jupiter Jones – Still (id 2947210701) | Jupiter Jones | 558k |
+| deutschpop | Philipp Dittberner – Wolke 4 | Philipp Dittberner – Wolke 4 (id 1775877217) | Wolke 4 | 534k |
+| deutschpop | Bosse – Schönste Zeit | Bosse – Schönste Zeit (id 64758938) | Kraniche | 491k |
+| deutschpop | CRO – Traum | CRO – Traum (id 3782844882) | Traum | 585k |
+| deutschpop | Auletta – Meine Stadt | Auletta – Meine Stadt (id 3582283) | Pöbelei & Poesie | 195k |
+| deutschpop | Glasperlenspiel – Geiles Leben - Madizin Single Mix | Glasperlenspiel – Geiles Leben (Madizin Single Mix) (id 133582480) | Tag X (Geiles Leben Edition) | 543k |
+| deutschpop | Mark Forster – Wir Sind Groß | Mark Forster – Wir Sind Groß (id 121928148) | Wir Sind Groß | 541k |
+| deutschpop | JORIS – Herz über Kopf | Joris – Herz über Kopf (id 96460712) | Herz über Kopf | 570k |
+| deutschpop | CRO – Easy | CRO – Easy (id 3786097162) | Raop | 573k |
+| deutschpop | Mia. – Tanz der Moleküle | MIA. – Tanz der Moleküle Single Version (id 562963) | Tanz der Moleküle | 440k |
+| deutschpop | Wir sind Helden – Nur ein Wort | Wir sind Helden – Nur ein Wort (id 3137302) | Von hier an blind | 684k |
+| deutschpop | Juli – Geile Zeit | Juli – Geile Zeit (id 121926884) | Es ist Juli | 544k |
+| deutschpop | Silbermond – Symphonie | Silbermond – Symphonie (id 15539388) | Verschwende Deine Zeit | 410k |
+| deutschpop | Wir sind Helden – Denkmal | Wir sind Helden – Denkmal (id 3090905) | Die Reklamation | 629k |
+| deutschpop | Juli – Perfekte Welle | Juli – Perfekte Welle (id 121926890) | Es ist Juli | 569k |
+| deutschpop | Silbermond – Das Beste | Silbermond – Das Beste (id 15478334) | Laut Gedacht (Re-Edition) | 466k |
+| deutschpop | Wir sind Helden – Aurélie | Wir sind Helden – Aurélie (id 3090910) | Die Reklamation | 367k |
+| deutschpop | Mia. – Hungriges Herz | MIA. – Hungriges Herz (id 1048482) | Stille Post | 387k |
+| deutschpop | Philipp Poisel – Wie soll ein Mensch das ertragen | Philipp Poisel – Wie soll ein Mensch das ertragen (id 1754267497) | Wie soll ein Mensch das ertragen | 468k |
+| deutschpop | Revolverheld – Ich lass für dich das Licht an | Revolverheld – Ich lass für dich das Licht an (id 70079181) | Immer in Bewegung | 480k |
+| deutschpop | Rosenstolz – Ich bin ich (Wir sind wir) | Rosenstolz – Ich bin ich (Wir sind wir) (id 2959568) | Das große Leben | 493k |
+| deutschpop | Rosenstolz – Wir sind am Leben | Rosenstolz – Wir sind am Leben (id 13787466) | Wir sind am Leben (Standard Edition) | 394k |
+| deutschpop | Rosenstolz – Liebe ist alles | Rosenstolz – Liebe ist alles (id 134946088) | Das Beste | 434k |
+| deutschpop | Rosenstolz – Gib mir Sonne | Rosenstolz – Gib mir Sonne (id 4231394) | Die Suche geht weiter | 434k |
+| deutschpop | Cassandra Steen – Stadt | Cassandra Steen – Stadt (id 2799594) | Darum leben wir | 539k |
+| deutschpop | Echt – Du trägst keine Liebe in dir | Echt – Du trägst keine Liebe in dir (id 2305250) | Freischwimmer | 490k |
+| deutschpop | Sportfreunde Stiller – Ein Kompliment | Sportfreunde Stiller – Ein Kompliment (id 1791078487) | Die gute Seite (Die lange Seite) | 568k |
+| deutschpop | Sportfreunde Stiller – Applaus, Applaus | Sportfreunde Stiller – Applaus, Applaus (Radio Edit) (id 1791078997) | Applaus, Applaus (Radio Edit) | 509k |
+| deutschpop | Sportfreunde Stiller – Das Geschenk | Sportfreunde Stiller – Das Geschenk (id 133577374) | Sturm & Stille | 363k |
+| deutschpop | Sportfreunde Stiller – New York, Rio, Rosenheim | Sportfreunde Stiller – New York, Rio, Rosenheim (id 1791088957) | New York, Rio, Rosenheim (Germering de luxe) | 514k |
+| deutschpop | Jupiter Jones – Rennen + Stolpern | Jupiter Jones – Rennen + Stolpern (id 2956568961) | Rennen + Stolpern | 290k |
+| deutschpop | Bosse – Dein Hurra | Bosse – Dein Hurra (id 118992732) | Engtanz (Deluxe) | 364k |
+| deutschpop | Bosse – Steine | Bosse – Steine (id 118992734) | Engtanz (Deluxe) | 312k |
+| deutschpop | Culcha Candela – Hamma! | Culcha Candela – Hamma! Single Edit (id 1543796712) | Culcha Candela | 524k |
+| deutschpop | Culcha Candela – Monsta | Culcha Candela – Monsta (id 1543798462) | Besteste | 590k |
+| deutschpop | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| deutschpop | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| deutschpop | Die Fantastischen Vier – Mit freundlichen Grüßen | Die Fantastischen Vier – Mit freundlichen Grüßen (id 4300871) | 4:99 - Jubiläums-Edition | 404k |
+| deutschpop | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| deutschpop | Die Fantastischen Vier – Danke | Die Fantastischen Vier – Danke (id 6082097) | Für Dich Immer Noch Fanta Sie | 360k |
+| deutschpop | Fettes Brot – An Tagen wie diesen | Fettes Brot – An Tagen wie diesen (id 3558285141) | Am Wasser gebaut (Trockendock Edition) | 494k |
+| deutschpop | Fettes Brot – Jein | Fettes Brot – Jein (id 3558361541) | Außen Top Hits, innen Geschmack (Gebäck in the Days 1992 - 2002) | 536k |
+| deutschpop | Fettes Brot – Schwule Mädchen | Fettes Brot – Schwule Mädchen (id 3559371391) | Hitstory | 475k |
+| deutschpop | Seeed – Ding | Seeed – Ding (id 3786243222) | Next! | 612k |
+| deutschpop | Seeed – Augenbling | Seeed – Augenbling (id 3794342832) | SEEED | 490k |
+| deutschpop | Adel Tawil – Lieder | Adel Tawil – Lieder (id 71688374) | Lieder (Deluxe Version) | 584k |
+| deutschpop | Frida Gold – Wovon sollen wir träumen | Frida Gold – Wovon sollen wir träumen (id 4343556642) | Juwel (Gold Edition) | 462k |
+| deutschpop | Jan Delay – Oh Jonny | Jan Delay – Oh Jonny (id 10783574) | Wir Kinder vom Bahnhof Soul (Re-Release) | 478k |
+| deutschpop | Jan Delay – St. Pauli | Jan Delay – St. Pauli (Single Edit) (id 75932084) | St. Pauli | 399k |
+| deutschpop | Jan Delay – Klar | Jan Delay – Klar (id 2443031) | Mercedes Dance | 396k |
+| deutschpop | Jan Delay – Sie kann nicht tanzen | Jan Delay – Sie kann nicht tanzen (id 76347111) | Hammer & Michel | 324k |
+| deutschpop | CRO – Bye Bye | **not found** |  | – |
+| deutschpop | CRO – Einmal um die Welt | CRO – Einmal um die Welt (id 3782843952) | Einmal um die Welt | 610k |
+| deutschpop | Clueso – Chicago | Clueso – Chicago (Remastered 2014) (id 937031012) | Weit weg (Remastered 2014) | 406k |
+| deutschpop | Clueso – Gewinner | Clueso – Gewinner (Single Version / Remastered 2014) (id 937040012) | So sehr dabei - Live (Remastered 2014) | 514k |
+| deutschpop | Ich + Ich – So soll es bleiben | Ich + Ich – So soll es bleiben (Single Edit) (id 1278122642) | So soll es bleiben | 453k |
+| deutschpop | Peter Fox – Alles neu | Peter Fox – Alles neu (id 2200204) | Stadtaffe | 639k |
+| deutschpop | Maxim – Meine Soldaten | Maxim – Meine Soldaten (id 66006335) | Meine Soldaten | 407k |
+| deutschpop | Grossstadtgeflüster – Ich muss gar nix | Grossstadtgeflüster – Ich muss gar nix (id 1157682) | Muss laut sein | 397k |
+| deutschpop | Schnipo Schranke – Murmelbahn | Schnipo Schranke – Murmelbahn (id 1331587972) | Rare | 90k |
+| deutschpop | Schnipo Schranke – Pimmelreiter | Schnipo Schranke – Pimmelreiter (id 1331587912) | Rare | 103k |
+| deutschpop | Alin Coen – Joan of Arc | Alin Coen – Joan of Arc (id 84159045) | Leonard Cohen in deutscher Sprache - Poem | 39k |
+| deutschpop | Alin Coen – Festhalten | Alin Coen – Festhalten (id 1758721247) | Wer bist du? | 208k |
+| deutschpop | Kid Kopphausen – Das Leichteste der Welt | Kid Kopphausen – Das Leichteste der Welt (id 62394329) | I | 298k |
+| deutschpop | Von Wegen Lisbeth – Wenn du tanzt | Von Wegen Lisbeth – Wenn du tanzt (id 128548159) | Grande | 463k |
+| deutschpop | Bilderbuch – Bungalow | Bilderbuch – Bungalow (id 142394147) | Magic Life | 421k |
+| deutschpop | Faber – Wem du's heute kannst besorgen | Faber – Wem du's heute kannst besorgen (id 378742231) | Sei ein Faber im Wind | 414k |
+| deutschpop | Madsen – Macht euch laut | Madsen – Macht euch laut (id 1006204982) | Lichtjahre | 369k |
+| deutschpop | Madsen – Lass die Musik an | Madsen – Lass die Musik an (id 2885210762) | Wo es beginnt | 479k |
+| deutschpop | Madsen – Kompass | Madsen – Kompass (id 2896110551) | Kompass | 307k |
+| deutschpop | Josh. – Cordula Grün | Josh. – Cordula Grün (id 533034012) | Cordula Grün | 451k |
+| deutschpop | Kraftklub – Chemie Chemie Ya | Kraftklub – Chemie Chemie Ya (id 1467208672) | Keine Nacht für Niemand | 471k |
+| deutschpop | Kraftklub – Ich will nicht nach Berlin | Kraftklub – Ich will nicht nach Berlin (id 15914084) | Mit K | 504k |
+| deutschpop | Marteria – Supernova | Marteria – Supernova (id 543930872) | 1982 | 266k |
+| deutschpop | Marteria – Champion Sound | Marteria – Champion Sound (id 543930852) | 1982 | 246k |
+| deutschpop | Silbermond – Krieger des Lichts | Silbermond – Krieger des Lichts (id 2862736) | Nichts Passiert | 393k |
+| deutschpop | Silbermond – Durch die Nacht | Silbermond – Durch die Nacht (id 15539384) | Verschwende Deine Zeit | 322k |
+| deutschpop | Grossstadtgeflüster – Feierabend | Grossstadtgeflüster – Feierabend (id 3750975922) | Feierabend | 466k |
+| deutschpop | AnnenMayKantereit – Barfuß am Klavier | AnnenMayKantereit – Barfuß am Klavier (id 121123270) | Alles nix konkretes | 567k |
+| deutschpop | AnnenMayKantereit – Pocahontas | AnnenMayKantereit – Pocahontas (id 121123256) | Alles nix konkretes | 599k |
+| deutschpop | Marteria – El Presidente | Marteria – El Presidente (id 4013721711) | Roswell | 236k |
+| deutschpop | Rosenstolz – Wenn es jetzt losgeht | Rosenstolz – Wenn es jetzt losgeht (id 558517912) | Lass es Liebe sein - Die schönsten Lieder (Deluxe Edition) | 184k |
+| deutschpop | Pohlmann. – Unterwasser Atmen | Pohlmann – Unterwasser Atmen (id 3730833522) | Falschgoldrichtig | 42k |
+| deutschpop | Kraftklub – Wie ich | Kraftklub – Wie ich (id 705597742) | In Schwarz (Deluxe) | 434k |
+| deutschpop | Die Höchste Eisenbahn – Lisbeth | Die höchste Eisenbahn – Lisbeth (id 493517742) | Lisbeth | 215k |
+| deutschpop | Die Höchste Eisenbahn – Raus aufs Land | Die höchste Eisenbahn – Raus aufs Land (id 493685502) | Schau in den Lauf Hase | 233k |
+| deutschpop | AnnenMayKantereit – Oft gefragt | AnnenMayKantereit – Oft gefragt (id 109701654) | Wird schon irgendwie gehen (EP) | 589k |
+| deutschpop | Namika – Lieblingsmensch | Namika – Lieblingsmensch (id 102972232) | Lieblingsmensch | 524k |
+| deutschpop | AnnenMayKantereit – Ausgehen | AnnenMayKantereit – Ausgehen (id 866219232) | Ausgehen | 572k |
+| deutschpop | CÉLINE – Tränen aus Kajal | CÉLINE – Tränen aus Kajal (id 1755834617) | Tränen aus Kajal | 457k |
+| deutschpop | Gisbert Zu Knyphausen – Das Licht dieser Welt | Gisbert Zu Knyphausen – Das Licht Dieser Welt (id 421043582) | Das Licht Dieser Welt | 315k |
+| deutschpop | Gisbert Zu Knyphausen – Melancholie | Gisbert Zu Knyphausen – Melancholie (id 4319004832) | Hurra! Hurra! So nicht. | 248k |
+| deutschpop | Gisbert Zu Knyphausen – Dreh dich nicht um | Gisbert Zu Knyphausen – Dreh dich nicht um (id 4319004852) | Hurra! Hurra! So nicht. | 219k |
+| deutschpop | Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man) | Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man) (id 399689522) | Lang lebe der Tod | 204k |
+| deutschpop | CRO – Fall Auf | CRO – Fall Auf (id 1046321732) | Fall Auf | 312k |
+| deutschpop | Keine Zähne Im Maul Aber La Paloma Pfeifen – Leb so, dass es alle wissen wollen | Keine Zähne Im Maul Aber La Paloma Pfeifen – Leb so, dass es alle wissen wollen (id 494674182) | Postsexuell | 291k |
+| deutschpop | Apache 207 – Roller | Apache 207 – Roller (id 735495312) | Roller | 626k |
+| deutschpop | Apache 207 – 200 km/h | Apache 207 – 200 km/h (id 756890392) | 200 km/h | 542k |
+| deutschpop | Casper – Keine Angst (feat. Drangsal) | Casper – Keine Angst (feat. Drangsal) (id 382340961) | Keine Angst (feat. Drangsal) | 343k |
+| deutschpop | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| deutschpop | Falco – Out Of The Dark | Falco – Out Of The Dark (id 13569299) | Essential | 563k |
+| deutschpop | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| deutschpop | Falco – Rock Me Amadeus | Falco – Rock Me Amadeus (id 542016) | The Definitive 80's (eighties) | 573k |
+| deutschpop | Falco – Vienna Calling | Falco – Vienna Calling (id 139898633) | Falco 3 | 494k |
+| deutschpop | Falco – Junge Roemer | Falco – Junge Roemer (id 142334575) | FALCO 60 | 375k |
+| deutschpop | Madsen – Love Is a Killer (feat. Walter Schrefels) | Madsen – Love Is a Killer (feat. Walter Schreifels) (id 2885168922) | Love Is a Killer | 307k |
+| deutschpop | Bosse – Frankfurt Oder | Bosse – Frankfurt Oder (Single Version) (id 13621268) | Frankfurt Oder | 391k |
+| deutschpop | Roger Cicero – Wenn es morgen schon zu Ende wär' | Roger Cicero – Wenn es morgen schon zu Ende wär' (id 1700411607) | Was immer auch kommt | 205k |
+| deutschpop | Rosenstolz – Irgendwo in Berlin | Rosenstolz – Irgendwo in Berlin (id 134946138) | Das Beste | 215k |
+| deutschpop | Revolverheld – Das kann uns keiner nehmen | Revolverheld – Das kann uns keiner nehmen (id 70024823) | Das kann uns keiner nehmen | 450k |
+| deutschpop | Revolverheld – Halt dich an mir fest (feat. Marta Jandová) | Revolverheld – Halt dich an mir fest (id 7664405) | In Farbe - ReEdition | 319k |
+| deutschpop | Revolverheld – Lass uns gehen | Revolverheld – Lass uns gehen (Single Version) (id 80956796) | Lass uns gehen (Single Version) | 468k |
+| deutschpop | Revolverheld – Deine Nähe tut mir weh | Revolverheld – Deine Nähe tut mir weh (id 70079186) | Immer in Bewegung | 304k |
+| deutschpop | Fettes Brot – Für immer immer | Fettes Brot – Für immer Immer (id 3558284941) | 3 is ne Party | 313k |
+| deutschpop | Fettes Brot – Bettina, zieh dir bitte etwas an | Fettes Brot – Bettina, zieh dir bitte etwas an (id 3558398861) | Strom und Drang | 425k |
+| deutschpop | Udo Lindenberg – Hoch im Norden | Udo Lindenberg – Hoch im Norden (id 1365730002) | UDOPIUM - Das Beste (Special Edition) | 200k |
+| deutschpop | Udo Lindenberg – Daumen im Wind | Udo Lindenberg – Daumen im Wind (id 808010) | Daumen Im Wind (Remastered Version) | 132k |
+| deutschpop | Udo Lindenberg – Alles klar auf der Andrea Doria | Udo Lindenberg – Alles klar auf der Andrea Doria (id 1365730032) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| deutschpop | Udo Lindenberg – Cello | Udo Lindenberg – Cello (id 699007) | Das Beste...mit und ohne Hut... | 211k |
+| deutschpop | Udo Lindenberg – Jonny Controlletti | Udo Lindenberg – Jonny Controlletti (id 4007028651) | No Panic On The Titanic | 100k |
+| deutschpop | Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin) | Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin) (id 699028) | Das Beste...mit und ohne Hut... | 63k |
+| deutschpop | Udo Lindenberg – Ganz anders (feat. Jan Delay) | Udo Lindenberg – Ganz anders (feat. Jan Delay) (id 801093) | Stark wie Zwei | 245k |
+| deutschpop | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| deutschpop | Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr | Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr (id 620272412) | Belcanto (Remastered) | 140k |
+| deutschpop | Udo Lindenberg – Du knallst in mein Leben | **not found** |  | – |
+| deutschpop | Udo Lindenberg – Wozu sind Kriege da? | Udo Lindenberg – Wozu sind Kriege da? (Remastered) (id 662088) | Alles Klar | 333k |
+| deutschpop | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| deutschpop | Udo Lindenberg – Reeperbahn | Udo Lindenberg – Reeperbahn (id 620269832) | Bunte Republik Deutschland (Remastered) | 266k |
+| deutschpop | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| deutschpop | Wolfsheim – Kein Zurück | Wolfsheim – Kein Zurück - Single Version (- Single Version) (id 62548806) | Casting Shadows | 473k |
+| deutschpop | Wir sind Helden – Wenn es passiert | Wir sind Helden – Wenn es passiert (id 10445377) | Von hier an blind | 380k |
+| deutschpop | Bosse – Der letzte Tanz | Bosse – Der letzte Tanz (id 1097293362) | Der letzte Tanz | 514k |
+| deutschpop | LUNA – verlierer | LUNA – verlierer (id 1143820532) | verlierer | 385k |
+| deutschpop | LUNA – Viel leichter | LUNA – Viel leichter (id 2027328547) | Viel leichter | 298k |
+| deutschpop | LUNA – Tränenmeer | LUNA – Tränenmeer (id 2027348827) | Tränenmeer | 289k |
+| deutschpop | Roger Cicero – Zieh die Schuh aus | Roger Cicero – Zieh die Schuh aus (id 144392364) | Glück ist leicht - Das Beste von 2006 - 2016 | 321k |
+| deutschpop | Roger Cicero – Frauen regier'n die Welt | Roger Cicero – Frauen regier'n die Welt (id 144392382) | Glück ist leicht - Das Beste von 2006 - 2016 | 290k |
+| deutschpop | Philipp Poisel – Als gäb's kein Morgen mehr | Philipp Poisel – Als gäb's kein Morgen mehr (id 1775894367) | Wo fängt dein Himmel an? | 317k |
+| deutschpop | Bosse – 3 Millionen | Bosse – 3 Millionen (id 15886306) | Taxi | 318k |
+| deutschpop | Deine Cousine – Scheiß auf Ironie | Deine Cousine – Scheiß auf Ironie (id 660009672) | Attacke | 519k |
+| deutschpop | Deine Cousine – 369 | Deine Cousine – 369 (id 1718138477) | Ich bleib nicht hier | 230k |
+| deutschpop | Deine Cousine – Bielefeld, Paris oder Madrid | Deine Cousine – Bielefeld, Paris oder Madrid (id 1718138507) | Ich bleib nicht hier | 305k |
+| deutschpop | Deine Cousine – Bauchgefühl | Deine Cousine – Bauchgefühl (id 660009702) | Attacke | 249k |
+| deutschpop | Von Wegen Lisbeth – Augen I | Von Wegen Lisbeth – Augen I (id 1797046157) | EZ Aquarii | 209k |
+| deutschpop | Nina Chuba – Wildberry Lillet | Nina Chuba – Wildberry Lillet (id 1841649517) | Wildberry Lillet | 658k |
+| deutschpop | Paula Hartmann – Kein Happy End | Paula Hartmann – Kein Happy End (id 1700947277) | Kein Happy End | 377k |
+| deutschpop | Von Wegen Lisbeth – Elon | Von Wegen Lisbeth – Elon (id 1797046227) | EZ Aquarii | 328k |
+| deutschpop | Casper – Geboren weil du lebst | Casper – Geboren weil du lebst (id 1770935707) | Geboren weil du lebst | 343k |
+| deutschpop | Bosse – Ich warte auf dich | Bosse – Ich warte auf dich (id 3079849871) | Alles ist jetzt | 297k |
+| deutschpop | Nina Chuba – Ich hass dich | Nina Chuba – Ich hass dich (id 1924761697) | Ich hass dich | 638k |
+| deutschpop | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt (id 1270039832) | Das ist alles von der Kunstfreiheit gedeckt | 590k |
+| deutschpop | Nina Chuba – Mangos mit Chili | Nina Chuba – Mangos mit Chili (id 2077798437) | Mangos mit Chili | 515k |
+| deutschpop | Grossstadtgeflüster – Ich kündige | Grossstadtgeflüster – Ich kündige (id 3764861542) | Ich kündige | 476k |
+| deutschpop | Deine Cousine – St. Pauli | Deine Cousine – St. Pauli (id 660009712) | Attacke | 407k |
+| deutschpop | Provinz – Walzer | Provinz – Walzer (id 3098622981) | Walzer | 679k |
+| deutschpop | RIAN – Verwandtschaftstreffen | RIAN – Verwandtschaftstreffen (id 2852570462) | Verwandtschaftstreffen | 529k |
+| deutschpop | Herbert Grönemeyer – Mambo | Herbert Grönemeyer – Mambo (id 3159928) | Was Muss Muss - Best Of | 498k |
+| deutschpop | Westernhagen – Mit Pfefferminz bin ich dein Prinz | Westernhagen – Mit Pfefferminz bin ich dein Prinz (2000 Remaster) (id 691702) | So Weit - Best Of | 326k |
+| deutschpop | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| deutschpop | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| deutschpop | Nena – Jetzt bist du weg | Nena – Jetzt bist du weg (id 3786035672) | Die Band | 291k |
+| deutschpop | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| deutschpop | Udo Lindenberg – Sie liebten sich gigantisch | Udo Lindenberg – Sie liebten sich gigantisch (id 808583) | Keule (Remastered Version) | 135k |
+| deutschpop | Westernhagen – Mit 18 | Westernhagen – Mit 18 (2000 Remaster) (id 691667) | So Weit - Best Of | 341k |
+| deutschpop | Nena – ? (Fragezeichen) | Nena – ? (Fragezeichen) (id 3786203192) | ? (Fragezeichen) | 339k |
+| deutschpop | Herbert Grönemeyer – Bochum | Herbert Grönemeyer – Bochum (id 3159923) | Was Muss Muss - Best Of | 484k |
+| deutschpop | Udo Lindenberg – Ein Herz kann man nicht reparieren | Udo Lindenberg – Ein Herz kann man nicht reparieren (id 7905871) | Glanzlichter | 416k |
+| deutschpop | Nena – Du kennst die Liebe nicht | Nena – Du kennst die Liebe nicht (id 3750646482) | Feuer und Flamme | 197k |
+| deutschrock | Madsen – Du schreibst Geschichte | Madsen – Du schreibst Geschichte (id 2301016) | Goodbye Logik | 453k |
+| deutschrock | Jennifer Rostock – Uns gehört die Nacht | Jennifer Rostock – Uns gehört die Nacht (id 131798558) | Genau in diesem Ton | 331k |
+| deutschrock | Broilers – Ist Da Jemand? | Broilers – Ist da jemand? (id 735489032) | Ist da jemand? | 463k |
+| deutschrock | Wanda – Bologna | Wanda – Bologna (id 2857435452) | Amore | 461k |
+| deutschrock | Feine Sahne Fischfilet – Komplett im Arsch | Feine Sahne Fischfilet – Komplett im Arsch (id 3140021281) | Scheitern und Verstehen | 447k |
+| deutschrock | Milliarden – Freiheit is ne Hure | Milliarden – Freiheit is ne Hure (id 130006300) | Betrüger | 195k |
+| deutschrock | Kraftklub – Songs für Liam | Kraftklub – Songs für Liam (id 15914088) | Mit K | 556k |
+| deutschrock | Milliarden – Im Bett verhungern | Milliarden – Im Bett verhungern (id 130006292) | Betrüger | 237k |
+| deutschrock | Broilers – Tanzt du noch einmal mit mir? | Broilers – Tanzt du noch einmal mit mir? (id 735485622) | Santa Muerte | 484k |
+| deutschrock | Kraftklub – Schüsse in die Luft | Kraftklub – Schüsse in die Luft (id 705597762) | In Schwarz (Deluxe) | 606k |
+| deutschrock | Kraftklub – Kein Liebeslied | Kraftklub – Kein Liebeslied (id 15914089) | Mit K | 511k |
+| deutschrock | Madsen – Sirenen | Madsen – Sirenen (id 2896110521) | Kompass | 394k |
+| deutschrock | Jupiter Jones – Still | Jupiter Jones – Still (id 2947210701) | Jupiter Jones | 558k |
+| deutschrock | Bakkushan – Baby, du siehst gut aus! | Bakkushan – Baby, du siehst gut aus! (id 2456081095) | Bakkushan | 336k |
+| deutschrock | Revolverheld – Ich lass für dich das Licht an | Revolverheld – Ich lass für dich das Licht an (id 70079181) | Immer in Bewegung | 480k |
+| deutschrock | Sportfreunde Stiller – Ein Kompliment | Sportfreunde Stiller – Ein Kompliment (id 1791078487) | Die gute Seite (Die lange Seite) | 568k |
+| deutschrock | Sportfreunde Stiller – Applaus, Applaus | Sportfreunde Stiller – Applaus, Applaus (Radio Edit) (id 1791078997) | Applaus, Applaus (Radio Edit) | 509k |
+| deutschrock | Sportfreunde Stiller – Das Geschenk | Sportfreunde Stiller – Das Geschenk (id 133577374) | Sturm & Stille | 363k |
+| deutschrock | Sportfreunde Stiller – New York, Rio, Rosenheim | Sportfreunde Stiller – New York, Rio, Rosenheim (id 1791088957) | New York, Rio, Rosenheim (Germering de luxe) | 514k |
+| deutschrock | Jupiter Jones – Rennen + Stolpern | Jupiter Jones – Rennen + Stolpern (id 2956568961) | Rennen + Stolpern | 290k |
+| deutschrock | Tocotronic – Let There Be Rock | Tocotronic – Let There Be Rock (id 1230267082) | K.O.O.K. (Deluxe Edition) | 323k |
+| deutschrock | Die Sterne – Was hat dich bloß so ruiniert | Die Sterne – Was hat dich bloß so ruiniert (id 1758782807) | Posen | 362k |
+| deutschrock | Die Sterne – Nichts wie wir's kennen | Die Sterne – Nichts wie wir's kennen (id 1755598387) | Wo ist Hier (Bonus Tracks Version) | 71k |
+| deutschrock | Die Sterne – Universal Tellerwäscher | Die Sterne – Universal Tellerwäscher (id 78910096) | In echt | 216k |
+| deutschrock | Tomte – Ich sang die ganze Zeit von dir | Tomte – Ich sang die ganze Zeit von dir (id 502269862) | Buchstaben über der Stadt | 295k |
+| deutschrock | Tomte – die schönheit der chance | Tomte – Die Schönheit der Chance (id 502261822) | Hinter all diesen Fenstern | 269k |
+| deutschrock | Ton Steine Scherben – Rauch-Haus-Song | Ton Steine Scherben – Rauch-Haus-Song (id 115878038) | Keine Macht für niemand | 384k |
+| deutschrock | Ton Steine Scherben – Halt dich an deiner Liebe fest | Ton Steine Scherben – Halt dich an deiner Liebe fest (id 117886300) | Wenn die Nacht am tiefsten | 353k |
+| deutschrock | Ton Steine Scherben – Wir müssen hier raus! | Ton Steine Scherben – Wir müssen hier raus! (id 115878020) | Keine Macht für niemand | 288k |
+| deutschrock | Ton Steine Scherben – Keine Macht für niemand | Ton Steine Scherben – Keine Macht für niemand (id 115878040) | Keine Macht für niemand | 355k |
+| deutschrock | Ton Steine Scherben – Der Traum ist aus | Ton Steine Scherben – Der Traum ist aus (id 115878034) | Keine Macht für niemand | 362k |
+| deutschrock | Ton Steine Scherben – Die letzte Schlacht gewinnen wir | Ton Steine Scherben – Die letzte Schlacht gewinnen wir (id 115878024) | Keine Macht für niemand | 289k |
+| deutschrock | Rio Reiser – König von Deutschland | Rio Reiser – König von Deutschland (id 869747) | König von Deutschland - Das Beste von Rio Reiser | 505k |
+| deutschrock | Rio Reiser – Junimond | Rio Reiser – Junimond (id 866632) | Junimond - Die Balladen | 392k |
+| deutschrock | Rio Reiser – Für immer und dich | Rio Reiser – Für immer und dich (id 82433428) | Für Immer und dich (Alle Hits) | 343k |
+| deutschrock | kettcar – Landungsbrücken raus | Kettcar – Landungsbrücken raus (id 502251372) | Landungsbrücken raus | 302k |
+| deutschrock | Feine Sahne Fischfilet – Alles auf Rausch | Feine Sahne Fischfilet – Alles auf Rausch (id 3139972101) | Alles auf Rausch | 445k |
+| deutschrock | Feine Sahne Fischfilet – Wut | Feine Sahne Fischfilet – Wut (id 3140431291) | Bleiben oder gehen | 314k |
+| deutschrock | Blumfeld – Verstärker | Blumfeld – Verstärker (id 3832334331) | L'état et moi | 174k |
+| deutschrock | Fehlfarben – Ein Jahr (Es geht voran) | Fehlfarben – Ein Jahr (Es geht voran) (id 357738071) | Monarchie und Alltag | 351k |
+| deutschrock | Milliarden – Katy Perry | Milliarden – Katy Perry (id 130006304) | Betrüger | 230k |
+| deutschrock | Feine Sahne Fischfilet – Warten auf das Meer | Feine Sahne Fischfilet – Warten auf das Meer (id 3140431331) | Bleiben oder gehen | 309k |
+| deutschrock | Isolation Berlin – Alles grau | Isolation Berlin – Alles grau (id 140859325) | Berliner Schule/Protopop | 228k |
+| deutschrock | Adam Angst – Splitter von Granaten | Adam Angst – Splitter von Granaten (id 502270962) | Adam Angst | 305k |
+| deutschrock | kettcar – Sommer '89 (Er schnitt Löcher in den Zaun) | Kettcar – Sommer '89 (Er schnitt Löcher in den Zaun) (id 502276452) | Ich vs. Wir | 281k |
+| deutschrock | Die Kassierer – Blumenkohl am Pillemann | Die Kassierer – Blumenkohl am Pillemann (id 1777668417) | Musik für beide Ohren | 228k |
+| deutschrock | Matula – Brachland Sonnenuntergang | Matula – Brachland Sonnenuntergang (id 521356862) | Schwere | 25k |
+| deutschrock | Hi! Spencer – Richtung Norden | Hi! Spencer – Richtung Norden (id 3784284142) | Nicht raus, aber weiter | 246k |
+| deutschrock | KAFVKA – Fick dein Volk | KAFVKA – Fick dein Volk (id 2109284797) | 2084 | 310k |
+| deutschrock | Kind Kaputt – Wir Bleiben Hier Stehen | Kind Kaputt – Wir Bleiben Hier Stehen (id 445219592) | Die Meinung Der Einzelnen | 93k |
+| deutschrock | Madsen – Macht euch laut | Madsen – Macht euch laut (id 1006204982) | Lichtjahre | 369k |
+| deutschrock | Madsen – Lass die Musik an | Madsen – Lass die Musik an (id 2885210762) | Wo es beginnt | 479k |
+| deutschrock | Madsen – Kompass | Madsen – Kompass (id 2896110551) | Kompass | 307k |
+| deutschrock | Feine Sahne Fischfilet – Niemand wie ihr | Feine Sahne Fischfilet – Niemand wie ihr (id 3140338931) | Sturm & Dreck | 318k |
+| deutschrock | Feine Sahne Fischfilet – Geschichten aus Jarmen | Feine Sahne Fischfilet – Geschichten aus Jarmen (id 3140021271) | Scheitern und Verstehen | 329k |
+| deutschrock | Feine Sahne Fischfilet – Zurück in unserer Stadt | Feine Sahne Fischfilet – Zurück in unserer Stadt (id 3140338821) | Sturm & Dreck | 311k |
+| deutschrock | Feine Sahne Fischfilet – Zuhause | Feine Sahne Fischfilet – Zuhause (id 3140242671) | Zuhause | 370k |
+| deutschrock | Heisskalt – Alles gut | Heisskalt – Alles gut (id 2823907132) | Vom Stehen und Fallen | 240k |
+| deutschrock | Heisskalt – Hallo | Heisskalt – Hallo (id 3326994131) | Mit Liebe gebraut | 303k |
+| deutschrock | Rogers – Meine Soldaten | Rogers – Meine Soldaten (single version) (id 131741444) | Mit dem Moped nach Madrid/Meine Soldaten | 236k |
+| deutschrock | Feine Sahne Fischfilet – Angst frisst Seele auf | Feine Sahne Fischfilet – Angst frisst Seele auf (id 3140338841) | Sturm & Dreck | 254k |
+| deutschrock | Kraftklub – Chemie Chemie Ya | Kraftklub – Chemie Chemie Ya (id 1467208672) | Keine Nacht für Niemand | 471k |
+| deutschrock | Donots – Dann ohne mich | Donots – Dann ohne mich (id 709289622) | Silverhochzeit | 355k |
+| deutschrock | Die Kassierer – Das schlimmste ist, wenn das Bier alle ist | Die Kassierer – Das schlimmste ist, wenn das Bier alle ist (id 1777666557) | Männer, Bomben, Satelliten | 321k |
+| deutschrock | Adam Angst – Professoren | Adam Angst – Professoren (id 502270902) | Adam Angst | 284k |
+| deutschrock | Kraftklub – Ich will nicht nach Berlin | Kraftklub – Ich will nicht nach Berlin (id 15914084) | Mit K | 504k |
+| deutschrock | Sondaschule – Neue Welt | Sondaschule – Neue Welt (id 3726683442) | Lass es uns tun | 340k |
+| deutschrock | Slime – Sie wollen wieder schießen (dürfen) | Slime – Sie wollen wieder schießen (dürfen) (id 122345702) | Sie wollen wieder schießen (dürfen) | 271k |
+| deutschrock | Abstürzende Brieftauben – Nie wieder Pegida | Abstürzende Brieftauben – Nie wieder Pegida (id 137748859) | Doofgesagte leben länger | 217k |
+| deutschrock | 4 Promille – Ich werd mich ändern | 4 Promille – Ich werd mich ändern (id 1779164467) | Im nächsten Leben | 262k |
+| deutschrock | Feine Sahne Fischfilet – Lass uns gehen | Feine Sahne Fischfilet – Lass uns gehen (id 3140431311) | Bleiben oder gehen | 213k |
+| deutschrock | Broilers – Keine Hymnen heute | Broilers – Keine Hymnen heute (id 141406267) | (sic!) | 301k |
+| deutschrock | Massendefekt – Der Hoffnung entgegen | Massendefekt – Der Hoffnung entgegen (id 863005552) | Tangodiesel | 299k |
+| deutschrock | Massendefekt – Wellenreiter | Massendefekt – Wellenreiter (id 863005602) | Tangodiesel | 306k |
+| deutschrock | Turbostaat – Tut es doch weh | Turbostaat – Tut es doch weh (id 140424063) | Stadt der Angst | 65k |
+| deutschrock | Turbostaat – Die Tricks der Verlierer | Turbostaat – Die Tricks der Verlierer (id 139674775) | Die Tricks der Verlierer | 136k |
+| deutschrock | Tomte – Die Schönheit der Chance | Tomte – Die Schönheit der Chance (id 502261822) | Hinter all diesen Fenstern | 269k |
+| deutschrock | Schrottgrenze – Sterne | Schrottgrenze – Sterne (id 493664842) | Glitzer auf Beton | 113k |
+| deutschrock | Feine Sahne Fischfilet – Mit Dir | Feine Sahne Fischfilet – Mit Dir (id 3140021301) | Scheitern und Verstehen | 238k |
+| deutschrock | Kraftklub – Wie ich | Kraftklub – Wie ich (id 705597742) | In Schwarz (Deluxe) | 434k |
+| deutschrock | Luxuslärm – Unsterblich | Luxuslärm – Unsterblich (id 2947229281) | 1000 Km bis zum Meer | 249k |
+| deutschrock | Nina Hagen – African Reggae | Nina Hagen – African Reggae (id 46716751) | Nunsexmonkrock | 539k |
+| deutschrock | Nina Hagen – TV-GLOTZER (WHITE PUNKS ON DOPE) | Nina Hagen – TV-Glotzer (White Punks On Dope) (id 3081799721) | Nina Hagen Band | 339k |
+| deutschrock | Spliff – Heut' Nacht | Spliff – Heut' Nacht (id 3019046131) | 85555 | 121k |
+| deutschrock | Spliff – Deja Vu | Spliff – Deja Vu (German Version) (id 15753833) | Kult - 30 Jahre Spliff | 315k |
+| deutschrock | Broilers – Meine Sache | Broilers – Meine Sache (id 735484572) | Vanitas | 423k |
+| deutschrock | Feine Sahne Fischfilet – Für diese eine Nacht | Feine Sahne Fischfilet – Für diese eine Nacht (id 3140431281) | Bleiben oder gehen | 259k |
+| deutschrock | Die Ärzte – Schrei nach Liebe | Die Ärzte – Schrei nach Liebe (id 1006163552) | Bäst Of | 765k |
+| deutschrock | Die Toten Hosen – Bonnie & Clyde | Die Toten Hosen – Bonnie & Clyde (id 142393473) | All die ganzen Jahre: Ihre besten Lieder | 521k |
+| deutschrock | Spliff – Das Blech | Spliff – Das Blech (id 582491) | The Best Of | 222k |
+| deutschrock | Spliff – Carbonara | Spliff – Carbonara (id 582479) | The Best Of | 450k |
+| deutschrock | Spliff – Computer Sind Doof | Spliff – Computer Sind Doof (id 3019046161) | 85555 | 124k |
+| deutschrock | Ideal – Blaue Augen | Ideal – Blaue Augen (id 725925) | Ideal | 377k |
+| deutschrock | Ideal – Eiszeit | Ideal – Eiszeit (id 662377) | Der Ernst des Lebens | 303k |
+| deutschrock | Ideal – Berlin | Ideal – Berlin (id 725907) | Ideal | 342k |
+| deutschrock | Ideal – Monotonie | Ideal – Monotonie (id 662391) | Der Ernst des Lebens | 343k |
+| deutschrock | Hans-A-Plast – Lederhosentyp | Hans-A-Plast – Lederhosentyp (id 2368518495) | Hans-A-Plast | 142k |
+| deutschrock | Abwärts – Computerstaat | Abwärts – Computerstaat (id 1779813737) | Amok Koma | 192k |
+| deutschrock | Fehlfarben – Paul ist tot | Fehlfarben – Paul ist tot (id 357738101) | Monarchie und Alltag | 271k |
+| deutschrock | Extrabreit – Hurra, hurra, die Schule brennt | Extrabreit – Hurra, hurra, die Schule brennt (id 1140801) | Flieger, grüß mir die Sonne | 445k |
+| deutschrock | Extrabreit – Flieger, grüß mir die Sonne | Extrabreit – Flieger, grüß mir die Sonne (id 1140787) | Flieger, grüß mir die Sonne | 398k |
+| deutschrock | Extrabreit – Polizisten | Extrabreit – Polizisten (id 1140815) | Flieger, grüß mir die Sonne | 343k |
+| deutschrock | Extrabreit – Hart wie Marmelade | Extrabreit – Hart wie Marmelade (Remastered 2025) (id 3711804622) | Ihre grössten Erfolge (Remastered 2025) | 79k |
+| deutschrock | Extrabreit – Annemarie | Extrabreit – Annemarie (id 1140813) | Flieger, grüß mir die Sonne | 98k |
+| deutschrock | Extrabreit – Extrabreit | Extrabreit – Extrabreit (id 2534658) | Zurück aus der Zukunft | 94k |
+| deutschrock | Extrabreit – Alptraumstadt | Extrabreit – Alptraumstadt (Remastered 2025) (id 3711804632) | Ihre grössten Erfolge (Remastered 2025) | 78k |
+| deutschrock | Extrabreit – 3-D | Extrabreit – 3-D (id 2534656) | Zurück aus der Zukunft | 71k |
+| deutschrock | Extrabreit – Der Präsident ist tot | Extrabreit – Der Präsident ist tot (id 1140797) | Flieger, grüß mir die Sonne | 135k |
+| deutschrock | Extrabreit – Her mit den Abenteuern | Extrabreit – Her mit den Abenteuern (Remastered 2025) (id 3711725332) | Rückkehr der phantastischen 5! (Remastered 2025) | 108k |
+| deutschrock | Extrabreit – Kleptomanie | Extrabreit – Kleptomanie (id 1140805) | Flieger, grüß mir die Sonne | 174k |
+| deutschrock | Extrabreit – Europe | Extrabreit – Europe (id 1181228922) | Europa | 26k |
+| deutschrock | Extrabreit – Wollt ihr euren Sohn noch retten | Extrabreit – Wollt ihr euren Sohn noch retten (id 1181228892) | Europa | 8k |
+| deutschrock | Extrabreit – Learning Deutsch | Extrabreit – Learning Deutsch (id 1181228882) | Europa | 22k |
+| deutschrock | Ina Deter – Neue Männer braucht das Land | Ina Deter – Neue Männer braucht das Land (id 1156605) | Neue Männer braucht das Land | 417k |
+| deutschrock | Ina Deter – Ob blond, ob braun, ob henna | Ina Deter – Ob blond, ob braun, ob henna (id 1156608) | Neue Männer braucht das Land | 139k |
+| deutschrock | kettcar – Deiche | Kettcar – Deiche (id 502264602) | Von Spatzen und Tauben, Dächern und Händen | 295k |
+| deutschrock | Die Toten Hosen – Hier kommt Alex | Die Toten Hosen – Hier kommt Alex (id 142393465) | All die ganzen Jahre: Ihre besten Lieder | 561k |
+| deutschrock | Die Toten Hosen – Sascha...ein aufrechter Deutscher | Die Toten Hosen – Sascha...ein aufrechter Deutscher (id 142393477) | All die ganzen Jahre: Ihre besten Lieder | 404k |
+| deutschrock | Die Toten Hosen – Nur zu Besuch | Die Toten Hosen – Nur zu Besuch (id 1749459237) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 411k |
+| deutschrock | Die Toten Hosen – Zehn kleine Jägermeister | Die Toten Hosen – Zehn kleine Jägermeister (id 142393497) | All die ganzen Jahre: Ihre besten Lieder | 476k |
+| deutschrock | Die Toten Hosen – Eisgekühlter Bommerlunder | Die Toten Hosen – Eisgekühlter Bommerlunder (id 1749459447) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 335k |
+| deutschrock | Jennifer Rostock – Hengstin | Jennifer Rostock – Hengstin (id 131798568) | Genau in diesem Ton | 445k |
+| deutschrock | Jennifer Rostock – K.B.A.G. | Jennifer Rostock – K.B.A.G. (id 73916778) | Schlaflos | 329k |
+| deutschrock | Jennifer Rostock – Alles Cool | Jennifer Rostock – Alles Cool (id 405055222) | Worst of Jennifer Rostock | 283k |
+| deutschrock | Thees Uhlmann – Zum Laichen und Sterben ziehen die Lachse den Fluss hinauf | Thees Uhlmann – Zum Laichen und Sterben ziehen die Lachse den Fluss hinauf (id 530196141) | Thees Uhlmann | 323k |
+| deutschrock | Tomte – Wie siehts aus in Hamburg | Tomte – Wie siehts aus in Hamburg (id 502262512) | Heureka | 187k |
+| deutschrock | Thees Uhlmann – & Jay-Z singt uns ein Lied | Thees Uhlmann – & Jay-Z singt uns ein Lied (id 530196161) | Thees Uhlmann | 225k |
+| deutschrock | Drangsal – Will ich nur dich | Drangsal – Will ich nur dich (id 123341212) | Harieschaim | 130k |
+| deutschrock | Jennifer Rostock – Insekten im Eis | Jennifer Rostock – Insekten im Eis (id 13551789) | Mit Haut und Haar | 183k |
+| deutschrock | Jennifer Rostock – Du willst mir an die Wäsche | Jennifer Rostock – Du willst mir an die Wäsche (id 14683624) | Der Film | 259k |
+| deutschrock | Jennifer Rostock – Schlaflos | Jennifer Rostock – Schlaflos (id 73916785) | Schlaflos | 311k |
+| deutschrock | Heinz Rudolf Kunze – Dein ist mein ganzes Herz | Heinz Rudolf Kunze – Dein ist mein ganzes Herz (id 699130) | Dein ist mein ganzes Herz | 575k |
+| deutschrock | Nina Hagen – Du hast den Farbfilm vergessen | Nina Hagen – Du hast den Farbfilm vergessen (id 13233341) | Was denn... - Hits '74 - '95 | 507k |
+| deutschrock | City – Am Fenster | City – Am Fenster (id 1060585) | Das Beste aus der DDR - Teil 1 - Rock | 446k |
+| deutschrock | BAP – Verdamp lang her | BAP – Verdamp lang her (id 3390998) | Wahnsinn - Die Hits Von '79 Bis '95 | 449k |
+| deutschrock | BAP – Waschsalon | BAP – Waschsalon (id 3389931) | Für Usszeschnigge | 228k |
+| deutschrock | Madsen – Love Is a Killer (feat. Walter Schrefels) | Madsen – Love Is a Killer (feat. Walter Schreifels) (id 2885168922) | Love Is a Killer | 307k |
+| deutschrock | Revolverheld – Das kann uns keiner nehmen | Revolverheld – Das kann uns keiner nehmen (id 70024823) | Das kann uns keiner nehmen | 450k |
+| deutschrock | Revolverheld – Halt dich an mir fest (feat. Marta Jandová) | Revolverheld – Halt dich an mir fest (feat. Marta Jandová) Duett Version (id 7453620) | Halt dich an mir fest (Duett Version) (feat. Marta Jandová) | 459k |
+| deutschrock | Revolverheld – Lass uns gehen | Revolverheld – Lass uns gehen (Single Version) (id 80956796) | Lass uns gehen (Single Version) | 468k |
+| deutschrock | Revolverheld – Deine Nähe tut mir weh | Revolverheld – Deine Nähe tut mir weh (id 70079186) | Immer in Bewegung | 304k |
+| deutschrock | Udo Lindenberg – Hoch im Norden | Udo Lindenberg – Hoch im Norden (id 1365730002) | UDOPIUM - Das Beste (Special Edition) | 200k |
+| deutschrock | Udo Lindenberg – Daumen im Wind | Udo Lindenberg – Daumen im Wind (id 808010) | Daumen Im Wind (Remastered Version) | 132k |
+| deutschrock | Udo Lindenberg – Alles klar auf der Andrea Doria | Udo Lindenberg – Alles klar auf der Andrea Doria (id 1365730032) | UDOPIUM - Das Beste (Special Edition) | 212k |
+| deutschrock | Udo Lindenberg – Cello | Udo Lindenberg – Cello (id 699007) | Das Beste...mit und ohne Hut... | 211k |
+| deutschrock | Udo Lindenberg – Jonny Controlletti | Udo Lindenberg – Jonny Controlletti (id 4007028651) | No Panic On The Titanic | 100k |
+| deutschrock | Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin) | Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin) (id 699028) | Das Beste...mit und ohne Hut... | 63k |
+| deutschrock | Udo Lindenberg – Ganz anders (feat. Jan Delay) | Udo Lindenberg – Ganz anders (feat. Jan Delay) (id 801093) | Stark wie Zwei | 245k |
+| deutschrock | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| deutschrock | Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr | Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr (id 620272412) | Belcanto (Remastered) | 140k |
+| deutschrock | Udo Lindenberg – Du knallst in mein Leben | **not found** |  | – |
+| deutschrock | Udo Lindenberg – Wozu sind Kriege da? | Udo Lindenberg – Wozu sind Kriege da? (Remastered) (id 662088) | Alles Klar | 333k |
+| deutschrock | BAP – Do Kanns Zaubere | BAP – Do Kanns Zaubere (id 3391018) | Vun Drinne Noh Drusse | 217k |
+| deutschrock | Jennifer Rostock – Tauben aus Porzellan | Jennifer Rostock – Tauben aus Porzellan (id 73916784) | Schlaflos | 285k |
+| deutschrock | Jennifer Rostock – Du nimmst mir die Angst | Jennifer Rostock – Du nimmst mir die Angst (id 73916775) | Schlaflos | 241k |
+| deutschrock | Achim Reichel – Aloha Heja He | Achim Reichel – Aloha Heja He (id 3806147772) | Melancholie und Sturmflut | 512k |
+| deutschrock | Keimzeit – Kling Klang | Keimzeit – Kling Klang (id 15532997) | Kling Klang, Comic-Helden | 456k |
+| deutschrock | Zoff – Sauerland | Zoff – Sauerland (Original-Version) (id 2699779) | Alles beim Alten | 318k |
+| deutschrock | Udo Lindenberg – Reeperbahn | Udo Lindenberg – Reeperbahn (id 620269832) | Bunte Republik Deutschland (Remastered) | 266k |
+| deutschrock | Bots – Sieben Tage lang | Bots – Sieben Tage lang (id 1809486667) | Was sollen wir denken | 350k |
+| deutschrock | Extrabreit – Für mich soll's rote Rosen regnen (2012) | Extrabreit – Für mich soll's rote Rosen regnen (2012) (id 34942671) | Ewigkeit | 280k |
+| deutschrock | Jennifer Rostock – Ich kann nicht mehr | Jennifer Rostock – Ich kann nicht mehr (id 13551786) | Mit Haut und Haar | 258k |
+| deutschrock | Schandmaul – Der Teufel... | Schandmaul – Der Teufel... (id 98643804) | Unendlich (Re-Edition) | 350k |
+| deutschrock | Schandmaul – Walpurgisnacht | Schandmaul – Walpurgisnacht (id 7939113) | Narrenkönig | 367k |
+| deutschrock | Schandmaul – Teufelsweib | Schandmaul – Teufelsweib (id 69916012) | So Weit - So Gut (Extended Version) | 198k |
+| deutschrock | Schandmaul – Mittsommer | Schandmaul – Mittsommer (id 98643800) | Unendlich (Re-Edition) | 93k |
+| deutschrock | Wolf Maahn – Rosen im Asphalt | Wolf Maahn – Rosen im Asphalt (id 94297964) | Irgendwo in Deutschland (Remastered) | 163k |
+| deutschrock | Wolf Maahn – Irgendwo in Deutschland | Wolf Maahn – Irgendwo in Deutschland (id 94297974) | Irgendwo in Deutschland (Remastered) | 71k |
+| deutschrock | BAP – Kristallnaach | BAP – Kristallnaach (id 3391003) | Wahnsinn - Die Hits Von '79 Bis '95 | 355k |
+| deutschrock | Deine Cousine – Scheiß auf Ironie | Deine Cousine – Scheiß auf Ironie (id 660009672) | Attacke | 519k |
+| deutschrock | Deine Cousine – 369 | Deine Cousine – 369 (id 1718138477) | Ich bleib nicht hier | 230k |
+| deutschrock | Deine Cousine – Bielefeld, Paris oder Madrid | Deine Cousine – Bielefeld, Paris oder Madrid (id 1718138507) | Ich bleib nicht hier | 305k |
+| deutschrock | Deine Cousine – Bauchgefühl | Deine Cousine – Bauchgefühl (id 660009702) | Attacke | 249k |
+| deutschrock | ANTIHELD – Ficken für den Weltfrieden | Antiheld – Ficken für den Weltfrieden (id 495424402) | Ficken für den Weltfrieden | 288k |
+| deutschrock | Die Ärzte – ICH, AM STRAND | Die Ärzte – ICH, AM STRAND (id 1108525922) | HELL | 447k |
+| deutschrock | Rammstein – Stirb nicht vor mir (Don't Die Before I Do) | Rammstein – Stirb nicht vor mir (Don't Die Before I Do) (id 630594322) | Rosenrot | 554k |
+| deutschrock | Die Nerven – ICH STERBE JEDEN TAG IN DEUTSCHLAND | Die Nerven – ICH STERBE JEDEN TAG IN DEUTSCHLAND (id 1913204137) | DIE NERVEN | 162k |
+| deutschrock | Die Selektion – Gottes Wille | Die Selektion – Gottes Wille (id 2191190677) | Gottes Wille | 215k |
+| deutschrock | Die Nerven – EUROPA | Die Nerven – EUROPA (id 1913204127) | DIE NERVEN | 169k |
+| deutschrock | Broilers – Die Beste aller Zeiten | Broilers – Die Beste aller Zeiten (id 141406269) | (sic!) | 335k |
+| deutschrock | KAFVKA – Alle hassen Nazis | KAFVKA – Alle hassen Nazis (id 2109787847) | Alle hassen Nazis | 522k |
+| deutschrock | Rogers – Arbeiten | Rogers – Arbeiten (id 2131315747) | Arbeiten | 124k |
+| deutschrock | Eisbrecher – Kaltfront | Eisbrecher – Kaltfront (id 3256303451) | Kaltfront°! | 306k |
+| deutschrock | Deine Cousine – St. Pauli | Deine Cousine – St. Pauli (id 660009712) | Attacke | 407k |
+| deutschrock | Broilers – Ist da jemand? | Broilers – Ist da jemand? (id 735489032) | Ist da jemand? | 463k |
+| deutschrock | Die Krupps – Nazis auf Speed | Die Krupps – Nazis auf Speed (id 3551517941) | The Machinists of Joy | 260k |
+| deutschrock | Herbert Grönemeyer – Mambo | Herbert Grönemeyer – Mambo (id 3159928) | Was Muss Muss - Best Of | 498k |
+| deutschrock | Westernhagen – Mit Pfefferminz bin ich dein Prinz | Westernhagen – Mit Pfefferminz bin ich dein Prinz (2000 Remaster) (id 691702) | So Weit - Best Of | 326k |
+| deutschrock | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| deutschrock | Klaus Lage – 1000 und 1 Nacht | Klaus Lage – 1000 und 1 Nacht (Zoom!) (Remastered 2011) (id 2572286372) | Schweißperlen | 509k |
+| deutschrock | Purple Schulz – Verliebte Jungs | Purple Schulz – Verliebte Jungs (Remastered 2026) (id 4293647842) | Ich hab nicht ewig Zeit! Fünf Jahrzehnte in Liedern & Raritäten | 424k |
+| deutschrock | BAP – Alexandra, Nit Nur Do | BAP – Alexandra, nit nur do (id 3391007) | Wahnsinn - Die Hits Von '79 Bis '95 | 251k |
+| deutschrock | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| deutschrock | Nena – Jetzt bist du weg | Nena – Jetzt bist du weg (id 3786035672) | Die Band | 291k |
+| deutschrock | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| deutschrock | BAP – Alles em Lot | BAP – Alles em Lot (id 3391010) | Wahnsinn - Die Hits Von '79 Bis '95 | 304k |
+| deutschrock | Udo Lindenberg – Sie liebten sich gigantisch | Udo Lindenberg – Sie liebten sich gigantisch (id 808583) | Keule (Remastered Version) | 135k |
+| deutschrock | Westernhagen – Mit 18 | Westernhagen – Mit 18 (2000 Remaster) (id 691667) | So Weit - Best Of | 341k |
+| deutschrock | Klaus Lage – Faust auf Faust | Klaus Lage – Faust auf Faust (Remastered 2008) (id 3524108) | Beste Lage | 416k |
+| deutschrock | Nena – ? (Fragezeichen) | Nena – ? (Fragezeichen) (id 3786203192) | ? (Fragezeichen) | 339k |
+| deutschrock | Herbert Grönemeyer – Bochum | Herbert Grönemeyer – Bochum (id 3159923) | Was Muss Muss - Best Of | 484k |
+| deutschrock | Udo Lindenberg – Ein Herz kann man nicht reparieren | Udo Lindenberg – Ein Herz kann man nicht reparieren (id 7905871) | Glanzlichter | 416k |
+| deutschrock | Heinz Rudolf Kunze – Finden Sie Mabel | Heinz Rudolf Kunze – Finden Sie Mabel (id 804820) | Portrait | 334k |
+| deutschrock | BAP – Bahnhofskino | BAP – Bahnhofskino (id 3391039) | Zwesche Salzjebäck Un Bier | 182k |
+| deutschrock | BAP – Wellenreiter | BAP – Wellenreiter (id 3391015) | Vun Drinne Noh Drusse | 261k |
+| deutschrock | Nena – Du kennst die Liebe nicht | Nena – Du kennst die Liebe nicht (id 3750646482) | Feuer und Flamme | 197k |
+| deutschrock | Purple Schulz – Kleine Seen | Purple Schulz – Kleine Seen (id 14598375) | Verliebte Jungs | 366k |
+| deutschrock | Extrabreit – Für mich soll's rote Rosen regnen | Extrabreit – Für mich soll's rote Rosen regnen (2012) (id 34942671) | Ewigkeit | 280k |
+| ndw | Fehlfarben – Ein Jahr (Es geht voran) | Fehlfarben – Ein Jahr (Es geht voran) (id 357738071) | Monarchie und Alltag | 351k |
+| ndw | Nina Hagen – African Reggae | Nina Hagen – African Reggae (id 46716751) | Nunsexmonkrock | 539k |
+| ndw | Nina Hagen – TV-GLOTZER (WHITE PUNKS ON DOPE) | Nina Hagen – TV-Glotzer (White Punks On Dope) (id 3081799721) | Nina Hagen Band | 339k |
+| ndw | Spliff – Heut' Nacht | Spliff – Heut' Nacht (id 3019046131) | 85555 | 121k |
+| ndw | Spliff – Deja Vu | Spliff – Deja Vu (German Version) (id 15753833) | Kult - 30 Jahre Spliff | 315k |
+| ndw | Spliff – Das Blech | Spliff – Das Blech (id 582491) | The Best Of | 222k |
+| ndw | Spliff – Carbonara | Spliff – Carbonara (id 582479) | The Best Of | 450k |
+| ndw | Spliff – Computer Sind Doof | Spliff – Computer Sind Doof (id 3019046161) | 85555 | 124k |
+| ndw | Ideal – Blaue Augen | Ideal – Blaue Augen (id 725925) | Ideal | 377k |
+| ndw | Ideal – Eiszeit | Ideal – Eiszeit (id 662377) | Der Ernst des Lebens | 303k |
+| ndw | Ideal – Berlin | Ideal – Berlin (id 725907) | Ideal | 342k |
+| ndw | Ideal – Monotonie | Ideal – Monotonie (id 662391) | Der Ernst des Lebens | 343k |
+| ndw | Rheingold – Dreiklangsdimensionen | Rheingold – Dreiklangsdimensionen (Single / Remastered 2005) (id 836330402) | Rheingold (Remastered 2005) | 321k |
+| ndw | Hans-A-Plast – Lederhosentyp | Hans-A-Plast – Lederhosentyp (id 2368518495) | Hans-A-Plast | 142k |
+| ndw | Abwärts – Computerstaat | Abwärts – Computerstaat (id 1779813737) | Amok Koma | 192k |
+| ndw | Fehlfarben – Paul ist tot | Fehlfarben – Paul ist tot (id 357738101) | Monarchie und Alltag | 271k |
+| ndw | Foyer Des Arts – Wissenswertes über Erlangen | Foyer Des Arts – Wissenswertes über Erlangen (id 753182) | Von Bullerbü Nach Babylon (Version 2003) | 221k |
+| ndw | Foyer Des Arts – Hubschraubereinsatz | Foyer Des Arts – Hubschraubereinsatz (id 753172) | Von Bullerbü Nach Babylon (Version 2003) | 91k |
+| ndw | Grauzone – Eisbär | Grauzone – Eisbär (id 594253182) | Eisbär | 559k |
+| ndw | Extrabreit – Hurra, hurra, die Schule brennt | Extrabreit – Hurra, hurra, die Schule brennt (id 1140801) | Flieger, grüß mir die Sonne | 445k |
+| ndw | Extrabreit – Flieger, grüß mir die Sonne | Extrabreit – Flieger, grüß mir die Sonne (id 1140787) | Flieger, grüß mir die Sonne | 398k |
+| ndw | Extrabreit – Polizisten | Extrabreit – Polizisten (id 1140815) | Flieger, grüß mir die Sonne | 343k |
+| ndw | Extrabreit – Hart wie Marmelade | Extrabreit – Hart wie Marmelade (Remastered 2025) (id 3711804622) | Ihre grössten Erfolge (Remastered 2025) | 79k |
+| ndw | Extrabreit – Annemarie | Extrabreit – Annemarie (id 1140813) | Flieger, grüß mir die Sonne | 98k |
+| ndw | Extrabreit – Extrabreit | Extrabreit – Extrabreit (id 2534658) | Zurück aus der Zukunft | 94k |
+| ndw | Extrabreit – Alptraumstadt | Extrabreit – Alptraumstadt (Remastered 2025) (id 3711804632) | Ihre grössten Erfolge (Remastered 2025) | 78k |
+| ndw | Extrabreit – 3-D | Extrabreit – 3-D (id 2534656) | Zurück aus der Zukunft | 71k |
+| ndw | Extrabreit – Der Präsident ist tot | Extrabreit – Der Präsident ist tot (id 1140797) | Flieger, grüß mir die Sonne | 135k |
+| ndw | Extrabreit – Her mit den Abenteuern | Extrabreit – Her mit den Abenteuern (Remastered 2025) (id 3711725332) | Rückkehr der phantastischen 5! (Remastered 2025) | 108k |
+| ndw | Extrabreit – Kleptomanie | Extrabreit – Kleptomanie (id 1140805) | Flieger, grüß mir die Sonne | 174k |
+| ndw | Extrabreit – Europe | Extrabreit – Europe (id 1181228922) | Europa | 26k |
+| ndw | Extrabreit – Wollt ihr euren Sohn noch retten | Extrabreit – Wollt ihr euren Sohn noch retten (id 1181228892) | Europa | 8k |
+| ndw | Extrabreit – Learning Deutsch | Extrabreit – Learning Deutsch (id 1181228882) | Europa | 22k |
+| ndw | Ina Deter – Neue Männer braucht das Land | Ina Deter – Neue Männer braucht das Land (id 1156605) | Neue Männer braucht das Land | 417k |
+| ndw | Ina Deter – Ob blond, ob braun, ob henna | Ina Deter – Ob blond, ob braun, ob henna (id 1156608) | Neue Männer braucht das Land | 139k |
+| ndw | Hubert Kah – Rosemarie | Hubert Kah – Rosemarie (id 2446108) | Meine Höhepunkte | 368k |
+| ndw | Nina Hagen – Du hast den Farbfilm vergessen | Nina Hagen – Du hast den Farbfilm vergessen (id 13233341) | Was denn... - Hits '74 - '95 | 507k |
+| ndw | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| ndw | Falco – Out Of The Dark | Falco – Out Of The Dark (id 13569299) | Essential | 563k |
+| ndw | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| ndw | Falco – Rock Me Amadeus | Falco – Rock Me Amadeus (id 542016) | The Definitive 80's (eighties) | 573k |
+| ndw | Falco – Vienna Calling | Falco – Vienna Calling (id 139898633) | Falco 3 | 494k |
+| ndw | Falco – Junge Roemer | Falco – Junge Roemer (id 142334575) | FALCO 60 | 375k |
+| ndw | Kraftwerk – Das Model | Kraftwerk – Das Model (id 1006803652) | 3-D Der Katalog (German Version) | 497k |
+| ndw | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| ndw | Zoff – Sauerland | Zoff – Sauerland (Original-Version) (id 2699779) | Alles beim Alten | 318k |
+| ndw | Clowns & Helden – Ich liebe Dich | Clowns & Helden – Ich liebe dich (id 1563701962) | Ich liebe dich | 506k |
+| ndw | Extrabreit – Für mich soll's rote Rosen regnen (2012) | Extrabreit – Für mich soll's rote Rosen regnen (2012) (id 34942671) | Ewigkeit | 280k |
+| ndw | Hubert Kah – Sternenhimmel | Hubert Kah – Sternenhimmel (id 65461711) | Ich komme (Digitally Remastered) | 490k |
+| ndw | Edwin Rosen – Vertigo | Edwin Rosen – Vertigo (id 1628939132) | Vertigo | 542k |
+| ndw | Nichts – Tango 2000 | Nichts – Tango 2000 (id 3145718831) | Tango 2000 | 190k |
+| ndw | Purple Schulz – Verliebte Jungs | Purple Schulz – Verliebte Jungs (Remastered 2026) (id 4293647842) | Ich hab nicht ewig Zeit! Fünf Jahrzehnte in Liedern & Raritäten | 424k |
+| ndw | Nena – Jetzt bist du weg | Nena – Jetzt bist du weg (id 3786035672) | Die Band | 291k |
+| ndw | Nena – ? (Fragezeichen) | Nena – ? (Fragezeichen) (id 3786203192) | ? (Fragezeichen) | 339k |
+| ndw | Nena – Du kennst die Liebe nicht | Nena – Du kennst die Liebe nicht (id 3750646482) | Feuer und Flamme | 197k |
+| ndw | Purple Schulz – Kleine Seen | Purple Schulz – Kleine Seen (id 14598375) | Verliebte Jungs | 366k |
+| ndw | Extrabreit – Für mich soll's rote Rosen regnen | Extrabreit – Für mich soll's rote Rosen regnen (2012) (id 34942671) | Ewigkeit | 280k |
+| deutschpop | Seeed – Dickes B | Seeed – Dickes B (feat. Black Kappa) (id 6470145) | New Dubby Conquerors | 498k |
+| deutschpop | Seeed – Aufstehn! | Seeed – Aufstehn! (id 3786242982) | Next! | 432k |
+| deutschpop | Seeed – Ticket | Seeed – Ticket (id 3788347722) | BAM BAM | 448k |
+| deutschpop | Seeed – Beautiful | Seeed – Beautiful (id 3794342792) | SEEED | 232k |
+| deutschpop | Seeed – Waterpumpee | Seeed – Waterpumpee (feat. Anthony B.) (Waan Back 2002) (id 764280) | Music Monks (Limited Edition) | 317k |
+| deutschpop | Sportfreunde Stiller – Ich, Roque | Sportfreunde Stiller – Ich, Roque (id 1791078887) | Burli (Der große Burli) | 292k |
+| deutschpop | Sportfreunde Stiller – Siehst du das genauso? | Sportfreunde Stiller – Siehst du das genau so ? (id 1791078817) | Burli (Der große Burli) | 292k |
+| deutschpop | Sportfreunde Stiller – '54, '74, '90, 2006 | Sportfreunde Stiller – '54, '74, '90, 2006 (id 1791079027) | You Have To Win Zweikampf (mit Verlängerung) | 313k |
+| deutschpop | Juli – Dieses Leben | Juli – Dieses Leben (id 2269126) | Ein neuer Tag | 316k |
+| deutschpop | Juli – Regen und Meer | Juli – Regen und Meer (id 121926892) | Es ist Juli | 388k |
+| deutschpop | Juli – Warum | Juli – Warum (id 121926880) | Es ist Juli | 289k |
+| deutschpop | Juli – Zerrissen | Juli – Zerrissen (id 2269129) | Ein neuer Tag | 338k |
+| deutschpop | Wir sind Helden – Gekommen um zu bleiben | Wir sind Helden – Gekommen um zu bleiben (id 3137301) | Von hier an blind | 433k |
+| deutschpop | Wir sind Helden – Müssen nur wollen | Wir sind Helden – Müssen nur wollen (id 3090911) | Die Reklamation | 349k |
+| deutschpop | Wir sind Helden – Von hier an blind | Wir sind Helden – Von hier an blind (id 3137294) | Von hier an blind | 685k |
+| deutschpop | Wir sind Helden – Ein Elefant für dich | Wir sind Helden – Ein Elefant für dich (id 3137296) | Von hier an blind | 311k |
+| deutschpop | Wir sind Helden – Bring mich nach Hause | Wir sind Helden – Bring mich nach Hause (id 2594940512) | Bring mich nach Hause | 295k |
+| deutschpop | Grossstadtgeflüster – Weil das morgen noch so ist | Grossstadtgeflüster – Weil das morgen noch so ist (id 66368519) | Alles Muss Man Selber Machen | 307k |
+| deutschpop | Von Wegen Lisbeth – Chérie | Von Wegen Lisbeth – Chérie (id 128548143) | Grande | 347k |
+| deutschpop | Rosenstolz – Nichts von alledem (tut mir leid) | Rosenstolz – Nichts von alledem (tut mir leid) (id 2959567) | Das große Leben | 227k |
+| deutschpop | Rosenstolz – Ich geh in Flammen auf | Rosenstolz – Ich geh in Flammen auf (id 2959570) | Das große Leben | 376k |
+| deutschpop | Rosenstolz – Willkommen | Rosenstolz – Willkommen (id 134946098) | Das Beste | 306k |
+| deutschpop | Rosenstolz – Es könnt' ein Anfang sein | Rosenstolz – Es könnt' ein Anfang sein (Radio Edit) (id 134946152) | Das Beste | 232k |
+| deutschpop | Jan Delay – Feuer | Jan Delay – Feuer (id 2443035) | Mercedes Dance | 334k |
+| deutschpop | Jan Delay – Für immer und dich | Jan Delay – Für immer und dich (id 2443034) | Mercedes Dance | 305k |
+| deutschpop | Clueso – Keinen Zentimeter | Clueso – Keinen Zentimeter (Remastered 2014) (id 937020502) | So sehr dabei (Remastered 2014) | 365k |
+| deutschpop | Clueso – Neuanfang | Clueso – Neuanfang (id 2435664155) | Neuanfang (Deluxe Edition) | 362k |
+| deutschpop | AnnenMayKantereit – Nicht Nichts | AnnenMayKantereit – Nicht nichts (id 109701652) | Wird schon irgendwie gehen (EP) | 315k |
+| deutschpop | AnnenMayKantereit – Hinter klugen Sätzen | AnnenMayKantereit – Hinter klugen Sätzen (id 598211862) | Schlagschatten | 411k |
+| deutschpop | AnnenMayKantereit – 3. Stock | AnnenMayKantereit – 3. Stock (id 121123260) | Alles nix konkretes | 343k |
+| deutschpop | CRO – Whatever | CRO – Whatever (id 3782826122) | Whatever (Maxi Edition) | 558k |
+| deutschpop | CRO – Du | CRO – Du (id 3783071902) | Du | 422k |
+| deutschrock | Kraftklub – Randale | **not found** |  | – |
+| deutschrock | Kraftklub – Fenster | Kraftklub – Fenster (id 1467208692) | Keine Nacht für Niemand | 343k |
+| deutschrock | Kraftklub – Am Ende | Kraftklub – Am Ende (id 1467208682) | Keine Nacht für Niemand | 296k |
+| deutschrock | Kraftklub – Blaues Licht | Kraftklub – Blaues Licht (id 1920366137) | KARGO | 505k |
+| deutschrock | Kraftklub – Unsere Fans | Kraftklub – Unsere Fans (id 705597722) | In Schwarz (Deluxe) | 322k |
+| deutschrock | Kraftklub – Ein Song reicht | Kraftklub – Ein Song reicht (id 1920366107) | KARGO | 483k |
+| deutschrock | Sportfreunde Stiller – Ich, Roque | Sportfreunde Stiller – Ich, Roque (id 1791078887) | Burli (Der große Burli) | 292k |
+| deutschrock | Sportfreunde Stiller – '54, '74, '90, 2006 | Sportfreunde Stiller – '54, '74, '90, 2006 (id 1791079027) | You Have To Win Zweikampf (mit Verlängerung) | 313k |
+| deutschrock | Wir sind Helden – Gekommen um zu bleiben | Wir sind Helden – Gekommen um zu bleiben (id 3137301) | Von hier an blind | 433k |
+| deutschrock | Juli – Perfekte Welle | Juli – Perfekte Welle (id 121926890) | Es ist Juli | 569k |
+| deutscher rap | Fettes Brot – Emanuela | Fettes Brot – Emanuela (id 3558285081) | Am Wasser gebaut (Trockendock Edition) | 436k |
+| deutscher rap | Fettes Brot – Nordisch by Nature | Fettes Brot – Nordisch by Nature (id 3558285501) | Auf einem Auge blöd | 380k |
+| deutscher rap | CRO – Whatever | CRO – Whatever (id 3782826122) | Whatever (Maxi Edition) | 558k |
+| deutscher rap | CRO – Du | CRO – Du (id 3783071902) | Du | 422k |
+| deutscher rap | Sido – Mein Block | Sido – Mein Block (id 3786047722) | Maske X | 422k |
+| deutscher rap | Sido – Einer dieser Steine | Sido – Einer dieser Steine (id 72370900) | 30-11-80 | 396k |
+| deutscher rap | Seeed – Dickes B | Seeed – Dickes B (feat. Black Kappa) (id 6470145) | New Dubby Conquerors | 498k |
+| 2000+ | Deichkind – Remmidemmi (Yippie Yippie Yeah) | Deichkind – Remmidemmi (Yippie Yippie Yeah) (id 80098104) | Aufstand im Schlaraffenland | 466k |
+| 2000+ | Casper – Im Ascheregen | Casper – Im Ascheregen (id 70267012) | Hinterland | 435k |
+| 2000+ | Casper – So perfekt | Casper – So perfekt (id 12601520) | XOXO | 435k |
+| 2000+ | Alligatoah – Fick ihn doch | Alligatoah – Fick ihn doch (id 1755753787) | Triebwerke | 493k |
+| 2000+ | Deichkind – Leider geil (Leider geil) | Deichkind – Leider geil (Leider geil) (id 82120542) | Befehl von ganz unten | 507k |
+| 2000+ | Alligatoah – Willst du | Alligatoah – Willst du (id 1753937087) | Willst du | 587k |
+| 2000+ | Deichkind – So'ne Musik | Deichkind – So'ne Musik (id 93218930) | Niveau Weshalb Warum | 450k |
+| 2000+ | Marteria – Kids (2 Finger an den Kopf) | Marteria – Kids (2 Finger an den Kopf) (id 2344531095) | Zum Glück in die Zukunft II (Deluxe Version) | 492k |
+| 2000+ | Deichkind – Bück dich hoch | Deichkind – Bück dich hoch (id 82120550) | Befehl von ganz unten | 428k |
+| 2000+ | Marteria – Lila Wolken | Marteria – Lila Wolken (id 3782857202) | Lila Wolken | 615k |
+| 2000+ | Sido – Bilder im Kopf | Sido – Bilder im Kopf (id 62418971) | #Beste | 593k |
+| 2000+ | 257ers – Holland | 257ers – Holland (id 740404132) | Mikrokosmos | 430k |
+| 2000+ | Trailerpark – Bleib in der Schule | Trailerpark – Bleib in der Schule (id 3992724981) | Bleib in der Schule | 473k |
+| 2000+ | Trailerpark – Fledermausland | Trailerpark – Fledermausland (id 3992725741) | Crackstreet Boys 3 | 433k |
+| 2000+ | 257ers – Holz | 257ers – Holz (id 740404252) | Mikrokosmos | 439k |
+| 2000+ | Marteria – OMG! | Marteria – OMG! (id 2344531435) | Zum Glück in die Zukunft II | 432k |
+| 2000+ | Sido – Astronaut | Sido – Astronaut (id 105710536) | VI (Deluxe) | 602k |
+| 2000+ | CRO – Traum | CRO – Traum (id 3782844882) | Traum | 585k |
+| 2000+ | CRO – Easy | CRO – Easy (id 3786097162) | Raop | 573k |
+| 2000+ | Fettes Brot – An Tagen wie diesen | Fettes Brot – An Tagen wie diesen (id 3558285141) | Am Wasser gebaut (Trockendock Edition) | 494k |
+| 2000+ | Fettes Brot – Schwule Mädchen | Fettes Brot – Schwule Mädchen (id 3559371391) | Hitstory | 475k |
+| 2000+ | Jan Delay – Oh Jonny | Jan Delay – Oh Jonny (id 10783574) | Wir Kinder vom Bahnhof Soul (Re-Release) | 478k |
+| 2000+ | CRO – Einmal um die Welt | CRO – Einmal um die Welt (id 3782843952) | Einmal um die Welt | 610k |
+| 2000+ | Irie Révoltés – Antifaschist | Irie Révoltés – Antifaschist (id 624264002) | Mouvement Mondial | 455k |
+| 2000+ | Alligatoah – Wo kann man das kaufen | Alligatoah – Wo kann man das kaufen (id 1754150707) | Wo kann man das kaufen | 405k |
+| 2000+ | Alligatoah – Alli-Alligatoah | Alligatoah – Alli-Alligatoah (id 1754176427) | Schlaftabletten, Rotwein V Zugabe | 409k |
+| 2000+ | Juju – Vermissen (feat. Henning May) | Juju – Vermissen (id 672193282) | Vermissen | 598k |
+| 2000+ | Apache 207 – Roller | Apache 207 – Roller (id 735495312) | Roller | 626k |
+| 2000+ | Apache 207 – 200 km/h | Apache 207 – 200 km/h (id 756890392) | 200 km/h | 542k |
+| 2000+ | Juju – Kein Wort | Juju – Kein Wort (id 851311772) | Kein Wort | 490k |
+| 2000+ | Bausa – Madonna | Bausa – Madonna (id 1235146302) | Madonna | 542k |
+| 2000+ | KASIMIR1441 – Ohne Dich | Kasimir1441 – Ohne Dich (id 1199814512) | Ohne Dich | 484k |
+| 2000+ | Kontra K – Erfolg ist kein Glück | Kontra K – Erfolg ist kein Glück (id 91855102) | Aus dem Schatten ins Licht | 551k |
+| 2000+ | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt | Danger Dan – Das ist alles von der Kunstfreiheit gedeckt (id 1270039832) | Das ist alles von der Kunstfreiheit gedeckt | 590k |
+| 2000+ | Ikkimel – FUSSBALLMÄNNER | Ikkimel – FUSSBALLMÄNNER (id 2684816832) | FUSSBALLMÄNNER | 501k |
+| 2000+ | Madsen – Du schreibst Geschichte | Madsen – Du schreibst Geschichte (id 2301016) | Goodbye Logik | 453k |
+| 2000+ | Wanda – Bologna | Wanda – Bologna (id 2857435452) | Amore | 461k |
+| 2000+ | Bilderbuch – Maschin | Bilderbuch – Maschin (id 94360330) | SCHICK SCHOCK | 414k |
+| 2000+ | Grossstadtgeflüster – Fickt-Euch-Allee | Grossstadtgeflüster – Fickt-Euch-Allee (id 3782845982) | Fickt-Euch-Allee | 469k |
+| 2000+ | Kraftklub – Songs für Liam | Kraftklub – Songs für Liam (id 15914088) | Mit K | 556k |
+| 2000+ | Von Wegen Lisbeth – Meine Kneipe | Von Wegen Lisbeth – Meine Kneipe (id 128548139) | Grande | 433k |
+| 2000+ | Kraftklub – Schüsse in die Luft | Kraftklub – Schüsse in die Luft (id 705597762) | In Schwarz (Deluxe) | 606k |
+| 2000+ | Mark Forster – Au Revoir (feat. Sido) | Mark Forster – Au Revoir (feat. Sido) (id 77834654) | Bauch und Kopf | 564k |
+| 2000+ | Kraftklub – Kein Liebeslied | Kraftklub – Kein Liebeslied (id 15914089) | Mit K | 511k |
+| 2000+ | Mark Forster – Flash Mich | Mark Forster – Flash Mich (id 77834658) | Bauch und Kopf | 438k |
+| 2000+ | Peter Fox – Haus am See | Peter Fox – Haus am See (id 2200206) | Stadtaffe | 586k |
+| 2000+ | Peter Fox – Stadtaffe | Peter Fox – Stadtaffe (id 2200212) | Stadtaffe | 511k |
+| 2000+ | Jupiter Jones – Still | Jupiter Jones – Still (id 2947210701) | Jupiter Jones | 558k |
+| 2000+ | Philipp Dittberner – Wolke 4 | Philipp Dittberner – Wolke 4 (id 1775877217) | Wolke 4 | 534k |
+| 2000+ | Bosse – Schönste Zeit | Bosse – Schönste Zeit (id 64758938) | Kraniche | 491k |
+| 2000+ | Glasperlenspiel – Geiles Leben - Madizin Single Mix | Glasperlenspiel – Geiles Leben (Madizin Single Mix) (id 133582480) | Tag X (Geiles Leben Edition) | 543k |
+| 2000+ | Mark Forster – Wir Sind Groß | Mark Forster – Wir Sind Groß (id 121928148) | Wir Sind Groß | 541k |
+| 2000+ | JORIS – Herz über Kopf | Joris – Herz über Kopf (id 96460712) | Herz über Kopf | 570k |
+| 2000+ | Mia. – Tanz der Moleküle | MIA. – Tanz der Moleküle Single Version (id 562963) | Tanz der Moleküle | 440k |
+| 2000+ | Wir sind Helden – Nur ein Wort | Wir sind Helden – Nur ein Wort (id 3137302) | Von hier an blind | 684k |
+| 2000+ | Juli – Geile Zeit | Juli – Geile Zeit (id 121926884) | Es ist Juli | 544k |
+| 2000+ | Silbermond – Symphonie | Silbermond – Symphonie (id 15539388) | Verschwende Deine Zeit | 410k |
+| 2000+ | Wir sind Helden – Denkmal | Wir sind Helden – Denkmal (id 3090905) | Die Reklamation | 629k |
+| 2000+ | Juli – Perfekte Welle | Juli – Perfekte Welle (id 121926890) | Es ist Juli | 569k |
+| 2000+ | Silbermond – Das Beste | Silbermond – Das Beste (id 15478334) | Laut Gedacht (Re-Edition) | 466k |
+| 2000+ | Philipp Poisel – Wie soll ein Mensch das ertragen | Philipp Poisel – Wie soll ein Mensch das ertragen (id 1754267497) | Wie soll ein Mensch das ertragen | 468k |
+| 2000+ | Revolverheld – Ich lass für dich das Licht an | Revolverheld – Ich lass für dich das Licht an (id 70079181) | Immer in Bewegung | 480k |
+| 2000+ | Rosenstolz – Ich bin ich (Wir sind wir) | Rosenstolz – Ich bin ich (Wir sind wir) (id 2959568) | Das große Leben | 493k |
+| 2000+ | Rosenstolz – Liebe ist alles | Rosenstolz – Liebe ist alles (id 134946088) | Das Beste | 434k |
+| 2000+ | Rosenstolz – Gib mir Sonne | Rosenstolz – Gib mir Sonne (id 4231394) | Die Suche geht weiter | 434k |
+| 2000+ | Cassandra Steen – Stadt | Cassandra Steen – Stadt (id 2799594) | Darum leben wir | 539k |
+| 2000+ | Sportfreunde Stiller – Ein Kompliment | Sportfreunde Stiller – Ein Kompliment (id 1791078487) | Die gute Seite (Die lange Seite) | 568k |
+| 2000+ | Sportfreunde Stiller – Applaus, Applaus | Sportfreunde Stiller – Applaus, Applaus (Radio Edit) (id 1791078997) | Applaus, Applaus (Radio Edit) | 509k |
+| 2000+ | Sportfreunde Stiller – New York, Rio, Rosenheim | Sportfreunde Stiller – New York, Rio, Rosenheim (id 1791088957) | New York, Rio, Rosenheim (Germering de luxe) | 514k |
+| 2000+ | Culcha Candela – Hamma! | Culcha Candela – Hamma! Single Edit (id 1543796712) | Culcha Candela | 524k |
+| 2000+ | Culcha Candela – Monsta | Culcha Candela – Monsta (id 1543798462) | Besteste | 590k |
+| 2000+ | Die Fantastischen Vier – Troy | Die Fantastischen Vier – Troy (id 4300901) | Viel - Jubiläums-Edition | 460k |
+| 2000+ | Seeed – Ding | Seeed – Ding (id 3786243222) | Next! | 612k |
+| 2000+ | Seeed – Augenbling | Seeed – Augenbling (id 3794342832) | SEEED | 490k |
+| 2000+ | Adel Tawil – Lieder | Adel Tawil – Lieder (id 71688374) | Lieder (Deluxe Version) | 584k |
+| 2000+ | Frida Gold – Wovon sollen wir träumen | Frida Gold – Wovon sollen wir träumen (id 4343556642) | Juwel (Gold Edition) | 462k |
+| 2000+ | Clueso – Chicago | Clueso – Chicago (Remastered 2014) (id 937031012) | Weit weg (Remastered 2014) | 406k |
+| 2000+ | Clueso – Gewinner | Clueso – Gewinner (Single Version / Remastered 2014) (id 937040012) | So sehr dabei - Live (Remastered 2014) | 514k |
+| 2000+ | Ich + Ich – So soll es bleiben | Ich + Ich – So soll es bleiben (Single Edit) (id 1278122642) | So soll es bleiben | 453k |
+| 2000+ | Peter Fox – Alles neu | Peter Fox – Alles neu (id 2200204) | Stadtaffe | 639k |
+| 2000+ | Maxim – Meine Soldaten | Maxim – Meine Soldaten (id 66006335) | Meine Soldaten | 407k |
+| 2000+ | Von Wegen Lisbeth – Wenn du tanzt | Von Wegen Lisbeth – Wenn du tanzt (id 128548159) | Grande | 463k |
+| 2000+ | Bilderbuch – Bungalow | Bilderbuch – Bungalow (id 142394147) | Magic Life | 421k |
+| 2000+ | Faber – Wem du's heute kannst besorgen | Faber – Wem du's heute kannst besorgen (id 378742231) | Sei ein Faber im Wind | 414k |
+| 2000+ | Madsen – Lass die Musik an | Madsen – Lass die Musik an (id 2885210762) | Wo es beginnt | 479k |
+| 2000+ | Josh. – Cordula Grün | Josh. – Cordula Grün (id 533034012) | Cordula Grün | 451k |
+| 2000+ | Kraftklub – Chemie Chemie Ya | Kraftklub – Chemie Chemie Ya (id 1467208672) | Keine Nacht für Niemand | 471k |
+| 2000+ | Kraftklub – Ich will nicht nach Berlin | Kraftklub – Ich will nicht nach Berlin (id 15914084) | Mit K | 504k |
+| 2000+ | Grossstadtgeflüster – Feierabend | Grossstadtgeflüster – Feierabend (id 3750975922) | Feierabend | 466k |
+| 2000+ | AnnenMayKantereit – Barfuß am Klavier | AnnenMayKantereit – Barfuß am Klavier (id 121123270) | Alles nix konkretes | 567k |
+| 2000+ | AnnenMayKantereit – Pocahontas | AnnenMayKantereit – Pocahontas (id 121123256) | Alles nix konkretes | 599k |
+| 2000+ | Kraftklub – Wie ich | Kraftklub – Wie ich (id 705597742) | In Schwarz (Deluxe) | 434k |
+| 2000+ | AnnenMayKantereit – Oft gefragt | AnnenMayKantereit – Oft gefragt (id 109701654) | Wird schon irgendwie gehen (EP) | 589k |
+| 2000+ | Namika – Lieblingsmensch | Namika – Lieblingsmensch (id 102972232) | Lieblingsmensch | 524k |
+| 2000+ | AnnenMayKantereit – Ausgehen | AnnenMayKantereit – Ausgehen (id 866219232) | Ausgehen | 572k |
+| 2000+ | CÉLINE – Tränen aus Kajal | CÉLINE – Tränen aus Kajal (id 1755834617) | Tränen aus Kajal | 457k |
+| 2000+ | Revolverheld – Das kann uns keiner nehmen | Revolverheld – Das kann uns keiner nehmen (id 70024823) | Das kann uns keiner nehmen | 450k |
+| 2000+ | Revolverheld – Lass uns gehen | Revolverheld – Lass uns gehen (Single Version) (id 80956796) | Lass uns gehen (Single Version) | 468k |
+| 2000+ | Fettes Brot – Bettina, zieh dir bitte etwas an | Fettes Brot – Bettina, zieh dir bitte etwas an (id 3558398861) | Strom und Drang | 425k |
+| 2000+ | Wolfsheim – Kein Zurück | Wolfsheim – Kein Zurück - Single Version (- Single Version) (id 62548806) | Casting Shadows | 473k |
+| 2000+ | Bosse – Der letzte Tanz | Bosse – Der letzte Tanz (id 1097293362) | Der letzte Tanz | 514k |
+| 2000+ | Deine Cousine – Scheiß auf Ironie | Deine Cousine – Scheiß auf Ironie (id 660009672) | Attacke | 519k |
+| 2000+ | Nina Chuba – Wildberry Lillet | Nina Chuba – Wildberry Lillet (id 1841649517) | Wildberry Lillet | 658k |
+| 2000+ | Nina Chuba – Ich hass dich | Nina Chuba – Ich hass dich (id 1924761697) | Ich hass dich | 638k |
+| 2000+ | Nina Chuba – Mangos mit Chili | Nina Chuba – Mangos mit Chili (id 2077798437) | Mangos mit Chili | 515k |
+| 2000+ | Grossstadtgeflüster – Ich kündige | Grossstadtgeflüster – Ich kündige (id 3764861542) | Ich kündige | 476k |
+| 2000+ | Deine Cousine – St. Pauli | Deine Cousine – St. Pauli (id 660009712) | Attacke | 407k |
+| 2000+ | Provinz – Walzer | Provinz – Walzer (id 3098622981) | Walzer | 679k |
+| 2000+ | RIAN – Verwandtschaftstreffen | RIAN – Verwandtschaftstreffen (id 2852570462) | Verwandtschaftstreffen | 529k |
+| 2000+ | Udo Lindenberg – Ein Herz kann man nicht reparieren | Udo Lindenberg – Ein Herz kann man nicht reparieren (id 7905871) | Glanzlichter | 416k |
+| 2000+ | Broilers – Ist Da Jemand? | Broilers – Ist da jemand? (id 735489032) | Ist da jemand? | 463k |
+| 2000+ | Feine Sahne Fischfilet – Komplett im Arsch | Feine Sahne Fischfilet – Komplett im Arsch (id 3140021281) | Scheitern und Verstehen | 447k |
+| 2000+ | Broilers – Tanzt du noch einmal mit mir? | Broilers – Tanzt du noch einmal mit mir? (id 735485622) | Santa Muerte | 484k |
+| 2000+ | Feine Sahne Fischfilet – Alles auf Rausch | Feine Sahne Fischfilet – Alles auf Rausch (id 3139972101) | Alles auf Rausch | 445k |
+| 2000+ | Broilers – Meine Sache | Broilers – Meine Sache (id 735484572) | Vanitas | 423k |
+| 2000+ | Die Toten Hosen – Nur zu Besuch | Die Toten Hosen – Nur zu Besuch (id 1749459237) | Alles aus Liebe: 40 Jahre Die Toten Hosen | 411k |
+| 2000+ | Jennifer Rostock – Hengstin | Jennifer Rostock – Hengstin (id 131798568) | Genau in diesem Ton | 445k |
+| 2000+ | Revolverheld – Halt dich an mir fest (feat. Marta Jandová) | Revolverheld – Halt dich an mir fest (feat. Marta Jandová) Duett Version (id 7453620) | Halt dich an mir fest (Duett Version) (feat. Marta Jandová) | 459k |
+| 2000+ | Die Ärzte – ICH, AM STRAND | Die Ärzte – ICH, AM STRAND (id 1108525922) | HELL | 447k |
+| 2000+ | Rammstein – Stirb nicht vor mir (Don't Die Before I Do) | Rammstein – Stirb nicht vor mir (Don't Die Before I Do) (id 630594322) | Rosenrot | 554k |
+| 2000+ | KAFVKA – Alle hassen Nazis | KAFVKA – Alle hassen Nazis (id 2109787847) | Alle hassen Nazis | 522k |
+| 2000+ | Edwin Rosen – Vertigo | Edwin Rosen – Vertigo (id 1628939132) | Vertigo | 542k |
+| 2000+ | Seeed – Dickes B | Seeed – Dickes B (feat. Black Kappa) (id 6470145) | New Dubby Conquerors | 498k |
+| 2000+ | Seeed – Aufstehn! | Seeed – Aufstehn! (id 3786242982) | Next! | 432k |
+| 2000+ | Seeed – Ticket | Seeed – Ticket (id 3788347722) | BAM BAM | 448k |
+| 2000+ | Wir sind Helden – Gekommen um zu bleiben | Wir sind Helden – Gekommen um zu bleiben (id 3137301) | Von hier an blind | 433k |
+| 2000+ | Wir sind Helden – Von hier an blind | Wir sind Helden – Von hier an blind (id 3137294) | Von hier an blind | 685k |
+| 2000+ | AnnenMayKantereit – Hinter klugen Sätzen | AnnenMayKantereit – Hinter klugen Sätzen (id 598211862) | Schlagschatten | 411k |
+| 2000+ | CRO – Whatever | CRO – Whatever (id 3782826122) | Whatever (Maxi Edition) | 558k |
+| 2000+ | CRO – Du | CRO – Du (id 3783071902) | Du | 422k |
+| 2000+ | Kraftklub – Blaues Licht | Kraftklub – Blaues Licht (id 1920366137) | KARGO | 505k |
+| 2000+ | Kraftklub – Ein Song reicht | Kraftklub – Ein Song reicht (id 1920366107) | KARGO | 483k |
+| 2000+ | Fettes Brot – Emanuela | Fettes Brot – Emanuela (id 3558285081) | Am Wasser gebaut (Trockendock Edition) | 436k |
+| 2000+ | Sido – Mein Block | Sido – Mein Block (id 3786047722) | Maske X | 422k |
+| 90s | Die Fantastischen Vier – Sie ist weg | Die Fantastischen Vier – Sie ist weg (id 4300847) | Lauschgift - Jubiläums-Edition | 467k |
+| 90s | Die Fantastischen Vier – Mit freundlichen Grüßen | Die Fantastischen Vier – Mit freundlichen Grüßen (id 4300871) | 4:99 - Jubiläums-Edition | 404k |
+| 90s | Die Fantastischen Vier – Die Da!?! | Die Fantastischen Vier – Die Da!?! (id 4300806) | Vier gewinnt - Jubiläums-Edition | 485k |
+| 90s | Fettes Brot – Jein | Fettes Brot – Jein (id 3558361541) | Außen Top Hits, innen Geschmack (Gebäck in the Days 1992 - 2002) | 536k |
+| 90s | Die Fantastischen Vier – Tag am Meer | Die Fantastischen Vier – Tag am Meer (id 4300827) | Die 4. Dimension - Jubiläums-Edition | 423k |
+| 90s | Echt – Du trägst keine Liebe in dir | Echt – Du trägst keine Liebe in dir (id 2305250) | Freischwimmer | 490k |
+| 90s | Falco – Out Of The Dark | Falco – Out Of The Dark (id 13569299) | Essential | 563k |
+| 90s | Die Ärzte – Schrei nach Liebe | Die Ärzte – Schrei nach Liebe (id 1006163552) | Bäst Of | 765k |
+| 90s | Die Toten Hosen – Bonnie & Clyde | Die Toten Hosen – Bonnie & Clyde (id 142393473) | All die ganzen Jahre: Ihre besten Lieder | 521k |
+| 90s | Die Toten Hosen – Sascha...ein aufrechter Deutscher | Die Toten Hosen – Sascha...ein aufrechter Deutscher (id 142393477) | All die ganzen Jahre: Ihre besten Lieder | 404k |
+| 90s | Die Toten Hosen – Zehn kleine Jägermeister | Die Toten Hosen – Zehn kleine Jägermeister (id 142393497) | All die ganzen Jahre: Ihre besten Lieder | 476k |
+| 90s | Achim Reichel – Aloha Heja He | Achim Reichel – Aloha Heja He (id 3806147772) | Melancholie und Sturmflut | 512k |
+| 90s | Keimzeit – Kling Klang | Keimzeit – Kling Klang (id 15532997) | Kling Klang, Comic-Helden | 456k |
+| 80s | Falco – Jeanny | Falco – Jeanny (id 142334591) | FALCO 60 | 572k |
+| 80s | Falco – Der Kommissar | Falco – Der Kommissar (id 142334565) | FALCO 60 | 638k |
+| 80s | Falco – Rock Me Amadeus | Falco – Rock Me Amadeus (id 542016) | The Definitive 80's (eighties) | 573k |
+| 80s | Falco – Vienna Calling | Falco – Vienna Calling (id 139898633) | Falco 3 | 494k |
+| 80s | Udo Lindenberg – Horizont | Udo Lindenberg – Horizont (id 7905865) | Glanzlichter | 409k |
+| 80s | Nena – Leuchtturm | Nena – Leuchtturm (id 3786035362) | Nena | 524k |
+| 80s | Herbert Grönemeyer – Mambo | Herbert Grönemeyer – Mambo (id 3159928) | Was Muss Muss - Best Of | 498k |
+| 80s | Herbert Grönemeyer – Männer | Herbert Grönemeyer – Männer (id 3159913) | Was Muss Muss - Best Of | 577k |
+| 80s | Herbert Grönemeyer – Was soll das | Herbert Grönemeyer – Was soll das (id 3159912) | Was Muss Muss - Best Of | 468k |
+| 80s | Herbert Grönemeyer – Flugzeuge im Bauch | Herbert Grönemeyer – Flugzeuge im Bauch (id 3159915) | Was Muss Muss - Best Of | 413k |
+| 80s | Herbert Grönemeyer – Bochum | Herbert Grönemeyer – Bochum (id 3159923) | Was Muss Muss - Best Of | 484k |
+| 80s | Rio Reiser – König von Deutschland | Rio Reiser – König von Deutschland (id 869747) | König von Deutschland - Das Beste von Rio Reiser | 505k |
+| 80s | Spliff – Carbonara | Spliff – Carbonara (id 582479) | The Best Of | 450k |
+| 80s | Extrabreit – Hurra, hurra, die Schule brennt | Extrabreit – Hurra, hurra, die Schule brennt (id 1140801) | Flieger, grüß mir die Sonne | 445k |
+| 80s | Ina Deter – Neue Männer braucht das Land | Ina Deter – Neue Männer braucht das Land (id 1156605) | Neue Männer braucht das Land | 417k |
+| 80s | Die Toten Hosen – Hier kommt Alex | Die Toten Hosen – Hier kommt Alex (id 142393465) | All die ganzen Jahre: Ihre besten Lieder | 561k |
+| 80s | Heinz Rudolf Kunze – Dein ist mein ganzes Herz | Heinz Rudolf Kunze – Dein ist mein ganzes Herz (id 699130) | Dein ist mein ganzes Herz | 575k |
+| 80s | BAP – Verdamp lang her | BAP – Verdamp lang her (id 3390998) | Wahnsinn - Die Hits Von '79 Bis '95 | 449k |
+| 80s | Klaus Lage – 1000 und 1 Nacht | Klaus Lage – 1000 und 1 Nacht (Zoom!) (Remastered 2011) (id 2572286372) | Schweißperlen | 509k |
+| 80s | Purple Schulz – Verliebte Jungs | Purple Schulz – Verliebte Jungs (Remastered 2026) (id 4293647842) | Ich hab nicht ewig Zeit! Fünf Jahrzehnte in Liedern & Raritäten | 424k |
+| 80s | Klaus Lage – Faust auf Faust | Klaus Lage – Faust auf Faust (Remastered 2008) (id 3524108) | Beste Lage | 416k |
+| 80s | Grauzone – Eisbär | Grauzone – Eisbär (id 594253182) | Eisbär | 559k |
+| 80s | Clowns & Helden – Ich liebe Dich | Clowns & Helden – Ich liebe dich (id 1563701962) | Ich liebe dich | 506k |
+| 80s | Hubert Kah – Sternenhimmel | Hubert Kah – Sternenhimmel (id 65461711) | Ich komme (Digitally Remastered) | 490k |
+| 70s | Nina Hagen – African Reggae | Nina Hagen – African Reggae (id 46716751) | Nunsexmonkrock | 539k |
+| 70s | Nina Hagen – Du hast den Farbfilm vergessen | Nina Hagen – Du hast den Farbfilm vergessen (id 13233341) | Was denn... - Hits '74 - '95 | 507k |
+| 70s | City – Am Fenster | City – Am Fenster (id 1060585) | Das Beste aus der DDR - Teil 1 - Rock | 446k |
+| 70s | Kraftwerk – Das Model | Kraftwerk – Das Model (id 1006803652) | 3-D Der Katalog (German Version) | 497k |
 
 ## Genres
 
@@ -4208,10 +4972,10 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | [indie](reports/genres/indie.md) | 450 | – | – | 7 |
 | [classic rock](reports/genres/classic-rock.md) | 928 | – | – | 4 |
 | [schlager](reports/genres/schlager.md) | 387 | – | – | 5 |
-| [ndw](reports/genres/ndw.md) | 211 | – | – | 7 |
-| [deutschpop](reports/genres/deutschpop.md) | 258 | – | – | 5 |
-| [deutschrock](reports/genres/deutschrock.md) | 322 | – | – | 3 |
-| [deutscher rap](reports/genres/deutscher-rap.md) | 305 | – | – | 5 |
+| [ndw](reports/genres/ndw.md) | 228 | – | – | 7 |
+| [deutschpop](reports/genres/deutschpop.md) | 427 | – | – | 5 |
+| [deutschrock](reports/genres/deutschrock.md) | 550 | – | 176 | 3 |
+| [deutscher rap](reports/genres/deutscher-rap.md) | 366 | – | – | 5 |
 | [ballermann](reports/genres/ballermann.md) | 432 | – | – | 4 |
 | [partyhits](reports/genres/partyhits.md) | 559 | – | – | 6 |
 | [new wave](reports/genres/new-wave.md) | 366 | – | – | 5 |
@@ -4222,20 +4986,20 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | [für kenner](reports/genres/fuer-kenner.md) | 1498 | – | – | 17 |
 | [50s](reports/genres/50s.md) | 344 | 182 | – | 4 |
 | [60s](reports/genres/60s.md) | 498 | 152 | – | 7 |
-| [70s](reports/genres/70s.md) | 2254 | 951 | – | 7 |
-| [80s](reports/genres/80s.md) | 3026 | 714 | – | 7 |
-| [90s](reports/genres/90s.md) | 1035 | 36 | 7 | 14 |
-| [2000+](reports/genres/2000-plus.md) | 1656 | 21 | – | 22 |
-| **Total** | **21292** | | | |
+| [70s](reports/genres/70s.md) | 2258 | 951 | – | 7 |
+| [80s](reports/genres/80s.md) | 3037 | 714 | – | 7 |
+| [90s](reports/genres/90s.md) | 1041 | 36 | 7 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 1789 | 21 | – | 22 |
+| **Total** | **21921** | | | |
 
 ## Decade audit
 
 - **50s** — 526 songs, 65% in range (344/526, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 344, 1960s: 125, 1970s: 8, 1980s: 7, 1990s: 19, 2000s: 14, 2010s: 5
 - **60s** — 650 songs, 77% in range (498/650, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 498, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
-- **70s** — 3205 songs, 70% in range (2254/3205, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2254, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
-- **80s** — 3740 songs, 81% in range (3026/3740, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 83, 1980s: 3026, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
-- **90s** — 1071 songs, 97% in range (1035/1071, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 13, 1990s: 1035, 2000s: 17, 2010s: 4
-- **2000+** — 1677 songs, 99% in range (1656/1677, 0 without year) — 1970s: 1, 1980s: 1, 1990s: 19, 2000s: 769, 2010s: 566, 2020s: 321
+- **70s** — 3209 songs, 70% in range (2258/3209, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2258, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
+- **80s** — 3751 songs, 81% in range (3037/3751, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 83, 1980s: 3037, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
+- **90s** — 1077 songs, 97% in range (1041/1077, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 13, 1990s: 1041, 2000s: 17, 2010s: 4
+- **2000+** — 1810 songs, 99% in range (1789/1810, 0 without year) — 1970s: 1, 1980s: 1, 1990s: 19, 2000s: 807, 2010s: 642, 2020s: 340
 
 ## Top 25 open checks by popularity
 

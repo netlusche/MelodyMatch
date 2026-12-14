@@ -1,5 +1,14 @@
 [
   {
+    "id": 3786203192,
+    "title": "? (Fragezeichen)",
+    "artist": "Nena",
+    "album": "? (Fragezeichen)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5f6a2939f02ed462786c77621c91d4d2/500x500-000000-80-0-0.jpg",
+    "rank": 339487,
+    "year": 1983
+  },
+  {
     "id": 576944222,
     "title": "1000 gelbe Tennisbälle",
     "artist": "08/15",
@@ -16,6 +25,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/510841a55fc778d79b2dac9ee0f4f4e9/500x500-000000-80-0-0.jpg",
     "rank": 296769,
     "year": 1987
+  },
+  {
+    "id": 2534656,
+    "title": "3-D",
+    "artist": "Extrabreit",
+    "album": "Zurück aus der Zukunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fc0f5156958352843f4998ebce607fea/500x500-000000-80-0-0.jpg",
+    "rank": 71361,
+    "year": 1990
   },
   {
     "id": 3786206112,
@@ -89,6 +107,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/648154b9cadca374ab9f74d488a1dba6/500x500-000000-80-0-0.jpg",
     "rank": 290919,
     "year": 1986
+  },
+  {
+    "id": 3711804632,
+    "title": "Alptraumstadt",
+    "artist": "Extrabreit",
+    "album": "Ihre grössten Erfolge (Remastered 2025)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ac00c9f5a2367c5c06d9d2b91622920/500x500-000000-80-0-0.jpg",
+    "rank": 77990,
+    "year": 1980
   },
   {
     "id": 15563811,
@@ -296,6 +323,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b88f4529dc55c5485d807a4d8ae9570a/500x500-000000-80-0-0.jpg",
     "rank": 430487,
     "year": 1984
+  },
+  {
+    "id": 3019046161,
+    "title": "Computer Sind Doof",
+    "artist": "Spliff",
+    "album": "85555",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b338dc6a718adf48860db3adb97fd99b/500x500-000000-80-0-0.jpg",
+    "rank": 123794,
+    "year": 1982
   },
   {
     "id": 1779813737,
@@ -514,6 +550,15 @@
     "year": 1982
   },
   {
+    "id": 3750646482,
+    "title": "Du kennst die Liebe nicht",
+    "artist": "Nena",
+    "album": "Feuer und Flamme",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68ffebff60e5ebaac8495055d967d295/500x500-000000-80-0-0.jpg",
+    "rank": 196540,
+    "year": 1985
+  },
+  {
     "id": 3458985,
     "title": "Egoist",
     "artist": "Falco",
@@ -613,6 +658,24 @@
     "year": 1986
   },
   {
+    "id": 1181228922,
+    "title": "Europe",
+    "artist": "Extrabreit",
+    "album": "Europa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2359c4428a8945099071056af08d11aa/500x500-000000-80-0-0.jpg",
+    "rank": 26091,
+    "year": 1983
+  },
+  {
+    "id": 2534658,
+    "title": "Extrabreit",
+    "artist": "Extrabreit",
+    "album": "Zurück aus der Zukunft",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fc0f5156958352843f4998ebce607fea/500x500-000000-80-0-0.jpg",
+    "rank": 93512,
+    "year": 1980
+  },
+  {
     "id": 836538512,
     "title": "FanFanFanatisch",
     "artist": "Rheingold",
@@ -683,6 +746,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ef90653ad0944a412a754258a60bb264/500x500-000000-80-0-0.jpg",
     "rank": 71899,
     "year": 1981
+  },
+  {
+    "id": 34942671,
+    "title": "Für mich soll's rote Rosen regnen (2012)",
+    "artist": "Extrabreit",
+    "album": "Ewigkeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac9b68490724e2354cf2da9547bb72b2/500x500-000000-80-0-0.jpg",
+    "rank": 279971,
+    "year": 2012
   },
   {
     "id": 2434851,
@@ -1054,6 +1126,15 @@
     "year": 1983
   },
   {
+    "id": 3786035672,
+    "title": "Jetzt bist du weg",
+    "artist": "Nena",
+    "album": "Die Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff036f0b7dc96a0874ede617f726fed1/500x500-000000-80-0-0.jpg",
+    "rank": 291464,
+    "year": 1983
+  },
+  {
     "id": 2209246,
     "title": "Julia (Harte Zeiten gehen vorbei)",
     "artist": "Ace Cats",
@@ -1126,6 +1207,15 @@
     "year": 1986
   },
   {
+    "id": 14598375,
+    "title": "Kleine Seen",
+    "artist": "Purple Schulz",
+    "album": "Verliebte Jungs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a744276f37b14c3fa4c0d0cd71430249/500x500-000000-80-0-0.jpg",
+    "rank": 365725,
+    "year": 1985
+  },
+  {
     "id": 95661492,
     "title": "Kleine Taschenlampe brenn'",
     "artist": "Markus",
@@ -1142,6 +1232,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2fbcc03b04734136305d9e0033a81978/500x500-000000-80-0-0.jpg",
     "rank": 30049,
     "year": 2007
+  },
+  {
+    "id": 1140805,
+    "title": "Kleptomanie",
+    "artist": "Extrabreit",
+    "album": "Flieger, grüß mir die Sonne",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36d2943ab3f75d4835cbd70a13b1f0e5/500x500-000000-80-0-0.jpg",
+    "rank": 173980,
+    "year": 1982
   },
   {
     "id": 869747,
@@ -1187,6 +1286,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/294774f4d6f2964ddc660e35cbd5cf11/500x500-000000-80-0-0.jpg",
     "rank": 32710,
     "year": 1984
+  },
+  {
+    "id": 1181228882,
+    "title": "Learning Deutsch",
+    "artist": "Extrabreit",
+    "album": "Europa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2359c4428a8945099071056af08d11aa/500x500-000000-80-0-0.jpg",
+    "rank": 22069,
+    "year": 1983
+  },
+  {
+    "id": 2368518495,
+    "title": "Lederhosentyp",
+    "artist": "Hans-A-Plast",
+    "album": "Hans-A-Plast",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af0055d38069fbb5cd092379fb67a384/500x500-000000-80-0-0.jpg",
+    "rank": 142093,
+    "year": 1979
   },
   {
     "id": 3786035362,
@@ -1333,6 +1450,15 @@
     "year": 1982
   },
   {
+    "id": 1156608,
+    "title": "Ob blond, ob braun, ob henna",
+    "artist": "Ina Deter",
+    "album": "Neue Männer braucht das Land",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fbb782c1e76bf2d89fc91c7afb78006/500x500-000000-80-0-0.jpg",
+    "rank": 138509,
+    "year": 1982
+  },
+  {
     "id": 630374,
     "title": "Ohne Dich (schlaf' ich heut Nacht nicht ein)",
     "artist": "Münchener Freiheit",
@@ -1367,6 +1493,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2644ec20dd2b1660e8f4a68d23efe78b/500x500-000000-80-0-0.jpg",
     "rank": 116152,
     "year": 1983
+  },
+  {
+    "id": 13569299,
+    "title": "Out Of The Dark",
+    "artist": "Falco",
+    "album": "Essential",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce857515b6285c7d08d4d264a52fc5e/500x500-000000-80-0-0.jpg",
+    "rank": 563126,
+    "year": 1998
   },
   {
     "id": 357738101,
@@ -1801,6 +1936,15 @@
     "year": 1985
   },
   {
+    "id": 1628939132,
+    "title": "Vertigo",
+    "artist": "Edwin Rosen",
+    "album": "Vertigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ce18c6fcd03a0550900993cd7571cbd/500x500-000000-80-0-0.jpg",
+    "rank": 542304,
+    "year": 2022
+  },
+  {
     "id": 139898633,
     "title": "Vienna Calling",
     "artist": "Falco",
@@ -1880,6 +2024,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba80f264e3b7c2426e409399d3c22f84/500x500-000000-80-0-0.jpg",
     "rank": 201296,
     "year": 1982
+  },
+  {
+    "id": 1181228892,
+    "title": "Wollt ihr euren Sohn noch retten",
+    "artist": "Extrabreit",
+    "album": "Europa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2359c4428a8945099071056af08d11aa/500x500-000000-80-0-0.jpg",
+    "rank": 7926,
+    "year": 1983
   },
   {
     "id": 454199142,

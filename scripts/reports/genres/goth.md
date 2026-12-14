@@ -1,6 +1,6 @@
 # goth — 348 songs
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 6 · sorted by Deezer popularity (Rank).
 

@@ -1,6 +1,6 @@
 # rock — 1009 songs
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 13 · sorted by Deezer popularity (Rank).
 
@@ -620,7 +620,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 610 | Oasis | Some Might Say | 1995 | 571k | override | ✏️ |
 | 611 | Bloodhound Gang | Foxtrot Uniform Charlie Kilo | 2005 | 570k | musicbrainz |  |
 | 612 | 10cc | The Things We Do For Love | 1976 | 569k | musicbrainz |  |
-| 613 | Juli | Perfekte Welle | 2004 | 569k | musicbrainz |  |
+| 613 | Juli | Perfekte Welle | 2004 | 569k | override | ✏️ |
 | 614 | Nine Inch Nails | Heresy | 1994 | 568k | override | ✏️ |
 | 615 | The Smiths | There Is a Light That Never Goes Out | 1986 | 568k | override | ✏️ |
 | 616 | Rick Springfield | Jessie's Girl | 1980 | 568k | musicbrainz |  |
@@ -643,7 +643,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 633 | Tom Waits | Ol' 55 | 1973 | 558k | musicbrainz |  |
 | 634 | Eagles of Death Metal | Save A Prayer | 2015 | 557k | musicbrainz |  |
 | 635 | The Cars | Just What I Needed | 1978 | 556k | musicbrainz |  |
-| 636 | Kraftklub | Songs für Liam | 2012 | 556k | musicbrainz |  |
+| 636 | Kraftklub | Songs für Liam | 2012 | 556k | override | ✏️ |
 | 637 | Editors | Much Love | 2026 | 554k | musicbrainz |  |
 | 638 | Soundgarden | Outshined | 1991 | 553k | override | ✏️ |
 | 639 | Mott the Hoople | All the Young Dudes | 1972 | 553k | musicbrainz |  |
@@ -717,7 +717,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 707 | Florence Road | 7563 | 2026 | 511k | musicbrainz |  |
 | 708 | The Cars | Shake It Up | 1981 | 511k | musicbrainz |  |
 | 709 | Veruca Salt | Volcano Girls | 1997 | 509k | override | ✏️ |
-| 710 | Sportfreunde Stiller | Applaus, Applaus | 2013 | 509k | musicbrainz |  |
+| 710 | Sportfreunde Stiller | Applaus, Applaus | 2013 | 509k | override | ✏️ |
 | 711 | Green Day | Minority | 2000 | 509k | override | ✏️ |
 | 712 | Motörhead | Overkill | 1979 | 508k | override | ✏️ |
 | 713 | Rival Sons | Do Your Worst | 2018 | 507k | musicbrainz |  |
@@ -726,7 +726,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 716 | Charli xcx | Rock Music | 2026 | 506k | musicbrainz |  |
 | 717 | Alter Bridge | Show Me a Leader | 2016 | 505k | musicbrainz |  |
 | 718 | Rancid | Fall Back Down | 2003 | 505k | override | ✏️ |
-| 719 | Kraftklub | Ich will nicht nach Berlin | 2011 | 504k | musicbrainz |  |
+| 719 | Kraftklub | Ich will nicht nach Berlin | 2011 | 504k | override | ✏️ |
 | 720 | Suzi Quatro | Can the Can | 1973 | 503k | musicbrainz |  |
 | 721 | Interpol | Obstacle 1 | 2000 | 501k | musicbrainz |  |
 | 722 | Faces | Stay with Me | 1971 | 501k | musicbrainz |  |
@@ -792,7 +792,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 782 | The Traveling Wilburys | End Of The Line | 1988 | 455k | itunes | ⚠️ |
 | 783 | Cassyette | Say My Name | 2024 | 455k | musicbrainz |  |
 | 784 | Turnstile | NEVER ENOUGH | 2025 | 454k | musicbrainz |  |
-| 785 | Madsen | Du schreibst Geschichte | 2006 | 453k | musicbrainz |  |
+| 785 | Madsen | Du schreibst Geschichte | 2006 | 453k | override | ✏️ |
 | 786 | Georgia Satellites | Keep Your Hands to Yourself | 1985 | 452k | musicbrainz |  |
 | 787 | Jane's Addiction | Jane Says | 1987 | 451k | musicbrainz |  |
 | 788 | HIM | Killing Loneliness | 2005 | 451k | override | ✏️ |

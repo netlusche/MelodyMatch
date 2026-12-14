@@ -1,6 +1,6 @@
 # Years to check
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 **How to resolve an entry**
 - Year correct or corrected → add `Artist – Title = Year` to `src/data/year-corrections.txt` (also marks it as reviewed).
@@ -13,7 +13,7 @@ Each table is sorted by Deezer popularity: the top rows are drawn most often in 
 
 _None._
 
-## No MusicBrainz match, iTunes and Deezer disagree (867)
+## No MusicBrainz match, iTunes and Deezer disagree (871)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -160,6 +160,7 @@ _None._
 | 80s | UB40 – Here I Am / Small Axe (Come And Take Me) | **2003** | – | – | 2003 | 430k | `hereiamsmallaxe-ub40` |
 | 70s | Bob Marley & The Wailers – Three Little Birds | **1977** | – | 1977 | 2018 | 429k | `threelittlebirds-bobmarleythewailers` |
 | hip-hop | Eric B. & Rakim – Paid In Full | **1987** | – | 1987 | 2006 | 428k | `paidinfull-ericbrakim` |
+| deutschpop | Fettes Brot – Bettina, zieh dir bitte etwas an | **2008** | – | 2025 | 2008 | 425k | `bettinaziehdirbitteetwasan-fettesbrot` |
 | alternative | Ice Nine Kills – Meat & Greet | **2023** | – | 2024 | 2023 | 424k | `meatgreet-iceninekills` |
 | electronic | Jaden Thompson – Personal | **2026** | – | – | 2026 | 424k | `personal-jadenthompson` |
 | 80s | Toto – Prophecy Theme | **1984** | – | 1984 | 1993 | 424k | `prophecytheme-toto` |
@@ -202,7 +203,6 @@ _None._
 | 70s | Bob Marley & The Wailers – All Day All Night | **1973** | – | 1973 | 2001 | 394k | `alldayallnight-bobmarleythewailers` |
 | r&b | Babyface – This Is for the Lover In You (feat. LL Cool J, Howard Hewett, Jody Watley & Jeffrey Daniels) | **2003** | – | – | 2003 | 394k | `thisisfortheloverinyou-babyface` |
 | 70s | Jennifer Rush – Ring of Ice (DAS ORIGINAL) | **1984** | – | 1984 | 2010 | 392k | `ringofice-jenniferrush` |
-| 2000+ | Westlife – When You Tell Me That You Love Me (with Diana Ross) | **2005** | – | 2005 | 2011 | 391k | `whenyoutellmethatyouloveme-westlife` |
 | r&b | Anfa Rose – GLOBE HOPPER | **2025** | – | – | 2025 | 390k | `globehopper-anfarose` |
 | ballermann | Calvin Kleinen – Ex on the Beach | **2025** | – | – | 2025 | 390k | `exonthebeach-calvinkleinen` |
 | deutscher rap | Loredana – Bonnie & clyde | **2018** | – | – | 2018 | 388k | `bonnieclyde-loredana` |
@@ -264,6 +264,7 @@ _None._
 | alternative | TVAM – Every Building Casts a Shadow | **2026** | – | – | 2026 | 347k | `everybuildingcastsashadow-tvam` |
 | 70s | Bruce Hornsby & The Range – The Valley Road | **1988** | – | 1988 | 2004 | 346k | `thevalleyroad-brucehornsbytherange` |
 | 70s | Bob Marley & The Wailers – No More Trouble | **1973** | – | 1973 | 2001 | 346k | `nomoretrouble-bobmarleythewailers` |
+| 2000+ | Westlife – When You Tell Me That You Love Me (with Diana Ross) | **2005** | – | 2005 | 2011 | 346k | `whenyoutellmethatyouloveme-westlife` |
 | 70s | Rush – 2112: Overture / The Temples Of Syrinx / Discovery / Presentation / Oracle / Soliloquy / Grand Finale (Medley) | **1976** | – | 1976 | 2012 | 344k | `2112overturethetemplesofsyrinxdiscoverypresentationoraclesoliloquygrandfinale-rush` |
 | 70s | Bob Marley & The Wailers – Slave Driver | **1973** | – | 1973 | 2001 | 343k | `slavedriver-bobmarleythewailers` |
 | ballermann | Talstrasse 3-5 – Mama Platz | **2021** | – | – | 2021 | 341k | `mamaplatz-talstrasse35` |
@@ -544,6 +545,7 @@ _None._
 | für kenner | The Smiths – Is It Really so Strange? (John Peel session, 12/2/86) | **1987** | – | 1987 | 2001 | 149k | `isitreallysostrange-thesmiths` |
 | classic rock | Huey Lewis & The News – I Want A New Drug | **1983** | – | 1983 | 2013 | 149k | `iwantanewdrug-hueylewisthenews` |
 | 70s | Van der Graaf Generator – Darkness (11/11) | **1970** | – | 1970 | 2005 | 148k | `darkness-vandergraafgenerator` |
+| deutschrock | Klaus Renft Combo – Der Apfeltraum | **1973** | – | 1973 | 1995 | 146k | `derapfeltraum-klausrenftcombo` |
 | 50s | Dion & The Belmonts – When You Wish Upon A Star | **1960** | – | 1960 | 2005 | 146k | `whenyouwishuponastar-dionthebelmonts` |
 | für kenner | Delaney & Bonnie – Piece Of My Heart | **1969** | – | 1969 | 2006 | 145k | `pieceofmyheart-delaneybonnie` |
 | 80s | Falco – Vienna Calling The New '86 Edit/Mix | **2016** | – | – | 2016 | 145k | `viennacallingthenew86editmix-falco` |
@@ -580,6 +582,7 @@ _None._
 | classic rock | Loggins & Messina – Sailin' the Wind | **1972** | – | 1973 | 1972 | 127k | `sailinthewind-logginsmessina` |
 | für kenner | The Smiths – Accept Yourself (David Jensen Session 25/08/83) | **2001** | – | – | 2001 | 127k | `acceptyourself-thesmiths` |
 | 70s | Van der Graaf Generator – Lost: The Dance In Sand And Sea/The Dance In The Frost | **1970** | – | 1970 | 2005 | 126k | `lostthedanceinsandandseathedanceinthefrost-vandergraafgenerator` |
+| 80s | Michael Been AKA The Call – The Walls Came Down | **2005** | – | – | 2005 | 126k | `thewallscamedown-michaelbeenakathecall` |
 | 80s | Bel Canto – Look3 | **1989** | – | 1989 | 1990 | 125k | `look3-belcanto` |
 | 70s | Van der Graaf Generator – Emperor In His War-room: The Emperor/The Room | **1970** | – | 1970 | 2005 | 124k | `emperorinhiswarroomtheemperortheroom-vandergraafgenerator` |
 | 80s | Makoto Matsushita – Carnaval: The Dawn | **1982** | – | – | 1982 | 123k | `carnavalthedawn-makotomatsushita` |
@@ -706,16 +709,15 @@ _None._
 | 80s | Dread Zeppelin – Heartbreaker (At The End Of The Lonely Street)/Heartbreak Hotel | **1990** | – | – | 1990 | 56k | `heartbreakerheartbreakhotel-dreadzeppelin` |
 | 70s | Magma – Maaht | **2006** | – | – | 2006 | 55k | `maaht-magma` |
 | 80s | Tangerine Dream – Supernatural Accomplice (From 'The Keep' Original Motion Picture Soundtrack) | **1983** | – | 1983 | 2020 | 55k | `supernaturalaccomplice-tangerinedream` |
-| 80s | Michael Been AKA The Call – The Walls Came Down | **2005** | – | – | 2005 | 55k | `thewallscamedown-michaelbeenakathecall` |
 | 50s | Bobby Darin – Won't You Come Home Bill Bailey (aka Bill Bailey, Won't You Please Come Home) | **2007** | – | – | 2007 | 52k | `wontyoucomehomebillbailey-bobbydarin` |
 | 80s | PALLAS – Eastwest | **2006** | – | 2026 | 2006 | 50k | `eastwest-pallas` |
 | 80s | Tangerine Dream – The Silver Seal (From 'The Keep' Original Motion Picture Soundtrack) | **1983** | – | 1983 | 2020 | 50k | `thesilverseal-tangerinedream` |
-| 80s | Cause & Effect – What Do You See | **1988** | – | 1988 | 2026 | 48k | `whatdoyousee-causeeffect` |
 | 80s | Chilly – For Your Love : For Your Love | **2016** | – | – | 2016 | 48k | `foryourloveforyourlove-chilly` |
 | 80s | John Carpenter – Susan's Intuition/ We Were Salesman | **1988** | – | – | 1988 | 48k | `susansintuitionweweresalesman-johncarpenter` |
 | 80s | Trans-X – 3D Dance | **2021** | – | – | 2021 | 48k | `3ddance-transx` |
 | 80s | Muzak – Autogas | **2011** | – | – | 2011 | 47k | `autogas-muzak` |
 | 60s | Johnny Tilloson – Poetry in Motion | **1960** | – | 1960 | 2014 | 46k | `poetryinmotion-johnnytilloson` |
+| 80s | Avatar – Planeta Lejano | **2022** | – | 2022 | 2023 | 46k | `planetalejano-avatar` |
 | 70s | Southside Johnny & The Asbury Jukes – Vertigo | **2021** | – | – | 2021 | 45k | `vertigo-southsidejohnnytheasburyjukes` |
 | 80s | Harold Faltermeyer – Buzzsaw-Richards Fight | **1987** | – | 1987 | 2020 | 42k | `buzzsawrichardsfight-haroldfaltermeyer` |
 | 50s | Robert Maxwell – Little Dipper | **2011** | – | – | 2011 | 42k | `littledipper-robertmaxwell` |
@@ -753,6 +755,7 @@ _None._
 | 80s | Ryan Paris – Neverending Story | **2021** | – | 2021 | 2023 | 31k | `neverendingstory-ryanparis` |
 | 80s | Harold Faltermeyer – Revolution / End Credits | **1987** | – | 1987 | 2020 | 31k | `revolutionendcredits-haroldfaltermeyer` |
 | 60s | Elvis Presley – Witchcraft / Love Me Tender | **1992** | – | 1992 | 1993 | 31k | `witchcraftlovemetender-elvispresley` |
+| deutschrock | Silly – Schlohweißer Tag Remastered 2010 | **2019** | – | – | 2019 | 31k | `schlohweiertagremastered2010-silly` |
 | 80s | Barbie & The Kens – Just a Gigolo | **1995** | – | 1995 | 2018 | 31k | `justagigolo-barbiethekens` |
 | 80s | Tangerine Dream – Voices From A Common Land (From 'The Keep' Original Motion Picture Soundtrack) | **1983** | – | 1983 | 2020 | 31k | `voicesfromacommonland-tangerinedream` |
 | 50s | Art & Dotty Todd – Chanson D'Amour (Song of Love) | **1958** | – | 1958 | 2008 | 31k | `chansondamour-artdottytodd` |
@@ -830,6 +833,8 @@ _None._
 | 50s | Johnny & The Hurricanes – Reveille Rock | **1959** | – | 1959 | 2010 | 18k | `reveillerock-johnnythehurricanes` |
 | 80s | Kazumi Watanabe – Capri | **2009** | – | – | 2009 | 18k | `capri-kazumiwatanabe` |
 | 80s | Los Encargados – Líneas (RR Orquesta) | **2017** | – | – | 2017 | 18k | `lneas-losencargados` |
+| 80s | Cause & Effect – What Do You See | **1988** | – | 1988 | 2026 | 18k | `whatdoyousee-causeeffect` |
+| deutschrock | Silly – Mont Klamott Remastered 2010 | **2019** | – | – | 2019 | 18k | `montklamottremastered2010-silly` |
 | 80s | Muzak – Tú me exiges... | **2011** | – | – | 2011 | 18k | `tmeexiges-muzak` |
 | 80s | Einsend – Tras un Amanecer | **2010** | – | 2010 | 2025 | 18k | `trasunamanecer-einsend` |
 | 80s | Freddie Morales – Baileboys | **2021** | – | – | 2021 | 17k | `baileboys-freddiemorales` |
@@ -872,7 +877,6 @@ _None._
 | 80s | Positronic – Falling in Love with You Again | **2022** | – | 2022 | 2023 | 7k | `fallinginlovewithyouagain-positronic` |
 | 80s | Siniestro Total – Miña terra galega (Sweet Home Alabama) | **1984** | – | 1990 | 1984 | 7k | `miaterragalega-siniestrototal` |
 | 80s | Kazumi Watanabe – Pretty Soon | **2009** | – | – | 2009 | 7k | `prettysoon-kazumiwatanabe` |
-| 80s | Avatar – Planeta Lejano | **2022** | – | 2022 | 2023 | 7k | `planetalejano-avatar` |
 | 80s | Calaverx – Fracaso en el amor | **2022** | – | 2022 | 2023 | 7k | `fracasoenelamor-calaverx` |
 | 70s | Laurel & Hardy – Honolulu Baby | **1992** | – | 1992 | 2000 | 7k | `honolulubaby-laurelhardy` |
 | 80s | T-4-2 – The Perfect Kiss | **1985** | – | 1985 | 2017 | 5k | `theperfectkiss-t42` |
@@ -1017,8 +1021,8 @@ _None._
 | 70s | Kazumi Watanabe – Inner Wind | **1977** | 1979 | 1977 | 1977 | 125k | `innerwind-kazumiwatanabe` |
 | 80s | King Crimson – Industrial Zone B | **1984** | 2001 | – | 1984 | 124k | `industrialzoneb-kingcrimson` |
 | 70s | Bruford – Seems Like a Lifetime Ago (Pt.1) | **1978** | 2009 | 1978 | 1978 | 120k | `seemslikealifetimeago-bruford` |
+| 80s | Haircut 100 – Favourite Shirts (Boy Meets Girl) | **1981** | 2009 | 1981 | 1992 | 118k | `favouriteshirts-haircut100` |
 | 70s | Dave Brock – Bring It on Home | **1970** | 1983 | – | 1970 | 117k | `bringitonhome-davebrock` |
-| 80s | Haircut 100 – Favourite Shirts (Boy Meets Girl) | **1981** | 2009 | 1981 | 1992 | 116k | `favouriteshirts-haircut100` |
 | 80s | John Carpenter – Opening Credits | **1987** | 2008 | 1987 | 1988 | 112k | `openingcredits-johncarpenter` |
 | 70s | Bruford – Travels With Myself - And Someone Else | **1979** | 2009 | 1979 | 1979 | 111k | `travelswithmyself-bruford` |
 | deutschrock | Kneipenterroristen – Ring um die Eier | **2009** | 2022 | – | 2009 | 111k | `ringumdieeier-kneipenterroristen` |
@@ -1106,7 +1110,7 @@ _None._
 | 80s | Gerard – MELTING TIME | **1984** | 1998 | – | 1984 | 1k | `meltingtime-gerard` |
 | alternative | Beachtape – Somebody Like Hugh | **2019** | 2020 | 2019 | 2019 | 1k | `somebodylikehugh-beachtape` |
 
-## MusicBrainz year is much earlier than both Deezer and iTunes (possibly a wrongly dated recording) (558)
+## MusicBrainz year is much earlier than both Deezer and iTunes (possibly a wrongly dated recording) (580)
 
 | Genre | Song | Year | MB | iTunes | Deezer | Rank | Key |
 |---|---|---|---|---|---|---|---|
@@ -1146,9 +1150,6 @@ _None._
 | alternative | Corpus Delicti – All That Scares | **2007** | 2007 | 2026 | 2026 | 430k | `allthatscares-corpusdelicti` |
 | 70s | Rufus – Ain't Nobody | **1979** | 1979 | 1983 | 2008 | 424k | `aintnobody-rufus` |
 | ndw | Howard Carpendale – Ti amo | **1977** | 1977 | 2004 | 2006 | 423k | `tiamo-howardcarpendale` |
-| schlager | Ina Deter – Neue Männer braucht das Land | **1982** | 1982 | 2008 | 2007 | 417k | `neuemnnerbrauchtdasland-inadeter` |
-| 70s | Klaus Lage – Faust auf Faust | **1985** | 1985 | 2015 | 2008 | 416k | `faustauffaust-klauslage` |
-| ndw | Kraftwerk – Das Model | **1978** | 1978 | 2005 | 2009 | 409k | `dasmodel-kraftwerk` |
 | 80s | Ian Moss – Tucker's Daughter | **1989** | 1989 | 1998 | 2009 | 406k | `tuckersdaughter-ianmoss` |
 | 80s | Simple Minds – Theme For Great Cities | **1981** | 1981 | 1986 | 2003 | 405k | `themeforgreatcities-simpleminds` |
 | 70s | Billy Ocean – Red Light Spells Danger | **1977** | 1977 | 1980 | 2007 | 404k | `redlightspellsdanger-billyocean` |
@@ -1171,7 +1172,6 @@ _None._
 | 70s | Supermax – Lovemachine | **1977** | 1977 | 1993 | 2004 | 371k | `lovemachine-supermax` |
 | für kenner | Depeche Mode – Broken | **1998** | 1998 | 2013 | 2013 | 369k | `broken-depechemode` |
 | schlager | Jürgen Drews – Ein Bett im Kornfeld | **1976** | 1976 | 2008 | 2017 | 369k | `einbettimkornfeld-jrgendrews` |
-| ndw | Hubert Kah – Rosemarie | **1982** | 1982 | 2011 | 1996 | 368k | `rosemarie-hubertkah` |
 | hip-hop | Black Star – Definition | **1998** | 1998 | 2006 | 2002 | 368k | `definition-blackstar` |
 | 50s | Jimmy Edwards – Love Bug Crawl | **1957** | 1957 | 2008 | 2009 | 366k | `lovebugcrawl-jimmyedwards` |
 | 60s | Little Milton – So Mean to Me | **1984** | 1984 | 1995 | 2015 | 364k | `someantome-littlemilton` |
@@ -1189,7 +1189,6 @@ _None._
 | 70s | Jethro Tull – Thick as a Brick | **1972** | 1972 | 1976 | 1997 | 347k | `thickasabrick-jethrotull` |
 | schlager | Wencke Myhre – Er hat ein knallrotes Gummiboot | **1970** | 1970 | 2009 | 2011 | 346k | `erhateinknallrotesgummiboot-wenckemyhre` |
 | hip-hop | Mack 10 – Foe Life | **1995** | 1995 | 2007 | 2003 | 345k | `foelife-mack10` |
-| ndw | Extrabreit – Polizisten | **1981** | 1981 | 2014 | 2007 | 343k | `polizisten-extrabreit` |
 | für kenner | Prince – 7 | **1964** | 1964 | 1992 | 1992 | 342k | `7-prince` |
 | schlager | Ixi – Der Knutschfleck | **1983** | 1983 | 2009 | 2014 | 337k | `derknutschfleck-ixi` |
 | rock | Robert Plant – Chevrolet | **2022** | 2022 | 2025 | 2025 | 331k | `chevrolet-robertplant` |
@@ -1199,10 +1198,8 @@ _None._
 | classic rock | Ringo Starr – It Don't Come Easy | **1970** | 1970 | 1973 | 2007 | 321k | `itdontcomeeasy-ringostarr` |
 | 80s | The Twins – Face To Face - Heart To Heart | **1983** | 1983 | 1991 | 2008 | 321k | `facetoface-thetwins` |
 | 80s | Laid Back – White Horse | **1983** | 1983 | 1990 | 2008 | 321k | `whitehorse-laidback` |
-| ndw | Rheingold – Dreiklangsdimensionen | **1980** | 1980 | 2002 | 2019 | 321k | `dreiklangsdimensionen-rheingold` |
 | 80s | The Sound – Skeletons | **1981** | 1981 | 1986 | 2012 | 320k | `skeletons-thesound` |
 | für kenner | Prince – Head | **1963** | 1963 | 1980 | 1980 | 319k | `head-prince` |
-| ndw | Zoff – Sauerland | **1981** | 1981 | 2002 | 2002 | 318k | `sauerland-zoff` |
 | schlager | Howard Carpendale – Du bist das Letzte... | **2003** | 2003 | 2023 | 2023 | 318k | `dubistdasletzte-howardcarpendale` |
 | electronic | DJ Krush – Kemuri | **1994** | 1994 | 2006 | 2018 | 317k | `kemuri-djkrush` |
 | ballermann | DJ Ötzi – LEB! | **2009** | 2009 | 2020 | 2020 | 317k | `leb-djtzi` |
@@ -1248,7 +1245,9 @@ _None._
 | 60s | Maxine Brown – One In A Million | **1984** | 1984 | 2006 | 2020 | 268k | `oneinamillion-maxinebrown` |
 | 80s | Marillion – Punch and Judy | **1983** | 1983 | 1988 | 2021 | 268k | `punchandjudy-marillion` |
 | 80s | Lian Ross – Fantasy | **1985** | 1985 | 2009 | 2019 | 263k | `fantasy-lianross` |
+| deutschrock | Holger Biege – Sagte mal ein Dichter | **1978** | 1978 | 1994 | 2014 | 262k | `sagtemaleindichter-holgerbiege` |
 | new wave | Ken Laszlo – Tonight | **1985** | 1985 | 1994 | 2016 | 261k | `tonight-kenlaszlo` |
+| deutschrock | Silly – Verlorene Kinder | **1989** | 1989 | 2002 | 2007 | 260k | `verlorenekinder-silly` |
 | electronic | Leftfield – Original | **1992** | 1992 | 1995 | 2005 | 259k | `original-leftfield` |
 | für kenner | Depeche Mode – Perfect | **2000** | 2000 | 2009 | 2009 | 258k | `perfect-depechemode` |
 | electronic | Poets of Thought – The Rhyme Goes On | **1996** | 1996 | 2013 | 2013 | 258k | `therhymegoeson-poetsofthought` |
@@ -1295,10 +1294,12 @@ _None._
 | für kenner | Madonna – Has to Be | **1994** | 1994 | 1998 | 1998 | 225k | `hastobe-madonna` |
 | hip-hop | Young Thug – Faces | **2013** | 2013 | 2021 | 2021 | 224k | `faces-youngthug` |
 | für kenner | Red Fang – Malverde | **2008** | 2008 | 2011 | 2011 | 223k | `malverde-redfang` |
+| deutschrock | Jürgen Hart – Sing mei Sachse sing | **1979** | 1979 | 1995 | 2007 | 222k | `singmeisachsesing-jrgenhart` |
 | 80s | Camouflage – That Smiling Face | **1985** | 1985 | 1988 | 1988 | 222k | `thatsmilingface-camouflage` |
 | alternative | Grey Daze – B12 | **1997** | 1997 | 2001 | 2020 | 221k | `b12-greydaze` |
 | 80s | Mike Oldfield – Discovery | **1984** | 1984 | 2016 | 2016 | 220k | `discovery-mikeoldfield` |
 | 70s | The Gladiators – Jah Works | **1978** | 1978 | 1999 | 2003 | 220k | `jahworks-thegladiators` |
+| deutschrock | Puhdys – Geh zu ihr | **1973** | 1973 | 1981 | 2007 | 219k | `gehzuihr-puhdys` |
 | 70s | Marianne Rosenberg – Er gehört zu mir | **1975** | 1975 | 1988 | 2000 | 218k | `ergehrtzumir-mariannerosenberg` |
 | 70s | Eloy – The Apocalypse | **1979** | 1979 | 2014 | 2019 | 218k | `theapocalypse-eloy` |
 | 80s | Das Kabinette – The Cabinet | **1983** | 1983 | 2008 | 2015 | 217k | `thecabinet-daskabinette` |
@@ -1320,6 +1321,7 @@ _None._
 | schlager | Michelle – Männer | **2001** | 2001 | 2024 | 2026 | 202k | `mnner-michelle` |
 | 80s | Simple Minds – This Earth That You Walk Upon | **1981** | 1981 | 1986 | 2003 | 202k | `thisearththatyouwalkupon-simpleminds` |
 | 80s | Ivan – Fotonovela | **1984** | 1984 | 2015 | 2000 | 201k | `fotonovela-ivan` |
+| deutschrock | City – Der King vom Prenzlauer Berg | **1977** | 1977 | 1992 | 1992 | 201k | `derkingvomprenzlauerberg-city` |
 | schlager | Ingrid Peters – Komm doch mal rüber | **1976** | 1976 | 2000 | 2009 | 200k | `kommdochmalrber-ingridpeters` |
 | 70s | The Gladiators – Mix Up | **1976** | 1976 | 1982 | 2003 | 200k | `mixup-thegladiators` |
 | für kenner | Depeche Mode – Ghost | **2001** | 2001 | 2009 | 2009 | 198k | `ghost-depechemode` |
@@ -1337,6 +1339,7 @@ _None._
 | schlager | Bernhard Brink – Blondes Wunder | **1990** | 1990 | 2003 | 2015 | 193k | `blondeswunder-bernhardbrink` |
 | new wave | The Sound – Words Fail Me | **1980** | 1980 | 1999 | 2012 | 193k | `wordsfailme-thesound` |
 | 70s | Saragossa Band – Big Bamboo | **1979** | 1979 | 1991 | 2017 | 193k | `bigbamboo-saragossaband` |
+| deutschrock | Pankow – Langeweile | **1988** | 1988 | 1995 | 2004 | 193k | `langeweile-pankow` |
 | alternative | Winter – hollow | **1999** | 1999 | 2013 | 2026 | 192k | `hollow-winter` |
 | ballermann | Mickie Krause – Nur noch Schuhe an! | **2012** | 2012 | 2021 | 2020 | 192k | `nurnochschuhean-mickiekrause` |
 | 80s | IQ – Promises (As The Years Go By) | **1987** | 1987 | 1994 | 2007 | 192k | `promises-iq` |
@@ -1357,15 +1360,17 @@ _None._
 | 70s | Status Quo – Is There A Better Way | **1976** | 1976 | 2009 | 2005 | 182k | `isthereabetterway-statusquo` |
 | classic rock | Styx – Lights | **1975** | 1975 | 1979 | 1994 | 181k | `lights-styx` |
 | 70s | Yes – Ritual | **1973** | 1973 | 1980 | 2008 | 181k | `ritual-yes` |
-| ndw | Purple Schulz – Verliebte Jungs | **1985** | 1985 | 1996 | 2006 | 181k | `verliebtejungs-purpleschulz` |
 | 80s | Marillion – Cinderella Search | **1984** | 1984 | 1988 | 2003 | 180k | `cinderellasearch-marillion` |
 | 70s | The Gladiators – Dreadlocks The Time Is Now | **1978** | 1978 | 1982 | 2003 | 179k | `dreadlocksthetimeisnow-thegladiators` |
+| deutschrock | Ralf Bursy – Wind im Gesicht | **1987** | 1987 | 1993 | 1998 | 178k | `windimgesicht-ralfbursy` |
 | goth | Ex-VoTo – I'll Wait Forever | **1998** | 1998 | 2005 | 2003 | 178k | `illwaitforever-exvoto` |
 | 80s | Mike Oldfield – The Lake | **1984** | 1984 | 2016 | 2016 | 178k | `thelake-mikeoldfield` |
 | 70s | Return to Forever – Song To The Pharoah Kings | **1974** | 1974 | 2008 | 2007 | 177k | `songtothepharoahkings-returntoforever` |
+| deutschrock | Lift – Am Abend mancher Tage | **1980** | 1980 | 1990 | 1994 | 174k | `amabendmanchertage-lift` |
 | 80s | Debbie Harry – Rush, Rush | **1983** | 1983 | 2022 | 2003 | 173k | `rushrush-debbieharry` |
 | 60s | The Chordettes – Mr. Sandman | **1950** | 1950 | 1954 | 2009 | 173k | `mrsandman-thechordettes` |
 | k-pop | BoA – Black | **1985** | 1985 | 2019 | 2019 | 173k | `black-boa` |
+| deutschrock | Perl – Zeit, die nie vergeht | **1985** | 1985 | 1994 | 1994 | 173k | `zeitdienievergeht-perl` |
 | 50s | Howlin' Wolf – Moanin' At Midnight | **1951** | 1951 | 1958 | 2001 | 172k | `moaninatmidnight-howlinwolf` |
 | 80s | Paul Hardcastle – 19 Destruction Mix | **1985** | 1985 | 2011 | 2018 | 172k | `19destructionmix-paulhardcastle` |
 | 80s | Estados Alterados – El Velo | **1991** | 1991 | 2001 | 2001 | 170k | `elvelo-estadosalterados` |
@@ -1374,6 +1379,7 @@ _None._
 | 70s | Eloy – Between The Times | **1976** | 1976 | 2003 | 2019 | 168k | `betweenthetimes-eloy` |
 | 70s | The Gladiators – Rude Boy Ska | **1976** | 1976 | 1999 | 2003 | 168k | `rudeboyska-thegladiators` |
 | für kenner | Prince – Empty Room | **1995** | 1995 | 2004 | 2004 | 167k | `emptyroom-prince` |
+| deutschrock | Ralf Bursy – Feuer im Eis | **1986** | 1986 | 1998 | 1998 | 165k | `feuerimeis-ralfbursy` |
 | 70s | Status Quo – Runaway | **1979** | 1979 | 2011 | 2005 | 165k | `runaway-statusquo` |
 | 70s | Status Quo – Mad About The Boy | **1976** | 1976 | 2014 | 2005 | 165k | `madabouttheboy-statusquo` |
 | 80s | Boytronic – Trigger Track | **1984** | 1984 | 2000 | 2003 | 165k | `triggertrack-boytronic` |
@@ -1386,6 +1392,7 @@ _None._
 | goth | Christian Death – Between Youth | **1986** | 1986 | 1994 | 2017 | 159k | `betweenyouth-christiandeath` |
 | ballermann | Marianne Rosenberg – Ich bin wie du | **1975** | 1975 | 1988 | 2000 | 159k | `ichbinwiedu-mariannerosenberg` |
 | goth | Specimen – Hex | **1983** | 1983 | 1992 | 2007 | 159k | `hex-specimen` |
+| deutschrock | Veronika Fischer – Auf der Wiese | **1975** | 1975 | 1993 | 1994 | 158k | `aufderwiese-veronikafischer` |
 | 80s | Simple Minds – Sons And Fascination | **1981** | 1981 | 1986 | 2003 | 157k | `sonsandfascination-simpleminds` |
 | 70s | The Gladiators – Hello Carol | **1976** | 1976 | 1980 | 2003 | 156k | `hellocarol-thegladiators` |
 | 70s | Eloy – The Sun-Song | **1976** | 1976 | 2003 | 2019 | 156k | `thesunsong-eloy` |
@@ -1395,12 +1402,12 @@ _None._
 | 80s | Alphaville – Flame | **1992** | 1992 | 1997 | 2005 | 153k | `flame-alphaville` |
 | 80s | Classix Nouveaux – Never Again (The Days Time Erased) | **1981** | 1981 | 1997 | 1997 | 153k | `neveragain-classixnouveaux` |
 | 80s | Faith No More – Spirit | **1983** | 1983 | 1987 | 1999 | 153k | `spirit-faithnomore` |
+| deutschrock | Ute Freudenberg – Wie weit ist es bis ans Ende dieser Welt | **1978** | 1978 | 1994 | 2012 | 152k | `wieweitistesbisansendedieserwelt-utefreudenberg` |
 | 80s | Estados Alterados – Muevete | **1991** | 1991 | 2001 | 2001 | 152k | `muevete-estadosalterados` |
 | 80s | De/Vision – Try to forget | **1990** | 1990 | 1993 | 2007 | 151k | `trytoforget-devision` |
 | 70s | T. Rex – Children of the Revolution | **1972** | 1972 | 1986 | 2017 | 146k | `childrenoftherevolution-trex` |
 | classic rock | Grateful Dead – Hell in a Bucket | **1983** | 1983 | 1987 | 2014 | 146k | `hellinabucket-gratefuldead` |
 | 80s | Joe Satriani – Headless | **1986** | 1986 | 1989 | 1989 | 145k | `headless-joesatriani` |
-| ndw | Spliff – Deja Vu | **1982** | 1982 | 1990 | 1993 | 143k | `dejavu-spliff` |
 | 80s | Aparato Raro – Conexiones Televisivas | **1987** | 1987 | 2021 | 2021 | 142k | `conexionestelevisivas-aparatoraro` |
 | 70s | Dana – Fairytale | **1977** | 1977 | 2015 | 2008 | 141k | `fairytale-dana` |
 | 70s | Van der Graaf Generator – Lemmings | **1971** | 1971 | 2000 | 2021 | 141k | `lemmings-vandergraafgenerator` |
@@ -1409,6 +1416,7 @@ _None._
 | 70s | Return to Forever – Beyond The Seventh Galaxy | **1974** | 1974 | 2008 | 2007 | 138k | `beyondtheseventhgalaxy-returntoforever` |
 | 80s | The Fixx – Red Skies | **1982** | 1982 | 1985 | 2008 | 137k | `redskies-thefixx` |
 | 70s | Racey – Such a Night | **1979** | 1979 | 1993 | 2003 | 135k | `suchanight-racey` |
+| deutschrock | Monika Herz – Kleiner Vogel | **1977** | 1977 | 1995 | 1995 | 135k | `kleinervogel-monikaherz` |
 | 80s | Black Uhuru – Right Stuff | **1982** | 1982 | 1985 | 2002 | 134k | `rightstuff-blackuhuru` |
 | 80s | The Fixx – The Sign Of Fire | **1983** | 1983 | 1999 | 2003 | 133k | `thesignoffire-thefixx` |
 | 80s | Jethro Tull – Jack Frost and the Hooded Crow | **1988** | 1988 | 2003 | 2005 | 133k | `jackfrostandthehoodedcrow-jethrotull` |
@@ -1423,6 +1431,7 @@ _None._
 | 50s | Fats Domino – I Want To Walk You Home | **1959** | 1959 | 1973 | 2004 | 119k | `iwanttowalkyouhome-fatsdomino` |
 | 70s | Status Quo – That's A Fact | **1976** | 1976 | 2016 | 2005 | 119k | `thatsafact-statusquo` |
 | ballermann | Oesch's Die Dritten – Heimat | **2009** | 2009 | 2019 | 2019 | 119k | `heimat-oeschsdiedritten` |
+| deutschrock | Sonja Schmidt – Ein himmelblauer Trabant | **1971** | 1971 | 1995 | 2007 | 115k | `einhimmelblauertrabant-sonjaschmidt` |
 | 70s | Status Quo – Fine Fine Fine | **1974** | 1974 | 1999 | 2015 | 115k | `finefinefine-statusquo` |
 | für kenner | Misfits – Halloween | **1981** | 1981 | 1995 | 1989 | 115k | `halloween-misfits` |
 | goth | Altar De Fey – Demons | **2013** | 2013 | 2016 | 2016 | 114k | `demons-altardefey` |
@@ -1441,11 +1450,13 @@ _None._
 | 80s | Jan Hammer – Poem | **1989** | 1989 | 1998 | 2018 | 106k | `poem-janhammer` |
 | r&b | Omarion – Ice Box | **2001** | 2001 | 2006 | 2007 | 106k | `icebox-omarion` |
 | für kenner | Onyx – Da Nex Niguz | **1993** | 1993 | 2005 | 1996 | 106k | `danexniguz-onyx` |
+| deutschrock | Gaby Rückert – Teil mit mir | **1981** | 1981 | 1994 | 2003 | 106k | `teilmitmir-gabyrckert` |
 | 80s | Simple Minds – Careful In Career | **1981** | 1981 | 1986 | 2003 | 105k | `carefulincareer-simpleminds` |
 | ndw | Foyer Des Arts – Schimmliges Brot | **1985** | 1985 | 2019 | 2022 | 105k | `schimmligesbrot-foyerdesarts` |
 | classic rock | Grateful Dead – Touch of Grey | **1982** | 1982 | 1987 | 2018 | 104k | `touchofgrey-gratefuldead` |
 | r&b | Lloyd – Southside | **2003** | 2003 | 2018 | 2009 | 104k | `southside-lloyd` |
 | 80s | Burning Sensations – Belly of the Whale | **1983** | 1983 | 1991 | 2020 | 103k | `bellyofthewhale-burningsensations` |
+| deutschrock | Veronika Fischer – In jener Nacht | **1975** | 1975 | 1993 | 1994 | 103k | `injenernacht-veronikafischer` |
 | 80s | IQ – The Enemy Smacks | **1983** | 1983 | 1994 | 2007 | 103k | `theenemysmacks-iq` |
 | 70s | Junior – Mama Used To Say | **1981** | 1981 | 1999 | 2010 | 102k | `mamausedtosay-junior` |
 | ndw | F.S.K. – Was kostet die Welt | **1981** | 1981 | 1995 | 2025 | 101k | `waskostetdiewelt-fsk` |
@@ -1454,10 +1465,13 @@ _None._
 | 60s | Elvis Presley – Fools Fall In Love | **1967** | 1967 | 1971 | 1993 | 100k | `foolsfallinlove-elvispresley` |
 | 60s | The Drifters – Stand by me | **1987** | 1987 | 2006 | 2008 | 100k | `standbyme-thedrifters` |
 | 70s | Happy The Man – Ibby It Is | **1978** | 1978 | 1994 | 2025 | 100k | `ibbyitis-happytheman` |
+| deutschrock | Holger Biege – Cola-Wodka | **1979** | 1979 | 1994 | 2014 | 99k | `colawodka-holgerbiege` |
 | r&b | 3LW – I Do (Wanna Get Close To You) | **2002** | 2002 | 2005 | 2018 | 99k | `ido-3lw` |
 | new wave | Spear of Destiny – Liberator | **1984** | 1984 | 2004 | 2004 | 98k | `liberator-spearofdestiny` |
 | 70s | Peter Kent – It's a Real Good Feeling | **1979** | 1979 | 2000 | 2024 | 97k | `itsarealgoodfeeling-peterkent` |
+| deutschrock | Regine Dobberschütz – Solo Sunny | **1981** | 1981 | 1994 | 2007 | 96k | `solosunny-reginedobberschtz` |
 | r&b | Toni Braxton – You're Making Me High | **1996** | 1996 | 2006 | 2003 | 96k | `youremakingmehigh-tonibraxton` |
+| deutschrock | Kreis – Doch ich wollt' es wissen | **1975** | 1975 | 1994 | 2008 | 95k | `dochichwollteswissen-kreis` |
 | 70s | Return to Forever – Space Circus | **1973** | 1973 | 2008 | 2008 | 94k | `spacecircus-returntoforever` |
 | 80s | Donnie Iris – Do You Compute? | **1983** | 1983 | 2001 | 2001 | 94k | `doyoucompute-donnieiris` |
 | 70s | Happy The Man – Starborne | **1977** | 1977 | 1994 | 2025 | 91k | `starborne-happytheman` |
@@ -1472,7 +1486,9 @@ _None._
 | 60s | Elvis Presley – Please Don't Drag That String Around | **1963** | 1963 | 1968 | 1993 | 83k | `pleasedontdragthatstringaround-elvispresley` |
 | 70s | La Bionda – There For Me | **1978** | 1978 | 1994 | 1994 | 82k | `thereforme-labionda` |
 | 80s | Maná – Robot | **1987** | 1987 | 2001 | 2018 | 81k | `robot-man` |
+| deutschrock | Frank Schöbel – Looky Looky | **1964** | 1964 | 2001 | 2007 | 79k | `lookylooky-frankschbel` |
 | 80s | IQ – War Heroes | **1989** | 1989 | 1995 | 2007 | 78k | `warheroes-iq` |
+| deutschrock | Puhdys – Erinnerung | **1976** | 1976 | 1994 | 2007 | 78k | `erinnerung-puhdys` |
 | new wave | Theatre of Hate – Original Sin | **1980** | 1980 | 1985 | 2010 | 77k | `originalsin-theatreofhate` |
 | 80s | OBK – Yo sé que no | **2000** | 2000 | 2010 | 2010 | 76k | `yosqueno-obk` |
 | ndw | Berlin Express – Die Russen kommen | **1982** | 1982 | 2018 | 2018 | 76k | `dierussenkommen-berlinexpress` |
@@ -1486,6 +1502,7 @@ _None._
 | 80s | Paul Lekakis – Boom Boom (Let's Go Back to My Room) | **1986** | 1986 | 1990 | 2022 | 71k | `boomboom-paullekakis` |
 | 80s | Our Daughter's Wedding – Lawnchairs | **1980** | 1980 | 2001 | 2024 | 71k | `lawnchairs-ourdaughterswedding` |
 | 70s | Happy The Man – Mr. Mirror's Reflection on Dreams | **1977** | 1977 | 1994 | 2025 | 71k | `mrmirrorsreflectionondreams-happytheman` |
+| 70s | Happy The Man – Morning Sun | **1978** | 1978 | 2002 | 2025 | 70k | `morningsun-happytheman` |
 | 80s | IQ – No Love Lost | **1987** | 1987 | 1994 | 2007 | 70k | `nolovelost-iq` |
 | ndw | Profil – Berühren | **1981** | 1981 | 2016 | 2016 | 70k | `berhren-profil` |
 | für kenner | Icicle Works – Love Is A Wonderful Colour | **1983** | 1983 | 2008 | 2009 | 70k | `loveisawonderfulcolour-icicleworks` |
@@ -1497,9 +1514,10 @@ _None._
 | 80s | PALLAS – Cut And Run | **1984** | 1984 | 2006 | 2006 | 69k | `cutandrun-pallas` |
 | ndw | Spider Murphy Gang – Mir san a bayrische Band | **1983** | 1983 | 2007 | 2009 | 69k | `mirsanabayrischeband-spidermurphygang` |
 | ndw | Intimspray – In leeren Räumen | **1982** | 1982 | 2022 | 2012 | 68k | `inleerenrumen-intimspray` |
+| deutschrock | Angelika Mann – Champus-Lied | **1977** | 1977 | 1995 | 2003 | 67k | `champuslied-angelikamann` |
 | 50s | Dale Wright – She's Neat | **1957** | 1957 | 1991 | 2012 | 66k | `shesneat-dalewright` |
 | ndw | Tabu – Allein | **1982** | 1982 | 2010 | 2010 | 66k | `allein-tabu` |
-| 70s | Happy The Man – New York Dream's Suite | **1977** | 1977 | 1998 | 2025 | 66k | `newyorkdreamssuite-happytheman` |
+| deutschrock | Lift – Mein Herz soll ein Wasser sein | **1975** | 1975 | 1990 | 2007 | 66k | `meinherzsolleinwassersein-lift` |
 | 50s | Chuck Willis – What Am I Living For | **1958** | 1958 | 1963 | 2005 | 65k | `whatamilivingfor-chuckwillis` |
 | 70s | Sweet – Love Is Like Oxygen | **1977** | 1977 | 1989 | 2023 | 65k | `loveislikeoxygen-sweet` |
 | 80s | Alphaville – Carry Your Flag | **1999** | 1999 | 2010 | 2010 | 64k | `carryyourflag-alphaville` |
@@ -1533,6 +1551,7 @@ _None._
 | 80s | Blondie – Llámame | **1980** | 1980 | 2022 | 2022 | 49k | `llmame-blondie` |
 | 80s | Uriah Heep – Angel | **1978** | 1978 | 1983 | 1985 | 49k | `angel-uriahheep` |
 | ndw | Frl. Menke – Hohe Berge | **1982** | 1982 | 2005 | 2014 | 49k | `hoheberge-frlmenke` |
+| deutschrock | Manfred Krug – Niemand liebt dich so wie ich | **1974** | 1974 | 1994 | 2007 | 48k | `niemandliebtdichsowieich-manfredkrug` |
 | 80s | PALLAS – Shock Treatment | **1984** | 1984 | 2005 | 2006 | 47k | `shocktreatment-pallas` |
 | 80s | Night Moves – Transdance | **1983** | 1983 | 2017 | 2017 | 47k | `transdance-nightmoves` |
 | 50s | Jane Morgan – The Day the Rains Came | **1958** | 1958 | 1990 | 2009 | 41k | `thedaytherainscame-janemorgan` |
@@ -1549,15 +1568,18 @@ _None._
 | 70s | Happy The Man – Open Book | **1978** | 1978 | 2025 | 2025 | 38k | `openbook-happytheman` |
 | 80s | Pedro Marin – Aire | **1980** | 1980 | 2017 | 2017 | 38k | `aire-pedromarin` |
 | 70s | Wolf Maahn – Fieber | **1984** | 1984 | 2017 | 2015 | 38k | `fieber-wolfmaahn` |
+| deutschrock | Bärbel Wachholz – Damals... | **1959** | 1959 | 2003 | 2003 | 38k | `damals-brbelwachholz` |
 | 50s | Jessie Hill – Ooh Poo Pah Doo | **1960** | 1960 | 1967 | 2009 | 37k | `oohpoopahdoo-jessiehill` |
 | 80s | Soft Cell – You Only Live Twice | **1983** | 1983 | 2000 | 2003 | 37k | `youonlylivetwice-softcell` |
 | 70s | Happy The Man – Steaming Pipes | **1978** | 1978 | 1994 | 2025 | 35k | `steamingpipes-happytheman` |
 | 70s | Happy The Man – Wind Up Doll Day Wind | **1978** | 1978 | 2025 | 2025 | 35k | `windupdolldaywind-happytheman` |
-| 70s | Happy The Man – Morning Sun | **1978** | 1978 | 2002 | 2025 | 34k | `morningsun-happytheman` |
+| 70s | Happy The Man – New York Dream's Suite | **1977** | 1977 | 1998 | 2025 | 34k | `newyorkdreamssuite-happytheman` |
 | ndw | Andreas Dorau – Demokratie | **1988** | 1988 | 1995 | 2005 | 33k | `demokratie-andreasdorau` |
+| deutschrock | Prinzip – Mama | **1983** | 1983 | 2004 | 2009 | 33k | `mama-prinzip` |
 | 80s | Europa – Sentir Tu Cuerpo | **1981** | 1981 | 2011 | 2011 | 33k | `sentirtucuerpo-europa` |
 | ndw | Zoff – Weil ich dich liebe | **1983** | 1983 | 2008 | 2008 | 33k | `weilichdichliebe-zoff` |
 | ndw | Thomas Lück – Kurschatten | **1984** | 1984 | 2000 | 2008 | 33k | `kurschatten-thomaslck` |
+| deutschrock | Dagmar Frederic – Du hast gelacht | **1968** | 1968 | 2002 | 2011 | 32k | `duhastgelacht-dagmarfrederic` |
 | 80s | IQ – Screaming | **1987** | 1987 | 1994 | 2007 | 32k | `screaming-iq` |
 | 50s | Dale Hawkins – La-Do-Dada | **1958** | 1958 | 1972 | 2008 | 32k | `ladodada-dalehawkins` |
 | 80s | Ronny – Blue Cabaret | **1982** | 1982 | 2021 | 2021 | 32k | `bluecabaret-ronny` |
@@ -1566,12 +1588,14 @@ _None._
 | 50s | Frank Sinatra – Talk to Me | **1961** | 1961 | 1996 | 2016 | 31k | `talktome-franksinatra` |
 | 80s | O'Gar – Playback Fantasy | **1983** | 1983 | 2021 | 2026 | 31k | `playbackfantasy-ogar` |
 | 50s | Clyde McPhatter – Since You've Been Gone | **1959** | 1959 | 1991 | 2005 | 30k | `sinceyouvebeengone-clydemcphatter` |
+| deutschrock | Electra – Vier Milliarden in einem Boot | **1984** | 1984 | 1995 | 1996 | 30k | `viermilliardenineinemboot-electra` |
 | für kenner | TV21 – Snakes And Ladders | **1981** | 1981 | 1997 | 2009 | 27k | `snakesandladders-tv21` |
 | ndw | Emak – Tanz In Den Himmel | **1982** | 1982 | 2011 | 2020 | 27k | `tanzindenhimmel-emak` |
 | 50s | Betty Johnson – Little Blue Man | **1957** | 1957 | 2000 | 2008 | 27k | `littleblueman-bettyjohnson` |
 | 80s | 3 – Runaway | **1988** | 1988 | 2008 | 2009 | 27k | `runaway-3` |
 | 50s | The Platters – To each his own | **1968** | 1968 | 1991 | 2011 | 27k | `toeachhisown-theplatters` |
 | 50s | Johnny Ferguson – Angela Jones | **1959** | 1959 | 2008 | 2011 | 27k | `angelajones-johnnyferguson` |
+| deutschrock | Ruth Brandin – Mich hat noch keiner beim Twist geküßt | **1964** | 1964 | 2001 | 2007 | 27k | `michhatnochkeinerbeimtwistgekt-ruthbrandin` |
 | 50s | The Crests – The Angels Listened In | **1958** | 1958 | 1994 | 2008 | 27k | `theangelslistenedin-thecrests` |
 | 50s | Connie Francis – You're Gonna Miss Me | **1959** | 1959 | 1963 | 2009 | 27k | `youregonnamissme-conniefrancis` |
 | 50s | Lloyd Price – Come Into My Heart | **1960** | 1960 | 1994 | 2008 | 27k | `comeintomyheart-lloydprice` |
@@ -1587,6 +1611,7 @@ _None._
 | 50s | Paul Anka – It's time to cry | **1959** | 1959 | 1992 | 2010 | 25k | `itstimetocry-paulanka` |
 | 80s | Barbie And The Kens – Just A Gigolo | **1989** | 1989 | 2015 | 2015 | 25k | `justagigolo-barbieandthekens` |
 | 50s | Larry Hall – Sandy | **1959** | 1959 | 2000 | 2011 | 25k | `sandy-larryhall` |
+| deutschrock | Schubert-Formation – Sommer adé | **1976** | 1976 | 2022 | 2022 | 25k | `sommerad-schubertformation` |
 | 50s | Ricky Nelson – I Wanna Be Loved | **1959** | 1959 | 1962 | 1990 | 25k | `iwannabeloved-rickynelson` |
 | 50s | Roy Hamilton – Don't Let Go | **1957** | 1957 | 1960 | 2011 | 25k | `dontletgo-royhamilton` |
 | 70s | Barry Blue – School Love | **1974** | 1974 | 2002 | 2013 | 25k | `schoollove-barryblue` |
@@ -1605,6 +1630,7 @@ _None._
 | 50s | The Four Coins – The World Outside | **1958** | 1958 | 2009 | 2009 | 22k | `theworldoutside-thefourcoins` |
 | 50s | Lloyd Price – Question | **1973** | 1973 | 1994 | 2008 | 22k | `question-lloydprice` |
 | ndw | Lunapark – Worte | **1982** | 1982 | 2010 | 2018 | 22k | `worte-lunapark` |
+| deutschrock | Karussell – Autostop | **1979** | 1979 | 1995 | 2009 | 22k | `autostop-karussell` |
 | 50s | Jimmie Rodgers – Bimbombey | **1958** | 1958 | 1999 | 2009 | 22k | `bimbombey-jimmierodgers` |
 | 50s | Jimmie Rodgers – Are You Really Mine | **1958** | 1958 | 1999 | 2009 | 22k | `areyoureallymine-jimmierodgers` |
 | 80s | International Music System – An English '93 | **1983** | 1983 | 2024 | 2024 | 22k | `anenglish93-internationalmusicsystem` |

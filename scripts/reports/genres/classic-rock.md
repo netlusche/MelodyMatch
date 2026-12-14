@@ -1,6 +1,6 @@
 # classic rock — 928 songs
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -572,7 +572,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 562 | Fuel | Shimmer | 1996 | 364k | musicbrainz |  |
 | 563 | Smash Mouth | Can't Get Enough Of You Baby | 1997 | 364k | musicbrainz |  |
 | 564 | Humble Pie | 30 Days In The Hole | 1972 | 363k | musicbrainz |  |
-| 565 | Ton Steine Scherben | Der Traum ist aus | 1972 | 362k | musicbrainz |  |
+| 565 | Ton Steine Scherben | Der Traum ist aus | 1972 | 362k | override | ✏️ |
 | 566 | Matchbox Twenty | Unwell | 2002 | 362k | musicbrainz |  |
 | 567 | Pink Floyd | When You're In | 1972 | 362k | musicbrainz |  |
 | 568 | Gerry Rafferty | Get It Right Next Time | 1979 | 361k | musicbrainz |  |

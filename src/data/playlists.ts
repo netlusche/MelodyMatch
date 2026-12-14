@@ -25,7 +25,7 @@ export const PLAYLIST_MAP: Record<string, number[]> = {
   'schlager': [8699026122, 2813303064, 1917690502, 11354266504, 12462638963], // Schlager Super Hits, Karneval Schlager Party, Schlagerparty, Schlager Sommer, Schlager Queens
   'ndw': [6758361584, 1230675621, 2734068964, 8937349862, 1106363531, 15022157843, 15344382803], // Neue Deutsche Welle, NDW Hits, Neue Deutsche Welle - NDW, NDW- Neue Deutsche Welle, ULTIMATE 80s NDW, NDW SaMu, 80er NDW
   'deutschpop': [11242422704, 10226082322, 8668716682, 10396822102, 10396828062], // Deutschpop Super Hits, Happy Deutschpop, Deutschpop Hits von heute, Deutschland, deine Hits - 00er / 10er (0.8.2)
-  'deutschrock': [1956739222, 6030118144, 10396822102], // Deutschrock Essentials, Deutsch Rock (Rammstein/Knorkator), Deutschland 00er
+  'deutschrock': [1956739222, 10738361282, 10396822102], // Deutschrock Essentials, Hits des Ostens (0.8.9, replaces the scene-band user playlist 6030118144), Deutschland 00er — plus Einzelsongs from the user's Spotify playlists
   'deutscher rap': [10578289242, 146820791, 11533942424, 1269072561, 11622388144], // Deutschrap Super Hits, Deutschrap Hits, Deutschrap Essentials, 90er Deutschrap, 00er Deutschrap (0.8.2)
   'ballermann': [10328601542, 9486947662, 4789726188, 7712049342], // Endlich wieder Malle, Après Ski Hits, Ballermann Hits Best Of, Ballermann (Markus Becker)
   'partyhits': [2097558104, 740966875, 11203091824, 8699026122, 1917690502, 10328601542], // Party Hits, Club Party Hits, Dance Hits, Schlager Super Hits, Schlagerparty, Endlich wieder Malle

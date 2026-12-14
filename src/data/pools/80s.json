@@ -1,5 +1,14 @@
 [
   {
+    "id": 2572286372,
+    "title": "1000 und 1 Nacht",
+    "artist": "Klaus Lage",
+    "album": "Schweißperlen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d65a9594a1cc69a7068b9d1635ebc502/500x500-000000-80-0-0.jpg",
+    "rank": 508591,
+    "year": 1984
+  },
+  {
     "id": 4846688,
     "title": "1-2 Ultraviolento",
     "artist": "Los Violadores",
@@ -727,7 +736,7 @@
     "artist": "ABC",
     "album": "All Of My Heart",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e0f46a2b196eb2a86e39e44145a3d4c4/500x500-000000-80-0-0.jpg",
-    "rank": 105332,
+    "rank": 70881,
     "year": 1982
   },
   {
@@ -1016,7 +1025,7 @@
     "artist": "Saga",
     "album": "Wildest Dreams",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b1cc8eaa50192e3099b7dfada6d73866/500x500-000000-80-0-0.jpg",
-    "rank": 47752,
+    "rank": 97447,
     "year": 1987
   },
   {
@@ -3312,7 +3321,7 @@
     "artist": "Mike Oldfield",
     "album": "QE2",
     "cover": "https://cdn-images.dzcdn.net/images/cover/030acdcd89652eadfb0b3c813d7eb07a/500x500-000000-80-0-0.jpg",
-    "rank": 112060,
+    "rank": 138049,
     "year": 1980
   },
   {
@@ -4685,6 +4694,15 @@
     "year": 1988
   },
   {
+    "id": 699130,
+    "title": "Dein ist mein ganzes Herz",
+    "artist": "Heinz Rudolf Kunze",
+    "album": "Dein ist mein ganzes Herz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/982e39db2592c0b53de8b4923d67aaa9/500x500-000000-80-0-0.jpg",
+    "rank": 575245,
+    "year": 1985
+  },
+  {
     "id": 665713862,
     "title": "Demolition Man",
     "artist": "The Police",
@@ -5882,6 +5900,15 @@
     "year": 1988
   },
   {
+    "id": 594253182,
+    "title": "Eisbär",
+    "artist": "Grauzone",
+    "album": "Eisbär",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7831f929fa8ffaffc1a350bfb922c6e2/500x500-000000-80-0-0.jpg",
+    "rank": 559317,
+    "year": 1981
+  },
+  {
     "id": 1749459447,
     "title": "Eisgekühlter Bommerlunder",
     "artist": "Die Toten Hosen",
@@ -6738,12 +6765,21 @@
     "year": 1986
   },
   {
+    "id": 3524108,
+    "title": "Faust auf Faust",
+    "artist": "Klaus Lage",
+    "album": "Beste Lage",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dd70662f5663d87e133d1933d0675bd3/500x500-000000-80-0-0.jpg",
+    "rank": 415675,
+    "year": 1985
+  },
+  {
     "id": 993972,
     "title": "Favourite Shirts (Boy Meets Girl)",
     "artist": "Haircut 100",
     "album": "Pelican West Plus",
     "cover": "https://cdn-images.dzcdn.net/images/cover/37d6a78ee2f8f754bad8cf2edd679283/500x500-000000-80-0-0.jpg",
-    "rank": 115621,
+    "rank": 117708,
     "year": 1981
   },
   {
@@ -9430,6 +9466,15 @@
     "year": 1988
   },
   {
+    "id": 1140801,
+    "title": "Hurra, hurra, die Schule brennt",
+    "artist": "Extrabreit",
+    "album": "Flieger, grüß mir die Sonne",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36d2943ab3f75d4835cbd70a13b1f0e5/500x500-000000-80-0-0.jpg",
+    "rank": 444575,
+    "year": 1980
+  },
+  {
     "id": 2154945547,
     "title": "Hymn",
     "artist": "Ultravox",
@@ -9545,6 +9590,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc40cd8326a46d0925320e7df17486f3/500x500-000000-80-0-0.jpg",
     "rank": 308594,
     "year": 1987
+  },
+  {
+    "id": 1563701962,
+    "title": "Ich liebe dich",
+    "artist": "Clowns & Helden",
+    "album": "Ich liebe dich",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b9cefbaada767af52270441a86f8867/500x500-000000-80-0-0.jpg",
+    "rank": 505743,
+    "year": 1986
   },
   {
     "id": 602261,
@@ -11789,6 +11843,15 @@
     "year": 1982
   },
   {
+    "id": 869747,
+    "title": "König von Deutschland",
+    "artist": "Rio Reiser",
+    "album": "König von Deutschland - Das Beste von Rio Reiser",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/648154b9cadca374ab9f74d488a1dba6/500x500-000000-80-0-0.jpg",
+    "rank": 505243,
+    "year": 1986
+  },
+  {
     "id": 3098923,
     "title": "Knock Me Down",
     "artist": "Red Hot Chili Peppers",
@@ -13692,6 +13755,15 @@
     "year": 1985
   },
   {
+    "id": 3159928,
+    "title": "Mambo",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 498157,
+    "year": 1984
+  },
+  {
     "id": 1131784,
     "title": "Manchmal möchte ich schon mit dir",
     "artist": "Roland Kaiser",
@@ -15041,6 +15113,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b71d90ac105a9f12c5c59324fd16ea96/500x500-000000-80-0-0.jpg",
     "rank": 467278,
     "year": 1983
+  },
+  {
+    "id": 1156605,
+    "title": "Neue Männer braucht das Land",
+    "artist": "Ina Deter",
+    "album": "Neue Männer braucht das Land",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fbb782c1e76bf2d89fc91c7afb78006/500x500-000000-80-0-0.jpg",
+    "rank": 417476,
+    "year": 1982
   },
   {
     "id": 691922092,
@@ -20743,6 +20824,15 @@
     "year": 1982
   },
   {
+    "id": 65461711,
+    "title": "Sternenhimmel",
+    "artist": "Hubert Kah",
+    "album": "Ich komme (Digitally Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b87b6302f63b36a8c03ce26e55f373a3/500x500-000000-80-0-0.jpg",
+    "rank": 489881,
+    "year": 1982
+  },
+  {
     "id": 79595678,
     "title": "Stick To Your Guns",
     "artist": "Bon Jovi",
@@ -24950,6 +25040,15 @@
     "year": 1981
   },
   {
+    "id": 4293647842,
+    "title": "Verliebte Jungs",
+    "artist": "Purple Schulz",
+    "album": "Ich hab nicht ewig Zeit! Fünf Jahrzehnte in Liedern & Raritäten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/22fa3f7811a6572035343d37d8e35167/500x500-000000-80-0-0.jpg",
+    "rank": 424213,
+    "year": 1985
+  },
+  {
     "id": 68908942,
     "title": "Veteran of the Psychic Wars",
     "artist": "Blue Öyster Cult",
@@ -25731,7 +25830,7 @@
     "artist": "Cause & Effect",
     "album": "What Do You See (Extended Version)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/037fd47d381f9e83b5a4bca8c303ed82/500x500-000000-80-0-0.jpg",
-    "rank": 48422,
+    "rank": 17985,
     "year": 1988
   },
   {

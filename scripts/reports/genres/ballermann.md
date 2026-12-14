@@ -1,6 +1,6 @@
 # ballermann — 432 songs
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -70,7 +70,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 60 | Mickie Krause | Handwerker | 2024 | 518k | musicbrainz |  |
 | 61 | Mountain Crew | Octopus | 2020 | 514k | musicbrainz |  |
 | 62 | Rumbombe | HURENSOHN | 2025 | 511k | musicbrainz |  |
-| 63 | Deichkind | Leider geil (Leider geil) | 2012 | 507k | musicbrainz |  |
+| 63 | Deichkind | Leider geil (Leider geil) | 2012 | 507k | override | ✏️ |
 | 64 | Wolfgang Petry | Verlieben, verloren, vergessen, verzeih'n | 1992 | 507k | musicbrainz |  |
 | 65 | Ski Aggu | Party Sahne | 2022 | 507k | musicbrainz |  |
 | 66 | Special D. | Come With Me : Come With Me | 2004 | 500k | deezer | ⚠️ |
@@ -365,7 +365,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 355 | Rumbombe | Sauf die Insel leer | 2023 | 146k | musicbrainz |  |
 | 356 | Stefan Stürmer | Paradies | 2015 | 145k | musicbrainz |  |
 | 357 | Tobee | Holz vor der Tür | 2020 | 145k | musicbrainz |  |
-| 358 | Klaus Lage | 1000 und 1 Nacht | 1984 | 141k | musicbrainz |  |
+| 358 | Klaus Lage | 1000 und 1 Nacht | 1984 | 141k | override | ✏️ |
 | 359 | Black & White Brothers | Put Your Hands Up | 1998 | 139k | itunes |  |
 | 360 | Ina Colada | Bambusmann | 2023 | 138k | deezer | ⚠️ |
 | 361 | Mickie Krause | Einhorn | 2017 | 137k | musicbrainz |  |

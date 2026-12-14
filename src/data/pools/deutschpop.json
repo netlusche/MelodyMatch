@@ -1,5 +1,14 @@
 [
   {
+    "id": 3786203192,
+    "title": "? (Fragezeichen)",
+    "artist": "Nena",
+    "album": "? (Fragezeichen)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5f6a2939f02ed462786c77621c91d4d2/500x500-000000-80-0-0.jpg",
+    "rank": 339487,
+    "year": 1983
+  },
+  {
     "id": 2617665602,
     "title": "1000 und 1 Nacht",
     "artist": "Mike Singer",
@@ -18,6 +27,24 @@
     "year": 2018
   },
   {
+    "id": 756890392,
+    "title": "200 km/h",
+    "artist": "Apache 207",
+    "album": "200 km/h",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86e3748c3057ec454fffbc2190a2bffc/500x500-000000-80-0-0.jpg",
+    "rank": 541612,
+    "year": 2019
+  },
+  {
+    "id": 1718138477,
+    "title": "369",
+    "artist": "Deine Cousine",
+    "album": "Ich bleib nicht hier",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1c09202877d2f9e15ffdce6792c06409/500x500-000000-80-0-0.jpg",
+    "rank": 229643,
+    "year": 2022
+  },
+  {
     "id": 1754121937,
     "title": "36Grad",
     "artist": "2raumwohnung",
@@ -25,6 +52,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/960e54d347267b9bd298581e6ba3e2fe/500x500-000000-80-0-0.jpg",
     "rank": 493740,
     "year": 2007
+  },
+  {
+    "id": 15886306,
+    "title": "3 Millionen",
+    "artist": "Bosse",
+    "album": "Taxi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43f2e009249ff05365b77ba14430afeb/500x500-000000-80-0-0.jpg",
+    "rank": 317662,
+    "year": 2009
+  },
+  {
+    "id": 121123260,
+    "title": "3. Stock",
+    "artist": "AnnenMayKantereit",
+    "album": "Alles nix konkretes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/49819ebb3e68452f13bf6c818cec8421/500x500-000000-80-0-0.jpg",
+    "rank": 343202,
+    "year": 2015
+  },
+  {
+    "id": 1791079027,
+    "title": "'54, '74, '90, 2006",
+    "artist": "Sportfreunde Stiller",
+    "album": "You Have To Win Zweikampf (mit Verlängerung)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ba3d13cd428466ef226879f2b72bf35/500x500-000000-80-0-0.jpg",
+    "rank": 313251,
+    "year": 2006
   },
   {
     "id": 3786206112,
@@ -91,6 +145,15 @@
     "year": 2026
   },
   {
+    "id": 1365730032,
+    "title": "Alles klar auf der Andrea Doria",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 212184,
+    "year": 1973
+  },
+  {
     "id": 2200204,
     "title": "Alles neu",
     "artist": "Peter Fox",
@@ -109,6 +172,15 @@
     "year": 2025
   },
   {
+    "id": 1775894367,
+    "title": "Als gäb's kein Morgen mehr",
+    "artist": "Philipp Poisel",
+    "album": "Wo fängt dein Himmel an?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8377bf59269179402f9abcea0e01766/500x500-000000-80-0-0.jpg",
+    "rank": 316519,
+    "year": 2008
+  },
+  {
     "id": 2565730862,
     "title": "Angstfrei",
     "artist": "Herbert Grönemeyer",
@@ -125,6 +197,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0ff19db554c3e768ec4322005b9a661e/500x500-000000-80-0-0.jpg",
     "rank": 497754,
     "year": 2019
+  },
+  {
+    "id": 3558285141,
+    "title": "An Tagen wie diesen",
+    "artist": "Fettes Brot",
+    "album": "Am Wasser gebaut (Trockendock Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/45f1d3089ae9e6fb955a1af419a009d7/500x500-000000-80-0-0.jpg",
+    "rank": 494090,
+    "year": 2005
   },
   {
     "id": 653755722,
@@ -190,6 +271,15 @@
     "year": 2018
   },
   {
+    "id": 3786242982,
+    "title": "Aufstehn!",
+    "artist": "Seeed",
+    "album": "Next!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47ec9e26c32ed0351befb23ea682911e/500x500-000000-80-0-0.jpg",
+    "rank": 432243,
+    "year": 2005
+  },
+  {
     "id": 77045434,
     "title": "Auf uns",
     "artist": "Andreas Bourani",
@@ -197,6 +287,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d31be1f2910db72c6964c8c0921d81e7/500x500-000000-80-0-0.jpg",
     "rank": 563338,
     "year": 2014
+  },
+  {
+    "id": 3794342832,
+    "title": "Augenbling",
+    "artist": "Seeed",
+    "album": "SEEED",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/57f1f0e5da8ea5ecefc738412138ef8f/500x500-000000-80-0-0.jpg",
+    "rank": 489815,
+    "year": 2012
+  },
+  {
+    "id": 1797046157,
+    "title": "Augen I",
+    "artist": "Von Wegen Lisbeth",
+    "album": "EZ Aquarii",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bbfc427ed748e7ee904f505bbb20f244/500x500-000000-80-0-0.jpg",
+    "rank": 208947,
+    "year": 2022
   },
   {
     "id": 77834654,
@@ -217,6 +325,15 @@
     "year": 2003
   },
   {
+    "id": 866219232,
+    "title": "Ausgehen",
+    "artist": "AnnenMayKantereit",
+    "album": "Ausgehen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ccfdb38f64fcfc29f43a68724b362c45/500x500-000000-80-0-0.jpg",
+    "rank": 572393,
+    "year": 2020
+  },
+  {
     "id": 502261312,
     "title": "Balu",
     "artist": "Kettcar",
@@ -226,6 +343,24 @@
     "year": 2005
   },
   {
+    "id": 121123270,
+    "title": "Barfuß am Klavier",
+    "artist": "AnnenMayKantereit",
+    "album": "Alles nix konkretes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/49819ebb3e68452f13bf6c818cec8421/500x500-000000-80-0-0.jpg",
+    "rank": 566850,
+    "year": 2013
+  },
+  {
+    "id": 660009702,
+    "title": "Bauchgefühl",
+    "artist": "Deine Cousine",
+    "album": "Attacke",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/33c6da59dc7ece11ce99d616c549df48/500x500-000000-80-0-0.jpg",
+    "rank": 249139,
+    "year": 2019
+  },
+  {
     "id": 77834661,
     "title": "Bauch und Kopf",
     "artist": "Mark Forster",
@@ -233,6 +368,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1ea5ac0d0d15a9f682717a52b2f78735/500x500-000000-80-0-0.jpg",
     "rank": 409160,
     "year": 2014
+  },
+  {
+    "id": 82120550,
+    "title": "Bück dich hoch",
+    "artist": "Deichkind",
+    "album": "Befehl von ganz unten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/306ed19a00714a3d43f29d12034c0358/500x500-000000-80-0-0.jpg",
+    "rank": 427715,
+    "year": 2012
+  },
+  {
+    "id": 3794342792,
+    "title": "Beautiful",
+    "artist": "Seeed",
+    "album": "SEEED",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/57f1f0e5da8ea5ecefc738412138ef8f/500x500-000000-80-0-0.jpg",
+    "rank": 232056,
+    "year": 2012
   },
   {
     "id": 934223302,
@@ -253,6 +406,24 @@
     "year": 2023
   },
   {
+    "id": 3558398861,
+    "title": "Bettina, zieh dir bitte etwas an",
+    "artist": "Fettes Brot",
+    "album": "Strom und Drang",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52a97dc5daffdb0c8ac678438d96b03b/500x500-000000-80-0-0.jpg",
+    "rank": 425119,
+    "year": 2008
+  },
+  {
+    "id": 1718138507,
+    "title": "Bielefeld, Paris oder Madrid",
+    "artist": "Deine Cousine",
+    "album": "Ich bleib nicht hier",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1c09202877d2f9e15ffdce6792c06409/500x500-000000-80-0-0.jpg",
+    "rank": 304782,
+    "year": 2022
+  },
+  {
     "id": 62418971,
     "title": "Bilder im Kopf",
     "artist": "Sido",
@@ -271,6 +442,42 @@
     "year": 2000
   },
   {
+    "id": 128548157,
+    "title": "Bitch",
+    "artist": "Von Wegen Lisbeth",
+    "album": "Grande",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/500x500-000000-80-0-0.jpg",
+    "rank": 394129,
+    "year": 2016
+  },
+  {
+    "id": 3159923,
+    "title": "Bochum",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 483580,
+    "year": 1984
+  },
+  {
+    "id": 2857435452,
+    "title": "Bologna",
+    "artist": "Wanda",
+    "album": "Amore",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f876544d638b9a79b683fe80d6e9ba9/500x500-000000-80-0-0.jpg",
+    "rank": 460789,
+    "year": 2014
+  },
+  {
+    "id": 2594940512,
+    "title": "Bring mich nach Hause",
+    "artist": "Wir sind Helden",
+    "album": "Bring mich nach Hause",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7b36a4119226d49dc1b13954d09bb2f/500x500-000000-80-0-0.jpg",
+    "rank": 294741,
+    "year": 2010
+  },
+  {
     "id": 2693567642,
     "title": "Bucketlist",
     "artist": "Tom Twers",
@@ -280,6 +487,15 @@
     "year": 2024
   },
   {
+    "id": 142394147,
+    "title": "Bungalow",
+    "artist": "Bilderbuch",
+    "album": "Magic Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dce89dc2602c644ee288214a1c4e0e30/500x500-000000-80-0-0.jpg",
+    "rank": 421371,
+    "year": 2017
+  },
+  {
     "id": 13776721,
     "title": "Cello (feat. Clueso) (MTV Unplugged)",
     "artist": "Udo Lindenberg",
@@ -287,6 +503,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/36bd746afd130da83aead37dc17b6f41/500x500-000000-80-0-0.jpg",
     "rank": 318230,
     "year": 1973
+  },
+  {
+    "id": 543930852,
+    "title": "Champion Sound",
+    "artist": "Marteria",
+    "album": "1982",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f05d3d6f0608a6691a6d327f06dab613/500x500-000000-80-0-0.jpg",
+    "rank": 246336,
+    "year": 2018
   },
   {
     "id": 4233849572,
@@ -316,6 +541,24 @@
     "year": 2026
   },
   {
+    "id": 1467208672,
+    "title": "Chemie Chemie Ya",
+    "artist": "Kraftklub",
+    "album": "Keine Nacht für Niemand",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2fde15000ee9c3612946c837a7581263/500x500-000000-80-0-0.jpg",
+    "rank": 471347,
+    "year": 2017
+  },
+  {
+    "id": 937031012,
+    "title": "Chicago",
+    "artist": "Clueso",
+    "album": "Weit weg (Remastered 2014)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b3b5cd2ab774ed5b6470d2b9374017c6/500x500-000000-80-0-0.jpg",
+    "rank": 405702,
+    "year": 2006
+  },
+  {
     "id": 426347072,
     "title": "Chöre",
     "artist": "Mark Forster",
@@ -325,6 +568,24 @@
     "year": 2016
   },
   {
+    "id": 128548143,
+    "title": "Chérie",
+    "artist": "Von Wegen Lisbeth",
+    "album": "Grande",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/500x500-000000-80-0-0.jpg",
+    "rank": 347295,
+    "year": 2016
+  },
+  {
+    "id": 1330142262,
+    "title": "Cluburlaub",
+    "artist": "Schnipo Schranke",
+    "album": "Satt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ae6aaf655737293b6b8a4c4ae0d83ab/500x500-000000-80-0-0.jpg",
+    "rank": 314540,
+    "year": 2015
+  },
+  {
     "id": 6469180,
     "title": "Coming Home (Jeanny, Pt. 2, Ein Jahr danach)",
     "artist": "Falco",
@@ -332,6 +593,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/423cdfaf506ad5f660f3c3dcbecbb69b/500x500-000000-80-0-0.jpg",
     "rank": 365916,
     "year": 1986
+  },
+  {
+    "id": 533034012,
+    "title": "Cordula Grün",
+    "artist": "Josh.",
+    "album": "Cordula Grün",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/078a8d06af53e779525af1ebf9c0b1e6/500x500-000000-80-0-0.jpg",
+    "rank": 450863,
+    "year": 2018
+  },
+  {
+    "id": 6082097,
+    "title": "Danke",
+    "artist": "Die Fantastischen Vier",
+    "album": "Für Dich Immer Noch Fanta Sie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/669b26e705c1cd59392dad3cc3160048/500x500-000000-80-0-0.jpg",
+    "rank": 359701,
+    "year": 2010
   },
   {
     "id": 15478334,
@@ -361,6 +640,15 @@
     "year": 2009
   },
   {
+    "id": 133577374,
+    "title": "Das Geschenk",
+    "artist": "Sportfreunde Stiller",
+    "album": "Sturm & Stille",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb7d112dd14feb91e6d43a13e654deea/500x500-000000-80-0-0.jpg",
+    "rank": 363391,
+    "year": 2016
+  },
+  {
     "id": 2266412,
     "title": "Das große Erwachen (...und jetzt...)",
     "artist": "Annett Louisan",
@@ -368,6 +656,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d95637fc691f5deb6026176a70257a19/500x500-000000-80-0-0.jpg",
     "rank": 120443,
     "year": 2005
+  },
+  {
+    "id": 1270039832,
+    "title": "Das ist alles von der Kunstfreiheit gedeckt",
+    "artist": "Danger Dan",
+    "album": "Das ist alles von der Kunstfreiheit gedeckt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/228cf739b79a37a675eeef0e05ce2263/500x500-000000-80-0-0.jpg",
+    "rank": 590451,
+    "year": 2021
   },
   {
     "id": 70024823,
@@ -388,6 +685,24 @@
     "year": 2025
   },
   {
+    "id": 62394329,
+    "title": "Das Leichteste der Welt",
+    "artist": "Kid Kopphausen",
+    "album": "I",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d232fa9379c6282afdb330022bedbb8b/500x500-000000-80-0-0.jpg",
+    "rank": 298493,
+    "year": 2012
+  },
+  {
+    "id": 421043582,
+    "title": "Das Licht Dieser Welt",
+    "artist": "Gisbert Zu Knyphausen",
+    "album": "Das Licht Dieser Welt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f3172eec627be77197717d3207477d41/500x500-000000-80-0-0.jpg",
+    "rank": 315286,
+    "year": 2017
+  },
+  {
     "id": 3618299032,
     "title": "Das schönste Mädchen der Welt",
     "artist": "Sarah Connor",
@@ -395,6 +710,42 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/566e5ca96efe88cd1941fcfb7813b4ad/500x500-000000-80-0-0.jpg",
     "rank": 413746,
     "year": 2025
+  },
+  {
+    "id": 808010,
+    "title": "Daumen im Wind",
+    "artist": "Udo Lindenberg",
+    "album": "Daumen Im Wind (Remastered Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/656c969750d11dd257fba03a1981f522/500x500-000000-80-0-0.jpg",
+    "rank": 132417,
+    "year": 1972
+  },
+  {
+    "id": 70079186,
+    "title": "Deine Nähe tut mir weh",
+    "artist": "Revolverheld",
+    "album": "Immer in Bewegung",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e52405a6ec5999489540252212895a98/500x500-000000-80-0-0.jpg",
+    "rank": 304264,
+    "year": 2013
+  },
+  {
+    "id": 118992732,
+    "title": "Dein Hurra",
+    "artist": "Bosse",
+    "album": "Engtanz (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60c3e382c246090ddc10103a639abbc9/500x500-000000-80-0-0.jpg",
+    "rank": 363690,
+    "year": 2016
+  },
+  {
+    "id": 93218932,
+    "title": "Denken Sie groß",
+    "artist": "Deichkind",
+    "album": "Niveau Weshalb Warum",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6b5e1a85954a22d61308140c815605b4/500x500-000000-80-0-0.jpg",
+    "rank": 393358,
+    "year": 2015
   },
   {
     "id": 3090905,
@@ -415,6 +766,15 @@
     "year": 1982
   },
   {
+    "id": 1097293362,
+    "title": "Der letzte Tanz",
+    "artist": "Bosse",
+    "album": "Der letzte Tanz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/120c3ac269f86556daed7792bd5f5673/500x500-000000-80-0-0.jpg",
+    "rank": 514113,
+    "year": 2020
+  },
+  {
     "id": 3159902,
     "title": "Der Weg",
     "artist": "Herbert Grönemeyer",
@@ -422,6 +782,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
     "rank": 490048,
     "year": 2002
+  },
+  {
+    "id": 6470145,
+    "title": "Dickes B (feat. Black Kappa)",
+    "artist": "Seeed",
+    "album": "New Dubby Conquerors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e45c16a27fd9da67fe18dcbc3816921f/500x500-000000-80-0-0.jpg",
+    "rank": 498396,
+    "year": 2000
   },
   {
     "id": 4300806,
@@ -460,6 +829,24 @@
     "year": 2005
   },
   {
+    "id": 2269126,
+    "title": "Dieses Leben",
+    "artist": "Juli",
+    "album": "Ein neuer Tag",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03bce6cdcbd4359608095855bf9e19cc/500x500-000000-80-0-0.jpg",
+    "rank": 315690,
+    "year": 2006
+  },
+  {
+    "id": 3786243222,
+    "title": "Ding",
+    "artist": "Seeed",
+    "album": "Next!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47ec9e26c32ed0351befb23ea682911e/500x500-000000-80-0-0.jpg",
+    "rank": 611994,
+    "year": 2005
+  },
+  {
     "id": 717156672,
     "title": "Dior 2001",
     "artist": "RIN",
@@ -467,6 +854,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/38dd21b43277b975d84bfae6c6846ff7/500x500-000000-80-0-0.jpg",
     "rank": 508722,
     "year": 2018
+  },
+  {
+    "id": 4319004852,
+    "title": "Dreh dich nicht um",
+    "artist": "Gisbert Zu Knyphausen",
+    "album": "Hurra! Hurra! So nicht.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0cb97ea81c7d66dcb3bc4a68dd28da73/500x500-000000-80-0-0.jpg",
+    "rank": 218979,
+    "year": 2010
   },
   {
     "id": 1288053342,
@@ -478,6 +874,24 @@
     "year": 2021
   },
   {
+    "id": 3783071902,
+    "title": "Du",
+    "artist": "CRO",
+    "album": "Du",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da5e504190e9f97d6b3c43703dc8d105/500x500-000000-80-0-0.jpg",
+    "rank": 422241,
+    "year": 2012
+  },
+  {
+    "id": 3750646482,
+    "title": "Du kennst die Liebe nicht",
+    "artist": "Nena",
+    "album": "Feuer und Flamme",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68ffebff60e5ebaac8495055d967d295/500x500-000000-80-0-0.jpg",
+    "rank": 196540,
+    "year": 1985
+  },
+  {
     "id": 4711014,
     "title": "Durch den Monsun",
     "artist": "Tokio Hotel",
@@ -487,13 +901,31 @@
     "year": 2005
   },
   {
+    "id": 15539384,
+    "title": "Durch die Nacht",
+    "artist": "Silbermond",
+    "album": "Verschwende Deine Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ae19d0a59b5c05fcd0f7e052eec9fc1/500x500-000000-80-0-0.jpg",
+    "rank": 321855,
+    "year": 2004
+  },
+  {
     "id": 3172425921,
     "title": "Du rufst mich nur an",
     "artist": "Lena&Linus",
     "album": "Wir verglühen",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4f4349dd90a6cc8694e2b275da4792bb/500x500-000000-80-0-0.jpg",
-    "rank": 262287,
+    "rank": 263189,
     "year": 2025
+  },
+  {
+    "id": 2301016,
+    "title": "Du schreibst Geschichte",
+    "artist": "Madsen",
+    "album": "Goodbye Logik",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6cf4f6572ca462e5f0f16b3efcf0f777/500x500-000000-80-0-0.jpg",
+    "rank": 452558,
+    "year": 2006
   },
   {
     "id": 2305250,
@@ -532,6 +964,33 @@
     "year": 2024
   },
   {
+    "id": 3137296,
+    "title": "Ein Elefant für dich",
+    "artist": "Wir sind Helden",
+    "album": "Von hier an blind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
+    "rank": 311486,
+    "year": 2005
+  },
+  {
+    "id": 7905871,
+    "title": "Ein Herz kann man nicht reparieren",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 415603,
+    "year": 2004
+  },
+  {
+    "id": 1791078487,
+    "title": "Ein Kompliment",
+    "artist": "Sportfreunde Stiller",
+    "album": "Die gute Seite (Die lange Seite)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d4b8318ab2298010db03c5e47561b572/500x500-000000-80-0-0.jpg",
+    "rank": 567823,
+    "year": 2002
+  },
+  {
     "id": 557716602,
     "title": "Einmal",
     "artist": "Mark Forster",
@@ -539,6 +998,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/edb86e8b43e6555044b47013917c4c6a/500x500-000000-80-0-0.jpg",
     "rank": 407104,
     "year": 2018
+  },
+  {
+    "id": 3782843952,
+    "title": "Einmal um die Welt",
+    "artist": "CRO",
+    "album": "Einmal um die Welt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6e36e01f191049c3755cc7da8df93f0/500x500-000000-80-0-0.jpg",
+    "rank": 609697,
+    "year": 2011
   },
   {
     "id": 6904616,
@@ -550,6 +1018,24 @@
     "year": 2010
   },
   {
+    "id": 1797046227,
+    "title": "Elon",
+    "artist": "Von Wegen Lisbeth",
+    "album": "EZ Aquarii",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bbfc427ed748e7ee904f505bbb20f244/500x500-000000-80-0-0.jpg",
+    "rank": 327588,
+    "year": 2022
+  },
+  {
+    "id": 4013721711,
+    "title": "El Presidente",
+    "artist": "Marteria",
+    "album": "Roswell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/93cb8637f67126497074daba77e9f96f/500x500-000000-80-0-0.jpg",
+    "rank": 236412,
+    "year": 2017
+  },
+  {
     "id": 2512441221,
     "title": "Erinnerung",
     "artist": "Philipp Dittberner",
@@ -557,6 +1043,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/282ca2d4a1115acc804eedebfb3e5d00/500x500-000000-80-0-0.jpg",
     "rank": 206290,
     "year": 2023
+  },
+  {
+    "id": 134946152,
+    "title": "Es könnt' ein Anfang sein",
+    "artist": "Rosenstolz",
+    "album": "Das Beste",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/174ac0b0a03127ae357db642a8ff0fc6/500x500-000000-80-0-0.jpg",
+    "rank": 231803,
+    "year": 2001
+  },
+  {
+    "id": 1046321732,
+    "title": "Fall Auf",
+    "artist": "CRO",
+    "album": "Fall Auf",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab1c873cb154f3fce44d58d72461516e/500x500-000000-80-0-0.jpg",
+    "rank": 311991,
+    "year": 2020
   },
   {
     "id": 16556570,
@@ -575,6 +1079,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ac7934ef7fbcf61b45c8a21ce1971127/500x500-000000-80-0-0.jpg",
     "rank": 641057,
     "year": 2024
+  },
+  {
+    "id": 3750975922,
+    "title": "Feierabend",
+    "artist": "Grossstadtgeflüster",
+    "album": "Feierabend",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/29af347ee66f467803ba35efbffc937f/500x500-000000-80-0-0.jpg",
+    "rank": 465901,
+    "year": 2018
+  },
+  {
+    "id": 1758721247,
+    "title": "Festhalten",
+    "artist": "Alin Coen",
+    "album": "Wer bist du?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8e53020a8cd42eeb3fd900f5f1e71344/500x500-000000-80-0-0.jpg",
+    "rank": 208029,
+    "year": 2010
+  },
+  {
+    "id": 2443035,
+    "title": "Feuer",
+    "artist": "Jan Delay",
+    "album": "Mercedes Dance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b43ea3ba3a6f77f5a04d21695e65d450/500x500-000000-80-0-0.jpg",
+    "rank": 334120,
+    "year": 2006
   },
   {
     "id": 419884442,
@@ -602,6 +1133,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2faad86f0e1438407155c3a49246c34e/500x500-000000-80-0-0.jpg",
     "rank": 426029,
     "year": 2025
+  },
+  {
+    "id": 3782845982,
+    "title": "Fickt-Euch-Allee",
+    "artist": "Grossstadtgeflüster",
+    "album": "Fickt-Euch-Allee",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dcc684b966e34351cc9d6a6c6cb5b8ac/500x500-000000-80-0-0.jpg",
+    "rank": 468865,
+    "year": 2026
   },
   {
     "id": 77834658,
@@ -640,6 +1180,24 @@
     "year": 2016
   },
   {
+    "id": 13621268,
+    "title": "Frankfurt Oder",
+    "artist": "Bosse",
+    "album": "Frankfurt Oder",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/71853812afedc228920fd88d05fcab6a/500x500-000000-80-0-0.jpg",
+    "rank": 391033,
+    "year": 2006
+  },
+  {
+    "id": 144392382,
+    "title": "Frauen regier'n die Welt",
+    "artist": "Roger Cicero",
+    "album": "Glück ist leicht - Das Beste von 2006 - 2016",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a83a7b056320e56dd5dea9c0ceae8cb4/500x500-000000-80-0-0.jpg",
+    "rank": 290117,
+    "year": 2006
+  },
+  {
     "id": 3073801291,
     "title": "für dich kaputt",
     "artist": "BRUNKE",
@@ -667,6 +1225,24 @@
     "year": 2024
   },
   {
+    "id": 3558284941,
+    "title": "Für immer Immer",
+    "artist": "Fettes Brot",
+    "album": "3 is ne Party",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3683c6836d90a73a643394c11baab1af/500x500-000000-80-0-0.jpg",
+    "rank": 312835,
+    "year": 2013
+  },
+  {
+    "id": 2443034,
+    "title": "Für immer und dich",
+    "artist": "Jan Delay",
+    "album": "Mercedes Dance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b43ea3ba3a6f77f5a04d21695e65d450/500x500-000000-80-0-0.jpg",
+    "rank": 305231,
+    "year": 2006
+  },
+  {
     "id": 1590299362,
     "title": "From Sarah With Love",
     "artist": "Sarah Connor",
@@ -685,6 +1261,15 @@
     "year": 1993
   },
   {
+    "id": 801093,
+    "title": "Ganz anders (feat. Jan Delay)",
+    "artist": "Udo Lindenberg",
+    "album": "Stark wie Zwei",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a09dec44d076883e3608591a948fe/500x500-000000-80-0-0.jpg",
+    "rank": 245472,
+    "year": 2008
+  },
+  {
     "id": 75486189,
     "title": "Geboren um zu leben",
     "artist": "Unheilig",
@@ -692,6 +1277,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ad64e83714e7cb923a1a1ef95e1bdf53/500x500-000000-80-0-0.jpg",
     "rank": 547424,
     "year": 2010
+  },
+  {
+    "id": 1770935707,
+    "title": "Geboren weil du lebst",
+    "artist": "Casper",
+    "album": "Geboren weil du lebst",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/296a02f8f1664bce7b5d57189bf03d96/500x500-000000-80-0-0.jpg",
+    "rank": 343366,
+    "year": 2022
   },
   {
     "id": 2912683211,
@@ -728,6 +1322,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e80f91407105f164a6dca786c3b4709f/500x500-000000-80-0-0.jpg",
     "rank": 543753,
     "year": 2004
+  },
+  {
+    "id": 3137301,
+    "title": "Gekommen um zu bleiben",
+    "artist": "Wir sind Helden",
+    "album": "Von hier an blind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
+    "rank": 432846,
+    "year": 2005
   },
   {
     "id": 3036004261,
@@ -811,6 +1414,15 @@
     "year": 1988
   },
   {
+    "id": 1543796712,
+    "title": "Hamma! Single Edit",
+    "artist": "Culcha Candela",
+    "album": "Culcha Candela",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/38ed9600a5460bebd453c0731988b51c/500x500-000000-80-0-0.jpg",
+    "rank": 524376,
+    "year": 2007
+  },
+  {
     "id": 3639489442,
     "title": "Hast du kurz Zeit",
     "artist": "Wincent Weiss",
@@ -874,6 +1486,24 @@
     "year": 2012
   },
   {
+    "id": 598211862,
+    "title": "Hinter klugen Sätzen",
+    "artist": "AnnenMayKantereit",
+    "album": "Schlagschatten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2dc272da16fceb7e2260d98e08da79c/500x500-000000-80-0-0.jpg",
+    "rank": 410992,
+    "year": 2018
+  },
+  {
+    "id": 70267013,
+    "title": "Hinterland",
+    "artist": "Casper",
+    "album": "Hinterland",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff1dca7e97bb804a8a29652a72f299ef/500x500-000000-80-0-0.jpg",
+    "rank": 381486,
+    "year": 2013
+  },
+  {
     "id": 620272332,
     "title": "Hinterm Horizont geht's weiter",
     "artist": "Udo Lindenberg",
@@ -890,6 +1520,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/03faeebea4c69efc1044176fe366368c/500x500-000000-80-0-0.jpg",
     "rank": 501268,
     "year": 2019
+  },
+  {
+    "id": 1365730002,
+    "title": "Hoch im Norden",
+    "artist": "Udo Lindenberg",
+    "album": "UDOPIUM - Das Beste (Special Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5eaf33fd17630a6b0a90dc92dd02f0a/500x500-000000-80-0-0.jpg",
+    "rank": 199648,
+    "year": 1972
+  },
+  {
+    "id": 7905865,
+    "title": "Horizont",
+    "artist": "Udo Lindenberg",
+    "album": "Glanzlichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb51bb3337e368f057145ba5a6966137/500x500-000000-80-0-0.jpg",
+    "rank": 408835,
+    "year": 1987
   },
   {
     "id": 4251347081,
@@ -928,6 +1576,15 @@
     "year": 2026
   },
   {
+    "id": 1048482,
+    "title": "Hungriges Herz",
+    "artist": "MIA.",
+    "album": "Stille Post",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/09f72368bb4a05568327bc8b99239cff/500x500-000000-80-0-0.jpg",
+    "rank": 387317,
+    "year": 2004
+  },
+  {
     "id": 13693829,
     "title": "Ich bin ich",
     "artist": "Glasperlenspiel",
@@ -964,6 +1621,15 @@
     "year": 2026
   },
   {
+    "id": 2959570,
+    "title": "Ich geh in Flammen auf",
+    "artist": "Rosenstolz",
+    "album": "Das große Leben",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f5661a0f0acc49de62969e8dd74749d/500x500-000000-80-0-0.jpg",
+    "rank": 375550,
+    "year": 2006
+  },
+  {
     "id": 1924761697,
     "title": "Ich hass dich",
     "artist": "Nina Chuba",
@@ -971,6 +1637,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/faa0c07046d93842cebb518159a26d54/500x500-000000-80-0-0.jpg",
     "rank": 637973,
     "year": 2022
+  },
+  {
+    "id": 3764861542,
+    "title": "Ich kündige",
+    "artist": "Grossstadtgeflüster",
+    "album": "Ich kündige",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0b60feab9fa84bab2bcd32a990ded02/500x500-000000-80-0-0.jpg",
+    "rank": 475668,
+    "year": 2023
   },
   {
     "id": 70079181,
@@ -991,6 +1666,15 @@
     "year": 1995
   },
   {
+    "id": 620272412,
+    "title": "Ich lieb' dich überhaupt nicht mehr",
+    "artist": "Udo Lindenberg",
+    "album": "Belcanto (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79741d8f01d59f0b56852986fbafebfb/500x500-000000-80-0-0.jpg",
+    "rank": 139874,
+    "year": 1987
+  },
+  {
     "id": 2506691341,
     "title": "Ich liebe dich so",
     "artist": "Bosse",
@@ -1000,6 +1684,24 @@
     "year": 2023
   },
   {
+    "id": 1157682,
+    "title": "Ich muss gar nix",
+    "artist": "Grossstadtgeflüster",
+    "album": "Muss laut sein",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f24137ea6d4ca40c1bedd4670dba2cc/500x500-000000-80-0-0.jpg",
+    "rank": 397377,
+    "year": 2006
+  },
+  {
+    "id": 1791078887,
+    "title": "Ich, Roque",
+    "artist": "Sportfreunde Stiller",
+    "album": "Burli (Der große Burli)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f187e05530e3d38af5531353ec7bd6e5/500x500-000000-80-0-0.jpg",
+    "rank": 292220,
+    "year": 2004
+  },
+  {
     "id": 3636832422,
     "title": "ich vermisse dich.",
     "artist": "Lune",
@@ -1007,6 +1709,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/6b0fc298090decdce00961deefb756df/500x500-000000-80-0-0.jpg",
     "rank": 425176,
     "year": 2025
+  },
+  {
+    "id": 3079849871,
+    "title": "Ich warte auf dich",
+    "artist": "Bosse",
+    "album": "Alles ist jetzt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2eb43eba688ef94559490e30ccff798b/500x500-000000-80-0-0.jpg",
+    "rank": 297473,
+    "year": 2018
+  },
+  {
+    "id": 15914084,
+    "title": "Ich will nicht nach Berlin",
+    "artist": "Kraftklub",
+    "album": "Mit K",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aec1c4e63f3618841e8303967100f324/500x500-000000-80-0-0.jpg",
+    "rank": 503725,
+    "year": 2011
   },
   {
     "id": 103804276,
@@ -1034,6 +1754,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0c7108746251b35c55f55f1a03959dd0/500x500-000000-80-0-0.jpg",
     "rank": 459900,
     "year": 2024
+  },
+  {
+    "id": 70267012,
+    "title": "Im Ascheregen",
+    "artist": "Casper",
+    "album": "Hinterland",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff1dca7e97bb804a8a29652a72f299ef/500x500-000000-80-0-0.jpg",
+    "rank": 434975,
+    "year": 2013
   },
   {
     "id": 464879302,
@@ -1072,6 +1801,15 @@
     "year": 1984
   },
   {
+    "id": 134946138,
+    "title": "Irgendwo in Berlin",
+    "artist": "Rosenstolz",
+    "album": "Das Beste",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/174ac0b0a03127ae357db642a8ff0fc6/500x500-000000-80-0-0.jpg",
+    "rank": 214622,
+    "year": 2011
+  },
+  {
     "id": 1775793397,
     "title": "Ist da jemand",
     "artist": "Adel Tawil",
@@ -1090,6 +1828,15 @@
     "year": 1985
   },
   {
+    "id": 3558361541,
+    "title": "Jein",
+    "artist": "Fettes Brot",
+    "album": "Außen Top Hits, innen Geschmack (Gebäck in the Days 1992 - 2002)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/04ec597a56b302b187b416e25c8fa63b/500x500-000000-80-0-0.jpg",
+    "rank": 535679,
+    "year": 1996
+  },
+  {
     "id": 479680632,
     "title": "Je ne parle pas français",
     "artist": "Namika",
@@ -1097,6 +1844,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e08e3a9f1458faa0d79c535f14d529e9/500x500-000000-80-0-0.jpg",
     "rank": 485308,
     "year": 2018
+  },
+  {
+    "id": 3786035672,
+    "title": "Jetzt bist du weg",
+    "artist": "Nena",
+    "album": "Die Band",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff036f0b7dc96a0874ede617f726fed1/500x500-000000-80-0-0.jpg",
+    "rank": 291464,
+    "year": 1983
+  },
+  {
+    "id": 84159045,
+    "title": "Joan of Arc",
+    "artist": "Alin Coen",
+    "album": "Leonard Cohen in deutscher Sprache - Poem",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e4f2ad9b7f6c0557457422fc0db935f8/500x500-000000-80-0-0.jpg",
+    "rank": 39003,
+    "year": 2014
+  },
+  {
+    "id": 4007028651,
+    "title": "Jonny Controlletti",
+    "artist": "Udo Lindenberg",
+    "album": "No Panic On The Titanic",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7554f6cda7ef677cae8c57dd44b0527/500x500-000000-80-0-0.jpg",
+    "rank": 100000,
+    "year": 1974
   },
   {
     "id": 1006111382,
@@ -1108,6 +1882,24 @@
     "year": 2007
   },
   {
+    "id": 142334575,
+    "title": "Junge Roemer",
+    "artist": "Falco",
+    "album": "FALCO 60",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8bfb068c2769c3e87bb90c0fa5a37d1/500x500-000000-80-0-0.jpg",
+    "rank": 375451,
+    "year": 1984
+  },
+  {
+    "id": 382340961,
+    "title": "Keine Angst (feat. Drangsal)",
+    "artist": "Casper",
+    "album": "Keine Angst (feat. Drangsal)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2473713ea05d0f4b27c48f12c461545/500x500-000000-80-0-0.jpg",
+    "rank": 342794,
+    "year": 2017
+  },
+  {
     "id": 131389820,
     "title": "Keine Maschine",
     "artist": "Tim Bendzko",
@@ -1117,6 +1909,51 @@
     "year": 2016
   },
   {
+    "id": 937020502,
+    "title": "Keinen Zentimeter",
+    "artist": "Clueso",
+    "album": "So sehr dabei (Remastered 2014)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9496c229a5361835d73b8a259567bab/500x500-000000-80-0-0.jpg",
+    "rank": 364725,
+    "year": 2008
+  },
+  {
+    "id": 1700947277,
+    "title": "Kein Happy End",
+    "artist": "Paula Hartmann",
+    "album": "Kein Happy End",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ee907e5fa04fd89f34bf1d647b617bfb/500x500-000000-80-0-0.jpg",
+    "rank": 377128,
+    "year": 2022
+  },
+  {
+    "id": 15914089,
+    "title": "Kein Liebeslied",
+    "artist": "Kraftklub",
+    "album": "Mit K",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aec1c4e63f3618841e8303967100f324/500x500-000000-80-0-0.jpg",
+    "rank": 510748,
+    "year": 2012
+  },
+  {
+    "id": 62548806,
+    "title": "Kein Zurück",
+    "artist": "Wolfsheim",
+    "album": "Casting Shadows",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b160ba2cb2e8d4164da777ad2bdf2d6f/500x500-000000-80-0-0.jpg",
+    "rank": 473086,
+    "year": 2003
+  },
+  {
+    "id": 2344531095,
+    "title": "Kids (2 Finger an den Kopf)",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft II (Deluxe Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f3aa6965e290fe828e8d802f1cb5fbce/500x500-000000-80-0-0.jpg",
+    "rank": 492000,
+    "year": 2013
+  },
+  {
     "id": 4320448782,
     "title": "Kinder mit Kippen",
     "artist": "Paula Hartmann",
@@ -1124,6 +1961,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa72f7b5a352c50b125213051c4103be/500x500-000000-80-0-0.jpg",
     "rank": 439933,
     "year": 2026
+  },
+  {
+    "id": 2443031,
+    "title": "Klar",
+    "artist": "Jan Delay",
+    "album": "Mercedes Dance",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b43ea3ba3a6f77f5a04d21695e65d450/500x500-000000-80-0-0.jpg",
+    "rank": 396221,
+    "year": 2006
   },
   {
     "id": 2022023737,
@@ -1142,6 +1988,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5a7c0b7520db13996f64081ae77c1422/500x500-000000-80-0-0.jpg",
     "rank": 685413,
     "year": 2023
+  },
+  {
+    "id": 2896110551,
+    "title": "Kompass",
+    "artist": "Madsen",
+    "album": "Kompass",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/359282001c308539470279d87192ad2f/500x500-000000-80-0-0.jpg",
+    "rank": 306920,
+    "year": 2015
   },
   {
     "id": 352177941,
@@ -1171,6 +2026,15 @@
     "year": 2024
   },
   {
+    "id": 2885210762,
+    "title": "Lass die Musik an",
+    "artist": "Madsen",
+    "album": "Wo es beginnt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/57347c3976205623a43e877a62c08c9e/500x500-000000-80-0-0.jpg",
+    "rank": 478557,
+    "year": 2012
+  },
+  {
     "id": 1006111362,
     "title": "Lasse redn",
     "artist": "Die Ärzte",
@@ -1180,6 +2044,33 @@
     "year": 2007
   },
   {
+    "id": 399689522,
+    "title": "Lass sie gehen (feat. Ahzumjot & Portugal. The Man)",
+    "artist": "Casper",
+    "album": "Lang lebe der Tod",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2473713ea05d0f4b27c48f12c461545/500x500-000000-80-0-0.jpg",
+    "rank": 204031,
+    "year": 2017
+  },
+  {
+    "id": 80956796,
+    "title": "Lass uns gehen",
+    "artist": "Revolverheld",
+    "album": "Lass uns gehen (Single Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c4e05f9d0f8147443c51e95b4a4c8310/500x500-000000-80-0-0.jpg",
+    "rank": 468195,
+    "year": 2013
+  },
+  {
+    "id": 494674182,
+    "title": "Leb so, dass es alle wissen wollen",
+    "artist": "Keine Zähne Im Maul Aber La Paloma Pfeifen",
+    "album": "Postsexuell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da0d7330cf86cc988963b8060c033e3a/500x500-000000-80-0-0.jpg",
+    "rank": 291004,
+    "year": 2012
+  },
+  {
     "id": 109703918,
     "title": "Leichtes Gepäck",
     "artist": "Silbermond",
@@ -1187,6 +2078,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/27256d8ebe7c3901d190e226d9fe5ad7/500x500-000000-80-0-0.jpg",
     "rank": 483880,
     "year": 2015
+  },
+  {
+    "id": 82120542,
+    "title": "Leider geil (Leider geil)",
+    "artist": "Deichkind",
+    "album": "Befehl von ganz unten",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/306ed19a00714a3d43f29d12034c0358/500x500-000000-80-0-0.jpg",
+    "rank": 507414,
+    "year": 2012
   },
   {
     "id": 589119122,
@@ -1261,6 +2161,15 @@
     "year": 2013
   },
   {
+    "id": 93218934,
+    "title": "Like mich am Arsch",
+    "artist": "Deichkind",
+    "album": "Niveau Weshalb Warum",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6b5e1a85954a22d61308140c815605b4/500x500-000000-80-0-0.jpg",
+    "rank": 352348,
+    "year": 2015
+  },
+  {
     "id": 3782857202,
     "title": "Lila Wolken",
     "artist": "Marteria",
@@ -1268,6 +2177,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/82af39e13cc30e98546235d91d92f34e/500x500-000000-80-0-0.jpg",
     "rank": 614961,
     "year": 2012
+  },
+  {
+    "id": 493517742,
+    "title": "Lisbeth",
+    "artist": "Die höchste Eisenbahn",
+    "album": "Lisbeth",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/456758f401e5bb94f86eac3b27c22773/500x500-000000-80-0-0.jpg",
+    "rank": 215244,
+    "year": 2016
   },
   {
     "id": 2961036421,
@@ -1279,6 +2197,15 @@
     "year": 2024
   },
   {
+    "id": 2885168922,
+    "title": "Love Is a Killer (feat. Walter Schreifels)",
+    "artist": "Madsen",
+    "album": "Love Is a Killer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa65f0cbd9ccc6e10c6ce7614054e651/500x500-000000-80-0-0.jpg",
+    "rank": 307387,
+    "year": 2012
+  },
+  {
     "id": 80180630,
     "title": "Luftbahn",
     "artist": "Deichkind",
@@ -1286,6 +2213,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/702956bc83c48e71e2043977711fb547/500x500-000000-80-0-0.jpg",
     "rank": 469133,
     "year": 2008
+  },
+  {
+    "id": 1006204982,
+    "title": "Macht euch laut",
+    "artist": "Madsen",
+    "album": "Lichtjahre",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f9bed02c1d1b13654ee097b55db978f/500x500-000000-80-0-0.jpg",
+    "rank": 369021,
+    "year": 2018
   },
   {
     "id": 2766927051,
@@ -1297,6 +2233,15 @@
     "year": 2024
   },
   {
+    "id": 3159928,
+    "title": "Mambo",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 498157,
+    "year": 1984
+  },
+  {
     "id": 2077798437,
     "title": "Mangos mit Chili",
     "artist": "Nina Chuba",
@@ -1304,6 +2249,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/298dd6a92db050f19c7a80b89ebe6344/500x500-000000-80-0-0.jpg",
     "rank": 514787,
     "year": 2022
+  },
+  {
+    "id": 94360330,
+    "title": "Maschin",
+    "artist": "Bilderbuch",
+    "album": "SCHICK SCHOCK",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/232359d09c1e6dd9355dd34679ab5ca2/500x500-000000-80-0-0.jpg",
+    "rank": 413884,
+    "year": 2013
   },
   {
     "id": 3595399932,
@@ -1342,6 +2296,15 @@
     "year": 2023
   },
   {
+    "id": 128548139,
+    "title": "Meine Kneipe",
+    "artist": "Von Wegen Lisbeth",
+    "album": "Grande",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/500x500-000000-80-0-0.jpg",
+    "rank": 432864,
+    "year": 2016
+  },
+  {
     "id": 2947213991,
     "title": "Mein erstes Wort",
     "artist": "Adel Tawil",
@@ -1358,6 +2321,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7a16885c00902679a0a5052c0839c30b/500x500-000000-80-0-0.jpg",
     "rank": 407075,
     "year": 2013
+  },
+  {
+    "id": 3582283,
+    "title": "Meine Stadt",
+    "artist": "Auletta",
+    "album": "Pöbelei & Poesie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7e866f60fd1dd39990ac8a71e78b5dec/500x500-000000-80-0-0.jpg",
+    "rank": 194863,
+    "year": 2009
+  },
+  {
+    "id": 4319004832,
+    "title": "Melancholie",
+    "artist": "Gisbert Zu Knyphausen",
+    "album": "Hurra! Hurra! So nicht.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0cb97ea81c7d66dcb3bc4a68dd28da73/500x500-000000-80-0-0.jpg",
+    "rank": 248290,
+    "year": 2010
   },
   {
     "id": 2031788807,
@@ -1396,6 +2377,15 @@
     "year": 2013
   },
   {
+    "id": 691667,
+    "title": "Mit 18",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 341005,
+    "year": 1978
+  },
+  {
     "id": 4159455852,
     "title": "Mit dir alleine sein",
     "artist": "LEA",
@@ -1403,6 +2393,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/23481657e7156d237cb7a321f9dc52f1/500x500-000000-80-0-0.jpg",
     "rank": 441588,
     "year": 2026
+  },
+  {
+    "id": 4300871,
+    "title": "Mit freundlichen Grüßen",
+    "artist": "Die Fantastischen Vier",
+    "album": "4:99 - Jubiläums-Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c45ffe375ed26b0498a98e2dd74123e7/500x500-000000-80-0-0.jpg",
+    "rank": 403586,
+    "year": 1999
+  },
+  {
+    "id": 691702,
+    "title": "Mit Pfefferminz bin ich dein Prinz",
+    "artist": "Westernhagen",
+    "album": "So Weit - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e62367697ead86b9fea42f9e3adebe/500x500-000000-80-0-0.jpg",
+    "rank": 326472,
+    "year": 1978
   },
   {
     "id": 3159913,
@@ -1421,6 +2429,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/63d2e043f3a2b880f3de18074608e48d/500x500-000000-80-0-0.jpg",
     "rank": 589703,
     "year": 2009
+  },
+  {
+    "id": 3090911,
+    "title": "Müssen nur wollen",
+    "artist": "Wir sind Helden",
+    "album": "Die Reklamation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0adb53f66dbe665b58424fc84af2f5b9/500x500-000000-80-0-0.jpg",
+    "rank": 349087,
+    "year": 2002
+  },
+  {
+    "id": 1331587972,
+    "title": "Murmelbahn",
+    "artist": "Schnipo Schranke",
+    "album": "Rare",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f2b7584a5ef24dfc898f2e3e1837f2ed/500x500-000000-80-0-0.jpg",
+    "rank": 90007,
+    "year": 2016
   },
   {
     "id": 144392374,
@@ -1457,6 +2483,42 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d5d09b46fdc8a539a01b9ce3c16eeaec/500x500-000000-80-0-0.jpg",
     "rank": 274061,
     "year": 2024
+  },
+  {
+    "id": 2435664155,
+    "title": "Neuanfang",
+    "artist": "Clueso",
+    "album": "Neuanfang (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9726a2ea1ad3cff95b7ba66c8dff838e/500x500-000000-80-0-0.jpg",
+    "rank": 362268,
+    "year": 2016
+  },
+  {
+    "id": 1791088957,
+    "title": "New York, Rio, Rosenheim",
+    "artist": "Sportfreunde Stiller",
+    "album": "New York, Rio, Rosenheim (Germering de luxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f332a5459038d7ea02eab43bfc59f7a1/500x500-000000-80-0-0.jpg",
+    "rank": 513832,
+    "year": 2013
+  },
+  {
+    "id": 109701652,
+    "title": "Nicht nichts",
+    "artist": "AnnenMayKantereit",
+    "album": "Wird schon irgendwie gehen (EP)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/51588251b3da92ae870283c8b29cb819/500x500-000000-80-0-0.jpg",
+    "rank": 314595,
+    "year": 2015
+  },
+  {
+    "id": 2959567,
+    "title": "Nichts von alledem (tut mir leid)",
+    "artist": "Rosenstolz",
+    "album": "Das große Leben",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f5661a0f0acc49de62969e8dd74749d/500x500-000000-80-0-0.jpg",
+    "rank": 227015,
+    "year": 2006
   },
   {
     "id": 66687824,
@@ -1540,6 +2602,24 @@
     "year": 2009
   },
   {
+    "id": 94360322,
+    "title": "OM",
+    "artist": "Bilderbuch",
+    "album": "SCHICK SCHOCK",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/232359d09c1e6dd9355dd34679ab5ca2/500x500-000000-80-0-0.jpg",
+    "rank": 285031,
+    "year": 2015
+  },
+  {
+    "id": 2344531435,
+    "title": "OMG!",
+    "artist": "Marteria",
+    "album": "Zum Glück in die Zukunft II",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/760953802d73571d1233c3612e9ed90b/500x500-000000-80-0-0.jpg",
+    "rank": 431918,
+    "year": 2014
+  },
+  {
     "id": 13569299,
     "title": "Out Of The Dark",
     "artist": "Falco",
@@ -1583,6 +2663,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c10246411325a9b170d2ab80a964445/500x500-000000-80-0-0.jpg",
     "rank": 465450,
     "year": 2009
+  },
+  {
+    "id": 1331587912,
+    "title": "Pimmelreiter",
+    "artist": "Schnipo Schranke",
+    "album": "Rare",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f2b7584a5ef24dfc898f2e3e1837f2ed/500x500-000000-80-0-0.jpg",
+    "rank": 102733,
+    "year": 2016
+  },
+  {
+    "id": 1330114002,
+    "title": "Pisse",
+    "artist": "Schnipo Schranke",
+    "album": "Pisse",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c439c4c1b746098100b6d26b39d5b94c/500x500-000000-80-0-0.jpg",
+    "rank": 336338,
+    "year": 2014
   },
   {
     "id": 121123256,
@@ -1630,6 +2728,15 @@
     "year": 2026
   },
   {
+    "id": 493685502,
+    "title": "Raus aufs Land",
+    "artist": "Die höchste Eisenbahn",
+    "album": "Schau in den Lauf Hase",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/04f492f975ea2fcd7f7ddffd5b7de90f/500x500-000000-80-0-0.jpg",
+    "rank": 233442,
+    "year": 2011
+  },
+  {
     "id": 1488097032,
     "title": "Red Flags",
     "artist": "Esther Graf",
@@ -1637,6 +2744,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/cc2929faf131d75694592ff84495329f/500x500-000000-80-0-0.jpg",
     "rank": 258760,
     "year": 2021
+  },
+  {
+    "id": 620269832,
+    "title": "Reeperbahn",
+    "artist": "Udo Lindenberg",
+    "album": "Bunte Republik Deutschland (Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e90247bf3751e7fef53cef11c24883c/500x500-000000-80-0-0.jpg",
+    "rank": 266405,
+    "year": 1978
+  },
+  {
+    "id": 121926892,
+    "title": "Regen und Meer",
+    "artist": "Juli",
+    "album": "Es ist Juli",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e80f91407105f164a6dca786c3b4709f/500x500-000000-80-0-0.jpg",
+    "rank": 388309,
+    "year": 2004
   },
   {
     "id": 80098104,
@@ -1655,6 +2780,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b1134f7a95c031a45e5043b738f2f484/500x500-000000-80-0-0.jpg",
     "rank": 636245,
     "year": 2026
+  },
+  {
+    "id": 2956568961,
+    "title": "Rennen + Stolpern",
+    "artist": "Jupiter Jones",
+    "album": "Rennen + Stolpern",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ecb48b94f0b53a4ac4f19c140451fef5/500x500-000000-80-0-0.jpg",
+    "rank": 289535,
+    "year": 2013
   },
   {
     "id": 3174566131,
@@ -1680,7 +2814,7 @@
     "artist": "Jeanette Biedermann",
     "album": "2000er",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f63e27f242887255830e5829aad19179/500x500-000000-80-0-0.jpg",
-    "rank": 253742,
+    "rank": 293602,
     "year": 2019
   },
   {
@@ -1729,6 +2863,15 @@
     "year": 2010
   },
   {
+    "id": 660009672,
+    "title": "Scheiß auf Ironie",
+    "artist": "Deine Cousine",
+    "album": "Attacke",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/33c6da59dc7ece11ce99d616c549df48/500x500-000000-80-0-0.jpg",
+    "rank": 519374,
+    "year": 2019
+  },
+  {
     "id": 2626480042,
     "title": "Schloss aus Sand",
     "artist": "1986zig",
@@ -1738,6 +2881,15 @@
     "year": 2024
   },
   {
+    "id": 1330142172,
+    "title": "Schnipo - Song",
+    "artist": "Schnipo Schranke",
+    "album": "Satt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ae6aaf655737293b6b8a4c4ae0d83ab/500x500-000000-80-0-0.jpg",
+    "rank": 144160,
+    "year": 2015
+  },
+  {
     "id": 64758938,
     "title": "Schönste Zeit",
     "artist": "Bosse",
@@ -1745,6 +2897,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/84862b2dab730283e4560d02829621a0/500x500-000000-80-0-0.jpg",
     "rank": 491182,
     "year": 2013
+  },
+  {
+    "id": 705597762,
+    "title": "Schüsse in die Luft",
+    "artist": "Kraftklub",
+    "album": "In Schwarz (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b2e62e69d6e55618e7262a582c0fb0a/500x500-000000-80-0-0.jpg",
+    "rank": 605526,
+    "year": 2014
   },
   {
     "id": 2200214,
@@ -1765,6 +2926,15 @@
     "year": 2008
   },
   {
+    "id": 3559371391,
+    "title": "Schwule Mädchen",
+    "artist": "Fettes Brot",
+    "album": "Hitstory",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e466778e640413c4c454852a38f7c403/500x500-000000-80-0-0.jpg",
+    "rank": 475308,
+    "year": 2001
+  },
+  {
     "id": 95965268,
     "title": "Schwung in die Kiste",
     "artist": "Die Orsons",
@@ -1783,6 +2953,15 @@
     "year": 2023
   },
   {
+    "id": 1791078817,
+    "title": "Siehst du das genau so ?",
+    "artist": "Sportfreunde Stiller",
+    "album": "Burli (Der große Burli)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f187e05530e3d38af5531353ec7bd6e5/500x500-000000-80-0-0.jpg",
+    "rank": 291734,
+    "year": 2004
+  },
+  {
     "id": 4300847,
     "title": "Sie ist weg",
     "artist": "Die Fantastischen Vier",
@@ -1792,6 +2971,24 @@
     "year": 1995
   },
   {
+    "id": 76347111,
+    "title": "Sie kann nicht tanzen",
+    "artist": "Jan Delay",
+    "album": "Hammer & Michel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9996141b0f3882bb32187f41db2c2d7e/500x500-000000-80-0-0.jpg",
+    "rank": 323560,
+    "year": 2014
+  },
+  {
+    "id": 808583,
+    "title": "Sie liebten sich gigantisch",
+    "artist": "Udo Lindenberg",
+    "album": "Keule (Remastered Version)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/134e9a1b53135d2ce247e19d6f388528/500x500-000000-80-0-0.jpg",
+    "rank": 134679,
+    "year": 1982
+  },
+  {
     "id": 484945972,
     "title": "Signal",
     "artist": "Joris",
@@ -1799,6 +2996,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2b85036399862988bbdb6035d5c8118c/500x500-000000-80-0-0.jpg",
     "rank": 318110,
     "year": 2018
+  },
+  {
+    "id": 2896110521,
+    "title": "Sirenen",
+    "artist": "Madsen",
+    "album": "Kompass",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/359282001c308539470279d87192ad2f/500x500-000000-80-0-0.jpg",
+    "rank": 394050,
+    "year": 2015
   },
   {
     "id": 113414672,
@@ -1819,6 +3025,15 @@
     "year": 2015
   },
   {
+    "id": 15914088,
+    "title": "Songs für Liam",
+    "artist": "Kraftklub",
+    "album": "Mit K",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aec1c4e63f3618841e8303967100f324/500x500-000000-80-0-0.jpg",
+    "rank": 555645,
+    "year": 2012
+  },
+  {
     "id": 64758940,
     "title": "So oder so",
     "artist": "Bosse",
@@ -1826,6 +3041,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/84862b2dab730283e4560d02829621a0/500x500-000000-80-0-0.jpg",
     "rank": 378139,
     "year": 2013
+  },
+  {
+    "id": 12601520,
+    "title": "So perfekt",
+    "artist": "Casper",
+    "album": "XOXO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5e44f183695ce135f87ebcf8d8db0248/500x500-000000-80-0-0.jpg",
+    "rank": 434855,
+    "year": 2011
+  },
+  {
+    "id": 1278122642,
+    "title": "So soll es bleiben",
+    "artist": "Ich + Ich",
+    "album": "So soll es bleiben",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1d29d9043c5d6770c42bea7abc0bd8db/500x500-000000-80-0-0.jpg",
+    "rank": 452658,
+    "year": 2007
   },
   {
     "id": 101295588,
@@ -1864,6 +3097,15 @@
     "year": 2009
   },
   {
+    "id": 2200212,
+    "title": "Stadtaffe",
+    "artist": "Peter Fox",
+    "album": "Stadtaffe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6ace32e7503ad1dcf9177de09a248c11/500x500-000000-80-0-0.jpg",
+    "rank": 511375,
+    "year": 2008
+  },
+  {
     "id": 1278180162,
     "title": "Stark",
     "artist": "Ich + Ich",
@@ -1882,6 +3124,24 @@
     "year": 2008
   },
   {
+    "id": 118992734,
+    "title": "Steine",
+    "artist": "Bosse",
+    "album": "Engtanz (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60c3e382c246090ddc10103a639abbc9/500x500-000000-80-0-0.jpg",
+    "rank": 312066,
+    "year": 2016
+  },
+  {
+    "id": 2947210701,
+    "title": "Still",
+    "artist": "Jupiter Jones",
+    "album": "Jupiter Jones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d31a9eac9978b3cb4c751d3a28d7a44f/500x500-000000-80-0-0.jpg",
+    "rank": 557832,
+    "year": 2011
+  },
+  {
     "id": 113983416,
     "title": "Stimme",
     "artist": "EFF",
@@ -1889,6 +3149,42 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f708109e22d5bfb57694de9c52d45886/500x500-000000-80-0-0.jpg",
     "rank": 454877,
     "year": 2015
+  },
+  {
+    "id": 660009712,
+    "title": "St. Pauli",
+    "artist": "Deine Cousine",
+    "album": "Attacke",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/33c6da59dc7ece11ce99d616c549df48/500x500-000000-80-0-0.jpg",
+    "rank": 407023,
+    "year": 2019
+  },
+  {
+    "id": 75932084,
+    "title": "St. Pauli",
+    "artist": "Jan Delay",
+    "album": "St. Pauli",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c72fe94c182c24e8e9ab23849146da99/500x500-000000-80-0-0.jpg",
+    "rank": 399286,
+    "year": 2014
+  },
+  {
+    "id": 543930872,
+    "title": "Supernova",
+    "artist": "Marteria",
+    "album": "1982",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f05d3d6f0608a6691a6d327f06dab613/500x500-000000-80-0-0.jpg",
+    "rank": 265941,
+    "year": 2018
+  },
+  {
+    "id": 15539388,
+    "title": "Symphonie",
+    "artist": "Silbermond",
+    "album": "Verschwende Deine Zeit",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ae19d0a59b5c05fcd0f7e052eec9fc1/500x500-000000-80-0-0.jpg",
+    "rank": 409778,
+    "year": 2004
   },
   {
     "id": 4300827,
@@ -1945,6 +3241,24 @@
     "year": 2018
   },
   {
+    "id": 3788347722,
+    "title": "Ticket",
+    "artist": "Seeed",
+    "album": "BAM BAM",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1bed7c25f96a3349595a7a7fab0765b0/500x500-000000-80-0-0.jpg",
+    "rank": 447571,
+    "year": 2019
+  },
+  {
+    "id": 3782844882,
+    "title": "Traum",
+    "artist": "CRO",
+    "album": "Traum",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36f8cafab1ca496c0a39f35c5493ab91/500x500-000000-80-0-0.jpg",
+    "rank": 584881,
+    "year": 2014
+  },
+  {
     "id": 882567602,
     "title": "Treppenhaus",
     "artist": "LEA",
@@ -1961,6 +3275,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/be8d1669796b334823c632fa0d0cb7fd/500x500-000000-80-0-0.jpg",
     "rank": 467608,
     "year": 2000
+  },
+  {
+    "id": 1755834617,
+    "title": "Tränen aus Kajal",
+    "artist": "CÉLINE",
+    "album": "Tränen aus Kajal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a120067f31cd8fa8b1aa0e117e33ea45/500x500-000000-80-0-0.jpg",
+    "rank": 456610,
+    "year": 2020
+  },
+  {
+    "id": 2027348827,
+    "title": "Tränenmeer",
+    "artist": "LUNA",
+    "album": "Tränenmeer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec2a65f507c0534611913966cb08a488/500x500-000000-80-0-0.jpg",
+    "rank": 288807,
+    "year": 2019
   },
   {
     "id": 4300901,
@@ -1981,6 +3313,15 @@
     "year": 2024
   },
   {
+    "id": 3730833522,
+    "title": "Unterwasser Atmen",
+    "artist": "Pohlmann",
+    "album": "Falschgoldrichtig",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0c6bd5647cd4f3b61732a7cd8d6ea38d/500x500-000000-80-0-0.jpg",
+    "rank": 42153,
+    "year": 2020
+  },
+  {
     "id": 4144619112,
     "title": "Uuuhh",
     "artist": "Wincent Weiss",
@@ -1988,6 +3329,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1e9df0c4d0d0615451eb5bf490d10cbe/500x500-000000-80-0-0.jpg",
     "rank": 460526,
     "year": 2026
+  },
+  {
+    "id": 1143820532,
+    "title": "verlierer",
+    "artist": "LUNA",
+    "album": "verlierer",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/21ce27d65cf0880ca56836ba369dfd8a/500x500-000000-80-0-0.jpg",
+    "rank": 385197,
+    "year": 2020
   },
   {
     "id": 672193282,
@@ -2006,6 +3356,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a34bdc369b4cedef1c46dc00e0d9a890/500x500-000000-80-0-0.jpg",
     "rank": 529471,
     "year": 2024
+  },
+  {
+    "id": 2027328547,
+    "title": "Viel leichter",
+    "artist": "LUNA",
+    "album": "Viel leichter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1abbd40cb680eb602f082cf9cbf3c13a/500x500-000000-80-0-0.jpg",
+    "rank": 298042,
+    "year": 2019
   },
   {
     "id": 139898633,
@@ -2044,6 +3403,15 @@
     "year": 2007
   },
   {
+    "id": 3137294,
+    "title": "Von hier an blind",
+    "artist": "Wir sind Helden",
+    "album": "Von hier an blind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
+    "rank": 685241,
+    "year": 2005
+  },
+  {
     "id": 366441171,
     "title": "Von Party zu Party",
     "artist": "SXTN",
@@ -2062,6 +3430,15 @@
     "year": 2024
   },
   {
+    "id": 121926880,
+    "title": "Warum",
+    "artist": "Juli",
+    "album": "Es ist Juli",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e80f91407105f164a6dca786c3b4709f/500x500-000000-80-0-0.jpg",
+    "rank": 288563,
+    "year": 2004
+  },
+  {
     "id": 406824682,
     "title": "Was du Liebe nennst",
     "artist": "Bausa",
@@ -2069,6 +3446,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/babfc839406b0d10ca0feafb332f950d/500x500-000000-80-0-0.jpg",
     "rank": 566389,
     "year": 2017
+  },
+  {
+    "id": 3159912,
+    "title": "Was soll das",
+    "artist": "Herbert Grönemeyer",
+    "album": "Was Muss Muss - Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
+    "rank": 468419,
+    "year": 1988
+  },
+  {
+    "id": 764280,
+    "title": "Waterpumpee (feat. Anthony B.) (Waan Back 2002)",
+    "artist": "Seeed",
+    "album": "Music Monks (Limited Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/470485157c16b50c8aefbe116a21e2a8/500x500-000000-80-0-0.jpg",
+    "rank": 316524,
+    "year": 2003
   },
   {
     "id": 3040716601,
@@ -2087,6 +3482,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/86eb5c3e2693a544a2e3ccca0c4c364b/500x500-000000-80-0-0.jpg",
     "rank": 281171,
     "year": 2024
+  },
+  {
+    "id": 66368519,
+    "title": "Weil das morgen noch so ist",
+    "artist": "Grossstadtgeflüster",
+    "album": "Alles Muss Man Selber Machen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f4ea7924ee263b3e96510670542a9c4/500x500-000000-80-0-0.jpg",
+    "rank": 306510,
+    "year": 2010
+  },
+  {
+    "id": 378742231,
+    "title": "Wem du's heute kannst besorgen",
+    "artist": "Faber",
+    "album": "Sei ein Faber im Wind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/25aa9fee72bd639af3e135e92d356b87/500x500-000000-80-0-0.jpg",
+    "rank": 413812,
+    "year": 2017
   },
   {
     "id": 3557646571,
@@ -2116,6 +3529,15 @@
     "year": 2026
   },
   {
+    "id": 128548159,
+    "title": "Wenn du tanzt",
+    "artist": "Von Wegen Lisbeth",
+    "album": "Grande",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/500x500-000000-80-0-0.jpg",
+    "rank": 463178,
+    "year": 2016
+  },
+  {
     "id": 387666511,
     "title": "Wenn es gut ist",
     "artist": "Olli Schulz",
@@ -2123,6 +3545,33 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fd1f4cc99b32941c6e9fb11729e0d248/500x500-000000-80-0-0.jpg",
     "rank": 341516,
     "year": 2012
+  },
+  {
+    "id": 558517912,
+    "title": "Wenn es jetzt losgeht",
+    "artist": "Rosenstolz",
+    "album": "Lass es Liebe sein - Die schönsten Lieder (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27f0c407e38200461b12ab43536610d7/500x500-000000-80-0-0.jpg",
+    "rank": 183523,
+    "year": 2018
+  },
+  {
+    "id": 1700411607,
+    "title": "Wenn es morgen schon zu Ende wär'",
+    "artist": "Roger Cicero",
+    "album": "Was immer auch kommt",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2626fb327ec17d81455e6a49589d1232/500x500-000000-80-0-0.jpg",
+    "rank": 205380,
+    "year": 2014
+  },
+  {
+    "id": 10445377,
+    "title": "Wenn es passiert",
+    "artist": "Wir sind Helden",
+    "album": "Von hier an blind",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6898e3adfd87c6d4188772f63f57f5de/500x500-000000-80-0-0.jpg",
+    "rank": 380276,
+    "year": 2005
   },
   {
     "id": 3302499,
@@ -2152,6 +3601,15 @@
     "year": 2021
   },
   {
+    "id": 3782826122,
+    "title": "Whatever",
+    "artist": "CRO",
+    "album": "Whatever (Maxi Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43cff58b0597aa3872bd20060a7fc86a/500x500-000000-80-0-0.jpg",
+    "rank": 558429,
+    "year": 2013
+  },
+  {
     "id": 3226770901,
     "title": "Wie?",
     "artist": "AYLIVA",
@@ -2159,6 +3617,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2c9d43155d0df7b995e44eb30bbf1071/500x500-000000-80-0-0.jpg",
     "rank": 604399,
     "year": 2025
+  },
+  {
+    "id": 705597742,
+    "title": "Wie ich",
+    "artist": "Kraftklub",
+    "album": "In Schwarz (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b2e62e69d6e55618e7262a582c0fb0a/500x500-000000-80-0-0.jpg",
+    "rank": 434485,
+    "year": 2014
   },
   {
     "id": 98348314,
@@ -2188,6 +3655,15 @@
     "year": 2022
   },
   {
+    "id": 134946098,
+    "title": "Willkommen",
+    "artist": "Rosenstolz",
+    "album": "Das Beste",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/174ac0b0a03127ae357db642a8ff0fc6/500x500-000000-80-0-0.jpg",
+    "rank": 306140,
+    "year": 2004
+  },
+  {
     "id": 13787466,
     "title": "Wir sind am Leben",
     "artist": "Rosenstolz",
@@ -2204,6 +3680,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/aea7d405cf5b02cc68d8dd5672ed11c6/500x500-000000-80-0-0.jpg",
     "rank": 541446,
     "year": 2016
+  },
+  {
+    "id": 699028,
+    "title": "Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin)",
+    "artist": "Udo Lindenberg",
+    "album": "Das Beste...mit und ohne Hut...",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34e1f218ca7d6e9f7c882501a4a45d91/500x500-000000-80-0-0.jpg",
+    "rank": 62835,
+    "year": 1973
   },
   {
     "id": 4113896971,
@@ -2233,6 +3718,15 @@
     "year": 2012
   },
   {
+    "id": 4343556642,
+    "title": "Wovon sollen wir träumen",
+    "artist": "Frida Gold",
+    "album": "Juwel (Gold Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ebd57f100f147b5c5603e69162acddd/500x500-000000-80-0-0.jpg",
+    "rank": 462017,
+    "year": 2011
+  },
+  {
     "id": 2683700172,
     "title": "WOW",
     "artist": "Georg Stengel",
@@ -2240,6 +3734,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/98e0be47abc6185f00bfb43624d8b667/500x500-000000-80-0-0.jpg",
     "rank": 205119,
     "year": 2024
+  },
+  {
+    "id": 662088,
+    "title": "Wozu sind Kriege da?",
+    "artist": "Udo Lindenberg",
+    "album": "Alles Klar",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb890e303ddb7998749ff30157b86911/500x500-000000-80-0-0.jpg",
+    "rank": 333440,
+    "year": 1981
   },
   {
     "id": 2752094561,
@@ -2275,6 +3778,24 @@
     "album": "Was Muss Muss - Best Of",
     "cover": "https://cdn-images.dzcdn.net/images/cover/41c7d29ca817eb0457929b5aca80ed73/500x500-000000-80-0-0.jpg",
     "rank": 492862,
+    "year": 2006
+  },
+  {
+    "id": 2269129,
+    "title": "Zerrissen",
+    "artist": "Juli",
+    "album": "Ein neuer Tag",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03bce6cdcbd4359608095855bf9e19cc/500x500-000000-80-0-0.jpg",
+    "rank": 338011,
+    "year": 2006
+  },
+  {
+    "id": 144392364,
+    "title": "Zieh die Schuh aus",
+    "artist": "Roger Cicero",
+    "album": "Glück ist leicht - Das Beste von 2006 - 2016",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a83a7b056320e56dd5dea9c0ceae8cb4/500x500-000000-80-0-0.jpg",
+    "rank": 321412,
     "year": 2006
   },
   {

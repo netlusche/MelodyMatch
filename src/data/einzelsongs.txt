@@ -4386,3 +4386,794 @@ Nina Hagen – Wir leben immer ... noch (Lucky Number)
 Spliff – Radio
 Spliff – Duett komplett
 Spliff – Das Blech
+
+# Block 0.8.9 — from the user's Spotify playlists "Deutschkurs – Alternativ und modern" and "Mambo – 80er Deutschrock" (2026-12-14). Artist → German genre by hand; live/acoustic versions and non-German acts skipped; decades added later from verified years for well-known songs.
+
+[deutscher rap]
+Deichkind – Remmidemmi (Yippie Yippie Yeah)
+Casper – Im Ascheregen
+Casper – So perfekt
+Alligatoah – Fick ihn doch
+Deichkind – Leider geil (Leider geil)
+Alligatoah – Willst du
+Deichkind – So'ne Musik
+Marteria – Kids (2 Finger an den Kopf)
+Deichkind – Bück dich hoch
+Casper – Hinterland
+Marteria – Lila Wolken
+Sido – Bilder im Kopf
+Alligatoah – Rabenväter
+Deichkind – Like mich am Arsch
+257ers – Holland
+Deichkind – Denken Sie groß
+Trailerpark – Bleib in der Schule
+Trailerpark – Fledermausland
+257ers – Holz
+Marteria – OMG!
+Sido – Astronaut
+Weekend – Schatz, du Arschloch!
+CRO – Traum
+CRO – Easy
+Die Fantastischen Vier – Troy
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – Mit freundlichen Grüßen
+Die Fantastischen Vier – Die Da!?!
+Die Fantastischen Vier – Danke
+Thomas D – Rückenwind
+Thomas D – Liebesbrief
+Thomas D – Wish (Komm zu mir) (feat. Franka Potente)
+Thomas D – Uns trennt das Leben
+Fettes Brot – An Tagen wie diesen
+Fettes Brot – Jein
+Fettes Brot – Schwule Mädchen
+Jan Delay – Oh Jonny
+Jan Delay – St. Pauli
+Jan Delay – Klar
+Jan Delay – Sie kann nicht tanzen
+CRO – Bye Bye
+CRO – Einmal um die Welt
+Romano – Klaps auf den Po
+Irie Révoltés – Antifaschist
+Swiss & Die Andern – Schwarze Flagge
+Swiss & Die Andern – Grosse Freiheit
+Swiss & Die Andern – Vermisse Dich
+Alligatoah – Wo kann man das kaufen
+Alligatoah – Alli-Alligatoah
+Marteria – Supernova
+Marteria – Champion Sound
+Fischmob – Susanne Zur Freiheit
+Frittenbude – Mindestens in 1000 Jahren
+Marteria – El Presidente
+Juju – Vermissen (feat. Henning May)
+Thomas D – Solo (feat. Nina Hagen)
+Prinz Pi – 1,40m
+Prinz Pi – Willkommen zu Haus
+Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man)
+CRO – Fall Auf
+Apache 207 – Roller
+Apache 207 – 200 km/h
+Casper – Keine Angst (feat. Drangsal)
+Alligatoah – Mein Gott hat den Längsten
+Fettes Brot – Für immer immer
+Die Fantastischen Vier – Tag am Meer
+Bausa – 2012
+Juju – Kein Wort
+Bausa – Madonna
+KASIMIR1441 – Ohne Dich
+LUVRE47 – KEIN BOCK
+Casper – Geboren weil du lebst
+Alligatoah – Feinstaub
+YAENNIVER – Ich ficke jeden
+Kontra K – Erfolg ist kein Glück
+Danger Dan – Das ist alles von der Kunstfreiheit gedeckt
+Ikkimel – FUSSBALLMÄNNER
+
+[deutschpop]
+Deichkind – Remmidemmi (Yippie Yippie Yeah)
+Madsen – Du schreibst Geschichte
+Casper – Im Ascheregen
+Von Wegen Lisbeth – Bitch
+Wanda – Bologna
+Bilderbuch – Maschin
+Grossstadtgeflüster – Fickt-Euch-Allee
+Casper – So perfekt
+Kraftklub – Songs für Liam
+Deichkind – Leider geil (Leider geil)
+Schnipo Schranke – Pisse
+Von Wegen Lisbeth – Meine Kneipe
+Schnipo Schranke – Cluburlaub
+Schnipo Schranke – Schnipo - Song
+Bilderbuch – OM
+Deichkind – So'ne Musik
+Marteria – Kids (2 Finger an den Kopf)
+Kraftklub – Schüsse in die Luft
+Deichkind – Bück dich hoch
+Casper – Hinterland
+Marteria – Lila Wolken
+Mark Forster – Au Revoir (feat. Sido)
+Kraftklub – Kein Liebeslied
+Deichkind – Like mich am Arsch
+Deichkind – Denken Sie groß
+Marteria – OMG!
+Mark Forster – Flash Mich
+Peter Fox – Haus am See
+Peter Fox – Stadtaffe
+Madsen – Sirenen
+Jupiter Jones – Still
+Philipp Dittberner – Wolke 4
+Bosse – Schönste Zeit
+CRO – Traum
+Auletta – Meine Stadt
+Glasperlenspiel – Geiles Leben - Madizin Single Mix
+Mark Forster – Wir Sind Groß
+JORIS – Herz über Kopf
+CRO – Easy
+Mia. – Tanz der Moleküle
+Wir sind Helden – Nur ein Wort
+Juli – Geile Zeit
+Silbermond – Symphonie
+Wir sind Helden – Denkmal
+Juli – Perfekte Welle
+Silbermond – Das Beste
+Wir sind Helden – Aurélie
+Mia. – Hungriges Herz
+Philipp Poisel – Wie soll ein Mensch das ertragen
+Revolverheld – Ich lass für dich das Licht an
+Rosenstolz – Ich bin ich (Wir sind wir)
+Rosenstolz – Wir sind am Leben
+Rosenstolz – Liebe ist alles
+Rosenstolz – Gib mir Sonne
+Cassandra Steen – Stadt
+Echt – Du trägst keine Liebe in dir
+Sportfreunde Stiller – Ein Kompliment
+Sportfreunde Stiller – Applaus, Applaus
+Sportfreunde Stiller – Das Geschenk
+Sportfreunde Stiller – New York, Rio, Rosenheim
+Jupiter Jones – Rennen + Stolpern
+Bosse – Dein Hurra
+Bosse – Steine
+Culcha Candela – Hamma!
+Culcha Candela – Monsta
+Die Fantastischen Vier – Troy
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – Mit freundlichen Grüßen
+Die Fantastischen Vier – Die Da!?!
+Die Fantastischen Vier – Danke
+Fettes Brot – An Tagen wie diesen
+Fettes Brot – Jein
+Fettes Brot – Schwule Mädchen
+Seeed – Ding
+Seeed – Augenbling
+Adel Tawil – Lieder
+Frida Gold – Wovon sollen wir träumen
+Jan Delay – Oh Jonny
+Jan Delay – St. Pauli
+Jan Delay – Klar
+Jan Delay – Sie kann nicht tanzen
+CRO – Bye Bye
+CRO – Einmal um die Welt
+Clueso – Chicago
+Clueso – Gewinner
+Ich + Ich – So soll es bleiben
+Peter Fox – Alles neu
+Maxim – Meine Soldaten
+Grossstadtgeflüster – Ich muss gar nix
+Schnipo Schranke – Murmelbahn
+Schnipo Schranke – Pimmelreiter
+Alin Coen – Joan of Arc
+Alin Coen – Festhalten
+Kid Kopphausen – Das Leichteste der Welt
+Von Wegen Lisbeth – Wenn du tanzt
+Bilderbuch – Bungalow
+Faber – Wem du's heute kannst besorgen
+Madsen – Macht euch laut
+Madsen – Lass die Musik an
+Madsen – Kompass
+Josh. – Cordula Grün
+Kraftklub – Chemie Chemie Ya
+Kraftklub – Ich will nicht nach Berlin
+Marteria – Supernova
+Marteria – Champion Sound
+Silbermond – Krieger des Lichts
+Silbermond – Durch die Nacht
+Grossstadtgeflüster – Feierabend
+AnnenMayKantereit – Barfuß am Klavier
+AnnenMayKantereit – Pocahontas
+Marteria – El Presidente
+Rosenstolz – Wenn es jetzt losgeht
+Pohlmann. – Unterwasser Atmen
+Kraftklub – Wie ich
+Die Höchste Eisenbahn – Lisbeth
+Die Höchste Eisenbahn – Raus aufs Land
+AnnenMayKantereit – Oft gefragt
+Namika – Lieblingsmensch
+AnnenMayKantereit – Ausgehen
+CÉLINE – Tränen aus Kajal
+Gisbert Zu Knyphausen – Das Licht dieser Welt
+Gisbert Zu Knyphausen – Melancholie
+Gisbert Zu Knyphausen – Dreh dich nicht um
+Casper – Lass sie gehen (feat. Ahzumjot & Portugal. The Man)
+CRO – Fall Auf
+Keine Zähne Im Maul Aber La Paloma Pfeifen – Leb so, dass es alle wissen wollen
+Apache 207 – Roller
+Apache 207 – 200 km/h
+Casper – Keine Angst (feat. Drangsal)
+Falco – Jeanny
+Falco – Out Of The Dark
+Falco – Der Kommissar
+Falco – Rock Me Amadeus
+Falco – Vienna Calling
+Falco – Junge Roemer
+Madsen – Love Is a Killer (feat. Walter Schrefels)
+Bosse – Frankfurt Oder
+Roger Cicero – Wenn es morgen schon zu Ende wär'
+Rosenstolz – Irgendwo in Berlin
+Revolverheld – Das kann uns keiner nehmen
+Revolverheld – Halt dich an mir fest (feat. Marta Jandová)
+Revolverheld – Lass uns gehen
+Revolverheld – Deine Nähe tut mir weh
+Fettes Brot – Für immer immer
+Fettes Brot – Bettina, zieh dir bitte etwas an
+Udo Lindenberg – Hoch im Norden
+Udo Lindenberg – Daumen im Wind
+Udo Lindenberg – Alles klar auf der Andrea Doria
+Udo Lindenberg – Cello
+Udo Lindenberg – Jonny Controlletti
+Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin)
+Udo Lindenberg – Ganz anders (feat. Jan Delay)
+Udo Lindenberg – Horizont
+Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr
+Udo Lindenberg – Du knallst in mein Leben
+Udo Lindenberg – Wozu sind Kriege da?
+Nena – Leuchtturm
+Udo Lindenberg – Reeperbahn
+Die Fantastischen Vier – Tag am Meer
+Wolfsheim – Kein Zurück
+Wir sind Helden – Wenn es passiert
+Bosse – Der letzte Tanz
+LUNA – verlierer
+LUNA – Viel leichter
+LUNA – Tränenmeer
+Roger Cicero – Zieh die Schuh aus
+Roger Cicero – Frauen regier'n die Welt
+Philipp Poisel – Als gäb's kein Morgen mehr
+Bosse – 3 Millionen
+Deine Cousine – Scheiß auf Ironie
+Deine Cousine – 369
+Deine Cousine – Bielefeld, Paris oder Madrid
+Deine Cousine – Bauchgefühl
+Von Wegen Lisbeth – Augen I
+Nina Chuba – Wildberry Lillet
+Paula Hartmann – Kein Happy End
+Von Wegen Lisbeth – Elon
+Casper – Geboren weil du lebst
+Bosse – Ich warte auf dich
+Nina Chuba – Ich hass dich
+Danger Dan – Das ist alles von der Kunstfreiheit gedeckt
+Nina Chuba – Mangos mit Chili
+Grossstadtgeflüster – Ich kündige
+Deine Cousine – St. Pauli
+Provinz – Walzer
+RIAN – Verwandtschaftstreffen
+Herbert Grönemeyer – Mambo
+Westernhagen – Mit Pfefferminz bin ich dein Prinz
+Herbert Grönemeyer – Männer
+Herbert Grönemeyer – Was soll das
+Nena – Jetzt bist du weg
+Herbert Grönemeyer – Flugzeuge im Bauch
+Udo Lindenberg – Sie liebten sich gigantisch
+Westernhagen – Mit 18
+Nena – ? (Fragezeichen)
+Herbert Grönemeyer – Bochum
+Udo Lindenberg – Ein Herz kann man nicht reparieren
+Nena – Du kennst die Liebe nicht
+
+[deutschrock]
+Madsen – Du schreibst Geschichte
+Jennifer Rostock – Uns gehört die Nacht
+Broilers – Ist Da Jemand?
+Wanda – Bologna
+Feine Sahne Fischfilet – Komplett im Arsch
+Milliarden – Freiheit is ne Hure
+Kraftklub – Songs für Liam
+Milliarden – Im Bett verhungern
+Broilers – Tanzt du noch einmal mit mir?
+Kraftklub – Schüsse in die Luft
+Kraftklub – Kein Liebeslied
+Madsen – Sirenen
+Jupiter Jones – Still
+Bakkushan – Baby, du siehst gut aus!
+Revolverheld – Ich lass für dich das Licht an
+Sportfreunde Stiller – Ein Kompliment
+Sportfreunde Stiller – Applaus, Applaus
+Sportfreunde Stiller – Das Geschenk
+Sportfreunde Stiller – New York, Rio, Rosenheim
+Jupiter Jones – Rennen + Stolpern
+Tocotronic – Let There Be Rock
+Die Sterne – Was hat dich bloß so ruiniert
+Die Sterne – Nichts wie wir's kennen
+Die Sterne – Universal Tellerwäscher
+Tomte – Ich sang die ganze Zeit von dir
+Tomte – die schönheit der chance
+Ton Steine Scherben – Rauch-Haus-Song
+Ton Steine Scherben – Halt dich an deiner Liebe fest
+Ton Steine Scherben – Wir müssen hier raus!
+Ton Steine Scherben – Keine Macht für niemand
+Ton Steine Scherben – Der Traum ist aus
+Ton Steine Scherben – Die letzte Schlacht gewinnen wir
+Rio Reiser – König von Deutschland
+Rio Reiser – Junimond
+Rio Reiser – Für immer und dich
+kettcar – Landungsbrücken raus
+Feine Sahne Fischfilet – Alles auf Rausch
+Feine Sahne Fischfilet – Wut
+Blumfeld – Verstärker
+Fehlfarben – Ein Jahr (Es geht voran)
+Milliarden – Katy Perry
+Feine Sahne Fischfilet – Warten auf das Meer
+Isolation Berlin – Alles grau
+Adam Angst – Splitter von Granaten
+kettcar – Sommer '89 (Er schnitt Löcher in den Zaun)
+Die Kassierer – Blumenkohl am Pillemann
+Matula – Brachland Sonnenuntergang
+Hi! Spencer – Richtung Norden
+KAFVKA – Fick dein Volk
+Kind Kaputt – Wir Bleiben Hier Stehen
+Madsen – Macht euch laut
+Madsen – Lass die Musik an
+Madsen – Kompass
+Feine Sahne Fischfilet – Niemand wie ihr
+Feine Sahne Fischfilet – Geschichten aus Jarmen
+Feine Sahne Fischfilet – Zurück in unserer Stadt
+Feine Sahne Fischfilet – Zuhause
+Heisskalt – Alles gut
+Heisskalt – Hallo
+Rogers – Meine Soldaten
+Feine Sahne Fischfilet – Angst frisst Seele auf
+Kraftklub – Chemie Chemie Ya
+Donots – Dann ohne mich
+Die Kassierer – Das schlimmste ist, wenn das Bier alle ist
+Adam Angst – Professoren
+Kraftklub – Ich will nicht nach Berlin
+Sondaschule – Neue Welt
+Slime – Sie wollen wieder schießen (dürfen)
+Abstürzende Brieftauben – Nie wieder Pegida
+4 Promille – Ich werd mich ändern
+Feine Sahne Fischfilet – Lass uns gehen
+Broilers – Keine Hymnen heute
+Massendefekt – Der Hoffnung entgegen
+Massendefekt – Wellenreiter
+Turbostaat – Tut es doch weh
+Turbostaat – Die Tricks der Verlierer
+Tomte – Die Schönheit der Chance
+Schrottgrenze – Sterne
+Feine Sahne Fischfilet – Mit Dir
+Kraftklub – Wie ich
+Luxuslärm – Unsterblich
+Nina Hagen – African Reggae
+Nina Hagen – TV-GLOTZER (WHITE PUNKS ON DOPE)
+Spliff – Heut' Nacht
+Spliff – Deja Vu
+Broilers – Meine Sache
+Feine Sahne Fischfilet – Für diese eine Nacht
+Die Ärzte – Schrei nach Liebe
+Die Toten Hosen – Bonnie & Clyde
+Spliff – Das Blech
+Spliff – Carbonara
+Spliff – Computer Sind Doof
+Ideal – Blaue Augen
+Ideal – Eiszeit
+Ideal – Berlin
+Ideal – Monotonie
+Hans-A-Plast – Lederhosentyp
+Abwärts – Computerstaat
+Fehlfarben – Paul ist tot
+Extrabreit – Hurra, hurra, die Schule brennt
+Extrabreit – Flieger, grüß mir die Sonne
+Extrabreit – Polizisten
+Extrabreit – Hart wie Marmelade
+Extrabreit – Annemarie
+Extrabreit – Extrabreit
+Extrabreit – Alptraumstadt
+Extrabreit – 3-D
+Extrabreit – Der Präsident ist tot
+Extrabreit – Her mit den Abenteuern
+Extrabreit – Kleptomanie
+Extrabreit – Europe
+Extrabreit – Wollt ihr euren Sohn noch retten
+Extrabreit – Learning Deutsch
+Ina Deter – Neue Männer braucht das Land
+Ina Deter – Ob blond, ob braun, ob henna
+kettcar – Deiche
+Die Toten Hosen – Hier kommt Alex
+Die Toten Hosen – Sascha...ein aufrechter Deutscher
+Die Toten Hosen – Nur zu Besuch
+Die Toten Hosen – Zehn kleine Jägermeister
+Die Toten Hosen – Eisgekühlter Bommerlunder
+Jennifer Rostock – Hengstin
+Jennifer Rostock – K.B.A.G.
+Jennifer Rostock – Alles Cool
+Thees Uhlmann – Zum Laichen und Sterben ziehen die Lachse den Fluss hinauf
+Tomte – Wie siehts aus in Hamburg
+Thees Uhlmann – & Jay-Z singt uns ein Lied
+Drangsal – Will ich nur dich
+Jennifer Rostock – Insekten im Eis
+Jennifer Rostock – Du willst mir an die Wäsche
+Jennifer Rostock – Schlaflos
+Heinz Rudolf Kunze – Dein ist mein ganzes Herz
+Nina Hagen – Du hast den Farbfilm vergessen
+City – Am Fenster
+BAP – Verdamp lang her
+BAP – Waschsalon
+Madsen – Love Is a Killer (feat. Walter Schrefels)
+Revolverheld – Das kann uns keiner nehmen
+Revolverheld – Halt dich an mir fest (feat. Marta Jandová)
+Revolverheld – Lass uns gehen
+Revolverheld – Deine Nähe tut mir weh
+Udo Lindenberg – Hoch im Norden
+Udo Lindenberg – Daumen im Wind
+Udo Lindenberg – Alles klar auf der Andrea Doria
+Udo Lindenberg – Cello
+Udo Lindenberg – Jonny Controlletti
+Udo Lindenberg – Wir wollen doch einfach nur zusammen sein (Mädchen aus Ost-Berlin)
+Udo Lindenberg – Ganz anders (feat. Jan Delay)
+Udo Lindenberg – Horizont
+Udo Lindenberg – Ich lieb' dich überhaupt nicht mehr
+Udo Lindenberg – Du knallst in mein Leben
+Udo Lindenberg – Wozu sind Kriege da?
+BAP – Do Kanns Zaubere
+Jennifer Rostock – Tauben aus Porzellan
+Jennifer Rostock – Du nimmst mir die Angst
+Achim Reichel – Aloha Heja He
+Keimzeit – Kling Klang
+Zoff – Sauerland
+Udo Lindenberg – Reeperbahn
+Bots – Sieben Tage lang
+Extrabreit – Für mich soll's rote Rosen regnen (2012)
+Jennifer Rostock – Ich kann nicht mehr
+Schandmaul – Der Teufel...
+Schandmaul – Walpurgisnacht
+Schandmaul – Teufelsweib
+Schandmaul – Mittsommer
+Wolf Maahn – Rosen im Asphalt
+Wolf Maahn – Irgendwo in Deutschland
+BAP – Kristallnaach
+Deine Cousine – Scheiß auf Ironie
+Deine Cousine – 369
+Deine Cousine – Bielefeld, Paris oder Madrid
+Deine Cousine – Bauchgefühl
+ANTIHELD – Ficken für den Weltfrieden
+Die Ärzte – ICH, AM STRAND
+Rammstein – Stirb nicht vor mir (Don't Die Before I Do)
+Die Nerven – ICH STERBE JEDEN TAG IN DEUTSCHLAND
+Die Selektion – Gottes Wille
+Die Nerven – EUROPA
+Broilers – Die Beste aller Zeiten
+KAFVKA – Alle hassen Nazis
+Rogers – Arbeiten
+Eisbrecher – Kaltfront
+Deine Cousine – St. Pauli
+Broilers – Ist da jemand?
+Die Krupps – Nazis auf Speed
+Herbert Grönemeyer – Mambo
+Westernhagen – Mit Pfefferminz bin ich dein Prinz
+Herbert Grönemeyer – Männer
+Klaus Lage – 1000 und 1 Nacht
+Purple Schulz – Verliebte Jungs
+BAP – Alexandra, Nit Nur Do
+Herbert Grönemeyer – Was soll das
+Nena – Jetzt bist du weg
+Herbert Grönemeyer – Flugzeuge im Bauch
+BAP – Alles em Lot
+Udo Lindenberg – Sie liebten sich gigantisch
+Westernhagen – Mit 18
+Klaus Lage – Faust auf Faust
+Nena – ? (Fragezeichen)
+Herbert Grönemeyer – Bochum
+Udo Lindenberg – Ein Herz kann man nicht reparieren
+Heinz Rudolf Kunze – Finden Sie Mabel
+BAP – Bahnhofskino
+BAP – Wellenreiter
+Nena – Du kennst die Liebe nicht
+Purple Schulz – Kleine Seen
+Extrabreit – Für mich soll's rote Rosen regnen
+
+[ndw]
+Fehlfarben – Ein Jahr (Es geht voran)
+Nina Hagen – African Reggae
+Nina Hagen – TV-GLOTZER (WHITE PUNKS ON DOPE)
+Spliff – Heut' Nacht
+Spliff – Deja Vu
+Spliff – Das Blech
+Spliff – Carbonara
+Spliff – Computer Sind Doof
+Ideal – Blaue Augen
+Ideal – Eiszeit
+Ideal – Berlin
+Ideal – Monotonie
+Rheingold – Dreiklangsdimensionen
+Hans-A-Plast – Lederhosentyp
+Abwärts – Computerstaat
+Fehlfarben – Paul ist tot
+Foyer Des Arts – Wissenswertes über Erlangen
+Foyer Des Arts – Hubschraubereinsatz
+Grauzone – Eisbär
+Extrabreit – Hurra, hurra, die Schule brennt
+Extrabreit – Flieger, grüß mir die Sonne
+Extrabreit – Polizisten
+Extrabreit – Hart wie Marmelade
+Extrabreit – Annemarie
+Extrabreit – Extrabreit
+Extrabreit – Alptraumstadt
+Extrabreit – 3-D
+Extrabreit – Der Präsident ist tot
+Extrabreit – Her mit den Abenteuern
+Extrabreit – Kleptomanie
+Extrabreit – Europe
+Extrabreit – Wollt ihr euren Sohn noch retten
+Extrabreit – Learning Deutsch
+Ina Deter – Neue Männer braucht das Land
+Ina Deter – Ob blond, ob braun, ob henna
+Hubert Kah – Rosemarie
+Nina Hagen – Du hast den Farbfilm vergessen
+Falco – Jeanny
+Falco – Out Of The Dark
+Falco – Der Kommissar
+Falco – Rock Me Amadeus
+Falco – Vienna Calling
+Falco – Junge Roemer
+Kraftwerk – Das Model
+Nena – Leuchtturm
+Zoff – Sauerland
+Clowns & Helden – Ich liebe Dich
+Extrabreit – Für mich soll's rote Rosen regnen (2012)
+Hubert Kah – Sternenhimmel
+Edwin Rosen – Vertigo
+Nichts – Tango 2000
+Purple Schulz – Verliebte Jungs
+Nena – Jetzt bist du weg
+Nena – ? (Fragezeichen)
+Nena – Du kennst die Liebe nicht
+Purple Schulz – Kleine Seen
+Extrabreit – Für mich soll's rote Rosen regnen
+
+# Block 0.8.9 — follow-up for well-known artists: hits not in the user's playlist (by hand, 2026-12-14)
+[deutschpop]
+Seeed – Dickes B
+Seeed – Aufstehn!
+Seeed – Ticket
+Seeed – Beautiful
+Seeed – Waterpumpee
+Sportfreunde Stiller – Ich, Roque
+Sportfreunde Stiller – Siehst du das genauso?
+Sportfreunde Stiller – '54, '74, '90, 2006
+Juli – Dieses Leben
+Juli – Regen und Meer
+Juli – Warum
+Juli – Zerrissen
+Wir sind Helden – Gekommen um zu bleiben
+Wir sind Helden – Müssen nur wollen
+Wir sind Helden – Von hier an blind
+Wir sind Helden – Ein Elefant für dich
+Wir sind Helden – Bring mich nach Hause
+Grossstadtgeflüster – Weil das morgen noch so ist
+Von Wegen Lisbeth – Chérie
+Rosenstolz – Nichts von alledem (tut mir leid)
+Rosenstolz – Ich geh in Flammen auf
+Rosenstolz – Willkommen
+Rosenstolz – Es könnt' ein Anfang sein
+Jan Delay – Feuer
+Jan Delay – Für immer und dich
+Clueso – Keinen Zentimeter
+Clueso – Neuanfang
+AnnenMayKantereit – Nicht Nichts
+AnnenMayKantereit – Hinter klugen Sätzen
+AnnenMayKantereit – 3. Stock
+CRO – Whatever
+CRO – Du
+
+[deutschrock]
+Kraftklub – Randale
+Kraftklub – Fenster
+Kraftklub – Am Ende
+Kraftklub – Blaues Licht
+Kraftklub – Unsere Fans
+Kraftklub – Ein Song reicht
+Sportfreunde Stiller – Ich, Roque
+Sportfreunde Stiller – '54, '74, '90, 2006
+Wir sind Helden – Gekommen um zu bleiben
+Juli – Perfekte Welle
+
+[deutscher rap]
+Fettes Brot – Emanuela
+Fettes Brot – Nordisch by Nature
+CRO – Whatever
+CRO – Du
+Sido – Mein Block
+Sido – Einer dieser Steine
+Seeed – Dickes B
+
+# Block 0.8.9 pass 2 — decades for the well-known songs (Deezer rank >= 400k) of this block
+
+[2000+]
+Deichkind – Remmidemmi (Yippie Yippie Yeah)
+Casper – Im Ascheregen
+Casper – So perfekt
+Alligatoah – Fick ihn doch
+Deichkind – Leider geil (Leider geil)
+Alligatoah – Willst du
+Deichkind – So'ne Musik
+Marteria – Kids (2 Finger an den Kopf)
+Deichkind – Bück dich hoch
+Marteria – Lila Wolken
+Sido – Bilder im Kopf
+257ers – Holland
+Trailerpark – Bleib in der Schule
+Trailerpark – Fledermausland
+257ers – Holz
+Marteria – OMG!
+Sido – Astronaut
+CRO – Traum
+CRO – Easy
+Fettes Brot – An Tagen wie diesen
+Fettes Brot – Schwule Mädchen
+Jan Delay – Oh Jonny
+CRO – Einmal um die Welt
+Irie Révoltés – Antifaschist
+Alligatoah – Wo kann man das kaufen
+Alligatoah – Alli-Alligatoah
+Juju – Vermissen (feat. Henning May)
+Apache 207 – Roller
+Apache 207 – 200 km/h
+Juju – Kein Wort
+Bausa – Madonna
+KASIMIR1441 – Ohne Dich
+Kontra K – Erfolg ist kein Glück
+Danger Dan – Das ist alles von der Kunstfreiheit gedeckt
+Ikkimel – FUSSBALLMÄNNER
+Madsen – Du schreibst Geschichte
+Wanda – Bologna
+Bilderbuch – Maschin
+Grossstadtgeflüster – Fickt-Euch-Allee
+Kraftklub – Songs für Liam
+Von Wegen Lisbeth – Meine Kneipe
+Kraftklub – Schüsse in die Luft
+Mark Forster – Au Revoir (feat. Sido)
+Kraftklub – Kein Liebeslied
+Mark Forster – Flash Mich
+Peter Fox – Haus am See
+Peter Fox – Stadtaffe
+Jupiter Jones – Still
+Philipp Dittberner – Wolke 4
+Bosse – Schönste Zeit
+Glasperlenspiel – Geiles Leben - Madizin Single Mix
+Mark Forster – Wir Sind Groß
+JORIS – Herz über Kopf
+Mia. – Tanz der Moleküle
+Wir sind Helden – Nur ein Wort
+Juli – Geile Zeit
+Silbermond – Symphonie
+Wir sind Helden – Denkmal
+Juli – Perfekte Welle
+Silbermond – Das Beste
+Philipp Poisel – Wie soll ein Mensch das ertragen
+Revolverheld – Ich lass für dich das Licht an
+Rosenstolz – Ich bin ich (Wir sind wir)
+Rosenstolz – Liebe ist alles
+Rosenstolz – Gib mir Sonne
+Cassandra Steen – Stadt
+Sportfreunde Stiller – Ein Kompliment
+Sportfreunde Stiller – Applaus, Applaus
+Sportfreunde Stiller – New York, Rio, Rosenheim
+Culcha Candela – Hamma!
+Culcha Candela – Monsta
+Die Fantastischen Vier – Troy
+Seeed – Ding
+Seeed – Augenbling
+Adel Tawil – Lieder
+Frida Gold – Wovon sollen wir träumen
+Clueso – Chicago
+Clueso – Gewinner
+Ich + Ich – So soll es bleiben
+Peter Fox – Alles neu
+Maxim – Meine Soldaten
+Von Wegen Lisbeth – Wenn du tanzt
+Bilderbuch – Bungalow
+Faber – Wem du's heute kannst besorgen
+Madsen – Lass die Musik an
+Josh. – Cordula Grün
+Kraftklub – Chemie Chemie Ya
+Kraftklub – Ich will nicht nach Berlin
+Grossstadtgeflüster – Feierabend
+AnnenMayKantereit – Barfuß am Klavier
+AnnenMayKantereit – Pocahontas
+Kraftklub – Wie ich
+AnnenMayKantereit – Oft gefragt
+Namika – Lieblingsmensch
+AnnenMayKantereit – Ausgehen
+CÉLINE – Tränen aus Kajal
+Revolverheld – Das kann uns keiner nehmen
+Revolverheld – Lass uns gehen
+Fettes Brot – Bettina, zieh dir bitte etwas an
+Wolfsheim – Kein Zurück
+Bosse – Der letzte Tanz
+Deine Cousine – Scheiß auf Ironie
+Nina Chuba – Wildberry Lillet
+Nina Chuba – Ich hass dich
+Nina Chuba – Mangos mit Chili
+Grossstadtgeflüster – Ich kündige
+Deine Cousine – St. Pauli
+Provinz – Walzer
+RIAN – Verwandtschaftstreffen
+Udo Lindenberg – Ein Herz kann man nicht reparieren
+Broilers – Ist Da Jemand?
+Feine Sahne Fischfilet – Komplett im Arsch
+Broilers – Tanzt du noch einmal mit mir?
+Feine Sahne Fischfilet – Alles auf Rausch
+Broilers – Meine Sache
+Die Toten Hosen – Nur zu Besuch
+Jennifer Rostock – Hengstin
+Revolverheld – Halt dich an mir fest (feat. Marta Jandová)
+Die Ärzte – ICH, AM STRAND
+Rammstein – Stirb nicht vor mir (Don't Die Before I Do)
+KAFVKA – Alle hassen Nazis
+Edwin Rosen – Vertigo
+Seeed – Dickes B
+Seeed – Aufstehn!
+Seeed – Ticket
+Wir sind Helden – Gekommen um zu bleiben
+Wir sind Helden – Von hier an blind
+AnnenMayKantereit – Hinter klugen Sätzen
+CRO – Whatever
+CRO – Du
+Kraftklub – Blaues Licht
+Kraftklub – Ein Song reicht
+Fettes Brot – Emanuela
+Sido – Mein Block
+
+[90s]
+Die Fantastischen Vier – Sie ist weg
+Die Fantastischen Vier – Mit freundlichen Grüßen
+Die Fantastischen Vier – Die Da!?!
+Fettes Brot – Jein
+Die Fantastischen Vier – Tag am Meer
+Echt – Du trägst keine Liebe in dir
+Falco – Out Of The Dark
+Die Ärzte – Schrei nach Liebe
+Die Toten Hosen – Bonnie & Clyde
+Die Toten Hosen – Sascha...ein aufrechter Deutscher
+Die Toten Hosen – Zehn kleine Jägermeister
+Achim Reichel – Aloha Heja He
+Keimzeit – Kling Klang
+
+[80s]
+Falco – Jeanny
+Falco – Der Kommissar
+Falco – Rock Me Amadeus
+Falco – Vienna Calling
+Udo Lindenberg – Horizont
+Nena – Leuchtturm
+Herbert Grönemeyer – Mambo
+Herbert Grönemeyer – Männer
+Herbert Grönemeyer – Was soll das
+Herbert Grönemeyer – Flugzeuge im Bauch
+Herbert Grönemeyer – Bochum
+Rio Reiser – König von Deutschland
+Spliff – Carbonara
+Extrabreit – Hurra, hurra, die Schule brennt
+Ina Deter – Neue Männer braucht das Land
+Die Toten Hosen – Hier kommt Alex
+Heinz Rudolf Kunze – Dein ist mein ganzes Herz
+BAP – Verdamp lang her
+Klaus Lage – 1000 und 1 Nacht
+Purple Schulz – Verliebte Jungs
+Klaus Lage – Faust auf Faust
+Grauzone – Eisbär
+Clowns & Helden – Ich liebe Dich
+Hubert Kah – Sternenhimmel
+
+[70s]
+Nina Hagen – African Reggae
+Nina Hagen – Du hast den Farbfilm vergessen
+City – Am Fenster
+Kraftwerk – Das Model

@@ -1,6 +1,6 @@
 # Genre outliers
 
-Generated 2026-12-14 07:53 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 09:08 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs whose artist mostly appears in other genres — e.g. a Deutschrock band in Schlager. A playlist put them there; check whether they really belong. Most popular first.
 
@@ -8,7 +8,7 @@ Rule: artist has ≥ 3 songs across the style genres, at most 25 % of them in th
 
 Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where it is → nothing to do.
 
-**456** songs.
+**471** songs.
 
 | Genre | Artist | Title | Year | Rank | Artist here | Artist elsewhere |
 |---|---|---|---|---|---|---|
@@ -189,12 +189,13 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | pop | JENNIE | HEAVEN | 2026 | 698k | 1 of 6 | k-pop 5 |
 | alternative | Paramore | Ain't It Fun | 2013 | 696k | 1 of 6 | rock 5 |
 | rock | Depeche Mode | Never Let Me Down Again | 1987 | 693k | 3 of 22 | new wave 13, alternative 2, classic rock 2, electronic 1, goth 1 |
-| rock | Die Ärzte | Junge | 2007 | 693k | 3 of 15 | deutschrock 10, deutschpop 2 |
-| deutschpop | Die Ärzte | Junge | 2007 | 693k | 2 of 15 | deutschrock 10, rock 3 |
+| rock | Die Ärzte | Junge | 2007 | 693k | 3 of 16 | deutschrock 11, deutschpop 2 |
+| deutschpop | Die Ärzte | Junge | 2007 | 693k | 2 of 16 | deutschrock 11, rock 3 |
 | rock | Stone Temple Pilots | Interstate Love Song | 1994 | 691k | 1 of 5 | alternative 3, classic rock 1 |
 | pop | The Beatles | Yellow Submarine | 1966 | 687k | 6 of 93 | classic rock 79, rock 8 |
 | alternative | The Kills | Future Starts Slow | 2011 | 685k | 1 of 5 | rock 3, indie 1 |
 | indie | The Kills | Future Starts Slow | 2011 | 685k | 1 of 5 | rock 3, alternative 1 |
+| rock | Wir sind Helden | Nur ein Wort | 2005 | 684k | 2 of 15 | deutschpop 9, deutschrock 4 |
 | pop | Björk | It's Oh So Quiet | 1995 | 683k | 1 of 12 | alternative 6, electronic 3, indie 2 |
 | indie | Björk | It's Oh So Quiet | 1995 | 683k | 2 of 12 | alternative 6, electronic 3, pop 1 |
 | pop | Ne-Yo | Let Me Love You (Until You Learn To Love Yourself) | 2012 | 683k | 1 of 4 | r&b 3 |
@@ -246,36 +247,38 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | Stone Sour | Absolute Zero | 2012 | 631k | 1 of 4 | heavy metal 2, alternative 1 |
 | alternative | Stone Sour | Absolute Zero | 2012 | 631k | 1 of 4 | heavy metal 2, rock 1 |
 | alternative | Role Model | Sally, When The Wine Runs Out | 2024 | 630k | 1 of 4 | indie 2, rock 1 |
+| rock | Wir sind Helden | Denkmal | 2002 | 629k | 2 of 15 | deutschpop 9, deutschrock 4 |
 | rock | KoЯn | Reward the Scars | 2026 | 629k | 3 of 21 | heavy metal 12, alternative 6 |
 | rock | KoЯn | Make Me Bad | 1999 | 628k | 3 of 21 | heavy metal 12, alternative 6 |
 | rock | PJ Harvey | Down By The Water | 1995 | 628k | 2 of 12 | alternative 8, indie 2 |
 | indie | PJ Harvey | Down By The Water | 1995 | 628k | 2 of 12 | alternative 8, rock 2 |
 | indie | The Libertines | Can't Stand Me Now | 2004 | 627k | 1 of 6 | alternative 3, rock 2 |
 | indie | Björk | Army Of Me | 1995 | 627k | 2 of 12 | alternative 6, electronic 3, pop 1 |
-| deutschpop | Apache 207 | Roller | 2019 | 626k | 2 of 9 | deutscher rap 7 |
 | heavy metal | Faith No More | Midlife Crisis | 1992 | 626k | 1 of 4 | rock 3 |
 | rock | YUNGBLUD | Tissues | 2022 | 624k | 2 of 12 | alternative 10 |
+| deutscher rap | Peter Fox | Zukunft Pink (feat. Inéz) | 2022 | 621k | 2 of 10 | deutschpop 5, deutschrock 3 |
 | electronic | Kylie Minogue | Padam Padam | 2023 | 617k | 2 of 11 | pop 9 |
 | heavy metal | Volbeat | The Devil's Bleeding Crown | 2016 | 617k | 3 of 12 | alternative 7, rock 2 |
 | rock | Iron Maiden | The Trooper | 1983 | 616k | 5 of 27 | heavy metal 18, classic rock 4 |
 | alternative | The Rolling Stones | Where There's A Will | 2026 | 615k | 1 of 26 | classic rock 13, rock 12 |
 | rock | Warren Zevon | Werewolves of London | 1978 | 615k | 1 of 4 | classic rock 3 |
 | pop | BTS | Dynamite | 2020 | 615k | 1 of 10 | k-pop 9 |
-| deutschpop | Marteria | Lila Wolken | 2012 | 615k | 1 of 7 | deutscher rap 6 |
 | indie | Blood Orange | Vivid Light | 2025 | 613k | 1 of 4 | alternative 2, r&b 1 |
 | alternative | Deftones | Back to School (Mini Maggit) | 2000 | 612k | 2 of 14 | heavy metal 7, rock 5 |
 | rock | Beastie Boys | Fight For Your Right | 1986 | 610k | 3 of 15 | hip-hop 9, electronic 1, alternative 1, classic rock 1 |
 | r&b | Drake | Classic | 2023 | 610k | 2 of 19 | hip-hop 12, pop 5 |
 | pop | Snoop Dogg | Drop It Like It's Hot | 2004 | 607k | 1 of 10 | hip-hop 9 |
-| deutschpop | Die Ärzte | Lasse redn | 2007 | 607k | 2 of 15 | deutschrock 10, rock 3 |
+| deutschpop | Die Ärzte | Lasse redn | 2007 | 607k | 2 of 16 | deutschrock 11, rock 3 |
 | new wave | Siouxsie and The Banshees | Cities In Dust | 1985 | 607k | 4 of 16 | goth 11, alternative 1 |
+| rock | Kraftklub | Schüsse in die Luft | 2014 | 606k | 3 of 20 | deutschrock 11, deutschpop 6 |
 | rock | Pulp | Spike Island | 2025 | 605k | 1 of 4 | alternative 2, indie 1 |
 | classic rock | Weezer | Hash Pipe | 2001 | 603k | 1 of 16 | rock 8, alternative 5, indie 2 |
-| rock | Die Toten Hosen | Tage wie diese | 2012 | 603k | 3 of 18 | deutschrock 12, classic rock 2, deutschpop 1 |
-| classic rock | Die Toten Hosen | Tage wie diese | 2012 | 603k | 2 of 18 | deutschrock 12, rock 3, deutschpop 1 |
-| deutschpop | Die Toten Hosen | Tage wie diese | 2012 | 603k | 1 of 18 | deutschrock 12, rock 3, classic rock 2 |
+| rock | Die Toten Hosen | Tage wie diese | 2012 | 603k | 3 of 21 | deutschrock 15, classic rock 2, deutschpop 1 |
+| classic rock | Die Toten Hosen | Tage wie diese | 2012 | 603k | 2 of 21 | deutschrock 15, rock 3, deutschpop 1 |
+| deutschpop | Die Toten Hosen | Tage wie diese | 2012 | 603k | 1 of 21 | deutschrock 15, rock 3, classic rock 2 |
 | goth | New Order | Age of Consent | 1983 | 601k | 2 of 17 | new wave 12, electronic 1, alternative 1, indie 1 |
 | pop | TLC | No Scrubs | 1999 | 601k | 1 of 7 | r&b 5, hip-hop 1 |
+| deutschrock | AnnenMayKantereit | Pocahontas | 2016 | 599k | 1 of 8 | deutschpop 7 |
 | deutschpop | Juju | Vermissen | 2019 | 598k | 1 of 7 | deutscher rap 6 |
 | pop | Marvin Gaye | I Heard It Through The Grapevine | 1968 | 597k | 1 of 8 | r&b 7 |
 | rock | Fine Young Cannibals | She Drives Me Crazy | 1988 | 593k | 1 of 4 | new wave 3 |
@@ -284,20 +287,24 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | indie | Steve Lacy | the feeling | 2026 | 588k | 1 of 5 | alternative 3, r&b 1 |
 | alternative | Siouxsie and The Banshees | The Passenger | 1987 | 584k | 1 of 16 | goth 11, new wave 4 |
 | rock | Crosby, Stills & Nash | Helplessly Hoping | 1970 | 584k | 1 of 4 | classic rock 3 |
-| rock | Die Ärzte | M&F | 2012 | 583k | 3 of 15 | deutschrock 10, deutschpop 2 |
+| rock | Die Ärzte | M&F | 2012 | 583k | 3 of 16 | deutschrock 11, deutschpop 2 |
 | alternative | The Stranglers | Golden Brown | 1981 | 582k | 1 of 4 | new wave 2, rock 1 |
 | electronic | Kylie Minogue | Spinning Around | 2000 | 577k | 2 of 11 | pop 9 |
 | indie | girl in red | blue | 2026 | 577k | 1 of 6 | alternative 5 |
+| schlager | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | 1 of 4 | deutschrock 2, ndw 1 |
+| ndw | Heinz Rudolf Kunze | Dein ist mein ganzes Herz | 1985 | 575k | 1 of 4 | deutschrock 2, schlager 1 |
 | rock | The J. Geils Band | Centerfold | 1981 | 572k | 1 of 5 | classic rock 4 |
-| rock | Juli | Perfekte Welle | 2004 | 569k | 1 of 6 | deutschpop 3, deutschrock 2 |
+| rock | Juli | Perfekte Welle | 2004 | 569k | 1 of 10 | deutschpop 7, deutschrock 2 |
+| deutschrock | Juli | Perfekte Welle | 2004 | 569k | 2 of 10 | deutschpop 7, rock 1 |
 | deutscher rap | Montez | Auf & Ab | 2021 | 564k | 1 of 6 | deutschpop 5 |
-| classic rock | Die Toten Hosen | Hier kommt Alex | 1988 | 561k | 2 of 18 | deutschrock 12, rock 3, deutschpop 1 |
+| classic rock | Die Toten Hosen | Hier kommt Alex | 1988 | 561k | 2 of 21 | deutschrock 15, rock 3, deutschpop 1 |
 | alternative | Editors | Munich | 2005 | 560k | 2 of 10 | indie 7, rock 1 |
 | new wave | Grauzone | Eisbär | 1981 | 559k | 1 of 5 | ndw 3, goth 1 |
 | goth | Grauzone | Eisbär | 1981 | 559k | 1 of 5 | ndw 3, new wave 1 |
 | rock | Phil Collins | In the Air Tonight | 1981 | 559k | 1 of 6 | pop 5 |
 | alternative | Boy Harsher | Faulty | 2026 | 557k | 1 of 6 | goth 3, new wave 2 |
 | rock | The Cars | Just What I Needed | 1978 | 556k | 2 of 13 | classic rock 9, new wave 2 |
+| rock | Kraftklub | Songs für Liam | 2012 | 556k | 3 of 20 | deutschrock 11, deutschpop 6 |
 | alternative | Massive Attack | Unfinished Sympathy | 1991 | 555k | 3 of 15 | electronic 12 |
 | alternative | Indochine | En route vers le futur (Arena Tour, Le Film) | 2026 | 555k | 1 of 4 | new wave 3 |
 | rock | Editors | Much Love | 2026 | 554k | 1 of 10 | indie 7, alternative 2 |
@@ -306,16 +313,18 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | heavy metal | I Prevail | Them Bones | 2026 | 553k | 2 of 9 | alternative 7 |
 | electronic | Dua Lipa | Don't Start Now | 2019 | 551k | 3 of 14 | pop 11 |
 | rock | Franz Ferdinand | Night Or Day | 2024 | 550k | 2 of 12 | indie 6, alternative 3, pop 1 |
-| rock | Die Toten Hosen | Alles aus Liebe | 1993 | 549k | 3 of 18 | deutschrock 12, classic rock 2, deutschpop 1 |
+| rock | Die Toten Hosen | Alles aus Liebe | 1993 | 549k | 3 of 21 | deutschrock 15, classic rock 2, deutschpop 1 |
 | pop | Rachel Chinouriri | Make believe | 2026 | 548k | 1 of 7 | alternative 5, indie 1 |
 | indie | Rachel Chinouriri | Make believe | 2026 | 548k | 1 of 7 | alternative 5, pop 1 |
 | rock | Soul Asylum | Runaway Train | 1992 | 547k | 1 of 4 | classic rock 2, alternative 1 |
 | indie | Gorillaz | The God of Lying (feat. IDLES) | 2025 | 546k | 1 of 8 | alternative 4, rock 2, pop 1 |
+| deutschrock | Juli | Geile Zeit | 2004 | 544k | 2 of 10 | deutschpop 7, rock 1 |
 | rock | Judas Priest | Living After Midnight | 1980 | 542k | 2 of 15 | heavy metal 11, classic rock 2 |
 | classic rock | Judas Priest | Living After Midnight | 1980 | 542k | 2 of 15 | heavy metal 11, rock 2 |
 | rock | Limp Bizkit | Dad Vibes | 2021 | 542k | 2 of 8 | heavy metal 5, alternative 1 |
 | r&b | Blood Orange | Charcoal Baby | 2018 | 540k | 1 of 4 | alternative 2, indie 1 |
 | indie | The Jesus and Mary Chain | Just Like Honey | 1985 | 538k | 1 of 7 | new wave 4, rock 1, alternative 1 |
+| deutscher rap | Peter Fox | Schwarz zu blau | 2008 | 537k | 2 of 10 | deutschpop 5, deutschrock 3 |
 | rock | YUNGBLUD | Suburban Requiem | 2026 | 537k | 2 of 12 | alternative 10 |
 | alternative | Shygirl | Eternal | 2026 | 537k | 1 of 4 | electronic 3 |
 | rock | Volbeat | Fallen | 2010 | 536k | 2 of 12 | alternative 7, heavy metal 3 |
@@ -331,20 +340,23 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | r&b | 50 Cent | Follow My Lead | 2007 | 516k | 1 of 8 | hip-hop 5, pop 2 |
 | classic rock | Paul Young | Oh Girl | 1983 | 514k | 1 of 4 | new wave 3 |
 | new wave | Bauhaus | Bela Lugosi's Dead | 1979 | 514k | 2 of 13 | goth 11 |
-| deutschpop | Apache 207 | Chaos | 2026 | 514k | 2 of 9 | deutscher rap 7 |
 | new wave | Siouxsie and The Banshees | Hong Kong Garden | 1978 | 513k | 4 of 16 | goth 11, alternative 1 |
 | rock | Moby | Natural Blues | 1999 | 513k | 1 of 12 | electronic 9, pop 2 |
+| deutschrock | Swiss & Die Andern | Besteste Band | 2019 | 513k | 1 of 4 | deutscher rap 3 |
 | rock | Iron Maiden | Run to the Hills | 1982 | 513k | 5 of 27 | heavy metal 18, classic rock 4 |
 | schlager | Pur | Abenteuerland | 1995 | 511k | 2 of 9 | deutschpop 7 |
 | rock | The Cars | Shake It Up | 1981 | 511k | 2 of 13 | classic rock 9, new wave 2 |
+| rock | Sportfreunde Stiller | Applaus, Applaus | 2013 | 509k | 1 of 14 | deutschpop 7, deutschrock 6 |
 | rock | Motörhead | Overkill | 1979 | 508k | 2 of 12 | heavy metal 8, classic rock 2 |
 | classic rock | Motörhead | Overkill | 1979 | 508k | 2 of 12 | heavy metal 8, rock 2 |
 | indie | Saya Gray | ..THUS IS WHY ( I DON’T SPRING 4 LOVE ) | 2025 | 507k | 1 of 4 | alternative 3 |
 | electronic | Björk | Big Time Sensuality | 1993 | 507k | 3 of 12 | alternative 6, indie 2, pop 1 |
 | rock | Alter Bridge | Show Me a Leader | 2016 | 505k | 2 of 8 | alternative 5, heavy metal 1 |
+| rock | Kraftklub | Ich will nicht nach Berlin | 2011 | 504k | 3 of 20 | deutschrock 11, deutschpop 6 |
 | rock | Interpol | Obstacle 1 | 2000 | 501k | 2 of 9 | indie 7 |
 | rock | Yes | Owner of a Lonely Heart | 1983 | 501k | 1 of 5 | classic rock 4 |
 | indie | Erika de Casier | Whispers | 2026 | 500k | 1 of 4 | alternative 3 |
+| deutscher rap | Seeed | Dickes B (feat. Black Kappa) | 2000 | 498k | 1 of 8 | deutschpop 7 |
 | new wave | Peter Schilling | Major Tom (Coming Home) (Director's Cut) | 1982 | 498k | 1 of 5 | ndw 3, alternative 1 |
 | indie | Lambrini Girls | The Basement | 2027 | 497k | 1 of 6 | alternative 3, rock 2 |
 | rock | The Jesus and Mary Chain | Head On | 1989 | 496k | 1 of 7 | new wave 4, alternative 1, indie 1 |
@@ -360,10 +372,10 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | Tricky | Hell Is Round The Corner | 1995 | 484k | 1 of 7 | electronic 6 |
 | rock | Gin Blossoms | Hey Jealousy | 1992 | 484k | 1 of 5 | classic rock 4 |
 | rock | King Gizzard & The Lizard Wizard | Magenta Mountain | 2022 | 481k | 1 of 4 | alternative 3 |
-| deutschpop | Jan Delay | Oh Jonny | 2009 | 478k | 1 of 4 | deutscher rap 3 |
 | rock | Death From Above 1979 | Freeze Me | 2017 | 477k | 1 of 4 | alternative 3 |
 | rock | The Go-Go's | We Got The Beat | 1981 | 472k | 1 of 4 | classic rock 2, alternative 1 |
 | rock | The Psychedelic Furs | Pretty in Pink | 1981 | 472k | 1 of 6 | goth 3, classic rock 1, new wave 1 |
+| deutschrock | Von Wegen Lisbeth | Wenn du tanzt | 2016 | 463k | 2 of 8 | deutschpop 6 |
 | rock | Beastie Boys | Gratitude | 1992 | 463k | 3 of 15 | hip-hop 9, electronic 1, alternative 1, classic rock 1 |
 | electronic | Radiohead | Climbing Up the Walls | 1997 | 463k | 1 of 18 | alternative 11, rock 3, indie 2, classic rock 1 |
 | alternative | Franz Ferdinand | Hooked | 2025 | 461k | 3 of 12 | indie 6, rock 2, pop 1 |
@@ -371,13 +383,12 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | The Go-Go's | Our Lips Are Sealed | 1981 | 461k | 1 of 4 | classic rock 2, rock 1 |
 | alternative | Franz Ferdinand | Audacious | 2024 | 455k | 3 of 12 | indie 6, rock 2, pop 1 |
 | k-pop | Alesso | Going Dumb (with Stray Kids) | 2021 | 453k | 1 of 4 | electronic 3 |
-| rock | Madsen | Du schreibst Geschichte | 2006 | 453k | 1 of 4 | deutschrock 3 |
-| rock | Die Ärzte | Ist das noch Punkrock? | 2012 | 450k | 3 of 15 | deutschrock 10, deutschpop 2 |
-| deutschrock | Spliff | Carbonara | 1982 | 450k | 2 of 8 | ndw 6 |
-| ndw | BAP | Verdamp lang her | 1981 | 449k | 1 of 6 | deutschrock 5 |
+| rock | Madsen | Du schreibst Geschichte | 2006 | 453k | 1 of 14 | deutschrock 7, deutschpop 6 |
+| rock | Die Ärzte | Ist das noch Punkrock? | 2012 | 450k | 3 of 16 | deutschrock 11, deutschpop 2 |
+| ndw | BAP | Verdamp lang her | 1981 | 449k | 1 of 10 | deutschrock 9 |
 | heavy metal | The Plot In You | You Get One | 2026 | 445k | 1 of 4 | alternative 3 |
 | electronic | Dua Lipa | Physical | 2020 | 445k | 3 of 14 | pop 11 |
-| classic rock | Westernhagen | Sexy | 1989 | 444k | 1 of 9 | deutschrock 8 |
+| classic rock | Westernhagen | Sexy | 1989 | 444k | 1 of 12 | deutschrock 9, deutschpop 2 |
 | r&b | Missy Elliott | Hot Boyz | 1999 | 437k | 2 of 10 | hip-hop 8 |
 | rock | Role Model | Joy | 2026 | 436k | 1 of 4 | indie 2, alternative 1 |
 | rock | Stevie Nicks | Edge of Seventeen | 1981 | 436k | 1 of 4 | classic rock 3 |
@@ -400,12 +411,13 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | PJ Harvey | A Perfect Day Elise | 1998 | 405k | 2 of 12 | alternative 8, indie 2 |
 | electronic | Beastie Boys | Sabrosa | 1994 | 400k | 1 of 15 | hip-hop 9, rock 3, alternative 1, classic rock 1 |
 | indie | Willow | The Present Moment | 2026 | 395k | 1 of 6 | alternative 4, rock 1 |
+| schlager | Karat | Jede Stunde | 1982 | 392k | 1 of 6 | deutschrock 3, classic rock 1, ndw 1 |
 | rock | Inhaler | So Far So Good | 2023 | 390k | 1 of 5 | alternative 4 |
 | rock | The Mission | Sacrilege | 1986 | 388k | 1 of 8 | goth 6, alternative 1 |
 | electronic | Dua Lipa | Hallucinate | 2020 | 388k | 3 of 14 | pop 11 |
+| classic rock | Karat | Über sieben Brücken musst du gehn | 1978 | 385k | 1 of 6 | deutschrock 3, schlager 1, ndw 1 |
 | heavy metal | August Burns Red | Cerebral Malfunction | 2026 | 385k | 1 of 4 | alternative 3 |
 | new wave | The Human League | Love Action (I Believe In Love) | 1981 | 385k | 1 of 4 | classic rock 3 |
-| deutschrock | Ideal | Blaue Augen | 1980 | 377k | 1 of 10 | ndw 9 |
 | heavy metal | Volbeat | Devils are Awake | 2025 | 377k | 3 of 12 | alternative 7, rock 2 |
 | alternative | The Jesus and Mary Chain | Coast to Coast | 1989 | 375k | 1 of 7 | new wave 4, rock 1, indie 1 |
 | heavy metal | Def Leppard | Wasted | 1979 | 374k | 1 of 4 | rock 3 |
@@ -413,17 +425,22 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | heavy metal | Volbeat | Shotgun Blues | 2021 | 372k | 3 of 12 | alternative 7, rock 2 |
 | rock | Health | MEAN | 2025 | 369k | 1 of 6 | alternative 3, heavy metal 2 |
 | ndw | Peter Maffay | Über sieben Brücken musst du geh'n | 1980 | 368k | 1 of 6 | deutschrock 5 |
+| classic rock | Ton Steine Scherben | Der Traum ist aus | 1972 | 362k | 1 of 7 | deutschrock 6 |
 | classic rock | Train | Meet Virginia | 1996 | 360k | 1 of 4 | pop 2, rock 1 |
+| ndw | Karat | Jede Stunde | 1982 | 351k | 1 of 6 | deutschrock 3, classic rock 1, schlager 1 |
+| deutschrock | Von Wegen Lisbeth | Westkreuz | 2019 | 350k | 2 of 8 | deutschpop 6 |
 | rock | Bush | Scars | 2025 | 349k | 1 of 4 | classic rock 2, alternative 1 |
 | rock | Frank Turner | The Way I Tend To Be | 2013 | 349k | 1 of 8 | alternative 7 |
-| deutschrock | Revolverheld | Freunde bleiben | 2005 | 345k | 1 of 6 | deutschpop 5 |
-| rock | Die Toten Hosen | Alles was war | 2008 | 339k | 3 of 18 | deutschrock 12, classic rock 2, deutschpop 1 |
+| deutschpop | Westernhagen | Mit 18 | 1978 | 341k | 2 of 12 | deutschrock 9, classic rock 1 |
+| rock | Die Toten Hosen | Alles was war | 2008 | 339k | 3 of 21 | deutschrock 15, classic rock 2, deutschpop 1 |
 | alternative | Neil Young | Sleeps with Angels | 1994 | 336k | 1 of 8 | classic rock 4, rock 3 |
 | r&b | The Notorious B.I.G. | Nasty Girl | 2005 | 333k | 1 of 10 | hip-hop 9 |
 | deutschrock | Beatsteaks | Hey Du | 2002 | 332k | 1 of 4 | rock 3 |
 | rock | Robert Plant | Chevrolet | 2022 | 331k | 1 of 4 | classic rock 3 |
+| deutschpop | Westernhagen | Mit Pfefferminz bin ich dein Prinz | 1978 | 326k | 2 of 12 | deutschrock 9, classic rock 1 |
 | heavy metal | Unprocessed | Solara | 2025 | 323k | 1 of 7 | alternative 6 |
 | heavy metal | While She Sleeps | DOPESICK (Feat. STONE) | 2024 | 322k | 1 of 9 | alternative 8 |
+| deutschrock | Zoff | Sauerland | 1981 | 318k | 1 of 4 | ndw 3 |
 | new wave | Siouxsie and The Banshees | Sin In My Heart | 1981 | 316k | 4 of 16 | goth 11, alternative 1 |
 | rock | Styx | Renegade | 1978 | 314k | 1 of 27 | classic rock 26 |
 | heavy metal | Life of Agony | Respect | 1993 | 314k | 1 of 5 | alternative 3, rock 1 |
@@ -435,14 +452,12 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | indie | Jean Dawson | White Lighter | 2025 | 304k | 1 of 4 | alternative 2, rock 1 |
 | new wave | Drab Majesty | Dot in the Sky | 2017 | 299k | 1 of 5 | goth 4 |
 | rock | Foreigner | Cold as Ice | 1977 | 295k | 1 of 5 | classic rock 4 |
-| deutschrock | Donots | Willkommen Zuhaus | 2019 | 294k | 1 of 4 | rock 3 |
 | indie | Weezer | We Might as Well Be Strangers (ft. Wednesday) | 2026 | 293k | 2 of 16 | rock 8, alternative 5, classic rock 1 |
 | rock | Willow | t r a n s p a r e n t s o u l | 2021 | 290k | 1 of 6 | alternative 4, indie 1 |
 | pop | Kanye West | Mercy | 2012 | 289k | 1 of 12 | hip-hop 11 |
 | alternative | Thundercat | I Wish I Didn’t Waste Your Time | 2025 | 289k | 1 of 5 | indie 4 |
 | heavy metal | Van Halen | Panama | 1984 | 287k | 1 of 10 | classic rock 5, rock 4 |
 | new wave | Pretenders | Talk of the Town | 1980 | 280k | 1 of 6 | classic rock 3, rock 2 |
-| ndw | Udo Lindenberg | Sonderzug nach Pankow | 1983 | 279k | 1 of 15 | deutschrock 9, deutschpop 4, classic rock 1 |
 | indie | Mac Demarco | Home | 2019 | 278k | 1 of 4 | alternative 2, rock 1 |
 | schlager | Pur | Funkelperlenaugen | 1993 | 278k | 2 of 9 | deutschpop 7 |
 | alternative | Poppy | they’re all around us | 2024 | 245k | 1 of 4 | heavy metal 3 |
@@ -455,11 +470,11 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | new wave | Dead Can Dance | Threshold | 1984 | 218k | 1 of 4 | goth 3 |
 | alternative | Jinjer | Vortex | 2021 | 216k | 1 of 4 | heavy metal 3 |
 | rock | Grand Funk Railroad | We're An American Band | 1973 | 203k | 1 of 4 | classic rock 3 |
-| deutschrock | Bosse | Kraft | 2004 | 194k | 1 of 5 | deutschpop 4 |
-| classic rock | Udo Lindenberg | Boogie Woogie - Mädchen | 1973 | 191k | 1 of 15 | deutschrock 9, deutschpop 4, ndw 1 |
+| deutschrock | Bosse | Kraft | 2004 | 194k | 1 of 11 | deutschpop 10 |
+| deutschrock | Abwärts | Computerstaat | 1980 | 192k | 1 of 4 | ndw 3 |
 | new wave | Siouxsie and The Banshees | Poppy Day | 1979 | 159k | 4 of 16 | goth 11, alternative 1 |
+| deutschpop | Kettcar | Balu | 2005 | 150k | 1 of 5 | deutschrock 4 |
 | hip-hop | Just-Ice | Latoya | 1986 | 150k | 1 of 10 | alternative 5, pop 3, electronic 1 |
-| deutschrock | Spliff | Heut' Nacht | 1982 | 121k | 2 of 8 | ndw 6 |
 | goth | The Horrors | Sheena Is A Parasite | 2006 | 101k | 1 of 6 | alternative 3, rock 2 |
 | ndw | Xmal Deutschland | Qual | 1983 | 100k | 1 of 6 | goth 5 |
 | classic rock | The Psychedelic Furs | The Ghost In You | 1984 | 96k | 1 of 6 | goth 3, rock 1, new wave 1 |
