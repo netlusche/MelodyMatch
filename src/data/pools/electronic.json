@@ -207,6 +207,15 @@
     "year": 2026
   },
   {
+    "id": 84267427,
+    "title": "Almost Home",
+    "artist": "Moby",
+    "album": "Almost Home [feat. Damien Jurado] (Sebastien Remix)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3f22726dca9d88977c06e18d7ca48f9/500x500-000000-80-0-0.jpg",
+    "rank": 409772,
+    "year": 2013
+  },
+  {
     "id": 3963789,
     "title": "Analogue Bubblebath",
     "artist": "Aphex Twin",
@@ -268,6 +277,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b870579c8650cd59b1cce656dde2ef17/500x500-000000-80-0-0.jpg",
     "rank": 830730,
     "year": 1997
+  },
+  {
+    "id": 3135032,
+    "title": "Asleep From Day",
+    "artist": "The Chemical Brothers",
+    "album": "Surrender",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/269d141e05d38d3bad414f16b8f047fe/500x500-000000-80-0-0.jpg",
+    "rank": 634538,
+    "year": 1999
   },
   {
     "id": 3963791,
@@ -846,6 +864,15 @@
     "year": 1996
   },
   {
+    "id": 71574911,
+    "title": "Crazy English Summer",
+    "artist": "Faithless",
+    "album": "Outrospective",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4c4a62c92fe87dc44561bb9a873b8846/500x500-000000-80-0-0.jpg",
+    "rank": 258344,
+    "year": 2001
+  },
+  {
     "id": 3129772,
     "title": "Da Funk",
     "artist": "Daft Punk",
@@ -936,6 +963,15 @@
     "year": 2007
   },
   {
+    "id": 620502362,
+    "title": "Diesel Power",
+    "artist": "The Prodigy",
+    "album": "The Fat of the Land",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ca2a015f912887a634e2a0a124acb05a/500x500-000000-80-0-0.jpg",
+    "rank": 511577,
+    "year": 1997
+  },
+  {
     "id": 2779484641,
     "title": "Digeridoo",
     "artist": "Aphex Twin",
@@ -943,6 +979,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/85893ade821e359202af228b54293abf/500x500-000000-80-0-0.jpg",
     "rank": 388039,
     "year": 1992
+  },
+  {
+    "id": 3135555,
+    "title": "Digital Love",
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg",
+    "rank": 758096,
+    "year": 2001
   },
   {
     "id": 61847114,
@@ -997,6 +1042,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df3c13d6a106a6b3ffe397ccf0c67fac/500x500-000000-80-0-0.jpg",
     "rank": 285132,
     "year": 2026
+  },
+  {
+    "id": 721266632,
+    "title": "Do It Again",
+    "artist": "The Chemical Brothers",
+    "album": "We Are The Night",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ec0ff747537ab7cf35ae49cd710aa2e/500x500-000000-80-0-0.jpg",
+    "rank": 515584,
+    "year": 2007
   },
   {
     "id": 4392228941,
@@ -1062,6 +1116,15 @@
     "year": 1994
   },
   {
+    "id": 15641389,
+    "title": "Drifting Away",
+    "artist": "Faithless",
+    "album": "Reverence / Irreverence",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/05aa765b9affd7331529d5e7e4824c62/500x500-000000-80-0-0.jpg",
+    "rank": 271994,
+    "year": 1996
+  },
+  {
     "id": 1895191437,
     "title": "Drop the Pressure",
     "artist": "Mylo",
@@ -1107,6 +1170,15 @@
     "year": 2026
   },
   {
+    "id": 71574918,
+    "title": "Evergreen",
+    "artist": "Faithless",
+    "album": "Outrospective",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4c4a62c92fe87dc44561bb9a873b8846/500x500-000000-80-0-0.jpg",
+    "rank": 280186,
+    "year": 2001
+  },
+  {
     "id": 79976878,
     "title": "Everytime We Touch",
     "artist": "Cascada",
@@ -1123,6 +1195,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0d27470fad40e7dbed53723079a7820d/500x500-000000-80-0-0.jpg",
     "rank": 336262,
     "year": 2016
+  },
+  {
+    "id": 3808822422,
+    "title": "Extreme Ways (Bourne's Ultimatum)",
+    "artist": "Moby",
+    "album": "Extreme Ways (Bourne's Ultimatum)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c5f50af0daedb11049cd24aaec3ff27/500x500-000000-80-0-0.jpg",
+    "rank": 657733,
+    "year": 2007
   },
   {
     "id": 140295501,
@@ -1206,12 +1287,30 @@
     "year": 1992
   },
   {
+    "id": 62126191,
+    "title": "Firestarter",
+    "artist": "The Prodigy",
+    "album": "The Fat of the Land - Expanded Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/566d28d32080a6d82a2d4d145ea5ea7e/500x500-000000-80-0-0.jpg",
+    "rank": 778733,
+    "year": 1996
+  },
+  {
     "id": 3748159,
     "title": "Flat Beat",
     "artist": "Mr. Oizo",
     "album": "Flat Beat",
     "cover": "https://cdn-images.dzcdn.net/images/cover/331d18ce92c355bc0dd5b699e063249c/500x500-000000-80-0-0.jpg",
     "rank": 558908,
+    "year": 1999
+  },
+  {
+    "id": 3786228352,
+    "title": "Flower",
+    "artist": "Moby",
+    "album": "Play (The B Sides)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6428508effd5e210b0c00564b58a861/500x500-000000-80-0-0.jpg",
+    "rank": 729551,
     "year": 1999
   },
   {
@@ -1276,6 +1375,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c2a4d44ad9021b7d5495caf1bfaaffbf/500x500-000000-80-0-0.jpg",
     "rank": 359080,
     "year": 2022
+  },
+  {
+    "id": 3130293,
+    "title": "Galvanize",
+    "artist": "The Chemical Brothers",
+    "album": "Push The Button",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/51d7e6bb289a89b531aaa7d047baa6ea/500x500-000000-80-0-0.jpg",
+    "rank": 680746,
+    "year": 2005
   },
   {
     "id": 29386101,
@@ -1350,6 +1458,15 @@
     "year": 2026
   },
   {
+    "id": 67238730,
+    "title": "Giorgio by Moroder",
+    "artist": "Daft Punk",
+    "album": "Random Access Memories",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/500x500-000000-80-0-0.jpg",
+    "rank": 793082,
+    "year": 2013
+  },
+  {
     "id": 4345987442,
     "title": "Give You Love",
     "artist": "Slander",
@@ -1366,6 +1483,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5942b88996f33c82790023d5d99395d3/500x500-000000-80-0-0.jpg",
     "rank": 884399,
     "year": 1994
+  },
+  {
+    "id": 103480110,
+    "title": "Go",
+    "artist": "The Chemical Brothers",
+    "album": "Born In The Echoes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/673a0ccd9005245dead1afd78589307a/500x500-000000-80-0-0.jpg",
+    "rank": 805977,
+    "year": 2015
   },
   {
     "id": 560281,
@@ -1692,6 +1818,15 @@
     "year": 2017
   },
   {
+    "id": 3772023572,
+    "title": "I Need Someone",
+    "artist": "Faithless",
+    "album": "All Blessed",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7e734f96bc9eb8e2bcf1a3a558afc5a7/500x500-000000-80-0-0.jpg",
+    "rank": 318558,
+    "year": 2020
+  },
+  {
     "id": 3129749,
     "title": "Inertia Creeps",
     "artist": "Massive Attack",
@@ -1746,6 +1881,15 @@
     "year": 1995
   },
   {
+    "id": 67238732,
+    "title": "Instant Crush (feat. Julian Casablancas)",
+    "artist": "Daft Punk",
+    "album": "Random Access Memories",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/500x500-000000-80-0-0.jpg",
+    "rank": 972797,
+    "year": 2013
+  },
+  {
     "id": 3659216,
     "title": "In the Trees",
     "artist": "Faze Action",
@@ -1755,12 +1899,12 @@
     "year": 1996
   },
   {
-    "id": 4237557682,
+    "id": 3785448172,
     "title": "In This World",
     "artist": "Moby",
-    "album": "In This World (Boris Brejcha Remix)",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/cd95dc9479759601e03bc020fe756285/500x500-000000-80-0-0.jpg",
-    "rank": 514175,
+    "album": "18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dca4829ea6e4cc630bbc5dfefa93af54/500x500-000000-80-0-0.jpg",
+    "rank": 784864,
     "year": 2002
   },
   {
@@ -1780,6 +1924,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/9183ae280893584e5cd2def305f8e28c/500x500-000000-80-0-0.jpg",
     "rank": 55883,
     "year": 1998
+  },
+  {
+    "id": 3654032952,
+    "title": "Invaders Must Die",
+    "artist": "The Prodigy",
+    "album": "Invaders Must Die",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4858b73fba0fb1c740802a57dd703982/500x500-000000-80-0-0.jpg",
+    "rank": 542035,
+    "year": 2008
   },
   {
     "id": 72233595,
@@ -1962,6 +2115,15 @@
     "year": 2012
   },
   {
+    "id": 3128266,
+    "title": "Leave Home",
+    "artist": "The Chemical Brothers",
+    "album": "Exit Planet Dust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a620d69e6c360206bad24d251db130d9/500x500-000000-80-0-0.jpg",
+    "rank": 418885,
+    "year": 1995
+  },
+  {
     "id": 29374221,
     "title": "Les Nuits",
     "artist": "Nightmares on Wax",
@@ -1996,6 +2158,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/1913c66e9beb21362b866765b20a648f/500x500-000000-80-0-0.jpg",
     "rank": 212201,
     "year": 1992
+  },
+  {
+    "id": 3786227482,
+    "title": "Lift Me Up",
+    "artist": "Moby",
+    "album": "Hotel",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ffd8daf39730d8901e519a85dd698803/500x500-000000-80-0-0.jpg",
+    "rank": 665904,
+    "year": 2005
   },
   {
     "id": 1736358087,
@@ -2068,6 +2239,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/12c33906814744aaac11fedb127c5660/500x500-000000-80-0-0.jpg",
     "rank": 237509,
     "year": 1996
+  },
+  {
+    "id": 3138806,
+    "title": "Loops Of Fury",
+    "artist": "The Chemical Brothers",
+    "album": "Loops Of Fury",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08563d3118bab6ffdb7d11837fa904d7/500x500-000000-80-0-0.jpg",
+    "rank": 412143,
+    "year": 1994
+  },
+  {
+    "id": 67238733,
+    "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
+    "artist": "Daft Punk",
+    "album": "Random Access Memories",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/500x500-000000-80-0-0.jpg",
+    "rank": 843964,
+    "year": 2013
   },
   {
     "id": 4321897012,
@@ -2318,7 +2507,7 @@
     "artist": "Isoxo",
     "album": "HARDCORE DIVA",
     "cover": "https://cdn-images.dzcdn.net/images/cover/184e8dfe8e3849d9abf46cd33ad43356/500x500-000000-80-0-0.jpg",
-    "rank": 290103,
+    "rank": 285970,
     "year": 2026
   },
   {
@@ -2412,6 +2601,15 @@
     "year": 1994
   },
   {
+    "id": 3786205082,
+    "title": "Natural Blues",
+    "artist": "Moby",
+    "album": "Play",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg",
+    "rank": 796566,
+    "year": 1999
+  },
+  {
     "id": 124126066,
     "title": "Needin' U",
     "artist": "David Morales",
@@ -2455,6 +2653,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/53017000270c529d112c323dd39a3826/500x500-000000-80-0-0.jpg",
     "rank": 455555,
     "year": 2026
+  },
+  {
+    "id": 620495822,
+    "title": "No Good (Start the Dance)",
+    "artist": "The Prodigy",
+    "album": "Music for the Jilted Generation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ddb4f4b778380d913e4a2b9335b5be7/500x500-000000-80-0-0.jpg",
+    "rank": 614530,
+    "year": 1994
   },
   {
     "id": 134706074,
@@ -2527,6 +2734,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c3c2e2a739ed501d01791b16a3fd9ad3/500x500-000000-80-0-0.jpg",
     "rank": 427827,
     "year": 1998
+  },
+  {
+    "id": 3654032962,
+    "title": "Omen",
+    "artist": "The Prodigy",
+    "album": "Invaders Must Die",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4858b73fba0fb1c740802a57dd703982/500x500-000000-80-0-0.jpg",
+    "rank": 609761,
+    "year": 2009
   },
   {
     "id": 4351768352,
@@ -2626,6 +2842,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/aa86a163e51156eb92657e9fa988c5f4/500x500-000000-80-0-0.jpg",
     "rank": 693538,
     "year": 2026
+  },
+  {
+    "id": 128973850,
+    "title": "Out of Space",
+    "artist": "The Prodigy",
+    "album": "Their Law The Singles 1990 - 2005",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/afe86f18c6d430425df602cc4dccae4a/500x500-000000-80-0-0.jpg",
+    "rank": 604473,
+    "year": 1992
   },
   {
     "id": 1454171672,
@@ -2777,7 +3002,7 @@
     "artist": "Jaden Thompson",
     "album": "Personal",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5e37d7bbcadaa0549af574c2f13f2fd8/500x500-000000-80-0-0.jpg",
-    "rank": 388301,
+    "rank": 423938,
     "year": 2026
   },
   {
@@ -2815,6 +3040,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0e9e7b01439531e4799e38721a1e313b/500x500-000000-80-0-0.jpg",
     "rank": 1558,
     "year": 1996
+  },
+  {
+    "id": 3786204992,
+    "title": "Porcelain",
+    "artist": "Moby",
+    "album": "Play",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg",
+    "rank": 810160,
+    "year": 1999
   },
   {
     "id": 2255309117,
@@ -2997,6 +3231,15 @@
     "year": 1994
   },
   {
+    "id": 3155977,
+    "title": "Robot Rock",
+    "artist": "Daft Punk",
+    "album": "Human After All",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48701ef0699add067f257045a72d06af/500x500-000000-80-0-0.jpg",
+    "rank": 664036,
+    "year": 2005
+  },
+  {
     "id": 134527024,
     "title": "Rockabye (feat. Sean Paul & Anne-Marie)",
     "artist": "Clean Bandit",
@@ -3040,6 +3283,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/81ba5b6bf32dcbf2e2dae244a7cfab51/500x500-000000-80-0-0.jpg",
     "rank": 623565,
     "year": 1991
+  },
+  {
+    "id": 560274,
+    "title": "Salva Mea",
+    "artist": "Faithless",
+    "album": "Forever Faithless - The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/09150c41390667202b0e0d9e7ca10105/500x500-000000-80-0-0.jpg",
+    "rank": 421215,
+    "year": 1995
   },
   {
     "id": 63653810,
@@ -3166,6 +3418,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/82d50b868827f84934326cf8655440d3/500x500-000000-80-0-0.jpg",
     "rank": 298012,
     "year": 2026
+  },
+  {
+    "id": 62126184,
+    "title": "Smack My Bitch Up",
+    "artist": "The Prodigy",
+    "album": "The Fat of the Land - Expanded Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/566d28d32080a6d82a2d4d145ea5ea7e/500x500-000000-80-0-0.jpg",
+    "rank": 719194,
+    "year": 1997
   },
   {
     "id": 428690122,
@@ -3402,6 +3663,15 @@
     "year": 1998
   },
   {
+    "id": 3155983,
+    "title": "Technologic",
+    "artist": "Daft Punk",
+    "album": "Human After All",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48701ef0699add067f257045a72d06af/500x500-000000-80-0-0.jpg",
+    "rank": 622428,
+    "year": 2004
+  },
+  {
     "id": 997537362,
     "title": "Tell Me Why",
     "artist": "Supermode",
@@ -3528,6 +3798,15 @@
     "year": 1978
   },
   {
+    "id": 721266652,
+    "title": "The Salmon Dance",
+    "artist": "The Chemical Brothers",
+    "album": "We Are The Night",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ec0ff747537ab7cf35ae49cd710aa2e/500x500-000000-80-0-0.jpg",
+    "rank": 464697,
+    "year": 2007
+  },
+  {
     "id": 750460,
     "title": "The Sea",
     "artist": "Morcheeba",
@@ -3607,6 +3886,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/45d1c350750dc50f50580aee2c1f72a5/500x500-000000-80-0-0.jpg",
     "rank": 139540,
     "year": 2026
+  },
+  {
+    "id": 3654032972,
+    "title": "Thunder",
+    "artist": "The Prodigy",
+    "album": "Invaders Must Die",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4858b73fba0fb1c740802a57dd703982/500x500-000000-80-0-0.jpg",
+    "rank": 394373,
+    "year": 2009
   },
   {
     "id": 4764905,
@@ -3762,6 +4050,15 @@
     "year": 1997
   },
   {
+    "id": 3135563,
+    "title": "Veridis Quo",
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg",
+    "rank": 917316,
+    "year": 2001
+  },
+  {
     "id": 2387406055,
     "title": "Vois sur ton chemin",
     "artist": "Bennett",
@@ -3778,6 +4075,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/67d3a284850402e55e55b4f5ef5efdc3/500x500-000000-80-0-0.jpg",
     "rank": 486537,
     "year": 2026
+  },
+  {
+    "id": 128973878,
+    "title": "Voodoo People",
+    "artist": "The Prodigy",
+    "album": "Their Law The Singles 1990 - 2005",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/afe86f18c6d430425df602cc4dccae4a/500x500-000000-80-0-0.jpg",
+    "rank": 602335,
+    "year": 1994
   },
   {
     "id": 4405752331,
@@ -3843,6 +4149,15 @@
     "year": 1998
   },
   {
+    "id": 560272,
+    "title": "We Come 1",
+    "artist": "Faithless",
+    "album": "Forever Faithless - The Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/09150c41390667202b0e0d9e7ca10105/500x500-000000-80-0-0.jpg",
+    "rank": 518616,
+    "year": 2001
+  },
+  {
     "id": 462775272,
     "title": "West End Girls",
     "artist": "Pet Shop Boys",
@@ -3879,6 +4194,15 @@
     "year": 2024
   },
   {
+    "id": 3786206402,
+    "title": "When It's Cold I'd Like to Die",
+    "artist": "Moby",
+    "album": "Everything Is Wrong",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/42f5b8813d10078be529d1d2c873d423/500x500-000000-80-0-0.jpg",
+    "rank": 637074,
+    "year": 1995
+  },
+  {
     "id": 4425133701,
     "title": "Who Are You Calling For?",
     "artist": "Rivo",
@@ -3886,6 +4210,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/95c7ac742015af78a08078f7925a91ae/500x500-000000-80-0-0.jpg",
     "rank": 708990,
     "year": 2026
+  },
+  {
+    "id": 3786205012,
+    "title": "Why Does My Heart Feel So Bad?",
+    "artist": "Moby",
+    "album": "Play",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg",
+    "rank": 725212,
+    "year": 1999
+  },
+  {
+    "id": 103480128,
+    "title": "Wide Open",
+    "artist": "The Chemical Brothers",
+    "album": "Born In The Echoes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/673a0ccd9005245dead1afd78589307a/500x500-000000-80-0-0.jpg",
+    "rank": 509548,
+    "year": 2015
   },
   {
     "id": 29392051,

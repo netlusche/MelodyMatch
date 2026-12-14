@@ -1454,7 +1454,7 @@
     "artist": "Breitner",
     "album": "F*ck Verbucht",
     "cover": "https://cdn-images.dzcdn.net/images/cover/133084bc13c24d3521cc432c1e5a9c73/500x500-000000-80-0-0.jpg",
-    "rank": 290248,
+    "rank": 320284,
     "year": 2025
   },
   {
@@ -1465,6 +1465,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/8aca5dce2cde4c78fe53a4cb24c35231/500x500-000000-80-0-0.jpg",
     "rank": 305394,
     "year": 2025
+  },
+  {
+    "id": 62126191,
+    "title": "Firestarter",
+    "artist": "The Prodigy",
+    "album": "The Fat of the Land - Expanded Edition",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/566d28d32080a6d82a2d4d145ea5ea7e/500x500-000000-80-0-0.jpg",
+    "rank": 778733,
+    "year": 1996
   },
   {
     "id": 3786625092,
@@ -1654,6 +1663,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa027b7400b62c6a03611cfe6257012e/500x500-000000-80-0-0.jpg",
     "rank": 204542,
     "year": 2024
+  },
+  {
+    "id": 66609426,
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "album": "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc49adb87758e0c8c4e508a9c5cce85d/500x500-000000-80-0-0.jpg",
+    "rank": 954234,
+    "year": 2013
   },
   {
     "id": 3297951141,
@@ -2266,6 +2284,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4ec049d66cf52bd17778c2f93b11650c/500x500-000000-80-0-0.jpg",
     "rank": 385236,
     "year": 2018
+  },
+  {
+    "id": 7035328,
+    "title": "Insomnia",
+    "artist": "Faithless",
+    "album": "Essential - The 90s",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa2aaac3c9182ce203abc4319107d143/500x500-000000-80-0-0.jpg",
+    "rank": 766850,
+    "year": 1995
   },
   {
     "id": 17316388,
@@ -4113,6 +4140,15 @@
     "year": 2020
   },
   {
+    "id": 5817089,
+    "title": "Survivor",
+    "artist": "Destiny's Child",
+    "album": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6569bbc2ccd786c051555084ebc9b355/500x500-000000-80-0-0.jpg",
+    "rank": 845994,
+    "year": 2001
+  },
+  {
     "id": 1030654822,
     "title": "Take You Dancing",
     "artist": "Jason Derulo",
@@ -4867,6 +4903,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5ab8acbd9983754e45037b8855578cdf/500x500-000000-80-0-0.jpg",
     "rank": 461510,
     "year": 2025
+  },
+  {
+    "id": 13783449,
+    "title": "Yeah! (feat. Lil Jon & Ludacris)",
+    "artist": "Usher",
+    "album": "Confessions (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b89c20012cccb051c8a4e04d98386f95/500x500-000000-80-0-0.jpg",
+    "rank": 910078,
+    "year": 2004
   },
   {
     "id": 137728875,

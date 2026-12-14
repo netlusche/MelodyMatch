@@ -1,5 +1,14 @@
 [
   {
+    "id": 1098059,
+    "title": "03' Bonnie & Clyde",
+    "artist": "JAY Z",
+    "album": "Blueprint 2.1",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67172da6c3b7e81c67a0cefac460f1af/500x500-000000-80-0-0.jpg",
+    "rank": 915692,
+    "year": 2003
+  },
+  {
     "id": 887014332,
     "title": "100 Shots",
     "artist": "NLE Choppa",
@@ -18,6 +27,15 @@
     "year": 1995
   },
   {
+    "id": 910682,
+    "title": "2 Of Amerikaz Most Wanted",
+    "artist": "2Pac",
+    "album": "The Best of 2Pac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/49856d92a31e284c7fe34b7971dba0b0/500x500-000000-80-0-0.jpg",
+    "rank": 700359,
+    "year": 1996
+  },
+  {
     "id": 4089668,
     "title": "6 'N the Mornin'",
     "artist": "Ice-T",
@@ -34,6 +52,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/668bcd39358d58808aa69bebb5f66be2/500x500-000000-80-0-0.jpg",
     "rank": 603986,
     "year": 1993
+  },
+  {
+    "id": 2950441,
+    "title": "99 Problems",
+    "artist": "JAY Z",
+    "album": "The Black Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0e59c737cf636f442fe599ec5a7fc78d/500x500-000000-80-0-0.jpg",
+    "rank": 539720,
+    "year": 2003
   },
   {
     "id": 1168377,
@@ -90,6 +117,24 @@
     "year": 2023
   },
   {
+    "id": 2803677,
+    "title": "All N My Grill (feat. Big Boi of Outkast & Nicole)",
+    "artist": "Missy Elliott",
+    "album": "Da Real World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0624cda602ebdb6f705b4364014ee223/500x500-000000-80-0-0.jpg",
+    "rank": 657586,
+    "year": 2007
+  },
+  {
+    "id": 7667061,
+    "title": "All Of The Lights",
+    "artist": "Kanye West",
+    "album": "My Beautiful Dark Twisted Fantasy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/500x500-000000-80-0-0.jpg",
+    "rank": 785143,
+    "year": 2010
+  },
+  {
     "id": 1039146,
     "title": "All That I Got Is You (feat. Mary J. Blige)",
     "artist": "Ghostface Killah",
@@ -106,6 +151,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d11a1aa52ef676776c8c38b5b1257f94/500x500-000000-80-0-0.jpg",
     "rank": 700594,
     "year": 2016
+  },
+  {
+    "id": 1510293612,
+    "title": "Ambitionz Az A Ridah",
+    "artist": "2Pac",
+    "album": "All Eyez On Me",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7856515f9e28265943f125fad02f63b1/500x500-000000-80-0-0.jpg",
+    "rank": 791935,
+    "year": 1996
   },
   {
     "id": 2124739,
@@ -216,6 +270,15 @@
     "year": 1983
   },
   {
+    "id": 429125242,
+    "title": "Beautiful",
+    "artist": "Snoop Dogg",
+    "album": "Hip Hop 2000",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b448b3ea65a447ea14a7bc0e6a0c6162/500x500-000000-80-0-0.jpg",
+    "rank": 477766,
+    "year": 2003
+  },
+  {
     "id": 3829284,
     "title": "Been Around the World (feat. The Notorious B.I.G. & Mase)",
     "artist": "Diddy",
@@ -241,6 +304,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3d748cac975af272d9fa6bb28eebc299/500x500-000000-80-0-0.jpg",
     "rank": 649075,
     "year": 2026
+  },
+  {
+    "id": 3947651011,
+    "title": "Big Pimpin'",
+    "artist": "JAY Z",
+    "album": "Big Pimpin'",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d312058e85206222caf0964890757808/500x500-000000-80-0-0.jpg",
+    "rank": 650519,
+    "year": 1999
   },
   {
     "id": 2794596,
@@ -270,6 +342,24 @@
     "year": 2020
   },
   {
+    "id": 963052,
+    "title": "B.O.B. (Bombs Over Baghdad)",
+    "artist": "Outkast",
+    "album": "Stankonia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/646d6414a24faaccf67c1d7e01f7d095/500x500-000000-80-0-0.jpg",
+    "rank": 499758,
+    "year": 2000
+  },
+  {
+    "id": 68350113,
+    "title": "Bound 2",
+    "artist": "Kanye West",
+    "album": "Yeezus",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/500x500-000000-80-0-0.jpg",
+    "rank": 745187,
+    "year": 2013
+  },
+  {
     "id": 730199642,
     "title": "BOY BYE",
     "artist": "BROCKHAMPTON",
@@ -279,6 +369,15 @@
     "year": 2019
   },
   {
+    "id": 3128142,
+    "title": "B Please",
+    "artist": "Snoop Dogg",
+    "album": "No Limit Top Dogg",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b17719d8360f9a767a69bdbd72ce9a23/500x500-000000-80-0-0.jpg",
+    "rank": 436127,
+    "year": 1999
+  },
+  {
     "id": 13146819,
     "title": "Breathe",
     "artist": "Blu Cantrell",
@@ -286,6 +385,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/00a62b246780c710483007767549a642/500x500-000000-80-0-0.jpg",
     "rank": 787044,
     "year": 2003
+  },
+  {
+    "id": 69170898,
+    "title": "Bring the Noise",
+    "artist": "Public Enemy",
+    "album": "Made In Chicago",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b555a5fccbe92b1658a19dc1dacd7783/500x500-000000-80-0-0.jpg",
+    "rank": 577041,
+    "year": 1987
   },
   {
     "id": 131611536,
@@ -387,6 +495,15 @@
     "year": 2002
   },
   {
+    "id": 1510293762,
+    "title": "Can't C Me",
+    "artist": "2Pac",
+    "album": "All Eyez On Me",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7856515f9e28265943f125fad02f63b1/500x500-000000-80-0-0.jpg",
+    "rank": 700830,
+    "year": 1995
+  },
+  {
     "id": 61424044,
     "title": "Can't Hold Us (feat. Ray Dalton)",
     "artist": "Macklemore",
@@ -405,12 +522,21 @@
     "year": 1996
   },
   {
+    "id": 630827272,
+    "title": "Can't Tell Me Nothing",
+    "artist": "Kanye West",
+    "album": "Graduation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg",
+    "rank": 841255,
+    "year": 2007
+  },
+  {
     "id": 13188944,
     "title": "Capital Punishment (feat. Prospect)",
     "artist": "Big Punisher",
     "album": "Capital Punishment",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b314d2ddc5fba003b504475adbe8f8d8/500x500-000000-80-0-0.jpg",
-    "rank": 335027,
+    "rank": 308416,
     "year": 1998
   },
   {
@@ -621,6 +747,15 @@
     "year": 1996
   },
   {
+    "id": 12901264,
+    "title": "Dear Mama",
+    "artist": "2Pac",
+    "album": "Me Against The World",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cc46ce618d538896071b62abd104cae9/500x500-000000-80-0-0.jpg",
+    "rank": 730246,
+    "year": 1995
+  },
+  {
     "id": 2439301,
     "title": "Definition",
     "artist": "Black Star",
@@ -654,6 +789,15 @@
     "album": "Diplomatic Immunity",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c21dfbe9ecf2a808ea1664114510116/500x500-000000-80-0-0.jpg",
     "rank": 409967,
+    "year": 2003
+  },
+  {
+    "id": 2950438,
+    "title": "Dirt Off Your Shoulder",
+    "artist": "JAY Z",
+    "album": "The Black Album",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0e59c737cf636f442fe599ec5a7fc78d/500x500-000000-80-0-0.jpg",
+    "rank": 601871,
     "year": 2003
   },
   {
@@ -729,6 +873,15 @@
     "year": 2018
   },
   {
+    "id": 429125352,
+    "title": "Drop It Like It's Hot",
+    "artist": "Snoop Dogg",
+    "album": "Hip Hop 2000",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b448b3ea65a447ea14a7bc0e6a0c6162/500x500-000000-80-0-0.jpg",
+    "rank": 702410,
+    "year": 2004
+  },
+  {
     "id": 4139718441,
     "title": "Dubs In The Chat (feat. Babyfxce E)",
     "artist": "Tee Grizzley",
@@ -772,6 +925,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/4ef19d459ef10513705b7dd9e8156f36/500x500-000000-80-0-0.jpg",
     "rank": 229729,
     "year": 1986
+  },
+  {
+    "id": 90533119,
+    "title": "Empire State Of Mind",
+    "artist": "JAY Z",
+    "album": "The Blueprint 3",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0edb930ad843bb002c04956a81ce7de/500x500-000000-80-0-0.jpg",
+    "rank": 947001,
+    "year": 2009
   },
   {
     "id": 77879669,
@@ -889,6 +1051,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ca42a0630c1d60391ac44f3be6abcac0/500x500-000000-80-0-0.jpg",
     "rank": 732813,
     "year": 2012
+  },
+  {
+    "id": 630827302,
+    "title": "Flashing Lights",
+    "artist": "Kanye West",
+    "album": "Graduation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg",
+    "rank": 891802,
+    "year": 2007
   },
   {
     "id": 61965391,
@@ -1062,6 +1233,15 @@
     "year": 2001
   },
   {
+    "id": 2426335,
+    "title": "Ghetto Gospel",
+    "artist": "2Pac",
+    "album": "Loyal To The Game",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bf9c33463ded1ebef32c5426d67f814e/500x500-000000-80-0-0.jpg",
+    "rank": 677418,
+    "year": 2004
+  },
+  {
     "id": 514435422,
     "title": "GHOST",
     "artist": "Jaden",
@@ -1069,6 +1249,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a819e1bd3ae6191cbbe6eae07240add4/500x500-000000-80-0-0.jpg",
     "rank": 354111,
     "year": 2018
+  },
+  {
+    "id": 2182691847,
+    "title": "Gin and Juice",
+    "artist": "Snoop Dogg",
+    "album": "Doggystyle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/513525f8796e03f191e5496cdf39b192/500x500-000000-80-0-0.jpg",
+    "rank": 684943,
+    "year": 1993
+  },
+  {
+    "id": 1085494,
+    "title": "Girls",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 460590,
+    "year": 1986
   },
   {
     "id": 30843481,
@@ -1087,6 +1285,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/016ad07cfa4af4432d766abc25c9ee8c/500x500-000000-80-0-0.jpg",
     "rank": 802754,
     "year": 2007
+  },
+  {
+    "id": 67606817,
+    "title": "Give It Up",
+    "artist": "Public Enemy",
+    "album": "Muse Sick-N-Hour Mess Age",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d09cf6cb8fcb3e90eac467d8e99f6ed8/500x500-000000-80-0-0.jpg",
+    "rank": 536795,
+    "year": 1994
   },
   {
     "id": 1097090202,
@@ -1143,6 +1350,15 @@
     "year": 2016
   },
   {
+    "id": 663569,
+    "title": "Gossip Folks (feat. Ludacris)",
+    "artist": "Missy Elliott",
+    "album": "Under Construction",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3107645edd0465b8e6203c29736cd769/500x500-000000-80-0-0.jpg",
+    "rank": 467281,
+    "year": 2002
+  },
+  {
     "id": 62034443,
     "title": "Got Your Money (feat. Kelis)",
     "artist": "Ol' Dirty Bastard",
@@ -1188,6 +1404,24 @@
     "year": 2026
   },
   {
+    "id": 87960491,
+    "title": "Hail Mary",
+    "artist": "2Pac",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/924830874f01bb19bfa6153f0e428e15/500x500-000000-80-0-0.jpg",
+    "rank": 684147,
+    "year": 1996
+  },
+  {
+    "id": 101517782,
+    "title": "Harder Than You Think",
+    "artist": "Public Enemy",
+    "album": "How You Sell Soul to a Soulless People Who Sold Their Soul?",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb7171c43df9ce667f695ec49f787563/500x500-000000-80-0-0.jpg",
+    "rank": 537169,
+    "year": 2007
+  },
+  {
     "id": 377242021,
     "title": "Hard Knock Life (Ghetto Anthem)",
     "artist": "JAY Z",
@@ -1204,6 +1438,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/77812f497bc35690f4dab2269cd76424/500x500-000000-80-0-0.jpg",
     "rank": 878560,
     "year": 2005
+  },
+  {
+    "id": 130412300,
+    "title": "Heartless",
+    "artist": "Kanye West",
+    "album": "808s & Heartbreak",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2877c6bf4fad750c54dd212fb50a366b/500x500-000000-80-0-0.jpg",
+    "rank": 794094,
+    "year": 2008
+  },
+  {
+    "id": 67606902,
+    "title": "He Got Game",
+    "artist": "Public Enemy",
+    "album": "He Got Game (Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/62b9013ee19c3ac7f9d11bfa383326a4/500x500-000000-80-0-0.jpg",
+    "rank": 598565,
+    "year": 1998
   },
   {
     "id": 3098806,
@@ -1251,6 +1503,15 @@
     "year": 2013
   },
   {
+    "id": 630827332,
+    "title": "Homecoming",
+    "artist": "Kanye West",
+    "album": "Graduation",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg",
+    "rank": 780473,
+    "year": 2007
+  },
+  {
     "id": 1759177047,
     "title": "HOTEL LOBBY (Unc & Phew)",
     "artist": "Quavo",
@@ -1285,6 +1546,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/53bab19c3728a2adf97b3c75aae6a80e/500x500-000000-80-0-0.jpg",
     "rank": 302019,
     "year": 2019
+  },
+  {
+    "id": 2825782592,
+    "title": "Houdini",
+    "artist": "Eminem",
+    "album": "Houdini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bcb2a6548c1dadd89d0e94e6fce6a754/500x500-000000-80-0-0.jpg",
+    "rank": 794754,
+    "year": 2024
   },
   {
     "id": 4586926,
@@ -1391,7 +1661,7 @@
     "artist": "Nate Dogg",
     "album": "Music and Me",
     "cover": "https://cdn-images.dzcdn.net/images/cover/f1f362d06ba8b4627483535c8d228470/500x500-000000-80-0-0.jpg",
-    "rank": 616641,
+    "rank": 646981,
     "year": 2001
   },
   {
@@ -1494,6 +1764,15 @@
     "year": 2002
   },
   {
+    "id": 9806802,
+    "title": "I Need A Doctor",
+    "artist": "Dr. Dre",
+    "album": "I Need A Doctor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a71f29ab2cfa97c88f69afa9041e5f35/500x500-000000-80-0-0.jpg",
+    "rank": 712260,
+    "year": 2011
+  },
+  {
     "id": 920875,
     "title": "I Need Love",
     "artist": "LL Cool J",
@@ -1510,6 +1789,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ff3a4fbb250a131f8cf3f413814eb29a/500x500-000000-80-0-0.jpg",
     "rank": 725501,
     "year": 1993
+  },
+  {
+    "id": 4013664,
+    "title": "Intergalactic",
+    "artist": "Beastie Boys",
+    "album": "Hello Nasty (Deluxe Edition/Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7fa82a968ce539bef38a45bcf82a23c6/500x500-000000-80-0-0.jpg",
+    "rank": 593779,
+    "year": 1998
   },
   {
     "id": 1762873047,
@@ -1557,6 +1845,15 @@
     "year": 2009
   },
   {
+    "id": 994699,
+    "title": "It's Tricky",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 612246,
+    "year": 1986
+  },
+  {
     "id": 78034213,
     "title": "It Takes Two",
     "artist": "Rob Base & DJ EZ Rock",
@@ -1582,6 +1879,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a84c12ba58c39965cf91c60e99d081a1/500x500-000000-80-0-0.jpg",
     "rank": 336671,
     "year": 1994
+  },
+  {
+    "id": 1573566,
+    "title": "I Wanna Fuck You",
+    "artist": "Snoop Dogg",
+    "album": "Tha Blue Carpet Treatment",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/15418874bed9008240c23f986c3970c9/500x500-000000-80-0-0.jpg",
+    "rank": 737742,
+    "year": 2006
   },
   {
     "id": 967337,
@@ -1818,6 +2124,15 @@
     "year": 2026
   },
   {
+    "id": 2182691867,
+    "title": "Lodi Dodi",
+    "artist": "Snoop Dogg",
+    "album": "Doggystyle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/513525f8796e03f191e5496cdf39b192/500x500-000000-80-0-0.jpg",
+    "rank": 668765,
+    "year": 1993
+  },
+  {
     "id": 884266,
     "title": "Lollipop",
     "artist": "Lil Wayne",
@@ -1845,6 +2160,15 @@
     "year": 2006
   },
   {
+    "id": 662589,
+    "title": "Lose Control (feat. Ciara & Fat Man Scoop)",
+    "artist": "Missy Elliott",
+    "album": "The Cookbook",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1674494e6fb1c319cc333de15a57f82c/500x500-000000-80-0-0.jpg",
+    "rank": 606066,
+    "year": 2005
+  },
+  {
     "id": 2248423,
     "title": "Lose Yourself",
     "artist": "Eminem",
@@ -1861,6 +2185,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c1c0cfb3b56af8eb79bd8a0deb7a4eb0/500x500-000000-80-0-0.jpg",
     "rank": 624469,
     "year": 1996
+  },
+  {
+    "id": 6461440,
+    "title": "Love The Way You Lie",
+    "artist": "Eminem",
+    "album": "Recovery",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be682506145061814eddee648edb7c59/500x500-000000-80-0-0.jpg",
+    "rank": 930512,
+    "year": 2010
   },
   {
     "id": 717358,
@@ -1971,6 +2304,15 @@
     "year": 1989
   },
   {
+    "id": 541324,
+    "title": "Method Man",
+    "artist": "Wu-Tang Clan",
+    "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7e83ef65099d5f01c84b1e2a8391f02/500x500-000000-80-0-0.jpg",
+    "rank": 600407,
+    "year": 1993
+  },
+  {
     "id": 4293629832,
     "title": "MISS MY DAWG",
     "artist": "Yeat",
@@ -1996,6 +2338,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba233a3b3f1162227714898935f70455/500x500-000000-80-0-0.jpg",
     "rank": 469955,
     "year": 1998
+  },
+  {
+    "id": 1256900902,
+    "title": "Mo Money Mo Problems",
+    "artist": "The Notorious B.I.G.",
+    "album": "Music Inspired By Biggie: I Got A Story To Tell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c1a74b7fa8de503d015f37ab85b1ad1c/500x500-000000-80-0-0.jpg",
+    "rank": 644099,
+    "year": 1997
   },
   {
     "id": 67929157,
@@ -2115,6 +2466,24 @@
     "year": 1999
   },
   {
+    "id": 3616627,
+    "title": "Nasty Girl",
+    "artist": "The Notorious B.I.G.",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/040e3ac9807dc840e8139a29e1ba6c7d/500x500-000000-80-0-0.jpg",
+    "rank": 701438,
+    "year": 2005
+  },
+  {
+    "id": 589730632,
+    "title": "Ni**as in Paris",
+    "artist": "JAY Z",
+    "album": "Once Upon a Time in 2011",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89f4347a47338cecb4ebd849d4d3ce9c/500x500-000000-80-0-0.jpg",
+    "rank": 860851,
+    "year": 2011
+  },
+  {
     "id": 533609342,
     "title": "Nice For What",
     "artist": "Drake",
@@ -2160,6 +2529,15 @@
     "year": 1999
   },
   {
+    "id": 1085497,
+    "title": "No Sleep Till Brooklyn",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 642261,
+    "year": 1986
+  },
+  {
     "id": 6461432,
     "title": "Not Afraid",
     "artist": "Eminem",
@@ -2178,6 +2556,15 @@
     "year": 2024
   },
   {
+    "id": 3616658,
+    "title": "Notorious Thugs",
+    "artist": "The Notorious B.I.G.",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/78af18fc11e9d880befd78777baffd9e/500x500-000000-80-0-0.jpg",
+    "rank": 635291,
+    "year": 1997
+  },
+  {
     "id": 92871300,
     "title": "No Type",
     "artist": "Rae Sremmurd",
@@ -2185,6 +2572,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f9454fedea983a965c2531e823ae6f5a/500x500-000000-80-0-0.jpg",
     "rank": 701272,
     "year": 2014
+  },
+  {
+    "id": 676954,
+    "title": "Numb / Encore",
+    "artist": "JAY Z",
+    "album": "Collision Course",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7245b8fe756d39f20a53020163168dbe/500x500-000000-80-0-0.jpg",
+    "rank": 844701,
+    "year": 2004
   },
   {
     "id": 2132919007,
@@ -2221,6 +2617,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e52966d88a413eb46b5eee9edc03f38b/500x500-000000-80-0-0.jpg",
     "rank": 565407,
     "year": 2000
+  },
+  {
+    "id": 5094073,
+    "title": "One Minute Man (feat. Ludacris)",
+    "artist": "Missy Elliott",
+    "album": "Respect M.E.",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/99740ee2cfbce2e27fd4c27e3d3bc1b0/500x500-000000-80-0-0.jpg",
+    "rank": 605359,
+    "year": 2001
   },
   {
     "id": 4266785612,
@@ -2295,6 +2700,15 @@
     "year": 2026
   },
   {
+    "id": 958798,
+    "title": "Peter Piper",
+    "artist": "Run-DMC",
+    "album": "Raising Hell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df4b8cf8a601facf7e8800569f686ba3/500x500-000000-80-0-0.jpg",
+    "rank": 357497,
+    "year": 1986
+  },
+  {
     "id": 1141674,
     "title": "P.I.M.P.",
     "artist": "50 Cent",
@@ -2347,6 +2761,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/5ef6f56d0f42ad0a38d016bbf3933d6b/500x500-000000-80-0-0.jpg",
     "rank": 704129,
     "year": 2020
+  },
+  {
+    "id": 7667059,
+    "title": "POWER",
+    "artist": "Kanye West",
+    "album": "My Beautiful Dark Twisted Fantasy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/500x500-000000-80-0-0.jpg",
+    "rank": 788761,
+    "year": 2010
   },
   {
     "id": 503169162,
@@ -2511,6 +2934,15 @@
     "year": 1994
   },
   {
+    "id": 865463,
+    "title": "Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man)",
+    "artist": "Wu-Tang Clan",
+    "album": "Wu-Tang Forever",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0285cef44d5eed71a227842267e950f8/500x500-000000-80-0-0.jpg",
+    "rank": 624125,
+    "year": 1997
+  },
+  {
     "id": 423097622,
     "title": "Ric Flair Drip (with Metro Boomin)",
     "artist": "Offset",
@@ -2592,6 +3024,24 @@
     "year": 1994
   },
   {
+    "id": 962886,
+    "title": "Rosa Parks",
+    "artist": "Outkast",
+    "album": "Aquemini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9aed5495a46ad76c9202589463133991/500x500-000000-80-0-0.jpg",
+    "rank": 537555,
+    "year": 1998
+  },
+  {
+    "id": 628267,
+    "title": "Roses",
+    "artist": "Outkast",
+    "album": "Speakerboxxx/The Love Below",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f81783b6cc6030733cd475f820855562/500x500-000000-80-0-0.jpg",
+    "rank": 640309,
+    "year": 2003
+  },
+  {
     "id": 85144414,
     "title": "Roxanne, Roxanne",
     "artist": "Utfo",
@@ -2610,6 +3060,15 @@
     "year": 1984
   },
   {
+    "id": 7667065,
+    "title": "Runaway",
+    "artist": "Kanye West",
+    "album": "My Beautiful Dark Twisted Fantasy",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/500x500-000000-80-0-0.jpg",
+    "rank": 870128,
+    "year": 2010
+  },
+  {
     "id": 83971991,
     "title": "Runnin'",
     "artist": "The Pharcyde",
@@ -2626,6 +3085,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/480b13a10b700c021cc840f7fa4cda8b/500x500-000000-80-0-0.jpg",
     "rank": 517559,
     "year": 2009
+  },
+  {
+    "id": 3119536,
+    "title": "Sabotage",
+    "artist": "Beastie Boys",
+    "album": "Solid Gold Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa78eb123d50cb183e6089746364a66b/500x500-000000-80-0-0.jpg",
+    "rank": 701397,
+    "year": 1994
   },
   {
     "id": 472992602,
@@ -2678,8 +3146,17 @@
     "artist": "Drake",
     "album": "ICEMAN",
     "cover": "https://cdn-images.dzcdn.net/images/cover/cccf5e9af10b6aae96f5cdd5a27c2aff/500x500-000000-80-0-0.jpg",
-    "rank": 767606,
+    "rank": 734039,
     "year": 2026
+  },
+  {
+    "id": 1109733,
+    "title": "Shake That",
+    "artist": "Eminem",
+    "album": "Curtain Call: The Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e2b36a9fda865cb2e9ed1476b6291a7d/500x500-000000-80-0-0.jpg",
+    "rank": 755459,
+    "year": 2005
   },
   {
     "id": 62022547,
@@ -2696,7 +3173,7 @@
     "artist": "Beastie Boys",
     "album": "Paul's Boutique (20th Anniversary Edition / Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3582d658f93228eb5a42cba04ee64/500x500-000000-80-0-0.jpg",
-    "rank": 414589,
+    "rank": 446792,
     "year": 1989
   },
   {
@@ -2750,7 +3227,7 @@
     "artist": "A$AP Rocky",
     "album": "Shroom Clouds (feat. reggie & Jeremih)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/68c5713e87d8e18e0bad84fe69c5474b/500x500-000000-80-0-0.jpg",
-    "rank": 618672,
+    "rank": 588630,
     "year": 2026
   },
   {
@@ -2763,6 +3240,15 @@
     "year": 2018
   },
   {
+    "id": 2498752,
+    "title": "Signs",
+    "artist": "Snoop Dogg",
+    "album": "Signs",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67a836ad43bad1593baab1300e3f0cf4/500x500-000000-80-0-0.jpg",
+    "rank": 703582,
+    "year": 2004
+  },
+  {
     "id": 1189531242,
     "title": "Sky",
     "artist": "Playboi Carti",
@@ -2770,6 +3256,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3c5f5f3f5f41ff96f961afd7df7eb4d9/500x500-000000-80-0-0.jpg",
     "rank": 729854,
     "year": 2020
+  },
+  {
+    "id": 82492160,
+    "title": "Sky's the Limit",
+    "artist": "The Notorious B.I.G.",
+    "album": "Life After Death (2014 Remastered Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ff6906b2c4f089e10388e74692ff576/500x500-000000-80-0-0.jpg",
+    "rank": 596040,
+    "year": 1997
   },
   {
     "id": 1123744,
@@ -2806,6 +3301,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7314211aca392b33f6458b4486c7568a/500x500-000000-80-0-0.jpg",
     "rank": 216951,
     "year": 2022
+  },
+  {
+    "id": 2803642,
+    "title": "Sock It 2 Me (feat. Da Brat)",
+    "artist": "Missy Elliott",
+    "album": "Supa Dupa Fly",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b51ae3d912667b9ca2b948c1699d8866/500x500-000000-80-0-0.jpg",
+    "rank": 516721,
+    "year": 1997
   },
   {
     "id": 963074,
@@ -2880,12 +3384,21 @@
     "year": 2013
   },
   {
+    "id": 128743581,
+    "title": "Still D.R.E.",
+    "artist": "Dr. Dre",
+    "album": "2001",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d9a24d054cbc5ab11843beed9f1422b/500x500-000000-80-0-0.jpg",
+    "rank": 943997,
+    "year": 1999
+  },
+  {
     "id": 13189024,
     "title": "Still Not a Player",
     "artist": "Big Pun",
     "album": "Capital Punishment",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b314d2ddc5fba003b504475adbe8f8d8/500x500-000000-80-0-0.jpg",
-    "rank": 605913,
+    "rank": 642055,
     "year": 1998
   },
   {
@@ -2916,6 +3429,15 @@
     "year": 2021
   },
   {
+    "id": 1178682,
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "album": "Stronger",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/15012d974c6263aec95e52e6d86cba23/500x500-000000-80-0-0.jpg",
+    "rank": 848755,
+    "year": 2007
+  },
+  {
     "id": 127247963,
     "title": "Sucker for Pain (with Logic, Ty Dolla $ign & X Ambassadors)",
     "artist": "Lil Wayne",
@@ -2941,6 +3463,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/94f5d23ae742e56a88ccfcdf92e2d9bf/500x500-000000-80-0-0.jpg",
     "rank": 217055,
     "year": 2021
+  },
+  {
+    "id": 916427,
+    "title": "Superman",
+    "artist": "Eminem",
+    "album": "The Eminem Show",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ec3c8ed67427064c70f67e5815b74cef/500x500-000000-80-0-0.jpg",
+    "rank": 862794,
+    "year": 2002
+  },
+  {
+    "id": 3129869,
+    "title": "Sure Shot",
+    "artist": "Beastie Boys",
+    "album": "Ill Communication",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da501d07b59fbfebb35b631c8a1a39c9/500x500-000000-80-0-0.jpg",
+    "rank": 547357,
+    "year": 1994
   },
   {
     "id": 1044131,
@@ -3051,6 +3591,15 @@
     "year": 1996
   },
   {
+    "id": 72160317,
+    "title": "The Monster",
+    "artist": "Eminem",
+    "album": "The Marshall Mathers LP2 (Deluxe)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6938db3addc3ccd9575d6d12220e466/500x500-000000-80-0-0.jpg",
+    "rank": 933798,
+    "year": 2013
+  },
+  {
     "id": 13251043,
     "title": "The Murda Show (with MC Eiht)",
     "artist": "Spice 1",
@@ -3103,6 +3652,24 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7cfe3ec72c27a3877668b9e541cfb5de/500x500-000000-80-0-0.jpg",
     "rank": 542364,
     "year": 2002
+  },
+  {
+    "id": 128743577,
+    "title": "The Watcher",
+    "artist": "Dr. Dre",
+    "album": "2001",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d9a24d054cbc5ab11843beed9f1422b/500x500-000000-80-0-0.jpg",
+    "rank": 677720,
+    "year": 1999
+  },
+  {
+    "id": 628247,
+    "title": "The Way You Move (feat. Sleepy Brown)",
+    "artist": "Outkast",
+    "album": "Speakerboxxx/The Love Below",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f81783b6cc6030733cd475f820855562/500x500-000000-80-0-0.jpg",
+    "rank": 545776,
+    "year": 2003
   },
   {
     "id": 3890383,
@@ -3267,6 +3834,15 @@
     "year": 2018
   },
   {
+    "id": 994702,
+    "title": "Walk This Way (feat. Aerosmith)",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 680541,
+    "year": 1986
+  },
+  {
     "id": 2793748,
     "title": "Warning",
     "artist": "The Notorious B.I.G.",
@@ -3366,6 +3942,15 @@
     "year": 2020
   },
   {
+    "id": 128743587,
+    "title": "What's The Difference",
+    "artist": "Dr. Dre",
+    "album": "2001",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d9a24d054cbc5ab11843beed9f1422b/500x500-000000-80-0-0.jpg",
+    "rank": 793825,
+    "year": 1999
+  },
+  {
     "id": 3886734,
     "title": "What You Want (feat. Total)",
     "artist": "Mase",
@@ -3391,6 +3976,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c7d983188446c6ac1c346a34b2e08b3e/500x500-000000-80-0-0.jpg",
     "rank": 543491,
     "year": 1999
+  },
+  {
+    "id": 2182691897,
+    "title": "Who Am I (What’s My Name)?",
+    "artist": "Snoop Dogg",
+    "album": "Doggystyle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/513525f8796e03f191e5496cdf39b192/500x500-000000-80-0-0.jpg",
+    "rank": 769853,
+    "year": 1993
   },
   {
     "id": 4337642092,
@@ -3456,6 +4050,15 @@
     "year": 1993
   },
   {
+    "id": 663571,
+    "title": "Work It",
+    "artist": "Missy Elliott",
+    "album": "Under Construction",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3107645edd0465b8e6203c29736cd769/500x500-000000-80-0-0.jpg",
+    "rank": 653824,
+    "year": 2002
+  },
+  {
     "id": 4081630461,
     "title": "WTF GOIN (feat. 21 Savage)",
     "artist": "Belly Gang Kushington",
@@ -3463,6 +4066,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2295ddd131714b4048be3d4eb3103c94/500x500-000000-80-0-0.jpg",
     "rank": 563701,
     "year": 2026
+  },
+  {
+    "id": 541320,
+    "title": "Wu-Tang Clan Ain't Nuthing ta F' Wit",
+    "artist": "Wu-Tang Clan",
+    "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7e83ef65099d5f01c84b1e2a8391f02/500x500-000000-80-0-0.jpg",
+    "rank": 527233,
+    "year": 1993
   },
   {
     "id": 2251072,
@@ -3553,6 +4165,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ba233a3b3f1162227714898935f70455/500x500-000000-80-0-0.jpg",
     "rank": 482462,
     "year": 1997
+  },
+  {
+    "id": 14495441,
+    "title": "Young, Wild & Free (feat. Bruno Mars)",
+    "artist": "Snoop Dogg",
+    "album": "Young, Wild & Free (feat. Bruno Mars)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d95c327716515b074ccc424355530cb1/500x500-000000-80-0-0.jpg",
+    "rank": 706592,
+    "year": 2011
   },
   {
     "id": 566492922,

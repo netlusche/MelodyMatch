@@ -1,10 +1,10 @@
 # Gone from playlists (kept in pool)
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 These songs are no longer in any playlist of their genre, but stay in the pool. Remove one via `src/data/excludes.txt` if it doesn't belong anymore.
 
-**45** songs.
+**42** songs.
 
 | Genre | Artist | Title | Year | Rank | Missing since | Key |
 |---|---|---|---|---|---|---|
@@ -35,9 +35,6 @@ These songs are no longer in any playlist of their genre, but stay in the pool. 
 | alternative | June McDoom | Human Angel | 2026 | 518k | 2026-12-13 | `humanangel-junemcdoom` |
 | 90s | Busta Rhymes | Woo Hah!! Got You All in Check | 1995 | 517k | 2026-12-12 | `woohahgotyouallincheck-bustarhymes` |
 | hip-hop | Busta Rhymes | Woo Hah!! Got You All in Check | 1995 | 517k | 2026-12-13 | `woohahgotyouallincheck-bustarhymes` |
-| electronic | Moby | In This World | 2002 | 514k | 2026-12-13 | `inthisworld-moby` |
-| 90s | Missy Elliott | The Rain (Supa Dupa Fly) | 1997 | 509k | 2026-12-12 | `therain-missyelliott` |
-| hip-hop | Missy Elliott | The Rain (Supa Dupa Fly) | 1997 | 509k | 2026-12-13 | `therain-missyelliott` |
 | electronic | Adriatique | Palm Of Your Hands | 2026 | 509k | 2026-12-13 | `palmofyourhands-adriatique` |
 | electronic | Funk Tribu | Voodoo | 2026 | 487k | 2026-12-13 | `voodoo-funktribu` |
 | alternative | Lowly | Xclouds | 2026 | 486k | 2026-12-13 | `xclouds-lowly` |

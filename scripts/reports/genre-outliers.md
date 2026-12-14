@@ -1,6 +1,6 @@
 # Genre outliers
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Songs whose artist mostly appears in other genres — e.g. a Deutschrock band in Schlager. A playlist put them there; check whether they really belong. Most popular first.
 
@@ -8,14 +8,14 @@ Rule: artist has ≥ 3 songs across the style genres, at most 25 % of them in th
 
 Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where it is → nothing to do.
 
-**428** songs.
+**447** songs.
 
 | Genre | Artist | Title | Year | Rank | Artist here | Artist elsewhere |
 |---|---|---|---|---|---|---|
-| pop | Eminem | Lose Yourself | 2002 | 980k | 3 of 14 | hip-hop 11 |
+| pop | Eminem | Lose Yourself | 2002 | 980k | 3 of 19 | hip-hop 16 |
 | rock | Radiohead | Creep | 1992 | 979k | 3 of 18 | alternative 11, indie 2, electronic 1, classic rock 1 |
 | classic rock | Radiohead | Creep | 1992 | 979k | 1 of 18 | alternative 11, rock 3, indie 2, electronic 1 |
-| hip-hop | TLC | No Scrubs | 1999 | 968k | 1 of 6 | r&b 4, pop 1 |
+| hip-hop | TLC | No Scrubs | 1999 | 968k | 1 of 7 | r&b 5, pop 1 |
 | alternative | Eurythmics | Sweet Dreams | 1983 | 966k | 1 of 12 | pop 6, new wave 4, classic rock 1 |
 | rock | Toto | Africa | 1982 | 964k | 2 of 15 | classic rock 12, pop 1 |
 | pop | Toto | Africa | 1982 | 964k | 1 of 15 | classic rock 12, rock 2 |
@@ -24,16 +24,17 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Depeche Mode | Enjoy the Silence | 1990 | 964k | 2 of 22 | new wave 13, rock 3, alternative 2, electronic 1, goth 1 |
 | rock | Gorillaz | Feel Good Inc. | 2005 | 963k | 2 of 8 | alternative 4, pop 1, indie 1 |
 | pop | Gorillaz | Feel Good Inc. | 2005 | 963k | 1 of 8 | alternative 4, rock 2, indie 1 |
-| pop | Eminem | Without Me | 2002 | 961k | 3 of 14 | hip-hop 11 |
+| pop | Eminem | Without Me | 2002 | 961k | 3 of 19 | hip-hop 16 |
 | alternative | Alphaville | Forever Young | 1984 | 961k | 1 of 4 | new wave 3 |
-| pop | Destiny's Child | Say My Name | 1999 | 961k | 1 of 6 | r&b 5 |
+| pop | Destiny's Child | Say My Name | 1999 | 961k | 2 of 9 | r&b 7 |
 | classic rock | Imagine Dragons | Demons | 2012 | 959k | 1 of 6 | rock 3, alternative 2 |
+| pop | Daft Punk | Get Lucky | 2013 | 954k | 3 of 18 | electronic 14, indie 1 |
 | alternative | System of a Down | Toxicity | 2001 | 946k | 1 of 18 | heavy metal 10, rock 7 |
-| pop | Daft Punk | One More Time | 2000 | 934k | 2 of 10 | electronic 7, indie 1 |
+| pop | Daft Punk | One More Time | 2000 | 934k | 3 of 18 | electronic 14, indie 1 |
 | rock | The Strokes | The Adults Are Talking | 2020 | 933k | 3 of 19 | indie 10, alternative 6 |
 | alternative | Måneskin | THE LONELIEST | 2022 | 931k | 1 of 5 | rock 4 |
 | r&b | Drake | Hotline Bling | 2015 | 931k | 2 of 19 | hip-hop 12, pop 5 |
-| pop | Eminem | Love The Way You Lie | 2010 | 931k | 3 of 14 | hip-hop 11 |
+| pop | Eminem | Love The Way You Lie | 2010 | 931k | 3 of 19 | hip-hop 16 |
 | alternative | Olivia Rodrigo | honeybee | 2026 | 927k | 1 of 5 | pop 3, rock 1 |
 | pop | 50 Cent | In Da Club | 2002 | 925k | 2 of 8 | hip-hop 5, r&b 1 |
 | rock | Led Zeppelin | Stairway to Heaven | 1971 | 923k | 7 of 29 | classic rock 22 |
@@ -43,11 +44,11 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | pop | Franz Ferdinand | Take Me Out | 2004 | 922k | 1 of 12 | indie 6, alternative 3, rock 2 |
 | alternative | Franz Ferdinand | Take Me Out | 2004 | 922k | 3 of 12 | indie 6, rock 2, pop 1 |
 | alternative | Bronski Beat | Smalltown Boy | 1984 | 918k | 1 of 4 | new wave 2, electronic 1 |
-| pop | JAY Z | 03' Bonnie & Clyde | 2003 | 916k | 1 of 9 | hip-hop 8 |
+| pop | JAY Z | 03' Bonnie & Clyde | 2003 | 916k | 1 of 16 | hip-hop 15 |
 | pop | ILLIT  | You’re Under Arrest | 2026 | 916k | 1 of 4 | k-pop 3 |
 | r&b | Post Malone | Sunflower (Spider-Man: Into the Spider-Verse) | 2018 | 912k | 1 of 8 | pop 5, hip-hop 2 |
-| pop | Usher | Yeah! (feat. Lil Jon & Ludacris) | 2004 | 910k | 3 of 13 | r&b 9, hip-hop 1 |
-| hip-hop | Usher | Yeah! (feat. Lil Jon & Ludacris) | 2004 | 910k | 1 of 13 | r&b 9, pop 3 |
+| pop | Usher | Yeah! (feat. Lil Jon & Ludacris) | 2004 | 910k | 3 of 16 | r&b 12, hip-hop 1 |
+| hip-hop | Usher | Yeah! (feat. Lil Jon & Ludacris) | 2004 | 910k | 1 of 16 | r&b 12, pop 3 |
 | rock | Men at Work | Down Under | 1981 | 908k | 1 of 5 | new wave 3, classic rock 1 |
 | rock | Toto | Hold the Line | 1978 | 902k | 2 of 15 | classic rock 12, pop 1 |
 | rock | Radiohead | Karma Police | 1997 | 899k | 3 of 18 | alternative 11, indie 2, electronic 1, classic rock 1 |
@@ -61,10 +62,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | alternative | Portishead | Glory Box | 1994 | 884k | 2 of 12 | electronic 10 |
 | classic rock | Green Day | Basket Case | 1994 | 883k | 1 of 19 | rock 11, alternative 7 |
 | rock | Gorillaz | Clint Eastwood | 2001 | 880k | 2 of 8 | alternative 4, pop 1, indie 1 |
-| pop | Alicia Keys | Girl on Fire | 2012 | 879k | 1 of 5 | r&b 4 |
-| indie | Daft Punk | Get Lucky (feat. Pharrell Williams and Nile Rodgers) | 2013 | 878k | 1 of 10 | electronic 7, pop 2 |
+| indie | Daft Punk | Get Lucky (feat. Pharrell Williams and Nile Rodgers) | 2013 | 878k | 1 of 18 | electronic 14, pop 3 |
 | hip-hop | B.o.B | Airplanes (feat. Hayley Williams of Paramore) | 2010 | 875k | 1 of 4 | pop 3 |
-| pop | Usher | DJ Got Us Fallin' In Love (feat. Pitbull) | 2010 | 875k | 3 of 13 | r&b 9, hip-hop 1 |
+| pop | Usher | DJ Got Us Fallin' In Love (feat. Pitbull) | 2010 | 875k | 3 of 16 | r&b 12, hip-hop 1 |
 | r&b | Nelly | Dilemma | 2002 | 874k | 1 of 4 | hip-hop 2, pop 1 |
 | rock | Slipknot | Duality | 2004 | 870k | 4 of 18 | heavy metal 13, alternative 1 |
 | rock | The Stranglers | Golden Brown | 1981 | 870k | 1 of 4 | new wave 2, alternative 1 |
@@ -78,11 +78,13 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Foo Fighters | Everlong | 1997 | 853k | 1 of 23 | rock 14, alternative 8 |
 | rock | INXS | Need You Tonight | 1987 | 850k | 1 of 4 | new wave 3 |
 | pop | Zach Bryan | Lies (feat. Lana Del Rey) | 2026 | 850k | 1 of 4 | rock 2, alternative 1 |
+| pop | Destiny's Child | Survivor | 2001 | 846k | 2 of 9 | r&b 7 |
 | alternative | blink-182 | All The Small Things | 1999 | 846k | 1 of 4 | rock 2, classic rock 1 |
 | hip-hop | Post Malone | rockstar | 2017 | 845k | 2 of 8 | pop 5, r&b 1 |
 | alternative | Massive Attack | Angel | 1998 | 844k | 3 of 15 | electronic 12 |
 | alternative | Depeche Mode | Just Can't Get Enough | 1981 | 843k | 2 of 22 | new wave 13, rock 3, classic rock 2, electronic 1, goth 1 |
 | rock | The Beatles | Come Together | 1969 | 842k | 8 of 93 | classic rock 79, pop 6 |
+| pop | Aretha Franklin | Respect | 1967 | 841k | 1 of 7 | r&b 6 |
 | alternative | Massive Attack | Teardrop | 1998 | 840k | 3 of 15 | electronic 12 |
 | rock | Slipknot | Psychosocial | 2008 | 837k | 4 of 18 | heavy metal 13, alternative 1 |
 | new wave | The Cars | Drive | 1984 | 833k | 2 of 13 | classic rock 9, rock 2 |
@@ -100,8 +102,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | electronic | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, alternative 1, indie 1 |
 | alternative | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, electronic 1, indie 1 |
 | indie | New Order | Blue Monday '88 | 1988 | 812k | 1 of 17 | new wave 12, goth 2, electronic 1, alternative 1 |
-| pop | Daft Punk | Harder, Better, Faster, Stronger | 2001 | 810k | 2 of 10 | electronic 7, indie 1 |
-| alternative | The Chemical Brothers | Go | 2015 | 806k | 1 of 4 | electronic 3 |
+| pop | Daft Punk | Harder, Better, Faster, Stronger | 2001 | 810k | 3 of 18 | electronic 14, indie 1 |
+| pop | Moby | Porcelain | 1999 | 810k | 2 of 12 | electronic 9, rock 1 |
+| alternative | The Chemical Brothers | Go | 2015 | 806k | 1 of 12 | electronic 11 |
 | rock | The Moody Blues | Nights In White Satin | 1967 | 806k | 1 of 4 | classic rock 3 |
 | rock | The Beatles | Help! | 1965 | 802k | 8 of 93 | classic rock 79, pop 6 |
 | pop | The Beatles | Help! | 1965 | 802k | 6 of 93 | classic rock 79, rock 8 |
@@ -147,8 +150,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Cage The Elephant | Come A Little Closer | 2013 | 766k | 1 of 6 | indie 3, rock 1, alternative 1 |
 | rock | Peter Gabriel | Solsbury Hill | 1977 | 766k | 1 of 4 | classic rock 3 |
 | classic rock | Queens of the Stone Age | No One Knows | 2002 | 764k | 1 of 11 | rock 6, alternative 4 |
-| pop | Usher | OMG (feat. will.i.am) | 2010 | 762k | 3 of 13 | r&b 9, hip-hop 1 |
+| pop | Usher | OMG (feat. will.i.am) | 2010 | 762k | 3 of 16 | r&b 12, hip-hop 1 |
 | pop | Ciara | 1, 2 Step (feat. Missy Elliott) (Main) | 2005 | 762k | 1 of 6 | r&b 5 |
+| alternative | The Prodigy | Breathe | 1996 | 761k | 1 of 11 | electronic 10 |
 | rock | Black Sabbath | Iron Man | 1970 | 757k | 3 of 16 | heavy metal 9, classic rock 3, alternative 1 |
 | classic rock | Black Sabbath | Iron Man | 1970 | 757k | 3 of 16 | heavy metal 9, rock 3, alternative 1 |
 | alternative | Deftones | Change (In the House of Flies) | 2000 | 756k | 2 of 14 | heavy metal 7, rock 5 |
@@ -167,17 +171,20 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | Led Zeppelin | Black Dog | 1971 | 741k | 7 of 29 | classic rock 22 |
 | rock | P.O.D | Youth of the Nation | 2001 | 740k | 1 of 6 | heavy metal 4, alternative 1 |
 | alternative | P.O.D | Youth of the Nation | 2001 | 740k | 1 of 6 | heavy metal 4, rock 1 |
-| pop | Outkast | Ms. Jackson | 2000 | 736k | 1 of 6 | hip-hop 5 |
+| pop | Outkast | Ms. Jackson | 2000 | 736k | 1 of 10 | hip-hop 9 |
 | rock | Steve Miller Band | The Joker | 1973 | 734k | 1 of 7 | classic rock 4, new wave 2 |
 | rock | Puddle of Mudd | Blurry | 2001 | 733k | 1 of 4 | alternative 2, classic rock 1 |
 | hip-hop | Chris Brown | Kiss Kiss (feat. T-Pain) | 2007 | 733k | 1 of 8 | r&b 7 |
 | r&b | Blu Cantrell | Hit 'Em Up Style (Oops!) | 2001 | 727k | 1 of 4 | pop 2, hip-hop 1 |
+| pop | Moby | Why Does My Heart Feel So Bad? | 1999 | 725k | 2 of 12 | electronic 9, rock 1 |
 | classic rock | Iron Maiden | Run to the Hills | 1982 | 723k | 4 of 27 | heavy metal 18, rock 5 |
 | alternative | K.FLAY | High Enough | 2017 | 712k | 1 of 4 | rock 3 |
 | rock | Motionless In White | Another Life | 2019 | 709k | 1 of 4 | heavy metal 2, alternative 1 |
 | alternative | Motionless In White | Another Life | 2019 | 709k | 1 of 4 | heavy metal 2, rock 1 |
 | pop | Busta Rhymes | I Know What You Want (feat. Flipmode Squad) | 2002 | 709k | 1 of 5 | hip-hop 4 |
 | classic rock | Stone Temple Pilots | Plush | 1992 | 703k | 1 of 5 | alternative 3, rock 1 |
+| rock | Beastie Boys | Sabotage | 1994 | 701k | 3 of 15 | hip-hop 9, electronic 1, alternative 1, classic rock 1 |
+| alternative | Beastie Boys | Sabotage | 1994 | 701k | 1 of 15 | hip-hop 9, rock 3, electronic 1, classic rock 1 |
 | classic rock | Nine Inch Nails | Closer | 1994 | 701k | 1 of 6 | rock 3, alternative 2 |
 | rock | Billy Joel | We Didn't Start the Fire | 1989 | 700k | 1 of 7 | classic rock 6 |
 | pop | JENNIE | HEAVEN | 2026 | 698k | 1 of 6 | k-pop 5 |
@@ -207,6 +214,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | pop | The Beatles | I Want To Hold Your Hand | 1963 | 666k | 6 of 93 | classic rock 79, rock 8 |
 | alternative | Bush | Glycerine | 1994 | 663k | 1 of 4 | classic rock 2, rock 1 |
 | pop | JISOO | CLICK | 2026 | 661k | 1 of 4 | k-pop 3 |
+| r&b | Missy Elliott | All N My Grill (feat. Big Boi of Outkast & Nicole) | 2007 | 658k | 2 of 10 | hip-hop 8 |
 | new wave | The Cars | Heartbeat City | 1984 | 657k | 2 of 13 | classic rock 9, rock 2 |
 | rock | Avenged Sevenfold | So Far Away | 2010 | 655k | 2 of 9 | heavy metal 5, alternative 2 |
 | alternative | Avenged Sevenfold | So Far Away | 2010 | 655k | 2 of 9 | heavy metal 5, rock 2 |
@@ -257,7 +265,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | deutschpop | Marteria | Lila Wolken | 2012 | 615k | 1 of 7 | deutscher rap 6 |
 | indie | Blood Orange | Vivid Light | 2025 | 613k | 1 of 4 | alternative 2, r&b 1 |
 | alternative | Deftones | Back to School (Mini Maggit) | 2000 | 612k | 2 of 14 | heavy metal 7, rock 5 |
+| rock | Beastie Boys | Fight For Your Right | 1986 | 610k | 3 of 15 | hip-hop 9, electronic 1, alternative 1, classic rock 1 |
 | r&b | Drake | Classic | 2023 | 610k | 2 of 19 | hip-hop 12, pop 5 |
+| pop | Snoop Dogg | Drop It Like It's Hot | 2004 | 607k | 1 of 10 | hip-hop 9 |
 | new wave | Siouxsie and The Banshees | Cities In Dust | 1985 | 607k | 4 of 16 | goth 11, alternative 1 |
 | rock | Pulp | Spike Island | 2025 | 605k | 1 of 4 | alternative 2, indie 1 |
 | classic rock | Weezer | Hash Pipe | 2001 | 603k | 1 of 16 | rock 8, alternative 5, indie 2 |
@@ -265,8 +275,9 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Die Toten Hosen | Tage wie diese | 2012 | 603k | 2 of 13 | deutschrock 7, rock 3, deutschpop 1 |
 | deutschpop | Die Toten Hosen | Tage wie diese | 2012 | 603k | 1 of 13 | deutschrock 7, rock 3, classic rock 2 |
 | goth | New Order | Age of Consent | 1983 | 601k | 2 of 17 | new wave 12, electronic 1, alternative 1, indie 1 |
-| pop | TLC | No Scrubs | 1999 | 601k | 1 of 6 | r&b 4, hip-hop 1 |
+| pop | TLC | No Scrubs | 1999 | 601k | 1 of 7 | r&b 5, hip-hop 1 |
 | deutschpop | Juju | Vermissen | 2019 | 598k | 1 of 7 | deutscher rap 6 |
+| pop | Marvin Gaye | I Heard It Through The Grapevine | 1968 | 597k | 1 of 8 | r&b 7 |
 | rock | Fine Young Cannibals | She Drives Me Crazy | 1988 | 593k | 1 of 4 | new wave 3 |
 | heavy metal | I Prevail | Violent Nature | 2025 | 593k | 2 of 9 | alternative 7 |
 | r&b | Steve Lacy | Mercury | 2022 | 589k | 1 of 5 | alternative 3, indie 1 |
@@ -322,6 +333,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | new wave | Bauhaus | Bela Lugosi's Dead | 1979 | 514k | 2 of 13 | goth 11 |
 | deutschpop | Apache 207 | Chaos | 2026 | 514k | 2 of 9 | deutscher rap 7 |
 | new wave | Siouxsie and The Banshees | Hong Kong Garden | 1978 | 513k | 4 of 16 | goth 11, alternative 1 |
+| rock | Moby | Natural Blues | 1999 | 513k | 1 of 12 | electronic 9, pop 2 |
 | rock | Iron Maiden | Run to the Hills | 1982 | 513k | 5 of 27 | heavy metal 18, classic rock 4 |
 | rock | The Cars | Shake It Up | 1981 | 511k | 2 of 13 | classic rock 9, new wave 2 |
 | rock | Motörhead | Overkill | 1979 | 508k | 2 of 12 | heavy metal 8, classic rock 2 |
@@ -350,8 +362,10 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | Death From Above 1979 | Freeze Me | 2017 | 477k | 1 of 4 | alternative 3 |
 | rock | The Go-Go's | We Got The Beat | 1981 | 472k | 1 of 4 | classic rock 2, alternative 1 |
 | rock | The Psychedelic Furs | Pretty in Pink | 1981 | 472k | 1 of 6 | goth 3, classic rock 1, new wave 1 |
+| rock | Beastie Boys | Gratitude | 1992 | 463k | 3 of 15 | hip-hop 9, electronic 1, alternative 1, classic rock 1 |
 | electronic | Radiohead | Climbing Up the Walls | 1997 | 463k | 1 of 18 | alternative 11, rock 3, indie 2, classic rock 1 |
 | alternative | Franz Ferdinand | Hooked | 2025 | 461k | 3 of 12 | indie 6, rock 2, pop 1 |
+| classic rock | Beastie Boys | Girls | 1986 | 461k | 1 of 15 | hip-hop 9, rock 3, electronic 1, alternative 1 |
 | alternative | The Go-Go's | Our Lips Are Sealed | 1981 | 461k | 1 of 4 | classic rock 2, rock 1 |
 | alternative | Franz Ferdinand | Audacious | 2024 | 455k | 3 of 12 | indie 6, rock 2, pop 1 |
 | k-pop | Alesso | Going Dumb (with Stray Kids) | 2021 | 453k | 1 of 4 | electronic 3 |
@@ -359,6 +373,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | heavy metal | The Plot In You | You Get One | 2026 | 445k | 1 of 4 | alternative 3 |
 | electronic | Dua Lipa | Physical | 2020 | 445k | 3 of 14 | pop 11 |
 | classic rock | Westernhagen | Sexy | 1989 | 444k | 1 of 4 | deutschrock 3 |
+| r&b | Missy Elliott | Hot Boyz | 1999 | 437k | 2 of 10 | hip-hop 8 |
 | rock | Role Model | Joy | 2026 | 436k | 1 of 4 | indie 2, alternative 1 |
 | rock | Stevie Nicks | Edge of Seventeen | 1981 | 436k | 1 of 4 | classic rock 3 |
 | rock | Ayron Jones | Blood In The Water | 2023 | 434k | 1 of 7 | alternative 6 |
@@ -378,6 +393,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | rock | Dorothy | TOMBSTONE TOWN | 2025 | 417k | 1 of 4 | alternative 3 |
 | heavy metal | Starset | p a r a d 0 x 1 c | 2026 | 408k | 1 of 8 | alternative 7 |
 | rock | PJ Harvey | A Perfect Day Elise | 1998 | 405k | 2 of 12 | alternative 8, indie 2 |
+| electronic | Beastie Boys | Sabrosa | 1994 | 400k | 1 of 15 | hip-hop 9, rock 3, alternative 1, classic rock 1 |
 | deutschpop | Nena | Alles ist gut | 2026 | 396k | 1 of 6 | ndw 5 |
 | indie | Willow | The Present Moment | 2026 | 395k | 1 of 6 | alternative 4, rock 1 |
 | rock | Inhaler | So Far So Good | 2023 | 390k | 1 of 5 | alternative 4 |
@@ -398,7 +414,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | deutschrock | Revolverheld | Freunde bleiben | 2005 | 345k | 1 of 6 | deutschpop 5 |
 | rock | Die Toten Hosen | Alles was war | 2008 | 339k | 3 of 13 | deutschrock 7, classic rock 2, deutschpop 1 |
 | alternative | Neil Young | Sleeps with Angels | 1994 | 336k | 1 of 8 | classic rock 4, rock 3 |
-| r&b | The Notorious B.I.G. | Nasty Girl | 2005 | 333k | 1 of 6 | hip-hop 5 |
+| r&b | The Notorious B.I.G. | Nasty Girl | 2005 | 333k | 1 of 10 | hip-hop 9 |
 | deutschrock | Beatsteaks | Hey Du | 2002 | 332k | 1 of 4 | rock 3 |
 | rock | Robert Plant | Chevrolet | 2022 | 331k | 1 of 4 | classic rock 3 |
 | heavy metal | Unprocessed | Solara | 2025 | 323k | 1 of 7 | alternative 6 |
@@ -417,6 +433,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | deutschrock | Donots | Willkommen Zuhaus | 2019 | 294k | 1 of 4 | rock 3 |
 | indie | Weezer | We Might as Well Be Strangers (ft. Wednesday) | 2026 | 293k | 2 of 16 | rock 8, alternative 5, classic rock 1 |
 | rock | Willow | t r a n s p a r e n t s o u l | 2021 | 290k | 1 of 6 | alternative 4, indie 1 |
+| pop | Kanye West | Mercy | 2012 | 289k | 1 of 12 | hip-hop 11 |
 | alternative | Thundercat | I Wish I Didn’t Waste Your Time | 2025 | 289k | 1 of 5 | indie 4 |
 | heavy metal | Van Halen | Panama | 1984 | 287k | 1 of 10 | classic rock 5, rock 4 |
 | new wave | Pretenders | Talk of the Town | 1980 | 280k | 1 of 6 | classic rock 3, rock 2 |
@@ -426,6 +443,7 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | classic rock | Eurythmics | Would I Lie to You? | 1985 | 230k | 1 of 12 | pop 6, new wave 4, alternative 1 |
 | indie | This Is Lorelei | The Kid With the Crown | 2026 | 229k | 1 of 4 | alternative 3 |
 | ndw | KIZ | Die Sennerin vom Königssee | 1982 | 221k | 1 of 6 | deutscher rap 5 |
+| classic rock | Stevie Wonder | He's Misstra Know-It-All | 1973 | 221k | 1 of 14 | r&b 9, pop 4 |
 | goth | Ministry | Every Day Is Halloween | 1985 | 219k | 1 of 4 | heavy metal 3 |
 | new wave | Dead Can Dance | Threshold | 1984 | 218k | 1 of 4 | goth 3 |
 | alternative | Jinjer | Vortex | 2021 | 216k | 1 of 4 | heavy metal 3 |
@@ -439,4 +457,5 @@ Doesn't belong → add it under `[genre]` to `src/data/excludes.txt`. Fine where
 | new wave | Peter Murphy | The Light Pours Out of Me | 1985 | 72k | 1 of 4 | goth 3 |
 | new wave | Fields of the Nephilim | Moonchild | 1988 | 70k | 2 of 11 | goth 9 |
 | new wave | Fields of the Nephilim | Blue Water | 1987 | 62k | 2 of 11 | goth 9 |
+| rock | Run-DMC | Walk This Way | 1986 | 60k | 1 of 6 | hip-hop 5 |
 | goth | Theatre of Hate | Propaganda | 1981 | 41k | 1 of 4 | new wave 3 |

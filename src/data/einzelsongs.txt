@@ -2921,3 +2921,987 @@ Harry Styles – Satellite
 Harry Styles – Matilda
 Harry Styles – Treat People With Kindness
 Harry Styles – Carolina
+
+# Block 0.8.7 — Hip-Hop/R&B/Soul + Electronic (2026-12-14). Hip-hop + electronic: Deezer top tracks per artist (top N → genre, next → Für Kenner); decades for them are added in pass 2 from verified years. Soul/R&B singers by hand.
+
+[hip-hop]
+2Pac – Changes
+2Pac – Ambitionz Az A Ridah
+2Pac – Do For Love
+2Pac – Ghetto Gospel
+2Pac – 2 Of Amerikaz Most Wanted
+2Pac – California Love
+2Pac – Dear Mama
+2Pac – Keep Ya Head Up
+2Pac – Hail Mary
+2Pac – Can't C Me
+The Notorious B.I.G. – Hypnotize
+The Notorious B.I.G. – Big Poppa
+The Notorious B.I.G. – Juicy
+The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm)
+The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase)
+The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony)
+The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.)
+The Notorious B.I.G. – Sky's the Limit (feat. 112)
+Dr. Dre – Still D.R.E.
+Dr. Dre – The Next Episode
+Dr. Dre – Nuthin' But A "G" Thang
+Dr. Dre – Forgot About Dre
+Dr. Dre – What's The Difference
+Dr. Dre – I Need A Doctor
+Dr. Dre – Keep Their Heads Ringin'
+Dr. Dre – The Watcher
+Snoop Dogg – Drop It Like It's Hot
+Snoop Dogg – Winter Wonderland / Here Comes Santa Claus
+Snoop Dogg – Who Am I (What’s My Name)?
+Snoop Dogg – I Wanna Fuck You
+Snoop Dogg – Young, Wild & Free (feat. Bruno Mars)
+Snoop Dogg – Beautiful
+Snoop Dogg – Signs
+Snoop Dogg – Gin and Juice
+Snoop Dogg – Lodi Dodi
+Snoop Dogg – B Please
+Eminem – Without Me
+Eminem – Lose Yourself
+Eminem – Mockingbird
+Eminem – Love The Way You Lie
+Eminem – The Real Slim Shady
+Eminem – The Monster
+Eminem – Till I Collapse
+Eminem – Not Afraid
+Eminem – Houdini
+Eminem – Stan
+Eminem – Godzilla
+Eminem – Superman
+Eminem – Shake That
+Eminem – Rap God
+JAY-Z – Empire State Of Mind
+JAY-Z – Numb / Encore
+JAY-Z – 03' Bonnie & Clyde
+JAY-Z – Ni**as in Paris
+JAY-Z – Run This Town
+JAY-Z – Hard Knock Life (Ghetto Anthem)
+JAY-Z – Big Pimpin'
+JAY-Z – Dirt Off Your Shoulder
+JAY-Z – Dead Presidents II
+JAY-Z – 99 Problems
+Kanye West – Homecoming
+Kanye West – Flashing Lights
+Kanye West – Runaway
+Kanye West – Stronger
+Kanye West – Can't Tell Me Nothing
+Kanye West – Heartless
+Kanye West – Gold Digger
+Kanye West – All Of The Lights
+Kanye West – Bound 2
+Kanye West – POWER
+Outkast – Ms. Jackson
+Outkast – Hey Ya!
+Outkast – Roses
+Outkast – ATLiens
+Outkast – The Way You Move (feat. Sleepy Brown)
+Outkast – Rosa Parks
+Outkast – Player's Ball
+Outkast – B.O.B.
+Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me)
+Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God)
+Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man)
+Wu-Tang Clan – Method Man
+Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit
+Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon
+Beastie Boys – Sabotage
+Beastie Boys – Fight For Your Right
+Beastie Boys – No Sleep Till Brooklyn
+Beastie Boys – Intergalactic
+Beastie Boys – Root Down
+Beastie Boys – Sure Shot
+Beastie Boys – Girls
+Beastie Boys – Shake Your Rump
+Run-DMC – It's Like That
+Run-DMC – It's Tricky
+Run-DMC – Walk This Way (feat. Aerosmith)
+Run-DMC – Christmas Is
+Run-DMC – Christmas In Hollis
+Run-DMC – Peter Piper
+Public Enemy – Harder Than You Think
+Public Enemy – He Got Game
+Public Enemy – Fight The Power
+Public Enemy – Bring the Noise
+Public Enemy – Give It Up
+Public Enemy – Don't Believe The Hype
+Missy Elliott – Get Ur Freak On
+Missy Elliott – Work It
+Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop)
+Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole)
+Missy Elliott – One Minute Man (feat. Ludacris)
+Missy Elliott – Gossip Folks (feat. Ludacris)
+Missy Elliott – Sock It 2 Me (feat. Da Brat)
+Missy Elliott – The Rain (Supa Dupa Fly)
+
+[für kenner]
+2Pac – How Do U Want It
+2Pac – Picture Me Rollin'
+2Pac – All About U
+2Pac – Letter 2 My Unborn
+2Pac – Only God Can Judge Me
+2Pac – Shorty Wanna Be A Thug
+2Pac – Starin' Through My Rear View
+2Pac – Lil' Homies
+2Pac – Me And My Girlfriend
+2Pac – Life Goes On
+2Pac – Soon As I Get Home
+2Pac – I Ain't Mad At Cha
+The Notorious B.I.G. – Who Shot Ya?
+The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy)
+The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans)
+The Notorious B.I.G. – Everyday Struggle
+The Notorious B.I.G. – Where's the Party At?
+The Notorious B.I.G. – Ten Crack Commandments
+The Notorious B.I.G. – Gimme the Loot
+The Notorious B.I.G. – Going Back to Cali
+The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush)
+The Notorious B.I.G. – Suicidal Thoughts
+Dr. Dre – Xxplosive
+Dr. Dre – Kush
+Dr. Dre – Gospel
+Dr. Dre – Big Ego's
+Dr. Dre – Fuck You
+Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin')
+Dr. Dre – Let Me Ride
+Dr. Dre – Bang Bang
+Snoop Dogg – Lay Low
+Snoop Dogg – Sensual Seduction
+Snoop Dogg – Last Dance With Mary Jane
+Snoop Dogg – Deep Cover
+Snoop Dogg – Vato
+Snoop Dogg – That's That Shit
+Snoop Dogg – Green Christmas (feat. Jenn Em)
+Snoop Dogg – Boom
+Snoop Dogg – A Pimp's Christmas Song
+Snoop Dogg – Gz and Hustlas
+Eminem – River
+Eminem – Venom
+Eminem – Sing For The Moment
+Eminem – My Name Is
+Eminem – When I'm Gone
+Eminem – You Don't Know
+Eminem – Cleanin' Out My Closet
+Eminem – 8 Mile
+Eminem – No Love
+Eminem – The Way I Am
+Eminem – Never Enough
+Eminem – Bitch Please II
+Eminem – Beautiful
+Eminem – Business
+JAY-Z – Dirt Off Your Shoulder / Lying From You
+JAY-Z – Holy Grail
+JAY-Z – Points of Authority / 99 Problems / One Step Closer
+JAY-Z – Always Be My Sunshine
+JAY-Z – Can't Knock The Hustle
+JAY-Z – Renegade
+JAY-Z – 4:44
+JAY-Z – Young Forever
+JAY-Z – La-La-La (Excuse Me Again)
+JAY-Z – Izzo / In the End
+JAY-Z – Jigga What / Faint
+JAY-Z – Can I Get A...
+Kanye West – OUT OF MY MIND
+Kanye West – I Wonder
+Kanye West – Devil In A New Dress
+Kanye West – Touch The Sky
+Kanye West – True Love
+Kanye West – Ghost Town
+Kanye West – Violent Crimes
+Kanye West – On Sight
+Kanye West – Father Stretch My Hands Pt. 1
+Kanye West – Good Morning
+Kanye West – Famous
+Kanye West – All Falls Down
+Outkast – The Whole World (feat. Killer Mike)
+Outkast – SpottieOttieDopaliscious
+Outkast – Da Art of Storytellin' (Pt. 1)
+Outkast – Aquemini
+Outkast – Skew It on the Bar-B (feat. Raekwon)
+Outkast – Two Dope Boyz (In a Cadillac)
+Outkast – Prototype
+Outkast – Dracula's Wedding (feat. Kelis)
+Wu-Tang Clan – Da Mystery of Chessboxin'
+Wu-Tang Clan – Protect Ya Neck
+Wu-Tang Clan – Tearz
+Wu-Tang Clan – Bring Da Ruckus
+Wu-Tang Clan – Shame On a Nigga
+Wu-Tang Clan – Mandingo
+Wu-Tang Clan – Clan In Da Front
+Wu-Tang Clan – Wu-Tang: 7th Chamber
+Beastie Boys – So What'Cha Want
+Beastie Boys – Gratitude
+Beastie Boys – Brass Monkey
+Beastie Boys – Sabrosa
+Beastie Boys – Make Some Noise
+Beastie Boys – Ch-Check It Out
+Beastie Boys – Body Movin'
+Beastie Boys – Get It Together
+Beastie Boys – B-Boys Makin' With The Freak Freak
+Beastie Boys – Rhymin & Stealin
+Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth)
+Run-DMC – Mary, Mary
+Run-DMC – My Adidas
+Run-DMC – The Kings (D-Generation X Theme)
+Run-DMC – You Be Illin'
+Run-DMC – Ooh, Watcha Gonna Do
+Public Enemy – Rebel Without A Pause
+Public Enemy – Bring Tha Noize
+Public Enemy – Can't Truss It
+Public Enemy – Sex, Drugs and Violence
+Public Enemy – She Got Game
+Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul???
+Public Enemy – Black Is Back
+Public Enemy – By The Time I Get To Arizona
+Missy Elliott – 4 My People (feat. Eve)
+Missy Elliott – Pass That Dutch
+Missy Elliott – Hot Boyz
+Missy Elliott – I'm Really Hot
+Missy Elliott – Bring the Pain (feat. Method Man)
+Missy Elliott – She's a Bitch
+Missy Elliott – Ching A Ling
+Missy Elliott – Let It Bump
+Daft Punk – Give Life Back to Music
+Daft Punk – End of Line
+Daft Punk – Something About Us
+Daft Punk – Touch
+Daft Punk – Aerodynamic
+Daft Punk – Robot Rock
+Daft Punk – Voyager
+Daft Punk – Within
+Daft Punk – Technologic
+Daft Punk – The Game of Love
+Daft Punk – Beyond
+Daft Punk – Around the World / Harder, Better, Faster, Stronger
+The Prodigy – Spitfire
+The Prodigy – Shut 'Em Up
+The Prodigy – Poison
+The Prodigy – Mindfields
+The Prodigy – Stand Up
+The Prodigy – The Day Is My Enemy
+The Prodigy – You'll Be UNDER MY WHEELS
+The Prodigy – Warrior's Dance
+The Prodigy – Hotride
+The Prodigy – Their Law
+The Chemical Brothers – Let Forever Be
+The Chemical Brothers – One Too Many Mornings
+The Chemical Brothers – Elektrobank
+The Chemical Brothers – Star Guitar
+The Chemical Brothers – Got To Keep On
+The Chemical Brothers – Setting Sun
+The Chemical Brothers – Out Of Control
+The Chemical Brothers – Chemical Beats
+The Chemical Brothers – Another World
+The Chemical Brothers – Escape Velocity
+Faithless – Bombs (feat. Harry Collier)
+Faithless – God Is a DJ 2.0
+Faithless – Reverence
+Faithless – Synthesizer
+Faithless – Muhammad Ali
+Faithless – One Step Too Far (feat. Dido)
+Faithless – Take the Long Way Home
+Faithless – Necesito a alguien (I Need Someone)
+Moby – Extreme Ways
+Moby – One of These Mornings
+Moby – Go
+Moby – Ah-Ah
+Moby – Honey
+Moby – Feeling so Real
+Moby – Sunday (The Day Before My Birthday)
+Moby – Run On
+Aretha Franklin – Rock Steady
+Aretha Franklin – Day Dreaming
+Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do)
+Aretha Franklin – Angel
+Aretha Franklin – Who's Zoomin' Who
+Aretha Franklin – A Rose Is Still a Rose
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler)
+Marvin Gaye – Trouble Man
+Marvin Gaye – Distant Lover
+Marvin Gaye – After the Dance
+Marvin Gaye – Too Busy Thinking About My Baby
+Marvin Gaye – Pride and Joy
+Marvin Gaye – Can I Get a Witness
+Marvin Gaye – It Takes Two
+Stevie Wonder – As
+Stevie Wonder – Another Star
+Stevie Wonder – Golden Lady
+Stevie Wonder – Don't You Worry 'bout a Thing
+Stevie Wonder – Boogie On Reggae Woman
+Stevie Wonder – Living for the City
+Stevie Wonder – Lately
+Stevie Wonder – Overjoyed
+Stevie Wonder – Do I Do
+Stevie Wonder – That Girl
+Stevie Wonder – Send One Your Love
+Stevie Wonder – Too High
+Stevie Wonder – Knocks Me Off My Feet
+Stevie Wonder – Pastime Paradise
+Stevie Wonder – Yester-Me, Yester-You, Yesterday
+TLC – Red Light Special
+TLC – Baby-Baby-Baby
+TLC – Ain't 2 Proud 2 Beg
+TLC – Diggin' on You
+TLC – What About Your Friends
+Destiny's Child – Jumpin', Jumpin'
+Destiny's Child – Soldier
+Destiny's Child – Emotion
+Destiny's Child – Cater 2 U
+Destiny's Child – No, No, No
+Usher – Nice & Slow
+Usher – My Way
+Usher – Love in This Club
+Usher – Climax
+Usher – Scream
+Usher – Caught Up
+Alicia Keys – Karma
+Alicia Keys – A Woman's Worth
+Alicia Keys – Like You'll Never See Me Again
+Alicia Keys – Try Sleeping with a Broken Heart
+Alicia Keys – Doesn't Mean Anything
+Alicia Keys – Underdog
+Alicia Keys – Unthinkable (I'm Ready)
+
+[electronic]
+Daft Punk – Get Lucky
+Daft Punk – One More Time
+Daft Punk – Instant Crush
+Daft Punk – Around the World
+Daft Punk – Veridis Quo
+Daft Punk – Harder, Better, Faster, Stronger
+Daft Punk – Da Funk
+Daft Punk – Giorgio by Moroder
+Daft Punk – Lose Yourself to Dance
+Daft Punk – Digital Love
+The Prodigy – Firestarter
+The Prodigy – Breathe
+The Prodigy – No Good (Start the Dance)
+The Prodigy – Smack My Bitch Up
+The Prodigy – Out of Space
+The Prodigy – Voodoo People
+The Prodigy – Thunder
+The Prodigy – Omen
+The Prodigy – Invaders Must Die
+The Prodigy – Diesel Power
+The Chemical Brothers – Go
+The Chemical Brothers – Galvanize
+The Chemical Brothers – Hey Boy Hey Girl
+The Chemical Brothers – Loops Of Fury
+The Chemical Brothers – Block Rockin' Beats
+The Chemical Brothers – Asleep From Day
+The Chemical Brothers – Wide Open
+The Chemical Brothers – Leave Home
+The Chemical Brothers – Do It Again
+The Chemical Brothers – The Salmon Dance
+Faithless – Insomnia
+Faithless – God Is a DJ
+Faithless – We Come 1
+Faithless – Salva Mea
+Faithless – I Need Someone
+Faithless – Drifting Away
+Faithless – Crazy English Summer
+Faithless – Evergreen
+Moby – Porcelain
+Moby – Why Does My Heart Feel So Bad?
+Moby – Lift Me Up
+Moby – Natural Blues
+Moby – Flower
+Moby – Almost Home (feat. Damien Jurado)
+Moby – In This World
+Moby – When It's Cold I'd Like to Die
+Daft Punk – Robot Rock
+Daft Punk – Technologic
+Moby – Extreme Ways
+
+[60s]
+Aretha Franklin – Respect
+Aretha Franklin – Think
+Marvin Gaye – I Heard It Through the Grapevine
+Marvin Gaye – How Sweet It Is (To Be Loved by You)
+Marvin Gaye – Ain't Nothing Like the Real Thing
+Marvin Gaye – You're All I Need to Get By
+Marvin Gaye – Too Busy Thinking About My Baby
+Marvin Gaye – Pride and Joy
+Marvin Gaye – Can I Get a Witness
+Marvin Gaye – It Takes Two
+Stevie Wonder – Fingertips
+Stevie Wonder – My Cherie Amour
+Stevie Wonder – For Once in My Life
+Stevie Wonder – I Was Made to Love Her
+Stevie Wonder – Yester-Me, Yester-You, Yesterday
+
+[70s]
+Aretha Franklin – Rock Steady
+Aretha Franklin – Day Dreaming
+Aretha Franklin – Spanish Harlem
+Aretha Franklin – Bridge Over Troubled Water
+Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do)
+Aretha Franklin – Angel
+Marvin Gaye – What's Going On
+Marvin Gaye – Mercy Mercy Me (The Ecology)
+Marvin Gaye – Let's Get It On
+Marvin Gaye – Inner City Blues (Make Me Wanna Holler)
+Marvin Gaye – Got to Give It Up
+Marvin Gaye – Trouble Man
+Marvin Gaye – Distant Lover
+Marvin Gaye – After the Dance
+Stevie Wonder – Superstition
+Stevie Wonder – Sir Duke
+Stevie Wonder – I Wish
+Stevie Wonder – Isn't She Lovely
+Stevie Wonder – You Are the Sunshine of My Life
+Stevie Wonder – Signed, Sealed, Delivered (I'm Yours)
+Stevie Wonder – Higher Ground
+Stevie Wonder – Living for the City
+Stevie Wonder – Boogie On Reggae Woman
+Stevie Wonder – Don't You Worry 'bout a Thing
+Stevie Wonder – As
+Stevie Wonder – Another Star
+Stevie Wonder – Golden Lady
+Stevie Wonder – Pastime Paradise
+Stevie Wonder – Too High
+Stevie Wonder – Knocks Me Off My Feet
+
+[80s]
+Aretha Franklin – Freeway of Love
+Aretha Franklin – Who's Zoomin' Who
+Aretha Franklin – I Knew You Were Waiting (For Me)
+Aretha Franklin – Jumpin' Jack Flash
+Marvin Gaye – Sexual Healing
+Stevie Wonder – I Just Called to Say I Love You
+Stevie Wonder – Part-Time Lover
+Stevie Wonder – Master Blaster (Jammin')
+Stevie Wonder – Lately
+Stevie Wonder – Overjoyed
+Stevie Wonder – That Girl
+Stevie Wonder – Do I Do
+Stevie Wonder – Send One Your Love
+Stevie Wonder – Happy Birthday
+Run-DMC – Walk This Way
+Run-DMC – It's Tricky
+Run-DMC – My Adidas
+Run-DMC – King of Rock
+Beastie Boys – No Sleep Till Brooklyn
+Beastie Boys – Brass Monkey
+Beastie Boys – Hold It Now, Hit It
+Public Enemy – Fight the Power
+Public Enemy – Don't Believe the Hype
+Public Enemy – Bring the Noise
+Public Enemy – Rebel Without a Pause
+
+[90s]
+TLC – Waterfalls
+TLC – Creep
+TLC – Unpretty
+TLC – Red Light Special
+TLC – Baby-Baby-Baby
+TLC – Ain't 2 Proud 2 Beg
+TLC – Diggin' on You
+TLC – What About Your Friends
+Destiny's Child – Say My Name
+Destiny's Child – Bills, Bills, Bills
+Destiny's Child – No, No, No
+Usher – You Make Me Wanna...
+Usher – Nice & Slow
+Usher – My Way
+Aretha Franklin – A Rose Is Still a Rose
+Beastie Boys – Sabotage
+Beastie Boys – Intergalactic
+Beastie Boys – Sure Shot
+Beastie Boys – Body Movin'
+Daft Punk – Da Funk
+Daft Punk – Around the World
+Daft Punk – Revolution 909
+Daft Punk – Burnin'
+The Prodigy – Firestarter
+The Prodigy – Breathe
+The Prodigy – Out of Space
+The Prodigy – Voodoo People
+The Prodigy – No Good (Start the Dance)
+The Prodigy – Poison
+The Prodigy – Charly
+The Prodigy – Everybody in the Place
+The Prodigy – One Love
+The Chemical Brothers – Block Rockin' Beats
+The Chemical Brothers – Setting Sun
+The Chemical Brothers – Hey Boy Hey Girl
+The Chemical Brothers – Leave Home
+The Chemical Brothers – Life Is Sweet
+The Chemical Brothers – Let Forever Be
+The Chemical Brothers – Elektrobank
+Faithless – Insomnia
+Faithless – Salva Mea
+Faithless – God Is a DJ
+Faithless – Don't Leave
+Faithless – Reverence
+Moby – Go
+Moby – Feeling So Real
+Moby – Porcelain
+Moby – Natural Blues
+Moby – Why Does My Heart Feel So Bad?
+Moby – Honey
+Moby – Bodyrock
+Moby – Run On
+Moby – Find My Baby
+
+[2000+]
+TLC – No Scrubs
+Destiny's Child – Survivor
+Destiny's Child – Bootylicious
+Destiny's Child – Independent Women, Pt. 1
+Destiny's Child – Jumpin', Jumpin'
+Destiny's Child – Lose My Breath
+Destiny's Child – Soldier
+Destiny's Child – Emotion
+Destiny's Child – Cater 2 U
+Usher – Yeah!
+Usher – Burn
+Usher – Confessions Part II
+Usher – U Remind Me
+Usher – U Got It Bad
+Usher – OMG
+Usher – DJ Got Us Fallin' In Love
+Usher – Love in This Club
+David Guetta – Without You
+Usher – Climax
+Usher – Scream
+Usher – My Boo
+Usher – Caught Up
+Alicia Keys – Fallin'
+Alicia Keys – No One
+Alicia Keys – If I Ain't Got You
+Alicia Keys – Girl on Fire
+Alicia Keys – Empire State of Mind (Part II) Broken Down
+Alicia Keys – Superwoman
+Alicia Keys – Karma
+Alicia Keys – A Woman's Worth
+Alicia Keys – You Don't Know My Name
+Alicia Keys – Like You'll Never See Me Again
+Alicia Keys – Try Sleeping with a Broken Heart
+Alicia Keys – Doesn't Mean Anything
+Alicia Keys – Underdog
+Alicia Keys – Unthinkable (I'm Ready)
+Daft Punk – One More Time
+Daft Punk – Digital Love
+Daft Punk – Harder, Better, Faster, Stronger
+Daft Punk – Aerodynamic
+Daft Punk – Face to Face
+Daft Punk – Something About Us
+Daft Punk – Technologic
+Daft Punk – Robot Rock
+Daft Punk – Human After All
+Daft Punk – Get Lucky
+Daft Punk – Instant Crush
+Daft Punk – Lose Yourself to Dance
+Daft Punk – Giorgio by Moroder
+Daft Punk – Doin' It Right
+The Prodigy – Omen
+The Prodigy – Invaders Must Die
+The Prodigy – Take Me to the Hospital
+The Prodigy – Warrior's Dance
+The Prodigy – Girls
+The Prodigy – Baby's Got a Temper
+The Prodigy – Nasty
+The Chemical Brothers – Galvanize
+The Chemical Brothers – Star Guitar
+The Chemical Brothers – It Began in Afrika
+The Chemical Brothers – The Salmon Dance
+The Chemical Brothers – Do It Again
+The Chemical Brothers – Believe
+The Chemical Brothers – Go
+The Chemical Brothers – Swoon
+The Chemical Brothers – Got to Keep On
+Faithless – We Come 1
+Faithless – Muhammad Ali
+Faithless – Tarantula
+Faithless – One Step Too Far
+Faithless – Mass Destruction
+Faithless – I Want More
+Faithless – Bombs
+Faithless – Not Going Home
+Moby – Extreme Ways
+Moby – We Are All Made of Stars
+Moby – In This World
+Moby – South Side
+Moby – Lift Me Up
+Moby – Slipping Away
+Moby – Flower
+
+[r&b]
+Aretha Franklin – Respect
+Aretha Franklin – Think
+Aretha Franklin – Chain of Fools
+Aretha Franklin – (You Make Me Feel Like) A Natural Woman
+Aretha Franklin – I Say a Little Prayer
+Aretha Franklin – Freeway of Love
+Marvin Gaye – Sexual Healing
+Marvin Gaye – Let's Get It On
+Marvin Gaye – What's Going On
+Marvin Gaye – I Heard It Through the Grapevine
+Marvin Gaye – Mercy Mercy Me (The Ecology)
+Marvin Gaye – Got to Give It Up
+Marvin Gaye – Ain't No Mountain High Enough
+Stevie Wonder – Superstition
+Stevie Wonder – Sir Duke
+Stevie Wonder – I Wish
+Stevie Wonder – Isn't She Lovely
+Stevie Wonder – Signed, Sealed, Delivered (I'm Yours)
+Stevie Wonder – Master Blaster (Jammin')
+Stevie Wonder – Part-Time Lover
+Stevie Wonder – You Are the Sunshine of My Life
+TLC – No Scrubs
+TLC – Waterfalls
+TLC – Creep
+TLC – Unpretty
+Destiny's Child – Say My Name
+Destiny's Child – Survivor
+Destiny's Child – Bootylicious
+Destiny's Child – Independent Women, Pt. 1
+Destiny's Child – Lose My Breath
+Usher – Yeah!
+Usher – Burn
+Usher – U Remind Me
+Usher – U Got It Bad
+Usher – You Make Me Wanna...
+Usher – Confessions Part II
+Usher – My Boo
+Alicia Keys – Fallin'
+Alicia Keys – No One
+Alicia Keys – If I Ain't Got You
+Alicia Keys – Girl on Fire
+Alicia Keys – You Don't Know My Name
+Alicia Keys – Superwoman
+
+[pop]
+Stevie Wonder – I Just Called to Say I Love You
+Stevie Wonder – Isn't She Lovely
+Stevie Wonder – Superstition
+Stevie Wonder – Part-Time Lover
+Aretha Franklin – Respect
+Marvin Gaye – I Heard It Through the Grapevine
+TLC – No Scrubs
+Destiny's Child – Survivor
+Destiny's Child – Say My Name
+Usher – Yeah!
+Usher – OMG
+Usher – DJ Got Us Fallin' In Love
+Alicia Keys – No One
+Alicia Keys – Girl on Fire
+Alicia Keys – Fallin'
+Daft Punk – Get Lucky
+Daft Punk – One More Time
+Moby – Porcelain
+Moby – Why Does My Heart Feel So Bad?
+
+[partyhits]
+Daft Punk – Get Lucky
+Daft Punk – One More Time
+Usher – Yeah!
+Usher – DJ Got Us Fallin' In Love
+Destiny's Child – Survivor
+Faithless – Insomnia
+The Prodigy – Firestarter
+
+# Block 0.8.7 pass 2 — decades for the auto-picked hip-hop/electronic songs (from verified years)
+
+[90s]
+2Pac – Changes
+2Pac – Ambitionz Az A Ridah
+2Pac – Do For Love
+2Pac – 2 Of Amerikaz Most Wanted
+2Pac – California Love
+2Pac – Dear Mama
+2Pac – Keep Ya Head Up
+2Pac – Hail Mary
+2Pac – Can't C Me
+The Notorious B.I.G. – Hypnotize
+The Notorious B.I.G. – Big Poppa
+The Notorious B.I.G. – Juicy
+The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase)
+The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony)
+The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.)
+The Notorious B.I.G. – Sky's the Limit (feat. 112)
+Dr. Dre – Still D.R.E.
+Dr. Dre – The Next Episode
+Dr. Dre – Nuthin' But A "G" Thang
+Dr. Dre – Forgot About Dre
+Dr. Dre – What's The Difference
+Dr. Dre – Keep Their Heads Ringin'
+Dr. Dre – The Watcher
+Snoop Dogg – Who Am I (What’s My Name)?
+Snoop Dogg – Beautiful
+Snoop Dogg – Gin and Juice
+Snoop Dogg – Lodi Dodi
+Snoop Dogg – B Please
+JAY-Z – Hard Knock Life (Ghetto Anthem)
+JAY-Z – Big Pimpin'
+JAY-Z – Dead Presidents II
+Outkast – ATLiens
+Outkast – Rosa Parks
+Outkast – Player's Ball
+Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me)
+Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man)
+Wu-Tang Clan – Method Man
+Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit
+Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon
+Beastie Boys – Root Down
+Run-DMC – Christmas Is
+Public Enemy – He Got Game
+Public Enemy – Give It Up
+Missy Elliott – The Rain (Supa Dupa Fly)
+2Pac – How Do U Want It
+2Pac – Picture Me Rollin'
+2Pac – All About U
+2Pac – Only God Can Judge Me
+2Pac – Shorty Wanna Be A Thug
+2Pac – Lil' Homies
+2Pac – Life Goes On
+2Pac – I Ain't Mad At Cha
+The Notorious B.I.G. – Who Shot Ya?
+The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy)
+The Notorious B.I.G. – Everyday Struggle
+The Notorious B.I.G. – Ten Crack Commandments
+The Notorious B.I.G. – Gimme the Loot
+The Notorious B.I.G. – Going Back to Cali
+The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush)
+The Notorious B.I.G. – Suicidal Thoughts
+Dr. Dre – Xxplosive
+Dr. Dre – Big Ego's
+Dr. Dre – Fuck You
+Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin')
+Dr. Dre – Let Me Ride
+Dr. Dre – Bang Bang
+Snoop Dogg – Deep Cover
+Snoop Dogg – Boom
+Snoop Dogg – Gz and Hustlas
+Eminem – My Name Is
+Eminem – The Way I Am
+JAY-Z – Always Be My Sunshine
+JAY-Z – Can't Knock The Hustle
+JAY-Z – Can I Get A...
+Outkast – SpottieOttieDopaliscious
+Outkast – Da Art of Storytellin' (Pt. 1)
+Outkast – Aquemini
+Outkast – Skew It on the Bar-B (feat. Raekwon)
+Outkast – Two Dope Boyz (In a Cadillac)
+Wu-Tang Clan – Da Mystery of Chessboxin'
+Wu-Tang Clan – Protect Ya Neck
+Wu-Tang Clan – Tearz
+Wu-Tang Clan – Bring Da Ruckus
+Wu-Tang Clan – Shame On a Nigga
+Wu-Tang Clan – Clan In Da Front
+Wu-Tang Clan – Wu-Tang: 7th Chamber
+Beastie Boys – So What'Cha Want
+Beastie Boys – Gratitude
+Beastie Boys – Sabrosa
+Beastie Boys – Get It Together
+Beastie Boys – B-Boys Makin' With The Freak Freak
+Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth)
+Run-DMC – Ooh, Watcha Gonna Do
+Public Enemy – Bring Tha Noize
+Public Enemy – Can't Truss It
+Public Enemy – By The Time I Get To Arizona
+Missy Elliott – Hot Boyz
+Missy Elliott – She's a Bitch
+Missy Elliott – Ching A Ling
+The Prodigy – Mindfields
+The Prodigy – Their Law
+The Chemical Brothers – One Too Many Mornings
+The Chemical Brothers – Out Of Control
+The Chemical Brothers – Chemical Beats
+Faithless – Take the Long Way Home
+Moby – Ah-Ah
+The Prodigy – Smack My Bitch Up
+The Prodigy – Diesel Power
+The Chemical Brothers – Loops Of Fury
+The Chemical Brothers – Asleep From Day
+Faithless – Drifting Away
+Moby – When It's Cold I'd Like to Die
+
+[2000+]
+2Pac – Ghetto Gospel
+The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm)
+Dr. Dre – I Need A Doctor
+Snoop Dogg – Drop It Like It's Hot
+Snoop Dogg – Winter Wonderland / Here Comes Santa Claus
+Snoop Dogg – I Wanna Fuck You
+Snoop Dogg – Young, Wild & Free (feat. Bruno Mars)
+Snoop Dogg – Signs
+Eminem – Without Me
+Eminem – Lose Yourself
+Eminem – Mockingbird
+Eminem – Love The Way You Lie
+Eminem – The Real Slim Shady
+Eminem – The Monster
+Eminem – Till I Collapse
+Eminem – Not Afraid
+Eminem – Houdini
+Eminem – Stan
+Eminem – Godzilla
+Eminem – Superman
+Eminem – Shake That
+Eminem – Rap God
+JAY-Z – Empire State Of Mind
+JAY-Z – Numb / Encore
+JAY-Z – 03' Bonnie & Clyde
+JAY-Z – Ni**as in Paris
+JAY-Z – Run This Town
+JAY-Z – Dirt Off Your Shoulder
+JAY-Z – 99 Problems
+Kanye West – Homecoming
+Kanye West – Flashing Lights
+Kanye West – Runaway
+Kanye West – Stronger
+Kanye West – Can't Tell Me Nothing
+Kanye West – Heartless
+Kanye West – Gold Digger
+Kanye West – All Of The Lights
+Kanye West – Bound 2
+Kanye West – POWER
+Outkast – Ms. Jackson
+Outkast – Hey Ya!
+Outkast – Roses
+Outkast – The Way You Move (feat. Sleepy Brown)
+Outkast – B.O.B.
+Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God)
+Public Enemy – Harder Than You Think
+Missy Elliott – Get Ur Freak On
+Missy Elliott – Work It
+Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop)
+Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole)
+Missy Elliott – One Minute Man (feat. Ludacris)
+Missy Elliott – Gossip Folks (feat. Ludacris)
+Missy Elliott – Sock It 2 Me (feat. Da Brat)
+2Pac – Letter 2 My Unborn
+2Pac – Starin' Through My Rear View
+2Pac – Me And My Girlfriend
+2Pac – Soon As I Get Home
+The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans)
+The Notorious B.I.G. – Where's the Party At?
+Dr. Dre – Kush
+Dr. Dre – Gospel
+Snoop Dogg – Lay Low
+Snoop Dogg – Sensual Seduction
+Snoop Dogg – Last Dance With Mary Jane
+Snoop Dogg – Vato
+Snoop Dogg – That's That Shit
+Snoop Dogg – Green Christmas (feat. Jenn Em)
+Snoop Dogg – A Pimp's Christmas Song
+Eminem – River
+Eminem – Venom
+Eminem – Sing For The Moment
+Eminem – When I'm Gone
+Eminem – You Don't Know
+Eminem – Cleanin' Out My Closet
+Eminem – 8 Mile
+Eminem – No Love
+Eminem – Never Enough
+Eminem – Bitch Please II
+Eminem – Beautiful
+Eminem – Business
+JAY-Z – Dirt Off Your Shoulder / Lying From You
+JAY-Z – Holy Grail
+JAY-Z – Points of Authority / 99 Problems / One Step Closer
+JAY-Z – Renegade
+JAY-Z – 4:44
+JAY-Z – Young Forever
+JAY-Z – La-La-La (Excuse Me Again)
+JAY-Z – Izzo / In the End
+JAY-Z – Jigga What / Faint
+Kanye West – OUT OF MY MIND
+Kanye West – I Wonder
+Kanye West – Devil In A New Dress
+Kanye West – Touch The Sky
+Kanye West – True Love
+Kanye West – Ghost Town
+Kanye West – Violent Crimes
+Kanye West – On Sight
+Kanye West – Father Stretch My Hands Pt. 1
+Kanye West – Good Morning
+Kanye West – Famous
+Kanye West – All Falls Down
+Outkast – The Whole World (feat. Killer Mike)
+Outkast – Prototype
+Outkast – Dracula's Wedding (feat. Kelis)
+Wu-Tang Clan – Mandingo
+Beastie Boys – Make Some Noise
+Beastie Boys – Ch-Check It Out
+Run-DMC – The Kings (D-Generation X Theme)
+Public Enemy – Sex, Drugs and Violence
+Public Enemy – She Got Game
+Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul???
+Public Enemy – Black Is Back
+Missy Elliott – 4 My People (feat. Eve)
+Missy Elliott – Pass That Dutch
+Missy Elliott – I'm Really Hot
+Missy Elliott – Bring the Pain (feat. Method Man)
+Missy Elliott – Let It Bump
+Daft Punk – Give Life Back to Music
+Daft Punk – End of Line
+Daft Punk – Touch
+Daft Punk – Voyager
+Daft Punk – Within
+Daft Punk – The Game of Love
+Daft Punk – Beyond
+Daft Punk – Around the World / Harder, Better, Faster, Stronger
+The Prodigy – Spitfire
+The Prodigy – Shut 'Em Up
+The Prodigy – Stand Up
+The Prodigy – The Day Is My Enemy
+The Prodigy – You'll Be UNDER MY WHEELS
+The Prodigy – Hotride
+The Chemical Brothers – Another World
+The Chemical Brothers – Escape Velocity
+Faithless – God Is a DJ 2.0
+Faithless – Synthesizer
+Faithless – Necesito a alguien (I Need Someone)
+Moby – One of These Mornings
+Moby – Sunday (The Day Before My Birthday)
+Daft Punk – Veridis Quo
+The Prodigy – Thunder
+The Chemical Brothers – Wide Open
+Faithless – I Need Someone
+Faithless – Crazy English Summer
+Faithless – Evergreen
+Moby – Almost Home (feat. Damien Jurado)
+
+[80s]
+Beastie Boys – Fight For Your Right
+Beastie Boys – Girls
+Beastie Boys – Shake Your Rump
+Run-DMC – It's Like That
+Run-DMC – Christmas In Hollis
+Run-DMC – Peter Piper
+Beastie Boys – Rhymin & Stealin
+Run-DMC – Mary, Mary
+Run-DMC – You Be Illin'
+
+# Block 0.8.7 pass 2 — decades for the auto-picked hip-hop/electronic songs (from verified years)
+
+[90s]
+
+
+[2000+]
+
+
+[80s]
+
+
+# Block 0.8.7 pass 2b (after year review) — decades for the auto-picked hip-hop/electronic songs (from verified years)
+
+[90s]
+Missy Elliott – Sock It 2 Me (feat. Da Brat)
+Public Enemy – She Got Game
+Moby – Flower
+
+[2000+]
+Snoop Dogg – Beautiful
+Eminem – The Way I Am
+Missy Elliott – Ching A Ling
+
+[80s]
+

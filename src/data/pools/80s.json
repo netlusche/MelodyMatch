@@ -474,7 +474,7 @@
     "artist": "Visage",
     "album": "The Anvil (Deluxe Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8c054e016334af135bc46c2cc908f995/500x500-000000-80-0-0.jpg",
-    "rank": 87785,
+    "rank": 53503,
     "year": 1982
   },
   {
@@ -763,7 +763,7 @@
     "artist": "Ultravox",
     "album": "Vienna [Deluxe Edition]: 40th Anniversary",
     "cover": "https://cdn-images.dzcdn.net/images/cover/5580b6cab401bd415f9b8dfd87d1d5fd/500x500-000000-80-0-0.jpg",
-    "rank": 11568,
+    "rank": 57395,
     "year": 1980
   },
   {
@@ -2466,7 +2466,7 @@
     "artist": "Uriah Heep",
     "album": "Raging Silence",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9a67f1ad60b7e28e75f9c48c19accd4f/500x500-000000-80-0-0.jpg",
-    "rank": 68501,
+    "rank": 34992,
     "year": 1989
   },
   {
@@ -2623,6 +2623,15 @@
     "year": 1986
   },
   {
+    "id": 1085502,
+    "title": "Brass Monkey",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 383251,
+    "year": 1986
+  },
+  {
     "id": 557625,
     "title": "Breaking the Law",
     "artist": "Judas Priest",
@@ -2693,6 +2702,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a2462a328384c7efe3c1d5177cc7d312/500x500-000000-80-0-0.jpg",
     "rank": 497003,
     "year": 1985
+  },
+  {
+    "id": 69170898,
+    "title": "Bring the Noise",
+    "artist": "Public Enemy",
+    "album": "Made In Chicago",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b555a5fccbe92b1658a19dc1dacd7783/500x500-000000-80-0-0.jpg",
+    "rank": 577041,
+    "year": 1987
   },
   {
     "id": 1046351522,
@@ -3060,7 +3078,7 @@
     "artist": "Wall of Voodoo",
     "album": "The Index Masters",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bdada0315e504fba19f528da9cef5439/500x500-000000-80-0-0.jpg",
-    "rank": 87556,
+    "rank": 53364,
     "year": 1980
   },
   {
@@ -3465,7 +3483,7 @@
     "artist": "Eric Serra",
     "album": "Subway (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/607f1893993438539ab72ad1e9832ab0/500x500-000000-80-0-0.jpg",
-    "rank": 230073,
+    "rank": 281253,
     "year": 1985
   },
   {
@@ -3889,7 +3907,7 @@
     "artist": "George Clinton",
     "album": "R&B Skeletons In The Closet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/037a82f003c8ab1688dd0724748dd2b9/500x500-000000-80-0-0.jpg",
-    "rank": 58795,
+    "rank": 93523,
     "year": 1986
   },
   {
@@ -3898,7 +3916,7 @@
     "artist": "IQ",
     "album": "The Wake",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b2b15e546741207477988bd30b76b0e3/500x500-000000-80-0-0.jpg",
-    "rank": 68835,
+    "rank": 38765,
     "year": 1985
   },
   {
@@ -4087,7 +4105,7 @@
     "artist": "Mike Oldfield",
     "album": "Discovery (Remastered 2015)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/712e806c5b44ad37388b1f2225076d5a/500x500-000000-80-0-0.jpg",
-    "rank": 169140,
+    "rank": 210967,
     "year": 1984
   },
   {
@@ -4910,6 +4928,15 @@
     "year": 1987
   },
   {
+    "id": 538693832,
+    "title": "Do I Do",
+    "artist": "Stevie Wonder",
+    "album": "At The Close Of A Century",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9c4ce6f8d87a659155e8ba71f2294de/500x500-000000-80-0-0.jpg",
+    "rank": 565518,
+    "year": 1982
+  },
+  {
     "id": 3121966,
     "title": "Doing It All For My Baby",
     "artist": "Huey Lewis & The News",
@@ -4979,6 +5006,15 @@
     "album": "Don't Be Cruel (Expanded Edition)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d59ea3d4045200b81567669146b62d7d/500x500-000000-80-0-0.jpg",
     "rank": 365917,
+    "year": 1988
+  },
+  {
+    "id": 89825261,
+    "title": "Don't Believe The Hype",
+    "artist": "Public Enemy",
+    "album": "It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/83a9fcf2a1880788ad099e89b983179e/500x500-000000-80-0-0.jpg",
+    "rank": 399169,
     "year": 1988
   },
   {
@@ -5581,7 +5617,7 @@
     "artist": "Eric Serra",
     "album": "Subway (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/607f1893993438539ab72ad1e9832ab0/500x500-000000-80-0-0.jpg",
-    "rank": 249527,
+    "rank": 262282,
     "year": 1985
   },
   {
@@ -6639,6 +6675,15 @@
     "year": 1984
   },
   {
+    "id": 1085495,
+    "title": "Fight For Your Right",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 610073,
+    "year": 1986
+  },
+  {
     "id": 118996232,
     "title": "Fight Like A Brave",
     "artist": "Red Hot Chili Peppers",
@@ -6646,6 +6691,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/f329af1d3323c5b2d1d7cd5f23684aff/500x500-000000-80-0-0.jpg",
     "rank": 420079,
     "year": 1987
+  },
+  {
+    "id": 2120901,
+    "title": "Fight The Power",
+    "artist": "Public Enemy",
+    "album": "Fear Of A Black Planet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9226a707bd40eba64f0d27758d3ed3ab/500x500-000000-80-0-0.jpg",
+    "rank": 475974,
+    "year": 1989
   },
   {
     "id": 2267946,
@@ -6833,7 +6887,7 @@
     "artist": "Black Uhuru",
     "album": "Chill Out",
     "cover": "https://cdn-images.dzcdn.net/images/cover/36e8036559641c284aa3e6595d23e884/500x500-000000-80-0-0.jpg",
-    "rank": 96215,
+    "rank": 125751,
     "year": 1982
   },
   {
@@ -7112,7 +7166,7 @@
     "artist": "Steve Hillage",
     "album": "For To Next - And Not Or",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f6c25de7eddcd9d0716a34855870653/500x500-000000-80-0-0.jpg",
-    "rank": 101865,
+    "rank": 68548,
     "year": 1982
   },
   {
@@ -7131,6 +7185,15 @@
     "album": "Freaky Styley (Expanded Edition / 2003 Remaster)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9e7edb5bd29d54091b97da7204157562/500x500-000000-80-0-0.jpg",
     "rank": 220524,
+    "year": 1985
+  },
+  {
+    "id": 80266662,
+    "title": "Freeway Of Love",
+    "artist": "Aretha Franklin",
+    "album": "Who's Zoomin' Who? (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48002f31882ce1f28cb42400ffa03575/500x500-000000-80-0-0.jpg",
+    "rank": 394674,
     "year": 1985
   },
   {
@@ -7283,7 +7346,7 @@
     "artist": "Wang Chung",
     "album": "The Warmer Side Of Cool",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4e8bbb728f283070da1c48ce50c4f678/500x500-000000-80-0-0.jpg",
-    "rank": 106140,
+    "rank": 71425,
     "year": 1989
   },
   {
@@ -7465,6 +7528,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/a7545dbac40fbecabeafc4847bcba549/500x500-000000-80-0-0.jpg",
     "rank": 554815,
     "year": 1981
+  },
+  {
+    "id": 1085494,
+    "title": "Girls",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 460590,
+    "year": 1986
   },
   {
     "id": 76057844,
@@ -8025,6 +8097,15 @@
     "year": 1987
   },
   {
+    "id": 538709682,
+    "title": "Happy Birthday",
+    "artist": "Stevie Wonder",
+    "album": "The Definitive Collection (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36aaf615fe6f66a6778bad4b501be11f/500x500-000000-80-0-0.jpg",
+    "rank": 665771,
+    "year": 1980
+  },
+  {
     "id": 69417590,
     "title": "Hard to Say I'm Sorry",
     "artist": "Chicago",
@@ -8129,7 +8210,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 187433,
+    "rank": 144959,
     "year": 1986
   },
   {
@@ -8579,7 +8660,7 @@
     "artist": "Molly Hatchet",
     "album": "Lightning Strikes Twice",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d874cbe00baeb314899469b3b95af3f6/500x500-000000-80-0-0.jpg",
-    "rank": 118510,
+    "rank": 88051,
     "year": 1989
   },
   {
@@ -8671,6 +8752,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/b24e2f371b5270ffee98e6fcb3ae3bb3/500x500-000000-80-0-0.jpg",
     "rank": 658294,
     "year": 1984
+  },
+  {
+    "id": 1085501,
+    "title": "Hold It Now, Hit It",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 288837,
+    "year": 1986
   },
   {
     "id": 664442,
@@ -8930,7 +9020,7 @@
     "artist": "Saga",
     "album": "The Beginner's Guide to Throwing Shapes",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b9e81d1d7a3160b938612488dc653262/500x500-000000-80-0-0.jpg",
-    "rank": 34047,
+    "rank": 129014,
     "year": 1989
   },
   {
@@ -9039,7 +9129,7 @@
     "artist": "IQ",
     "album": "Nomzamo",
     "cover": "https://cdn-images.dzcdn.net/images/cover/9fe5cb8ed0570561c8a88c1eb9aa83df/500x500-000000-80-0-0.jpg",
-    "rank": 101892,
+    "rank": 67158,
     "year": 1987
   },
   {
@@ -9493,6 +9583,15 @@
     "year": 1985
   },
   {
+    "id": 538709362,
+    "title": "I Just Called To Say I Love You",
+    "artist": "Stevie Wonder",
+    "album": "The Definitive Collection (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36aaf615fe6f66a6778bad4b501be11f/500x500-000000-80-0-0.jpg",
+    "rank": 805229,
+    "year": 1984
+  },
+  {
     "id": 6635052,
     "title": "I Just Wanna Hang Around You",
     "artist": "George Benson",
@@ -9509,6 +9608,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/fa4a3e262478348a81a49b8ae44187bf/500x500-000000-80-0-0.jpg",
     "rank": 137286,
     "year": 1984
+  },
+  {
+    "id": 1437677572,
+    "title": "I Knew You Were Waiting (For Me)",
+    "artist": "Aretha Franklin",
+    "album": "ARETHA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4df0e8fc85f7d132a3606c30f4f0f763/500x500-000000-80-0-0.jpg",
+    "rank": 156312,
+    "year": 1986
   },
   {
     "id": 72194048,
@@ -10582,6 +10690,15 @@
     "year": 1985
   },
   {
+    "id": 2170703,
+    "title": "It's Like That",
+    "artist": "Run-DMC",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/72be9413f40817b1d0f8f219fcd10443/500x500-000000-80-0-0.jpg",
+    "rank": 648288,
+    "year": 1983
+  },
+  {
     "id": 3257507,
     "title": "It's My Life",
     "artist": "Talk Talk",
@@ -10661,6 +10778,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/d0f3d5d20cd5af2601bc06e4de0f95a4/500x500-000000-80-0-0.jpg",
     "rank": 211625,
     "year": 1987
+  },
+  {
+    "id": 994699,
+    "title": "It's Tricky",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 612246,
+    "year": 1986
   },
   {
     "id": 750204,
@@ -11032,6 +11158,15 @@
     "year": 1983
   },
   {
+    "id": 761700262,
+    "title": "Jumpin' Jack Flash",
+    "artist": "Aretha Franklin",
+    "album": "Jewels In The Crown",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/85b14e0970befef4c7db493c2c177001/500x500-000000-80-0-0.jpg",
+    "rank": 138998,
+    "year": 1986
+  },
+  {
     "id": 3106943,
     "title": "Jump Start",
     "artist": "Jethro Tull",
@@ -11172,7 +11307,7 @@
     "artist": "Steve Hillage",
     "album": "For To Next - And Not Or",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f6c25de7eddcd9d0716a34855870653/500x500-000000-80-0-0.jpg",
-    "rank": 61447,
+    "rank": 30642,
     "year": 1982
   },
   {
@@ -11227,7 +11362,7 @@
     "artist": "UB40",
     "album": "Labour Of Love",
     "cover": "https://cdn-images.dzcdn.net/images/cover/67649d26b73794c3f2ad26be81a7b343/500x500-000000-80-0-0.jpg",
-    "rank": 256694,
+    "rank": 296324,
     "year": 1983
   },
   {
@@ -11283,6 +11418,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/e9d3dbc325eebdaf6bc442c2f9a05daa/500x500-000000-80-0-0.jpg",
     "rank": 376074,
     "year": 1983
+  },
+  {
+    "id": 994900,
+    "title": "King of Rock",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 321912,
+    "year": 1986
   },
   {
     "id": 3152731,
@@ -11607,6 +11751,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/7067750237f0cab8416c446a08929525/500x500-000000-80-0-0.jpg",
     "rank": 26850,
     "year": 1981
+  },
+  {
+    "id": 2314453,
+    "title": "Lately",
+    "artist": "Stevie Wonder",
+    "album": "Hotter Than July",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f23213915b13065988cedc78b35de5d1/500x500-000000-80-0-0.jpg",
+    "rank": 478332,
+    "year": 1980
   },
   {
     "id": 78243902,
@@ -12225,7 +12378,7 @@
     "title": "Lip up Fatty",
     "artist": "Bad Manners",
     "album": "Ska 'N' B",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/4b13a6b3d5259460d0cea6ba0e878ff5/500x500-000000-80-0-0.jpg",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d20f38165a9c866cdbac0a793c7b09a2/500x500-000000-80-0-0.jpg",
     "rank": 165700,
     "year": 1980
   },
@@ -12370,7 +12523,7 @@
     "artist": "Bon Jovi",
     "album": "New Jersey",
     "cover": "https://cdn-images.dzcdn.net/images/cover/ac17b11a9a3dff3f13afb6816894b2e2/500x500-000000-80-0-0.jpg",
-    "rank": 410248,
+    "rank": 377732,
     "year": 1988
   },
   {
@@ -13423,6 +13576,15 @@
     "year": 1982
   },
   {
+    "id": 872006312,
+    "title": "Mary, Mary",
+    "artist": "Run-DMC",
+    "album": "The Essential Run DMC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bfa11afcc0da751bbf25a76d63a6cbec/500x500-000000-80-0-0.jpg",
+    "rank": 257819,
+    "year": 1988
+  },
+  {
     "id": 3135791171,
     "title": "Masquerade",
     "artist": "Berlin",
@@ -13457,6 +13619,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
     "rank": 539110,
     "year": 1984
+  },
+  {
+    "id": 596034792,
+    "title": "Master Blaster (Jammin')",
+    "artist": "Stevie Wonder",
+    "album": "Number 1's",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc11aaf0240dbaf1548639e1c5df8db8/500x500-000000-80-0-0.jpg",
+    "rank": 724328,
+    "year": 1980
   },
   {
     "id": 424562692,
@@ -14305,6 +14476,15 @@
     "year": 1988
   },
   {
+    "id": 958802,
+    "title": "My Adidas",
+    "artist": "Run-DMC",
+    "album": "Raising Hell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df4b8cf8a601facf7e8800569f686ba3/500x500-000000-80-0-0.jpg",
+    "rank": 365733,
+    "year": 1986
+  },
+  {
     "id": 521125802,
     "title": "My Baby Treats Me Right..",
     "artist": "IQ",
@@ -14733,7 +14913,7 @@
     "artist": "Eloy",
     "album": "Metromania",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc7d4254c5dff7687ecc7cef8ad2c008/500x500-000000-80-0-0.jpg",
-    "rank": 69215,
+    "rank": 125588,
     "year": 1984
   },
   {
@@ -14906,6 +15086,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ff6673fd5ce34f909cb9ea8f84bfad0e/500x500-000000-80-0-0.jpg",
     "rank": 309542,
     "year": 1980
+  },
+  {
+    "id": 1085497,
+    "title": "No Sleep Till Brooklyn",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 642261,
+    "year": 1986
   },
   {
     "id": 2674963,
@@ -15737,6 +15926,15 @@
     "year": 1988
   },
   {
+    "id": 538709422,
+    "title": "Overjoyed",
+    "artist": "Stevie Wonder",
+    "album": "The Definitive Collection (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36aaf615fe6f66a6778bad4b501be11f/500x500-000000-80-0-0.jpg",
+    "rank": 564964,
+    "year": 1985
+  },
+  {
     "id": 3579077,
     "title": "Over the Wall",
     "artist": "Graham Nash",
@@ -15906,6 +16104,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/14d5c3db9c147bf332342b4d0f2059ea/500x500-000000-80-0-0.jpg",
     "rank": 142516,
     "year": 1988
+  },
+  {
+    "id": 24967291,
+    "title": "Part-Time Lover",
+    "artist": "Stevie Wonder",
+    "album": "In Square Circle",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df498fc2f67f2ea6411e5429e2dcce5f/500x500-000000-80-0-0.jpg",
+    "rank": 868915,
+    "year": 1985
   },
   {
     "id": 937026752,
@@ -16104,6 +16311,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
     "rank": 827259,
     "year": 1989
+  },
+  {
+    "id": 958798,
+    "title": "Peter Piper",
+    "artist": "Run-DMC",
+    "album": "Raising Hell",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df4b8cf8a601facf7e8800569f686ba3/500x500-000000-80-0-0.jpg",
+    "rank": 357497,
+    "year": 1986
   },
   {
     "id": 3245799,
@@ -17057,7 +17273,7 @@
     "artist": "George Clinton",
     "album": "R&B Skeletons In The Closet",
     "cover": "https://cdn-images.dzcdn.net/images/cover/037a82f003c8ab1688dd0724748dd2b9/500x500-000000-80-0-0.jpg",
-    "rank": 97108,
+    "rank": 65347,
     "year": 1986
   },
   {
@@ -17113,6 +17329,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/2f80cd433776c1bbc7d7218fe2ad62ab/500x500-000000-80-0-0.jpg",
     "rank": 68139,
     "year": 1982
+  },
+  {
+    "id": 89825283,
+    "title": "Rebel Without A Pause",
+    "artist": "Public Enemy",
+    "album": "It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/83a9fcf2a1880788ad099e89b983179e/500x500-000000-80-0-0.jpg",
+    "rank": 405107,
+    "year": 1987
   },
   {
     "id": 353398301,
@@ -17291,7 +17516,7 @@
     "artist": "The Alarm",
     "album": "Eye of the Hurricane (1987-1988 Remastered)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/29b7af9b5c0ca7c0872d55b68d0e0f8a/500x500-000000-80-0-0.jpg",
-    "rank": 68217,
+    "rank": 99817,
     "year": 1987
   },
   {
@@ -17329,6 +17554,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/df1fb3627e219a95302ad0264f9818be/500x500-000000-80-0-0.jpg",
     "rank": 31436,
     "year": 1987
+  },
+  {
+    "id": 1085478,
+    "title": "Rhymin & Stealin",
+    "artist": "Beastie Boys",
+    "album": "Licensed To Ill",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+    "rank": 376635,
+    "year": 1986
   },
   {
     "id": 3106966,
@@ -18452,7 +18686,7 @@
     "artist": "Steve Hillage",
     "album": "For To Next - And Not Or",
     "cover": "https://cdn-images.dzcdn.net/images/cover/7f6c25de7eddcd9d0716a34855870653/500x500-000000-80-0-0.jpg",
-    "rank": 37438,
+    "rank": 70479,
     "year": 1982
   },
   {
@@ -18528,6 +18762,15 @@
     "year": 1983
   },
   {
+    "id": 536979,
+    "title": "Sexual Healing",
+    "artist": "Marvin Gaye",
+    "album": "The Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8201f2594a51c33827c845b1c2606ddb/500x500-000000-80-0-0.jpg",
+    "rank": 783598,
+    "year": 1982
+  },
+  {
     "id": 1077843,
     "title": "(She's) Sexy and 17",
     "artist": "Stray Cats",
@@ -18598,6 +18841,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/55972109f7c4049deb78402a94ee3b7b/500x500-000000-80-0-0.jpg",
     "rank": 722290,
     "year": 1985
+  },
+  {
+    "id": 3128879,
+    "title": "Shake Your Rump",
+    "artist": "Beastie Boys",
+    "album": "Paul's Boutique (20th Anniversary Edition / Remastered)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3582d658f93228eb5a42cba04ee64/500x500-000000-80-0-0.jpg",
+    "rank": 446792,
+    "year": 1989
   },
   {
     "id": 83300826,
@@ -19046,7 +19298,7 @@
     "artist": "The Neville Brothers",
     "album": "Fiyo On The Bayou",
     "cover": "https://cdn-images.dzcdn.net/images/cover/e55004a5b26d7693c449ff3aecc8e527/500x500-000000-80-0-0.jpg",
-    "rank": 66225,
+    "rank": 100732,
     "year": 1981
   },
   {
@@ -19406,7 +19658,7 @@
     "artist": "Ennio Morricone",
     "album": "The Thing (Original Motion Picture Soundtrack)",
     "cover": "https://cdn-images.dzcdn.net/images/cover/8414d56e175d5f898830d8bf1c1f6ad7/500x500-000000-80-0-0.jpg",
-    "rank": 148920,
+    "rank": 110646,
     "year": 1982
   },
   {
@@ -19730,8 +19982,8 @@
     "title": "Special Brew",
     "artist": "Bad Manners",
     "album": "Ska 'N' B",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/4b13a6b3d5259460d0cea6ba0e878ff5/500x500-000000-80-0-0.jpg",
-    "rank": 146783,
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d20f38165a9c866cdbac0a793c7b09a2/500x500-000000-80-0-0.jpg",
+    "rank": 109058,
     "year": 1980
   },
   {
@@ -20172,7 +20424,7 @@
     "artist": "Molly Hatchet",
     "album": "The Deed Is Done",
     "cover": "https://cdn-images.dzcdn.net/images/cover/fc330cc517d4d0428ff4a35e788d74c1/500x500-000000-80-0-0.jpg",
-    "rank": 65249,
+    "rank": 32621,
     "year": 1984
   },
   {
@@ -21087,6 +21339,15 @@
     "year": 1985
   },
   {
+    "id": 596034802,
+    "title": "That Girl",
+    "artist": "Stevie Wonder",
+    "album": "Number 1's",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc11aaf0240dbaf1548639e1c5df8db8/500x500-000000-80-0-0.jpg",
+    "rank": 347977,
+    "year": 1981
+  },
+  {
     "id": 13651467,
     "title": "That'll Do Nicely",
     "artist": "Bad Manners",
@@ -21200,7 +21461,7 @@
     "artist": "Joe Satriani",
     "album": "Flying In A Blue Dream",
     "cover": "https://cdn-images.dzcdn.net/images/cover/92956a92f29757b93dd67b8b4192ca3b/500x500-000000-80-0-0.jpg",
-    "rank": 161194,
+    "rank": 126741,
     "year": 1989
   },
   {
@@ -21461,7 +21722,7 @@
     "artist": "IQ",
     "album": "Tales From The Lush Attic",
     "cover": "https://cdn-images.dzcdn.net/images/cover/b8a678cc547a331e3f20b6641ac62253/500x500-000000-80-0-0.jpg",
-    "rank": 69125,
+    "rank": 102794,
     "year": 1983
   },
   {
@@ -22254,7 +22515,7 @@
     "artist": "Molly Hatchet",
     "album": "Lightning Strikes Twice",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d874cbe00baeb314899469b3b95af3f6/500x500-000000-80-0-0.jpg",
-    "rank": 97892,
+    "rank": 65875,
     "year": 1989
   },
   {
@@ -22344,7 +22605,7 @@
     "artist": "Men Without Hats",
     "album": "Rhythm of Youth",
     "cover": "https://cdn-images.dzcdn.net/images/cover/504c4c1f9cfb799d2055541676a56b1c/500x500-000000-80-0-0.jpg",
-    "rank": 165757,
+    "rank": 269290,
     "year": 1981
   },
   {
@@ -22479,7 +22740,7 @@
     "artist": "Eloy",
     "album": "Metromania",
     "cover": "https://cdn-images.dzcdn.net/images/cover/bc7d4254c5dff7687ecc7cef8ad2c008/500x500-000000-80-0-0.jpg",
-    "rank": 97743,
+    "rank": 141882,
     "year": 1984
   },
   {
@@ -23901,7 +24162,7 @@
     "artist": "The The",
     "album": "London Town 1983-1993",
     "cover": "https://cdn-images.dzcdn.net/images/cover/d6db83abaae3075d26861453a33ccfcd/500x500-000000-80-0-0.jpg",
-    "rank": 263462,
+    "rank": 269602,
     "year": 1982
   },
   {
@@ -24334,7 +24595,7 @@
     "artist": "Hombres G",
     "album": "La Cagaste... Burt Lancaster",
     "cover": "https://cdn-images.dzcdn.net/images/cover/0ce81c5b2f7781315fe98f47a86fec9c/500x500-000000-80-0-0.jpg",
-    "rank": 198631,
+    "rank": 259582,
     "year": 1986
   },
   {
@@ -24379,7 +24640,7 @@
     "artist": "Naked Eyes",
     "album": "Promises, Promises: The Very Best of Naked Eyes",
     "cover": "https://cdn-images.dzcdn.net/images/cover/977dcf4b1029271871dab377eed13293/500x500-000000-80-0-0.jpg",
-    "rank": 105001,
+    "rank": 70659,
     "year": 1983
   },
   {
@@ -24597,6 +24858,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/500x500-000000-80-0-0.jpg",
     "rank": 900639,
     "year": 1985
+  },
+  {
+    "id": 994702,
+    "title": "Walk This Way (feat. Aerosmith)",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 680541,
+    "year": 1986
   },
   {
     "id": 540516642,
@@ -24857,7 +25127,7 @@
     "artist": "The Flirts",
     "album": "10 Cents For A Dance",
     "cover": "https://cdn-images.dzcdn.net/images/cover/6a4556b92b77ea4627732469585ed8e5/500x500-000000-80-0-0.jpg",
-    "rank": 111474,
+    "rank": 75014,
     "year": 1983
   },
   {
@@ -24902,7 +25172,7 @@
     "artist": "Orchestral Manoeuvres in the Dark",
     "album": "The Pacific Age",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3d171a75aca012b3b909e727425b1218/500x500-000000-80-0-0.jpg",
-    "rank": 231350,
+    "rank": 280739,
     "year": 1986
   },
   {
@@ -25146,7 +25416,7 @@
     "artist": "Wang Chung",
     "album": "The Warmer Side Of Cool",
     "cover": "https://cdn-images.dzcdn.net/images/cover/4e8bbb728f283070da1c48ce50c4f678/500x500-000000-80-0-0.jpg",
-    "rank": 96917,
+    "rank": 65219,
     "year": 1989
   },
   {
@@ -25463,6 +25733,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/43e1a475049d84e7e6ccd5264b92f7b3/500x500-000000-80-0-0.jpg",
     "rank": 612319,
     "year": 1987
+  },
+  {
+    "id": 80266668,
+    "title": "Who's Zoomin' Who?",
+    "artist": "Aretha Franklin",
+    "album": "Who's Zoomin' Who? (Expanded Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48002f31882ce1f28cb42400ffa03575/500x500-000000-80-0-0.jpg",
+    "rank": 313723,
+    "year": 1985
   },
   {
     "id": 4092326671,
@@ -26130,6 +26409,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/500x500-000000-80-0-0.jpg",
     "rank": 575087,
     "year": 1988
+  },
+  {
+    "id": 994695,
+    "title": "You Be Illin'",
+    "artist": "Run-DMC",
+    "album": "RUN DMC \"High Profile: The Original Rhymes\"",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d818c116450680a05bf66d5cc146e6f/500x500-000000-80-0-0.jpg",
+    "rank": 224440,
+    "year": 1986
   },
   {
     "id": 5250673,

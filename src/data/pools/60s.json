@@ -81,6 +81,15 @@
     "year": 1967
   },
   {
+    "id": 1101120,
+    "title": "Ain't Nothing Like The Real Thing",
+    "artist": "Marvin Gaye",
+    "album": "Greatest Hits",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d960954bda8b829dc77dd6a35ade458d/500x500-000000-80-0-0.jpg",
+    "rank": 345883,
+    "year": 1968
+  },
+  {
     "id": 904901,
     "title": "Ain't No Way",
     "artist": "Aretha Franklin",
@@ -194,7 +203,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 107635,
+    "rank": 74122,
     "year": 1969
   },
   {
@@ -203,7 +212,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 137115,
+    "rank": 171055,
     "year": 1969
   },
   {
@@ -212,7 +221,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 189364,
+    "rank": 155902,
     "year": 1962
   },
   {
@@ -248,7 +257,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 111167,
+    "rank": 77890,
     "year": 1964
   },
   {
@@ -401,7 +410,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 146249,
+    "rank": 108662,
     "year": 1967
   },
   {
@@ -437,7 +446,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 95583,
+    "rank": 92324,
     "year": 1965
   },
   {
@@ -531,6 +540,15 @@
     "year": 1965
   },
   {
+    "id": 549282432,
+    "title": "Can I Get A Witness",
+    "artist": "Marvin Gaye",
+    "album": "The Very Best Of Marvin Gaye",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3bcc1ff4483cc97a696859c55aa95d2/500x500-000000-80-0-0.jpg",
+    "rank": 279720,
+    "year": 1963
+  },
+  {
     "id": 116348438,
     "title": "Can't Buy Me Love",
     "artist": "The Beatles",
@@ -590,7 +608,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 62149,
+    "rank": 139255,
     "year": 1966
   },
   {
@@ -770,7 +788,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 209155,
+    "rank": 173043,
     "year": 1969
   },
   {
@@ -887,7 +905,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 148631,
+    "rank": 110431,
     "year": 1962
   },
   {
@@ -896,7 +914,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 64279,
+    "rank": 95571,
     "year": 1964
   },
   {
@@ -977,7 +995,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 205581,
+    "rank": 175517,
     "year": 1960
   },
   {
@@ -999,13 +1017,31 @@
     "year": 1965
   },
   {
+    "id": 77771036,
+    "title": "Fingertips",
+    "artist": "Stevie Wonder",
+    "album": "The Jazz Soul Of Little Stevie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9d2033c0be38872a06445bf4c84880ad/500x500-000000-80-0-0.jpg",
+    "rank": 243732,
+    "year": 1962
+  },
+  {
     "id": 1057090,
     "title": "Fools Fall In Love",
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 66612,
+    "rank": 99985,
     "year": 1967
+  },
+  {
+    "id": 6821064,
+    "title": "For Once In My Life",
+    "artist": "Stevie Wonder",
+    "album": "For Once In My Life",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/96c34a0e021bbbf6f5248c439d36f6e8/500x500-000000-80-0-0.jpg",
+    "rank": 695641,
+    "year": 1968
   },
   {
     "id": 1055488,
@@ -1013,7 +1049,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 95489,
+    "rank": 145022,
     "year": 1965
   },
   {
@@ -1049,7 +1085,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 127386,
+    "rank": 166317,
     "year": 1962
   },
   {
@@ -1076,7 +1112,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 89990,
+    "rank": 168640,
     "year": 1969
   },
   {
@@ -1166,7 +1202,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 154953,
+    "rank": 294488,
     "year": 1961
   },
   {
@@ -1193,7 +1229,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 75532,
+    "rank": 117795,
     "year": 1962
   },
   {
@@ -1211,7 +1247,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 124074,
+    "rank": 165390,
     "year": 1962
   },
   {
@@ -1530,6 +1566,15 @@
     "year": 1963
   },
   {
+    "id": 540215322,
+    "title": "How Sweet It Is (To Be Loved By You)",
+    "artist": "Marvin Gaye",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a6d83f43237bf4b01cd4a7b097f06fc/500x500-000000-80-0-0.jpg",
+    "rank": 384641,
+    "year": 1964
+  },
+  {
     "id": 1064295,
     "title": "Hurdy Gurdy Man",
     "artist": "Donovan",
@@ -1616,7 +1661,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 132412,
+    "rank": 101560,
     "year": 1961
   },
   {
@@ -1634,7 +1679,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 329026,
+    "rank": 400376,
     "year": 1966
   },
   {
@@ -1674,6 +1719,15 @@
     "year": 1965
   },
   {
+    "id": 132196486,
+    "title": "I Heard It Through The Grapevine",
+    "artist": "Marvin Gaye",
+    "album": "Bridget Jones’s Baby (Original Motion Picture Soundtrack)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b760cebcf550348ca53c4f76200d6ce0/500x500-000000-80-0-0.jpg",
+    "rank": 596836,
+    "year": 1968
+  },
+  {
     "id": 142745884,
     "title": "I Like The Way You Love Me",
     "artist": "Brenton Wood",
@@ -1688,7 +1742,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 70035,
+    "rank": 39274,
     "year": 1969
   },
   {
@@ -1778,7 +1832,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 104413,
+    "rank": 163711,
     "year": 1962
   },
   {
@@ -1805,7 +1859,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 148141,
+    "rank": 110067,
     "year": 1967
   },
   {
@@ -1823,7 +1877,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 69043,
+    "rank": 102858,
     "year": 1969
   },
   {
@@ -1850,7 +1904,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 148371,
+    "rank": 161502,
     "year": 1961
   },
   {
@@ -1931,7 +1985,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 99532,
+    "rank": 138023,
     "year": 1961
   },
   {
@@ -1949,8 +2003,17 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 531847,
+    "rank": 566011,
     "year": 1960
+  },
+  {
+    "id": 549282272,
+    "title": "It Takes Two",
+    "artist": "Marvin Gaye",
+    "album": "The Very Best Of Marvin Gaye",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3bcc1ff4483cc97a696859c55aa95d2/500x500-000000-80-0-0.jpg",
+    "rank": 347667,
+    "year": 1966
   },
   {
     "id": 793213,
@@ -2007,12 +2070,21 @@
     "year": 1961
   },
   {
+    "id": 538709402,
+    "title": "I Was Made To Love Her",
+    "artist": "Stevie Wonder",
+    "album": "The Definitive Collection (Deluxe Edition)",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/36aaf615fe6f66a6778bad4b501be11f/500x500-000000-80-0-0.jpg",
+    "rank": 423740,
+    "year": 1967
+  },
+  {
     "id": 1057068,
     "title": "I Will Be Home Again",
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 142641,
+    "rank": 172199,
     "year": 1960
   },
   {
@@ -2039,7 +2111,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 89446,
+    "rank": 167405,
     "year": 1961
   },
   {
@@ -2093,7 +2165,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 199445,
+    "rank": 163611,
     "year": 1962
   },
   {
@@ -2219,7 +2291,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 77279,
+    "rank": 110074,
     "year": 1969
   },
   {
@@ -2264,7 +2336,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 140270,
+    "rank": 172483,
     "year": 1966
   },
   {
@@ -2381,7 +2453,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 63569,
+    "rank": 102661,
     "year": 1968
   },
   {
@@ -2417,7 +2489,7 @@
     "artist": "Andy Williams",
     "album": "Moon River And Other Great Movie Themes",
     "cover": "https://cdn-images.dzcdn.net/images/cover/2ce82bdc44be13b117817f856a158954/500x500-000000-80-0-0.jpg",
-    "rank": 531351,
+    "rank": 500714,
     "year": 1962
   },
   {
@@ -2455,6 +2527,15 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/829fa5eb0ee90e022288f0c00f8c88d7/500x500-000000-80-0-0.jpg",
     "rank": 103501,
     "year": 1967
+  },
+  {
+    "id": 6821052,
+    "title": "My Cherie Amour",
+    "artist": "Stevie Wonder",
+    "album": "My Cherie Amour",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/908db830087be04430abdb2718bf260e/500x500-000000-80-0-0.jpg",
+    "rank": 607257,
+    "year": 1969
   },
   {
     "id": 136341550,
@@ -2633,7 +2714,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 91142,
+    "rank": 130091,
     "year": 1969
   },
   {
@@ -2763,6 +2844,15 @@
     "year": 1969
   },
   {
+    "id": 540215312,
+    "title": "Pride And Joy",
+    "artist": "Marvin Gaye",
+    "album": "Best Of",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a6d83f43237bf4b01cd4a7b097f06fc/500x500-000000-80-0-0.jpg",
+    "rank": 284900,
+    "year": 1963
+  },
+  {
     "id": 892035,
     "title": "Private Number",
     "artist": "William Bell",
@@ -2831,7 +2921,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 111374,
+    "rank": 147238,
     "year": 1960
   },
   {
@@ -2984,7 +3074,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 118587,
+    "rank": 158961,
     "year": 1961
   },
   {
@@ -3029,7 +3119,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 199967,
+    "rank": 163926,
     "year": 1962
   },
   {
@@ -3101,7 +3191,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 105904,
+    "rank": 170548,
     "year": 1963
   },
   {
@@ -3137,7 +3227,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 99976,
+    "rank": 138045,
     "year": 1962
   },
   {
@@ -3218,7 +3308,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 117237,
+    "rank": 87106,
     "year": 1969
   },
   {
@@ -3245,7 +3335,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 333525,
+    "rank": 302081,
     "year": 1960
   },
   {
@@ -3263,7 +3353,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 329907,
+    "rank": 367602,
     "year": 1960
   },
   {
@@ -3326,7 +3416,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 47010,
+    "rank": 93841,
     "year": 1968
   },
   {
@@ -3353,7 +3443,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 207480,
+    "rank": 162091,
     "year": 1961
   },
   {
@@ -3560,7 +3650,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 147032,
+    "rank": 153052,
     "year": 1961
   },
   {
@@ -3686,7 +3776,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 105626,
+    "rank": 71079,
     "year": 1969
   },
   {
@@ -3758,8 +3848,17 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 141288,
+    "rank": 173676,
     "year": 1966
+  },
+  {
+    "id": 549282302,
+    "title": "Too Busy Thinking About My Baby",
+    "artist": "Marvin Gaye",
+    "album": "The Very Best Of Marvin Gaye",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3bcc1ff4483cc97a696859c55aa95d2/500x500-000000-80-0-0.jpg",
+    "rank": 293024,
+    "year": 1969
   },
   {
     "id": 1055696,
@@ -3785,7 +3884,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 40521,
+    "rank": 113590,
     "year": 1969
   },
   {
@@ -3848,7 +3947,7 @@
     "artist": "The Drifters",
     "album": "Under the Boardwalk",
     "cover": "https://cdn-images.dzcdn.net/images/cover/05b854a89191357edf16e9f54b1f27ab/500x500-000000-80-0-0.jpg",
-    "rank": 307325,
+    "rank": 342200,
     "year": 1962
   },
   {
@@ -3866,7 +3965,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 134779,
+    "rank": 100999,
     "year": 1968
   },
   {
@@ -3920,7 +4019,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 65540,
+    "rank": 108408,
     "year": 1969
   },
   {
@@ -3929,7 +4028,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 109689,
+    "rank": 130081,
     "year": 1968
   },
   {
@@ -3956,7 +4055,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 172042,
+    "rank": 134165,
     "year": 1967
   },
   {
@@ -4073,7 +4172,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 107010,
+    "rank": 144694,
     "year": 1963
   },
   {
@@ -4176,6 +4275,15 @@
     "year": 1965
   },
   {
+    "id": 6821060,
+    "title": "Yester-Me, Yester-You, Yesterday",
+    "artist": "Stevie Wonder",
+    "album": "My Cherie Amour",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/908db830087be04430abdb2718bf260e/500x500-000000-80-0-0.jpg",
+    "rank": 354503,
+    "year": 1969
+  },
+  {
     "id": 9914842,
     "title": "You Can't Always Get What You Want",
     "artist": "The Rolling Stones",
@@ -4208,7 +4316,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 115530,
+    "rank": 179315,
     "year": 1967
   },
   {
@@ -4253,7 +4361,7 @@
     "artist": "Elvis Presley",
     "album": "From Nashville To Memphis - The Essential 60s Masters I",
     "cover": "https://cdn-images.dzcdn.net/images/cover/3598c1cdd425022000eba13ade236e8d/500x500-000000-80-0-0.jpg",
-    "rank": 70038,
+    "rank": 144371,
     "year": 1969
   },
   {
@@ -4272,6 +4380,15 @@
     "album": "Young Girl: The Best Of Gary Puckett & The Union Gap",
     "cover": "https://cdn-images.dzcdn.net/images/cover/eb9f664eea1d0a959d158926191232ae/500x500-000000-80-0-0.jpg",
     "rank": 383321,
+    "year": 1968
+  },
+  {
+    "id": 549282342,
+    "title": "You're All I Need To Get By",
+    "artist": "Marvin Gaye",
+    "album": "The Very Best Of Marvin Gaye",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3bcc1ff4483cc97a696859c55aa95d2/500x500-000000-80-0-0.jpg",
+    "rank": 514903,
     "year": 1968
   },
   {

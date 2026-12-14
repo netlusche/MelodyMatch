@@ -1,6 +1,6 @@
 # classic rock — 928 songs
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 4 · sorted by Deezer popularity (Rank).
 
@@ -465,7 +465,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 455 | The Beatles | Glass Onion | 1968 | 462k | musicbrainz |  |
 | 456 | Huey Lewis & The News | Hip To Be Square | 1986 | 461k | itunes |  |
 | 457 | The Beatles | Fixing A Hole | 1967 | 461k | musicbrainz |  |
-| 458 | Beastie Boys | Girls | 1986 | 461k | musicbrainz |  |
+| 458 | Beastie Boys | Girls | 1986 | 461k | override | ✏️ |
 | 459 | The Go-Go's | Our Lips Are Sealed | 1981 | 461k | override | ✏️ |
 | 460 | The Band | The Weight | 1969 | 459k | musicbrainz |  |
 | 461 | 311 | Down | 1995 | 459k | override | ✏️ |

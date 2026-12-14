@@ -1,6 +1,6 @@
 # Removed songs (permanent log)
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../pool-review.md).
 
 Every song ever removed from a pool — newest first. Source: `scripts/data/removed-songs.json` (append-only).
 
@@ -8,10 +8,34 @@ Every song ever removed from a pool — newest first. Source: `scripts/data/remo
 - **excluded** — listed in `src/data/excludes.txt`
 - **karaoke** — karaoke / sound-alike version (artist or title says "karaoke", "made popular by", "originally performed by" …)
 
-**167** entries.
+**191** entries.
 
 | Date | Genre | Artist | Title | Year | Reason | Key |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | 2000+ | Snoop Dogg | Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) | 2015 | excluded | `winterwonderlandherecomessantaclaus-snoopdogg` |
+| 2026-12-14 | 2000+ | JAY Z | Points of Authority / 99 Problems / One Step Closer | 2004 | excluded | `pointsofauthority99problemsonestepcloser-jayz` |
+| 2026-12-14 | 2000+ | Faithless | Necesito a alguien (I Need Someone) | 2026 | excluded | `necesitoaalguien-faithless` |
+| 2026-12-14 | 2000+ | JAY Z | Jigga What / Faint | 2004 | excluded | `jiggawhatfaint-jayz` |
+| 2026-12-14 | 2000+ | JAY Z | Izzo / In the End | 2004 | excluded | `izzointheend-jayz` |
+| 2026-12-14 | 2000+ | Snoop Dogg | Green Christmas (feat. Jenn Em) | 2021 | excluded | `greenchristmas-snoopdogg` |
+| 2026-12-14 | 2000+ | Faithless | God Is a DJ 2.0 | 2015 | excluded | `godisadj20-faithless` |
+| 2026-12-14 | 2000+ | JAY Z | Dirt Off Your Shoulder / Lying From You | 2004 | excluded | `dirtoffyourshoulderlyingfromyou-jayz` |
+| 2026-12-14 | 2000+ | Daft Punk | Around the World / Harder, Better, Faster, Stronger | 2005 | excluded | `aroundtheworldharderbetterfasterstronger-daftpunk` |
+| 2026-12-14 | 2000+ | Snoop Dogg | A Pimp's Christmas Song | 2008 | excluded | `apimpschristmassong-snoopdogg` |
+| 2026-12-14 | 90s | Run-DMC | Christmas Is | 1992 | excluded | `christmasis-rundmc` |
+| 2026-12-14 | 80s | Run DMC | Christmas In Hollis | 1987 | excluded | `christmasinhollis-rundmc` |
+| 2026-12-14 | für kenner | JAY Z | Points of Authority / 99 Problems / One Step Closer | 2004 | excluded | `pointsofauthority99problemsonestepcloser-jayz` |
+| 2026-12-14 | für kenner | Faithless | Necesito a alguien (I Need Someone) | 2026 | excluded | `necesitoaalguien-faithless` |
+| 2026-12-14 | für kenner | JAY Z | Jigga What / Faint | 2004 | excluded | `jiggawhatfaint-jayz` |
+| 2026-12-14 | für kenner | JAY Z | Izzo / In the End | 2004 | excluded | `izzointheend-jayz` |
+| 2026-12-14 | für kenner | Snoop Dogg | Green Christmas (feat. Jenn Em) | 2021 | excluded | `greenchristmas-snoopdogg` |
+| 2026-12-14 | für kenner | Faithless | God Is a DJ 2.0 | 2015 | excluded | `godisadj20-faithless` |
+| 2026-12-14 | für kenner | JAY Z | Dirt Off Your Shoulder / Lying From You | 2004 | excluded | `dirtoffyourshoulderlyingfromyou-jayz` |
+| 2026-12-14 | für kenner | Daft Punk | Around the World / Harder, Better, Faster, Stronger | 2005 | excluded | `aroundtheworldharderbetterfasterstronger-daftpunk` |
+| 2026-12-14 | für kenner | Snoop Dogg | A Pimp's Christmas Song | 2008 | excluded | `apimpschristmassong-snoopdogg` |
+| 2026-12-14 | hip-hop | Snoop Dogg | Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) | 2015 | excluded | `winterwonderlandherecomessantaclaus-snoopdogg` |
+| 2026-12-14 | hip-hop | Run-DMC | Christmas Is | 1992 | excluded | `christmasis-rundmc` |
+| 2026-12-14 | hip-hop | Run DMC | Christmas In Hollis | 1987 | excluded | `christmasinhollis-rundmc` |
 | 2026-12-13 | pop | Olivia Rodrigo | take me home (4 christmas) | 2026 | excluded | `takemehome-oliviarodrigo` |
 | 2026-12-13 | pop | Lana Del Rey | Calico Christmas | 2026 | excluded | `calicochristmas-lanadelrey` |
 | 2026-12-13 | ballermann | Oktoberfest | Trompetenecho | 2012 | excluded | `trompetenecho-oktoberfest` |

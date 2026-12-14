@@ -1668,5 +1668,245 @@
     "year": 2026,
     "id": 4389891511,
     "key": "takemehome-oliviarodrigo"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "hip-hop",
+    "reason": "excluded",
+    "artist": "Run DMC",
+    "title": "Christmas In Hollis",
+    "year": 1987,
+    "id": 571386892,
+    "key": "christmasinhollis-rundmc"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "hip-hop",
+    "reason": "excluded",
+    "artist": "Run-DMC",
+    "title": "Christmas Is",
+    "year": 1992,
+    "id": 537895712,
+    "key": "christmasis-rundmc"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "hip-hop",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "Winter Wonderland / Here Comes Santa Claus (From \"Pitch Perfect 2\" Soundtrack)",
+    "year": 2015,
+    "id": 99312776,
+    "key": "winterwonderlandherecomessantaclaus-snoopdogg"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "A Pimp's Christmas Song",
+    "year": 2008,
+    "id": 7730550,
+    "key": "apimpschristmassong-snoopdogg"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Daft Punk",
+    "title": "Around the World / Harder, Better, Faster, Stronger",
+    "year": 2005,
+    "id": 3167843,
+    "key": "aroundtheworldharderbetterfasterstronger-daftpunk"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Dirt Off Your Shoulder / Lying From You",
+    "year": 2004,
+    "id": 676946,
+    "key": "dirtoffyourshoulderlyingfromyou-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Faithless",
+    "title": "God Is a DJ 2.0",
+    "year": 2015,
+    "id": 107724716,
+    "key": "godisadj20-faithless"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "Green Christmas (feat. Jenn Em)",
+    "year": 2021,
+    "id": 1589501352,
+    "key": "greenchristmas-snoopdogg"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Izzo / In the End",
+    "year": 2004,
+    "id": 676956,
+    "key": "izzointheend-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Jigga What / Faint",
+    "year": 2004,
+    "id": 676951,
+    "key": "jiggawhatfaint-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "Faithless",
+    "title": "Necesito a alguien (I Need Someone)",
+    "year": 2026,
+    "id": 3718508782,
+    "key": "necesitoaalguien-faithless"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "für kenner",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Points of Authority / 99 Problems / One Step Closer",
+    "year": 2004,
+    "id": 676960,
+    "key": "pointsofauthority99problemsonestepcloser-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "80s",
+    "reason": "excluded",
+    "artist": "Run DMC",
+    "title": "Christmas In Hollis",
+    "year": 1987,
+    "id": 571386892,
+    "key": "christmasinhollis-rundmc"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "90s",
+    "reason": "excluded",
+    "artist": "Run-DMC",
+    "title": "Christmas Is",
+    "year": 1992,
+    "id": 537895712,
+    "key": "christmasis-rundmc"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "A Pimp's Christmas Song",
+    "year": 2008,
+    "id": 7730550,
+    "key": "apimpschristmassong-snoopdogg"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Daft Punk",
+    "title": "Around the World / Harder, Better, Faster, Stronger",
+    "year": 2005,
+    "id": 3167843,
+    "key": "aroundtheworldharderbetterfasterstronger-daftpunk"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Dirt Off Your Shoulder / Lying From You",
+    "year": 2004,
+    "id": 676946,
+    "key": "dirtoffyourshoulderlyingfromyou-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Faithless",
+    "title": "God Is a DJ 2.0",
+    "year": 2015,
+    "id": 107724716,
+    "key": "godisadj20-faithless"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "Green Christmas (feat. Jenn Em)",
+    "year": 2021,
+    "id": 1589501352,
+    "key": "greenchristmas-snoopdogg"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Izzo / In the End",
+    "year": 2004,
+    "id": 676956,
+    "key": "izzointheend-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Jigga What / Faint",
+    "year": 2004,
+    "id": 676951,
+    "key": "jiggawhatfaint-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Faithless",
+    "title": "Necesito a alguien (I Need Someone)",
+    "year": 2026,
+    "id": 3718508782,
+    "key": "necesitoaalguien-faithless"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "JAY Z",
+    "title": "Points of Authority / 99 Problems / One Step Closer",
+    "year": 2004,
+    "id": 676960,
+    "key": "pointsofauthority99problemsonestepcloser-jayz"
+  },
+  {
+    "date": "2026-12-14",
+    "genre": "2000+",
+    "reason": "excluded",
+    "artist": "Snoop Dogg",
+    "title": "Winter Wonderland / Here Comes Santa Claus (From \"Pitch Perfect 2\" Soundtrack)",
+    "year": 2015,
+    "id": 99312776,
+    "key": "winterwonderlandherecomessantaclaus-snoopdogg"
   }
 ]

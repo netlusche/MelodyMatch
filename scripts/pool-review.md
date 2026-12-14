@@ -1,23 +1,23 @@
 # Song pool review
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` (offline). Do not edit — re-run the script instead.
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` (--only=80s,90s,2000+). Do not edit — re-run the script instead.
 
 ## This run
 
-- Songs added: – (offline run; last online run 2026-12-13: 200, see [added-songs.md](reports/added-songs.md))
-- Songs removed: 0
-- Gone from playlists (kept): 45
+- Songs added: 21 — see [added-songs.md](reports/added-songs.md)
+- Songs removed: 15 (The Polecats – Make a Circuit with Me [80s, excluded]; Jimmy Somerville – Smalltown Boy [80s, excluded]; Go-Go's – Head Over Heels [80s, excluded]; Run DMC – Christmas In Hollis [80s, excluded]; Run-DMC – Christmas Is [90s, excluded]; Snoop Dogg – Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) [2000+, excluded]; Snoop Dogg – Green Christmas (feat. Jenn Em) [2000+, excluded]; Snoop Dogg – A Pimp's Christmas Song [2000+, excluded]; JAY Z – Dirt Off Your Shoulder / Lying From You [2000+, excluded]; JAY Z – Points of Authority / 99 Problems / One Step Closer [2000+, excluded]; JAY Z – Izzo / In the End [2000+, excluded]; JAY Z – Jigga What / Faint [2000+, excluded]; Daft Punk – Around the World / Harder, Better, Faster, Stronger [2000+, excluded]; Faithless – God Is a DJ 2.0 [2000+, excluded]; Faithless – Necesito a alguien (I Need Someone) [2000+, excluded])
+- Gone from playlists (kept): 42
 - Goldstücke: 46 of 46 found
 
 ## Reports
 
-- [Possible duplicates](reports/duplicates.md) — 336 titles twice in one genre (1 with a shared artist)
-- [Genre outliers](reports/genre-outliers.md) — 428 songs whose artist mostly appears in other genres
-- [Songs added in the last online run](reports/added-songs.md) — 200 (2026-12-13), check their years before a release
+- [Possible duplicates](reports/duplicates.md) — 355 titles twice in one genre (1 with a shared artist)
+- [Genre outliers](reports/genre-outliers.md) — 447 songs whose artist mostly appears in other genres
+- [Songs added in the last online run](reports/added-songs.md) — 329 (2026-12-14), check their years before a release
 - [Years to check](reports/years-to-check.md) — 1653 open (no-year: 0, no-mb: 869, mb-after-deezer: 217, mb-too-early: 564, pre-1950: 3)
-- [Held back from decade pools](reports/held-back.md) — 1533, of which 26 likely have a wrong year
-- [Gone from playlists](reports/gone-from-playlists.md) — 45
-- [Removed songs](reports/removed-songs.md) — 167 in total
+- [Held back from decade pools](reports/held-back.md) — 1531, of which 26 likely have a wrong year
+- [Gone from playlists](reports/gone-from-playlists.md) — 42
+- [Removed songs](reports/removed-songs.md) — 191 in total
 
 ## Einzelsongs
 
@@ -2820,15 +2820,947 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | für kenner | Harry Styles – Matilda | Harry Styles – Matilda (id 1756569627) | Harry's House | 801k |
 | für kenner | Harry Styles – Treat People With Kindness | Harry Styles – Treat People With Kindness (id 830337012) | Fine Line | 539k |
 | für kenner | Harry Styles – Carolina | Harry Styles – Carolina (id 360301961) | Harry Styles | 517k |
+| hip-hop | 2Pac – Changes | 2Pac – Changes (id 910693) | The Best of 2Pac | 878k |
+| hip-hop | 2Pac – Ambitionz Az A Ridah | 2Pac – Ambitionz Az A Ridah (id 1510293612) | All Eyez On Me | 792k |
+| hip-hop | 2Pac – Do For Love | 2Pac – Do For Love (id 12901222) | R U Still Down? [Remember Me] | 819k |
+| hip-hop | 2Pac – Ghetto Gospel | 2Pac – Ghetto Gospel (id 2426335) | Loyal To The Game | 677k |
+| hip-hop | 2Pac – 2 Of Amerikaz Most Wanted | 2Pac – 2 Of Amerikaz Most Wanted (id 910682) | The Best of 2Pac | 700k |
+| hip-hop | 2Pac – California Love | 2Pac – California Love (Original Version) (id 87960517) | Greatest Hits | 883k |
+| hip-hop | 2Pac – Dear Mama | 2Pac – Dear Mama (id 12901264) | Me Against The World | 730k |
+| hip-hop | 2Pac – Keep Ya Head Up | 2Pac – Keep Ya Head Up (id 12901240) | Strictly 4 My N.I.G.G.A.Z... | 656k |
+| hip-hop | 2Pac – Hail Mary | 2Pac – Hail Mary (id 87960491) | Greatest Hits | 684k |
+| hip-hop | 2Pac – Can't C Me | 2Pac – Can't C Me (id 1510293762) | All Eyez On Me | 701k |
+| hip-hop | The Notorious B.I.G. – Hypnotize | The Notorious B.I.G. – Hypnotize (2007 Remaster) (id 3616651) | Greatest Hits | 843k |
+| hip-hop | The Notorious B.I.G. – Big Poppa | The Notorious B.I.G. – Big Poppa (2007 Remaster) (id 3616650) | Greatest Hits | 802k |
+| hip-hop | The Notorious B.I.G. – Juicy | The Notorious B.I.G. – Juicy (2005 Remaster) (id 2793753) | Ready to Die (The Remaster) | 756k |
+| hip-hop | The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm) | The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm) (2007 Remaster) (id 3616627) | Greatest Hits | 701k |
+| hip-hop | The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase) | The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase) (2014 Remaster) (id 1256900902) | Music Inspired By Biggie: I Got A Story To Tell | 644k |
+| hip-hop | The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony) | The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony) (2007 Remaster) (id 3616658) | Greatest Hits | 635k |
+| hip-hop | The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.) | The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.) (2007 Remaster) (id 3616653) | Greatest Hits | 607k |
+| hip-hop | The Notorious B.I.G. – Sky's the Limit (feat. 112) | The Notorious B.I.G. – Sky's the Limit (feat. 112) (2014 Remaster) (id 82492160) | Life After Death (2014 Remastered Edition) | 596k |
+| hip-hop | Dr. Dre – Still D.R.E. | Dr. Dre – Still D.R.E. (id 128743581) | 2001 | 944k |
+| hip-hop | Dr. Dre – The Next Episode | Dr. Dre – The Next Episode (id 128743595) | 2001 | 901k |
+| hip-hop | Dr. Dre – Nuthin' But A "G" Thang | Dr. Dre – Nuthin' But A "G" Thang (id 2132919007) | The Chronic | 780k |
+| hip-hop | Dr. Dre – Forgot About Dre | Dr. Dre – Forgot About Dre (id 128743593) | 2001 | 770k |
+| hip-hop | Dr. Dre – What's The Difference | Dr. Dre – What's The Difference (id 128743587) | 2001 | 794k |
+| hip-hop | Dr. Dre – I Need A Doctor | Dr. Dre – I Need A Doctor (id 9806802) | I Need A Doctor | 712k |
+| hip-hop | Dr. Dre – Keep Their Heads Ringin' | Dr. Dre – Keep Their Heads Ringin' (id 3138798) | Keep Their Heads Ringin' | 707k |
+| hip-hop | Dr. Dre – The Watcher | Dr. Dre – The Watcher (id 128743577) | 2001 | 678k |
+| hip-hop | Snoop Dogg – Drop It Like It's Hot | Snoop Dogg – Drop It Like It's Hot (id 429125352) | Hip Hop 2000 | 702k |
+| hip-hop | Snoop Dogg – Winter Wonderland / Here Comes Santa Claus | Snoop Dogg – Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) (id 99312776) | Pitch Perfect 2 (Original Motion Picture Soundtrack) | 574k |
+| hip-hop | Snoop Dogg – Who Am I (What’s My Name)? | Snoop Dogg – Who Am I (What’s My Name)? (id 2182691897) | Doggystyle | 770k |
+| hip-hop | Snoop Dogg – I Wanna Fuck You | Snoop Dogg – I Wanna Fuck You (id 1573566) | Tha Blue Carpet Treatment | 738k |
+| hip-hop | Snoop Dogg – Young, Wild & Free (feat. Bruno Mars) | Snoop Dogg – Young, Wild & Free (feat. Bruno Mars) (id 14495441) | Young, Wild & Free (feat. Bruno Mars) | 707k |
+| hip-hop | Snoop Dogg – Beautiful | Snoop Dogg – Beautiful (id 429125242) | Hip Hop 2000 | 478k |
+| hip-hop | Snoop Dogg – Signs | Snoop Dogg – Signs (id 2498752) | Signs | 704k |
+| hip-hop | Snoop Dogg – Gin and Juice | Snoop Dogg – Gin and Juice (id 2182691847) | Doggystyle | 685k |
+| hip-hop | Snoop Dogg – Lodi Dodi | Snoop Dogg – Lodi Dodi (id 2182691867) | Doggystyle | 669k |
+| hip-hop | Snoop Dogg – B Please | Snoop Dogg – B Please (id 3128142) | No Limit Top Dogg | 436k |
+| hip-hop | Eminem – Without Me | Eminem – Without Me (id 916424) | The Eminem Show | 961k |
+| hip-hop | Eminem – Lose Yourself | Eminem – Lose Yourself (id 1109731) | Curtain Call: The Hits | 980k |
+| hip-hop | Eminem – Mockingbird | Eminem – Mockingbird (id 1109739) | Curtain Call: The Hits | 965k |
+| hip-hop | Eminem – Love The Way You Lie | Eminem – Love The Way You Lie (id 6461440) | Recovery | 931k |
+| hip-hop | Eminem – The Real Slim Shady | Eminem – The Real Slim Shady (id 1109737) | Curtain Call: The Hits | 936k |
+| hip-hop | Eminem – The Monster | Eminem – The Monster (id 72160317) | The Marshall Mathers LP2 (Deluxe) | 934k |
+| hip-hop | Eminem – Till I Collapse | Eminem – Till I Collapse (id 916445) | The Eminem Show | 909k |
+| hip-hop | Eminem – Not Afraid | Eminem – Not Afraid (id 6461432) | Recovery | 867k |
+| hip-hop | Eminem – Houdini | Eminem – Houdini (id 2825782592) | Houdini | 795k |
+| hip-hop | Eminem – Stan | Eminem – Stan (id 1109730) | Curtain Call: The Hits | 909k |
+| hip-hop | Eminem – Godzilla | Eminem – Godzilla (id 854914322) | Music To Be Murdered By | 839k |
+| hip-hop | Eminem – Superman | Eminem – Superman (id 916427) | The Eminem Show | 863k |
+| hip-hop | Eminem – Shake That | Eminem – Shake That (id 1109733) | Curtain Call: The Hits | 755k |
+| hip-hop | Eminem – Rap God | Eminem – Rap God (id 72160314) | The Marshall Mathers LP2 (Deluxe) | 770k |
+| hip-hop | JAY-Z – Empire State Of Mind | JAY Z – Empire State Of Mind (id 90533119) | The Blueprint 3 | 947k |
+| hip-hop | JAY-Z – Numb / Encore | JAY Z – Numb / Encore (id 676954) | Collision Course | 845k |
+| hip-hop | JAY-Z – 03' Bonnie & Clyde | JAY Z – 03' Bonnie & Clyde (id 1098059) | Blueprint 2.1 | 916k |
+| hip-hop | JAY-Z – Ni**as in Paris | JAY Z – Ni**as in Paris (id 589730632) | Once Upon a Time in 2011 | 861k |
+| hip-hop | JAY-Z – Run This Town | JAY Z – Run This Town (id 90533115) | The Blueprint 3 | 786k |
+| hip-hop | JAY-Z – Hard Knock Life (Ghetto Anthem) | JAY Z – Hard Knock Life (Ghetto Anthem) (id 377242021) | Vol.2... Hard Knock Life | 693k |
+| hip-hop | JAY-Z – Big Pimpin' | JAY Z – Big Pimpin' (id 3947651011) | Big Pimpin' | 651k |
+| hip-hop | JAY-Z – Dirt Off Your Shoulder | JAY Z – Dirt Off Your Shoulder (id 2950438) | The Black Album | 602k |
+| hip-hop | JAY-Z – Dead Presidents II | JAY Z – Dead Presidents II (id 2122556317) | Reasonable Doubt | 633k |
+| hip-hop | JAY-Z – 99 Problems | JAY Z – 99 Problems (id 2950441) | The Black Album | 540k |
+| hip-hop | Kanye West – Homecoming | Kanye West – Homecoming (id 630827332) | Graduation | 780k |
+| hip-hop | Kanye West – Flashing Lights | Kanye West – Flashing Lights (id 630827302) | Graduation | 892k |
+| hip-hop | Kanye West – Runaway | Kanye West – Runaway (id 7667065) | My Beautiful Dark Twisted Fantasy | 870k |
+| hip-hop | Kanye West – Stronger | Kanye West – Stronger (id 1178682) | Stronger | 849k |
+| hip-hop | Kanye West – Can't Tell Me Nothing | Kanye West – Can't Tell Me Nothing (id 630827272) | Graduation | 841k |
+| hip-hop | Kanye West – Heartless | Kanye West – Heartless (id 130412300) | 808s & Heartbreak | 794k |
+| hip-hop | Kanye West – Gold Digger | Kanye West – Gold Digger (id 1184309) | Late Registration | 806k |
+| hip-hop | Kanye West – All Of The Lights | Kanye West – All Of The Lights (id 7667061) | My Beautiful Dark Twisted Fantasy | 785k |
+| hip-hop | Kanye West – Bound 2 | Kanye West – Bound 2 (id 68350113) | Yeezus | 745k |
+| hip-hop | Kanye West – POWER | Kanye West – POWER (id 7667059) | My Beautiful Dark Twisted Fantasy | 789k |
+| hip-hop | Outkast – Ms. Jackson | Outkast – Ms. Jackson (id 963042) | Stankonia | 899k |
+| hip-hop | Outkast – Hey Ya! | Outkast – Hey Ya! (id 628266) | Speakerboxxx/The Love Below | 891k |
+| hip-hop | Outkast – Roses | Outkast – Roses (id 628267) | Speakerboxxx/The Love Below | 640k |
+| hip-hop | Outkast – ATLiens | Outkast – ATLiens (id 1047823) | ATLiens | 570k |
+| hip-hop | Outkast – The Way You Move (feat. Sleepy Brown) | Outkast – The Way You Move (feat. Sleepy Brown) (id 628247) | Speakerboxxx/The Love Below | 546k |
+| hip-hop | Outkast – Rosa Parks | Outkast – Rosa Parks (id 962886) | Aquemini | 538k |
+| hip-hop | Outkast – Player's Ball | Outkast – Player's Ball (id 962781) | Southernplayalisticadillacmuzik | 533k |
+| hip-hop | Outkast – B.O.B. | Outkast – B.O.B. (Bombs Over Baghdad) (id 963052) | Stankonia | 500k |
+| hip-hop | Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me) | Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me) (id 541322) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 727k |
+| hip-hop | Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God) | Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God) (id 2466305) | Wu: The Story Of The Wu-Tang Clan | 638k |
+| hip-hop | Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man) | Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man) (id 865463) | Wu-Tang Forever | 624k |
+| hip-hop | Wu-Tang Clan – Method Man | Wu-Tang Clan – Method Man (id 541324) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 600k |
+| hip-hop | Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit | Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit (id 541320) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 527k |
+| hip-hop | Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon | Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon (id 865480) | Wu-Tang Forever | 589k |
+| hip-hop | Beastie Boys – Sabotage | Beastie Boys – Sabotage (id 3119536) | Solid Gold Hits | 701k |
+| hip-hop | Beastie Boys – Fight For Your Right | Beastie Boys – Fight For Your Right (id 1085495) | Licensed To Ill | 610k |
+| hip-hop | Beastie Boys – No Sleep Till Brooklyn | Beastie Boys – No Sleep Till Brooklyn (id 1085497) | Licensed To Ill | 642k |
+| hip-hop | Beastie Boys – Intergalactic | Beastie Boys – Intergalactic (Remastered 2009) (id 4013664) | Hello Nasty (Deluxe Edition/Remastered) | 594k |
+| hip-hop | Beastie Boys – Root Down | Beastie Boys – Root Down (id 3103641) | Anthology: The Sounds Of Science | 358k |
+| hip-hop | Beastie Boys – Sure Shot | Beastie Boys – Sure Shot (id 3129869) | Ill Communication | 547k |
+| hip-hop | Beastie Boys – Girls | Beastie Boys – Girls (id 1085494) | Licensed To Ill | 461k |
+| hip-hop | Beastie Boys – Shake Your Rump | Beastie Boys – Shake Your Rump (id 3128879) | Paul's Boutique (20th Anniversary Edition / Remastered) | 447k |
+| hip-hop | Run-DMC – It's Like That | Run-DMC – It's Like That (id 2170703) | Best Of | 648k |
+| hip-hop | Run-DMC – It's Tricky | Run-DMC – It's Tricky (id 994699) | RUN DMC "High Profile: The Original Rhymes" | 612k |
+| hip-hop | Run-DMC – Walk This Way (feat. Aerosmith) | Run-DMC – Walk This Way (feat. Aerosmith) (id 994702) | RUN DMC "High Profile: The Original Rhymes" | 681k |
+| hip-hop | Run-DMC – Christmas Is | Run-DMC – Christmas Is (id 537895712) | A Very Special Christmas 2 | 549k |
+| hip-hop | Run-DMC – Christmas In Hollis | Run DMC – Christmas In Hollis (id 571386892) | Christmas Hits | 586k |
+| hip-hop | Run-DMC – Peter Piper | Run-DMC – Peter Piper (id 958798) | Raising Hell | 357k |
+| hip-hop | Public Enemy – Harder Than You Think | Public Enemy – Harder Than You Think (id 101517782) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 537k |
+| hip-hop | Public Enemy – He Got Game | Public Enemy – He Got Game (id 67606902) | He Got Game (Soundtrack) | 599k |
+| hip-hop | Public Enemy – Fight The Power | Public Enemy – Fight The Power (id 2120901) | Fear Of A Black Planet | 476k |
+| hip-hop | Public Enemy – Bring the Noise | Public Enemy – Bring the Noise (id 69170898) | Made In Chicago | 577k |
+| hip-hop | Public Enemy – Give It Up | Public Enemy – Give It Up (id 67606817) | Muse Sick-N-Hour Mess Age | 537k |
+| hip-hop | Public Enemy – Don't Believe The Hype | Public Enemy – Don't Believe The Hype (id 89825261) | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) | 399k |
+| hip-hop | Missy Elliott – Get Ur Freak On | Missy Elliott – Get Ur Freak On (id 671140) | Miss E... So Addictive | 708k |
+| hip-hop | Missy Elliott – Work It | Missy Elliott – Work It (id 663571) | Under Construction | 654k |
+| hip-hop | Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop) | Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop) (id 662589) | The Cookbook | 606k |
+| hip-hop | Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole) | Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole) (id 2803677) | Da Real World | 658k |
+| hip-hop | Missy Elliott – One Minute Man (feat. Ludacris) | Missy Elliott – One Minute Man (feat. Ludacris) (id 5094073) | Respect M.E. | 605k |
+| hip-hop | Missy Elliott – Gossip Folks (feat. Ludacris) | Missy Elliott – Gossip Folks (feat. Ludacris) (id 663569) | Under Construction | 467k |
+| hip-hop | Missy Elliott – Sock It 2 Me (feat. Da Brat) | Missy Elliott – Sock It 2 Me (feat. Da Brat) (id 2803642) | Supa Dupa Fly | 517k |
+| hip-hop | Missy Elliott – The Rain (Supa Dupa Fly) | Missy Elliott – The Rain (Supa Dupa Fly) (id 2803643) | Supa Dupa Fly | 509k |
+| für kenner | 2Pac – How Do U Want It | 2Pac – How Do U Want It (id 1510293652) | All Eyez On Me | 624k |
+| für kenner | 2Pac – Picture Me Rollin' | 2Pac – Picture Me Rollin' (id 1510293822) | All Eyez On Me | 609k |
+| für kenner | 2Pac – All About U | 2Pac – All About U (id 1510293622) | All Eyez On Me | 656k |
+| für kenner | 2Pac – Letter 2 My Unborn | 2Pac – Letter 2 My Unborn (id 1126549) | Until The End Of Time | 613k |
+| für kenner | 2Pac – Only God Can Judge Me | 2Pac – Only God Can Judge Me (id 1510293712) | All Eyez On Me | 646k |
+| für kenner | 2Pac – Shorty Wanna Be A Thug | 2Pac – Shorty Wanna Be A Thug (id 1510293772) | All Eyez On Me | 581k |
+| für kenner | 2Pac – Starin' Through My Rear View | 2Pac – Starin' Through My Rear View (id 549300742) | Resurrection (Music From And Inspired By The Motion Picture) | 542k |
+| für kenner | 2Pac – Lil' Homies | 2Pac – Lil' Homies (id 1126546) | Until The End Of Time | 618k |
+| für kenner | 2Pac – Me And My Girlfriend | 2Pac – Me And My Girlfriend (id 1508425092) | The Don Killuminati: The 7 Day Theory | 651k |
+| für kenner | 2Pac – Life Goes On | 2Pac – Life Goes On (id 1510293702) | All Eyez On Me | 596k |
+| für kenner | 2Pac – Soon As I Get Home | 2Pac – Soon As I Get Home (id 1573615) | Pac's Life | 535k |
+| für kenner | 2Pac – I Ain't Mad At Cha | 2Pac – I Ain't Mad At Cha (id 910688) | The Best of 2Pac | 598k |
+| für kenner | The Notorious B.I.G. – Who Shot Ya? | The Notorious B.I.G. – Who Shot Ya? (2007 Remaster) (id 3616656) | Greatest Hits | 583k |
+| für kenner | The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) | The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) (2007 Remaster) (id 3616659) | Greatest Hits | 553k |
+| für kenner | The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans) | The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans) (id 3658302) | Duets: The Final Chapter | 514k |
+| für kenner | The Notorious B.I.G. – Everyday Struggle | The Notorious B.I.G. – Everyday Struggle (2005 Remaster) (id 2793754) | Ready to Die (The Remaster) | 496k |
+| für kenner | The Notorious B.I.G. – Where's the Party At? | The Notorious B.I.G. – Where's the Party At? (id 423081362) | Ghetto in the Sky (Junior M.A.F.I.A. Presents) | 520k |
+| für kenner | The Notorious B.I.G. – Ten Crack Commandments | The Notorious B.I.G. – Ten Crack Commandments (2007 Remaster) (id 3616657) | Greatest Hits | 515k |
+| für kenner | The Notorious B.I.G. – Gimme the Loot | The Notorious B.I.G. – Gimme the Loot (2005 Remaster) (id 2793746) | Ready to Die (The Remaster) | 530k |
+| für kenner | The Notorious B.I.G. – Going Back to Cali | The Notorious B.I.G. – Going Back to Cali (2014 Remaster) (id 82492152) | Life After Death (2014 Remastered Edition) | 464k |
+| für kenner | The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush) | The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush) (2014 Remaster) (id 82492130) | Life After Death (2014 Remastered Edition) | 485k |
+| für kenner | The Notorious B.I.G. – Suicidal Thoughts | The Notorious B.I.G. – Suicidal Thoughts (2005 Remaster) (id 2793760) | Ready to Die (The Remaster) | 512k |
+| für kenner | Dr. Dre – Xxplosive | Dr. Dre – Xxplosive (id 128743585) | 2001 | 698k |
+| für kenner | Dr. Dre – Kush | Dr. Dre – Kush (Main) (id 7725556) | Kush | 643k |
+| für kenner | Dr. Dre – Gospel | Dr. Dre – Gospel (id 1644466572) | Gospel | 630k |
+| für kenner | Dr. Dre – Big Ego's | Dr. Dre – Big Ego's (id 128743583) | 2001 | 605k |
+| für kenner | Dr. Dre – Fuck You | Dr. Dre – Fuck You (id 128743579) | 2001 | 627k |
+| für kenner | Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin') | Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin') (id 2132918977) | The Chronic | 591k |
+| für kenner | Dr. Dre – Let Me Ride | Dr. Dre – Let Me Ride (id 2132918987) | The Chronic | 552k |
+| für kenner | Dr. Dre – Bang Bang | Dr. Dre – Bang Bang (id 128743615) | 2001 | 625k |
+| für kenner | Snoop Dogg – Lay Low | Snoop Dogg – Lay Low (id 6494283) | Tha Last Meal | 422k |
+| für kenner | Snoop Dogg – Sensual Seduction | Snoop Dogg – Sensual Seduction (id 917102) | Sensual Seduction | 640k |
+| für kenner | Snoop Dogg – Last Dance With Mary Jane | Snoop Dogg – Last Dance With Mary Jane (id 3136766021) | Missionary | 566k |
+| für kenner | Snoop Dogg – Deep Cover | Snoop Dogg – Deep Cover (id 2187832257) | Dr. Dre & Friends | 539k |
+| für kenner | Snoop Dogg – Vato | Snoop Dogg – Vato (id 1573526) | Tha Blue Carpet Treatment | 595k |
+| für kenner | Snoop Dogg – That's That Shit | Snoop Dogg – That's That Shit (id 1573529) | Tha Blue Carpet Treatment | 657k |
+| für kenner | Snoop Dogg – Green Christmas (feat. Jenn Em) | Snoop Dogg – Green Christmas (feat. Jenn Em) (id 1589501352) | Christmas 3 Pack | 428k |
+| für kenner | Snoop Dogg – Boom | Snoop Dogg – Boom (id 949334722) | Doggumentary | 450k |
+| für kenner | Snoop Dogg – A Pimp's Christmas Song | Snoop Dogg – A Pimp's Christmas Song (id 7730550) | Christmas In The Dogghouse | 391k |
+| für kenner | Snoop Dogg – Gz and Hustlas | Snoop Dogg – Gz and Hustlas (id 2182691937) | Doggystyle | 472k |
+| für kenner | Eminem – River | Eminem – River (id 439484762) | Revival | 758k |
+| für kenner | Eminem – Venom | Eminem – Venom (Music From The Motion Picture) (id 548348732) | Kamikaze | 784k |
+| für kenner | Eminem – Sing For The Moment | Eminem – Sing For The Moment (id 916426) | The Eminem Show | 839k |
+| für kenner | Eminem – My Name Is | Eminem – My Name Is (id 1109729) | Curtain Call: The Hits | 748k |
+| für kenner | Eminem – When I'm Gone | Eminem – When I'm Gone (id 1109744) | Curtain Call: The Hits | 723k |
+| für kenner | Eminem – You Don't Know | Eminem – You Don't Know (id 1575472) | Eminem Presents The Re-Up | 738k |
+| für kenner | Eminem – Cleanin' Out My Closet | Eminem – Cleanin' Out My Closet (id 916414) | The Eminem Show | 749k |
+| für kenner | Eminem – 8 Mile | Eminem – 8 Mile (From "8 Mile" Soundtrack) (id 1579906) | 8 Mile (Music From And Inspired By The Motion Picture) | 727k |
+| für kenner | Eminem – No Love | Eminem – No Love (id 6461434) | Recovery | 675k |
+| für kenner | Eminem – The Way I Am | Eminem – The Way I Am (id 1109727) | Curtain Call: The Hits | 689k |
+| für kenner | Eminem – Never Enough | Eminem – Never Enough (id 2278019) | Encore | 585k |
+| für kenner | Eminem – Bitch Please II | Eminem – Bitch Please II (id 1176209) | The Marshall Mathers LP | 731k |
+| für kenner | Eminem – Beautiful | Eminem – Beautiful (id 3729755) | Relapse | 688k |
+| für kenner | Eminem – Business | Eminem – Business (id 916413) | The Eminem Show | 666k |
+| für kenner | JAY-Z – Dirt Off Your Shoulder / Lying From You | JAY Z – Dirt Off Your Shoulder / Lying From You (id 676946) | Collision Course | 628k |
+| für kenner | JAY-Z – Holy Grail | JAY Z – Holy Grail (id 4126731201) | Holy Grail | 617k |
+| für kenner | JAY-Z – Points of Authority / 99 Problems / One Step Closer | JAY Z – Points of Authority / 99 Problems / One Step Closer (id 676960) | Collision Course | 602k |
+| für kenner | JAY-Z – Always Be My Sunshine | JAY Z – Always Be My Sunshine (id 4053858581) | In My Lifetime, Vol.1 | 392k |
+| für kenner | JAY-Z – Can't Knock The Hustle | JAY Z – Can't Knock The Hustle (id 2122556287) | Reasonable Doubt | 599k |
+| für kenner | JAY-Z – Renegade | JAY Z – Renegade (id 2248445) | Curtain Call: The Hits (Deluxe Edition) | 547k |
+| für kenner | JAY-Z – 4:44 | JAY Z – 4:44 (id 381076541) | 4:44 | 600k |
+| für kenner | JAY-Z – Young Forever | JAY Z – Young Forever (id 90533149) | The Blueprint 3 | 612k |
+| für kenner | JAY-Z – La-La-La (Excuse Me Again) | JAY Z – La-La-La (Excuse Me Again) (id 3987594801) | La-La-La (Excuse Me Again) | 532k |
+| für kenner | JAY-Z – Izzo / In the End | JAY Z – Izzo / In the End (id 676956) | Collision Course | 542k |
+| für kenner | JAY-Z – Jigga What / Faint | JAY Z – Jigga What / Faint (id 676951) | Collision Course | 564k |
+| für kenner | JAY-Z – Can I Get A... | JAY Z – Can I Get A... (id 377242091) | Vol.2... Hard Knock Life | 473k |
+| für kenner | Kanye West – OUT OF MY MIND | Kanye West – OUT OF MY MIND (id 4440022731) | OUT OF MY MIND | 747k |
+| für kenner | Kanye West – I Wonder | Kanye West – I Wonder (id 630827252) | Graduation | 763k |
+| für kenner | Kanye West – Devil In A New Dress | Kanye West – Devil In A New Dress (id 7667064) | My Beautiful Dark Twisted Fantasy | 701k |
+| für kenner | Kanye West – Touch The Sky | Kanye West – Touch The Sky (id 1184308) | Late Registration | 702k |
+| für kenner | Kanye West – True Love | Kanye West – True Love (id 1766880137) | True Love | 688k |
+| für kenner | Kanye West – Ghost Town | Kanye West – Ghost Town (id 581609132) | ye | 696k |
+| für kenner | Kanye West – Violent Crimes | Kanye West – Violent Crimes (id 581609142) | ye | 714k |
+| für kenner | Kanye West – On Sight | Kanye West – On Sight (id 68350104) | Yeezus | 616k |
+| für kenner | Kanye West – Father Stretch My Hands Pt. 1 | Kanye West – Father Stretch My Hands Pt. 1 (id 126772731) | The Life Of Pablo | 702k |
+| für kenner | Kanye West – Good Morning | Kanye West – Good Morning (id 630827222) | Graduation | 681k |
+| für kenner | Kanye West – Famous | Kanye West – Famous (id 126772735) | The Life Of Pablo | 668k |
+| für kenner | Kanye West – All Falls Down | Kanye West – All Falls Down (id 528869461) | The College Dropout | 725k |
+| für kenner | Outkast – The Whole World (feat. Killer Mike) | Outkast – The Whole World (feat. Killer Mike) (id 14882213) | Big Boi & Dre Present...OutKast | 379k |
+| für kenner | Outkast – SpottieOttieDopaliscious | Outkast – SpottieOttieDopaliscious (id 962896) | Aquemini | 467k |
+| für kenner | Outkast – Da Art of Storytellin' (Pt. 1) | Outkast – Da Art of Storytellin' (Pt. 1) (id 962893) | Aquemini | 402k |
+| für kenner | Outkast – Aquemini | Outkast – Aquemini (id 962887) | Aquemini | 377k |
+| für kenner | Outkast – Skew It on the Bar-B (feat. Raekwon) | Outkast – Skew It on the Bar-B (feat. Raekwon) (id 967431) | Aquemini | 313k |
+| für kenner | Outkast – Two Dope Boyz (In a Cadillac) | Outkast – Two Dope Boyz (In a Cadillac) (id 1043984) | ATLiens | 359k |
+| für kenner | Outkast – Prototype | Outkast – Prototype (id 628265) | Speakerboxxx/The Love Below | 469k |
+| für kenner | Outkast – Dracula's Wedding (feat. Kelis) | Outkast – Dracula's Wedding (feat. Kelis) (id 628270) | Speakerboxxx/The Love Below | 272k |
+| für kenner | Wu-Tang Clan – Da Mystery of Chessboxin' | Wu-Tang Clan – Da Mystery of Chessboxin' (id 541318) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 534k |
+| für kenner | Wu-Tang Clan – Protect Ya Neck | Wu-Tang Clan – Protect Ya Neck (id 541327) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 572k |
+| für kenner | Wu-Tang Clan – Tearz | Wu-Tang Clan – Tearz (id 541328) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 534k |
+| für kenner | Wu-Tang Clan – Bring Da Ruckus | Wu-Tang Clan – Bring Da Ruckus (id 541306) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 527k |
+| für kenner | Wu-Tang Clan – Shame On a Nigga | Wu-Tang Clan – Shame On a Nigga (id 541308) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 521k |
+| für kenner | Wu-Tang Clan – Mandingo | Wu-Tang Clan – Mandingo (id 3184063651) | Mandingo | 456k |
+| für kenner | Wu-Tang Clan – Clan In Da Front | Wu-Tang Clan – Clan In Da Front (id 541311) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 460k |
+| für kenner | Wu-Tang Clan – Wu-Tang: 7th Chamber | Wu-Tang Clan – Wu-Tang: 7th Chamber (id 541314) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 493k |
+| für kenner | Beastie Boys – So What'Cha Want | Beastie Boys – So What'Cha Want (id 3119523) | Solid Gold Hits | 429k |
+| für kenner | Beastie Boys – Gratitude | Beastie Boys – Gratitude (Remastered 2009) (id 3148259) | Check Your Head (Deluxe Edition/Remastered/2009) | 463k |
+| für kenner | Beastie Boys – Brass Monkey | Beastie Boys – Brass Monkey (id 1085502) | Licensed To Ill | 383k |
+| für kenner | Beastie Boys – Sabrosa | Beastie Boys – Sabrosa (id 3129876) | Ill Communication | 400k |
+| für kenner | Beastie Boys – Make Some Noise | Beastie Boys – Make Some Noise (id 10446134) | Hot Sauce Committee (Pt. 2) | 406k |
+| für kenner | Beastie Boys – Ch-Check It Out | Beastie Boys – Ch-Check It Out (id 3091457) | To The 5 Boroughs | 406k |
+| für kenner | Beastie Boys – Body Movin' | Beastie Boys – Body Movin' (Remastered 2009) (id 4013663) | Hello Nasty (Deluxe Edition/Remastered) | 356k |
+| für kenner | Beastie Boys – Get It Together | Beastie Boys – Get It Together (id 3129875) | Ill Communication | 458k |
+| für kenner | Beastie Boys – B-Boys Makin' With The Freak Freak | Beastie Boys – B-Boys Makin' With The Freak Freak (id 3129871) | Ill Communication | 329k |
+| für kenner | Beastie Boys – Rhymin & Stealin | Beastie Boys – Rhymin & Stealin (id 1085478) | Licensed To Ill | 377k |
+| für kenner | Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth) | Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth) (id 958811) | Down With The King | 371k |
+| für kenner | Run-DMC – Mary, Mary | Run-DMC – Mary, Mary (id 872006312) | The Essential Run DMC | 258k |
+| für kenner | Run-DMC – My Adidas | Run-DMC – My Adidas (id 958802) | Raising Hell | 366k |
+| für kenner | Run-DMC – The Kings (D-Generation X Theme) | Run-DMC – The Kings (D-Generation X Theme) (id 1517363222) | Agression | 245k |
+| für kenner | Run-DMC – You Be Illin' | Run-DMC – You Be Illin' (id 994695) | RUN DMC "High Profile: The Original Rhymes" | 224k |
+| für kenner | Run-DMC – Ooh, Watcha Gonna Do | Run-DMC – Ooh, Watcha Gonna Do (id 958817) | Down With The King | 299k |
+| für kenner | Public Enemy – Rebel Without A Pause | Public Enemy – Rebel Without A Pause (id 89825283) | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) | 405k |
+| für kenner | Public Enemy – Bring Tha Noize | Public Enemy – Bring Tha Noize (id 549278962) | Apocalypse 91… The Enemy Strikes Black | 300k |
+| für kenner | Public Enemy – Can't Truss It | Public Enemy – Can't Truss It (id 549278862) | Apocalypse 91… The Enemy Strikes Black | 337k |
+| für kenner | Public Enemy – Sex, Drugs and Violence | Public Enemy – Sex, Drugs and Violence (id 101517786) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 231k |
+| für kenner | Public Enemy – She Got Game | Public Enemy – She Got Game (id 3820842541) | She Got Game | 259k |
+| für kenner | Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul??? | Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul??? (id 101517778) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 152k |
+| für kenner | Public Enemy – Black Is Back | Public Enemy – Black Is Back (id 101517780) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 146k |
+| für kenner | Public Enemy – By The Time I Get To Arizona | Public Enemy – By The Time I Get To Arizona (id 549278892) | Apocalypse 91… The Enemy Strikes Black | 274k |
+| für kenner | Missy Elliott – 4 My People (feat. Eve) | Missy Elliott – 4 My People (feat. Eve) (id 671150) | Miss E... So Addictive | 515k |
+| für kenner | Missy Elliott – Pass That Dutch | Missy Elliott – Pass That Dutch (id 5094075) | Respect M.E. | 462k |
+| für kenner | Missy Elliott – Hot Boyz | Missy Elliott – Hot Boyz (id 2803679) | Da Real World | 437k |
+| für kenner | Missy Elliott – I'm Really Hot | Missy Elliott – I'm Really Hot (id 5094074) | Respect M.E. | 390k |
+| für kenner | Missy Elliott – Bring the Pain (feat. Method Man) | Missy Elliott – Bring the Pain (feat. Method Man) (id 663567) | Under Construction | 490k |
+| für kenner | Missy Elliott – She's a Bitch | Missy Elliott – She's a Bitch (id 2803687) | Da Real World | 410k |
+| für kenner | Missy Elliott – Ching A Ling | Missy Elliott – Ching A Ling (id 610416962) | RnB Summertime, Vol. 2 | 315k |
+| für kenner | Missy Elliott – Let It Bump | Missy Elliott – Let It Bump (id 5416736) | This Is Not a Test! | 290k |
+| für kenner | Daft Punk – Give Life Back to Music | Daft Punk – Give Life Back to Music (id 67238728) | Random Access Memories | 756k |
+| für kenner | Daft Punk – End of Line | Daft Punk – End of Line (id 1173629942) | TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack) | 667k |
+| für kenner | Daft Punk – Something About Us | Daft Punk – Something About Us (id 3135561) | Discovery | 817k |
+| für kenner | Daft Punk – Touch | Daft Punk – Touch (feat. Paul Williams) (id 67238734) | Random Access Memories | 791k |
+| für kenner | Daft Punk – Aerodynamic | Daft Punk – Aerodynamic (id 3135554) | Discovery | 766k |
+| für kenner | Daft Punk – Robot Rock | Daft Punk – Robot Rock (id 3155977) | Human After All | 664k |
+| für kenner | Daft Punk – Voyager | Daft Punk – Voyager (id 3135562) | Discovery | 732k |
+| für kenner | Daft Punk – Within | Daft Punk – Within (id 67238731) | Random Access Memories | 764k |
+| für kenner | Daft Punk – Technologic | Daft Punk – Technologic (id 3155983) | Human After All | 622k |
+| für kenner | Daft Punk – The Game of Love | Daft Punk – The Game of Love (id 67238729) | Random Access Memories | 707k |
+| für kenner | Daft Punk – Beyond | Daft Punk – Beyond (id 67238736) | Random Access Memories | 656k |
+| für kenner | Daft Punk – Around the World / Harder, Better, Faster, Stronger | Daft Punk – Around the World / Harder, Better, Faster, Stronger (id 3167843) | Alive 2007 | 695k |
+| für kenner | The Prodigy – Spitfire | The Prodigy – Spitfire (id 2802848) | Always Outnumbered, Never Outgunned | 500k |
+| für kenner | The Prodigy – Shut 'Em Up | The Prodigy – Shut 'Em Up (id 3994680421) | The Day Is My Enemy (Expanded Edition) | 456k |
+| für kenner | The Prodigy – Poison | The Prodigy – Poison (id 620495812) | Music for the Jilted Generation | 473k |
+| für kenner | The Prodigy – Mindfields | The Prodigy – Mindfields (id 62126189) | The Fat of the Land - Expanded Edition | 492k |
+| für kenner | The Prodigy – Stand Up | The Prodigy – Stand Up (id 3653862462) | Invaders Must Die | 468k |
+| für kenner | The Prodigy – The Day Is My Enemy | The Prodigy – The Day Is My Enemy (id 3658500882) | The Day Is My Enemy | 468k |
+| für kenner | The Prodigy – You'll Be UNDER MY WHEELS | The Prodigy – You'll Be UNDER MY WHEELS (id 2802857) | Always Outnumbered, Never Outgunned | 452k |
+| für kenner | The Prodigy – Warrior's Dance | The Prodigy – Warrior's Dance (id 3654033002) | Invaders Must Die | 460k |
+| für kenner | The Prodigy – Hotride | The Prodigy – Hotride (id 2802852) | Always Outnumbered, Never Outgunned | 356k |
+| für kenner | The Prodigy – Their Law | The Prodigy – Their Law (id 620495762) | Music for the Jilted Generation | 441k |
+| für kenner | The Chemical Brothers – Let Forever Be | The Chemical Brothers – Let Forever Be (id 3135030) | Surrender | 414k |
+| für kenner | The Chemical Brothers – One Too Many Mornings | The Chemical Brothers – One Too Many Mornings (id 3128273) | Exit Planet Dust | 384k |
+| für kenner | The Chemical Brothers – Elektrobank | The Chemical Brothers – Elektrobank (id 3252244) | Dig Your Own Hole | 375k |
+| für kenner | The Chemical Brothers – Star Guitar | The Chemical Brothers – Star Guitar (id 3088130) | Come With Us | 454k |
+| für kenner | The Chemical Brothers – Got To Keep On | The Chemical Brothers – Got To Keep On (id 661515342) | No Geography | 470k |
+| für kenner | The Chemical Brothers – Setting Sun | The Chemical Brothers – Setting Sun (id 3252246) | Dig Your Own Hole | 368k |
+| für kenner | The Chemical Brothers – Out Of Control | The Chemical Brothers – Out Of Control (id 3135028) | Surrender | 447k |
+| für kenner | The Chemical Brothers – Chemical Beats | The Chemical Brothers – Chemical Beats (id 3128271) | Exit Planet Dust | 342k |
+| für kenner | The Chemical Brothers – Another World | The Chemical Brothers – Another World (id 712049192) | Further | 355k |
+| für kenner | The Chemical Brothers – Escape Velocity | The Chemical Brothers – Escape Velocity (id 712049182) | Further | 500k |
+| für kenner | Faithless – Bombs (feat. Harry Collier) | Faithless – Bombs (feat. Harry Collier) (id 15102175) | To All New Arrivals | 298k |
+| für kenner | Faithless – God Is a DJ 2.0 | Faithless – God Is a DJ 2.0 (id 107724716) | Faithless 2.0 | 224k |
+| für kenner | Faithless – Reverence | Faithless – Reverence (Radio Edit) (id 560273) | Forever Faithless - The Greatest Hits | 277k |
+| für kenner | Faithless – Synthesizer | Faithless – Synthesizer (id 3772023602) | All Blessed | 258k |
+| für kenner | Faithless – Muhammad Ali | Faithless – Muhammad Ali (Radio Edit) (id 560282) | Forever Faithless - The Greatest Hits | 288k |
+| für kenner | Faithless – One Step Too Far (feat. Dido) | Faithless – One Step Too Far (feat. Dido) (Radio Edit) (id 560280) | Forever Faithless - The Greatest Hits | 336k |
+| für kenner | Faithless – Take the Long Way Home | Faithless – Take the Long Way Home (id 15744129) | Sunday 8pm / Saturday 3am | 246k |
+| für kenner | Faithless – Necesito a alguien (I Need Someone) | Faithless – Necesito a alguien (I Need Someone) (id 3718508782) | Necesito a alguien (I Need Someone) | 308k |
+| für kenner | Moby – Extreme Ways | Moby – Extreme Ways (Bourne's Ultimatum) (id 3808822422) | Extreme Ways (Bourne's Ultimatum) | 658k |
+| für kenner | Moby – One of These Mornings | Moby – One of These Mornings (id 3785448212) | 18 | 665k |
+| für kenner | Moby – Go | Moby – Go (Radio Edit) (id 1893368057) | Go (Remixes) | 573k |
+| für kenner | Moby – Ah-Ah | Moby – Ah-Ah (id 3785922732) | I Like To Score | 377k |
+| für kenner | Moby – Honey | Moby – Honey (id 3786041432) | Play: The Complete Recordings | 585k |
+| für kenner | Moby – Feeling so Real | Moby – Feeling so Real (id 3786206272) | Everything Is Wrong | 350k |
+| für kenner | Moby – Sunday (The Day Before My Birthday) | Moby – Sunday (The Day Before My Birthday) (id 3785448262) | 18 | 540k |
+| für kenner | Moby – Run On | Moby – Run On (id 3786205142) | Play | 588k |
+| für kenner | Aretha Franklin – Rock Steady | Aretha Franklin – Rock Steady (id 2133650) | Soul Queen | 548k |
+| für kenner | Aretha Franklin – Day Dreaming | Aretha Franklin – Day Dreaming (id 904815) | Young, Gifted and Black | 476k |
+| für kenner | Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do) | Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do) (2021 Remaster) (id 1234243782) | The Genius of Aretha Franklin | 520k |
+| für kenner | Aretha Franklin – Angel | Aretha Franklin – Angel (id 2133655) | Soul Queen | 290k |
+| für kenner | Aretha Franklin – Who's Zoomin' Who | Aretha Franklin – Who's Zoomin' Who? (id 80266668) | Who's Zoomin' Who? (Expanded Edition) | 314k |
+| für kenner | Aretha Franklin – A Rose Is Still a Rose | Aretha Franklin – A Rose Is Still a Rose (id 1046696) | A Rose Is Still A Rose | 334k |
+| für kenner | Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | Marvin Gaye – Inner City Blues (Make Me Wanna Holler) (id 1133408932) | What's Going On | 516k |
+| für kenner | Marvin Gaye – Trouble Man | Marvin Gaye – Trouble Man (id 2531220) | Trouble Man | 561k |
+| für kenner | Marvin Gaye – Distant Lover | Marvin Gaye – Distant Lover (id 2432831) | Let's Get It On | 709k |
+| für kenner | Marvin Gaye – After the Dance | Marvin Gaye – After The Dance (id 3578381) | I Want You | 367k |
+| für kenner | Marvin Gaye – Too Busy Thinking About My Baby | Marvin Gaye – Too Busy Thinking About My Baby (id 549282302) | The Very Best Of Marvin Gaye | 293k |
+| für kenner | Marvin Gaye – Pride and Joy | Marvin Gaye – Pride And Joy (id 540215312) | Best Of | 285k |
+| für kenner | Marvin Gaye – Can I Get a Witness | Marvin Gaye – Can I Get A Witness (Single Version / Mono) (id 549282432) | The Very Best Of Marvin Gaye | 280k |
+| für kenner | Marvin Gaye – It Takes Two | Marvin Gaye – It Takes Two (id 549282272) | The Very Best Of Marvin Gaye | 348k |
+| für kenner | Stevie Wonder – As | Stevie Wonder – As (id 538693722) | At The Close Of A Century | 667k |
+| für kenner | Stevie Wonder – Another Star | Stevie Wonder – Another Star (id 538709692) | The Definitive Collection (Deluxe Edition) | 566k |
+| für kenner | Stevie Wonder – Golden Lady | Stevie Wonder – Golden Lady (id 2319296) | Innervisions | 488k |
+| für kenner | Stevie Wonder – Don't You Worry 'bout a Thing | Stevie Wonder – Don't You Worry 'Bout A Thing (id 2319300) | Innervisions | 644k |
+| für kenner | Stevie Wonder – Boogie On Reggae Woman | Stevie Wonder – Boogie On Reggae Woman (id 2303802) | Fulfillingness' First Finale | 410k |
+| für kenner | Stevie Wonder – Living for the City | Stevie Wonder – Living For The City (id 538709482) | The Definitive Collection (Deluxe Edition) | 559k |
+| für kenner | Stevie Wonder – Lately | Stevie Wonder – Lately (id 2314453) | Hotter Than July | 478k |
+| für kenner | Stevie Wonder – Overjoyed | Stevie Wonder – Overjoyed (id 538709422) | The Definitive Collection (Deluxe Edition) | 565k |
+| für kenner | Stevie Wonder – Do I Do | Stevie Wonder – Do I Do (id 538693832) | At The Close Of A Century | 566k |
+| für kenner | Stevie Wonder – That Girl | Stevie Wonder – That Girl (id 596034802) | Number 1's | 348k |
+| für kenner | Stevie Wonder – Send One Your Love | Stevie Wonder – Send One Your Love (id 538709612) | The Definitive Collection (Deluxe Edition) | 325k |
+| für kenner | Stevie Wonder – Too High | Stevie Wonder – Too High (id 2319293) | Innervisions | 414k |
+| für kenner | Stevie Wonder – Knocks Me Off My Feet | Stevie Wonder – Knocks Me Off My Feet (id 4382370351) | Songs In The Key Of Life | 532k |
+| für kenner | Stevie Wonder – Pastime Paradise | Stevie Wonder – Pastime Paradise (id 538709622) | The Definitive Collection (Deluxe Edition) | 705k |
+| für kenner | Stevie Wonder – Yester-Me, Yester-You, Yesterday | Stevie Wonder – Yester-Me, Yester-You, Yesterday (id 6821060) | My Cherie Amour | 355k |
+| für kenner | TLC – Red Light Special | TLC – Red Light Special (id 1043890) | Crazysexycool | 468k |
+| für kenner | TLC – Baby-Baby-Baby | TLC – Baby-Baby-Baby (id 1076496) | Ooooooohhh... On The TLC Tip | 290k |
+| für kenner | TLC – Ain't 2 Proud 2 Beg | TLC – Ain't 2 Proud 2 Beg (id 13187796) | Ooooooohhh... On The TLC Tip | 241k |
+| für kenner | TLC – Diggin' on You | TLC – Diggin' On You (id 1043882) | Crazysexycool | 409k |
+| für kenner | TLC – What About Your Friends | TLC – What About Your Friends (id 1076494) | Ooooooohhh... On The TLC Tip | 279k |
+| für kenner | Destiny's Child – Jumpin', Jumpin' | Destiny's Child – Jumpin', Jumpin' (id 580931) | The Writing's On The Wall | 644k |
+| für kenner | Destiny's Child – Soldier | Destiny's Child – Soldier (feat. T.I. & Lil' Wayne) (id 581082) | Destiny Fulfilled | 643k |
+| für kenner | Destiny's Child – Emotion | Destiny's Child – Emotion (id 4006940) | Survivor | 634k |
+| für kenner | Destiny's Child – Cater 2 U | Destiny's Child – Cater 2 U (id 63353213) | Love Songs | 585k |
+| für kenner | Destiny's Child – No, No, No | Destiny's Child – No, No, No Pt. 2 (feat. Wyclef Jean) (id 15176602) | Destiny's Child | 481k |
+| für kenner | Usher – Nice & Slow | Usher – Nice & Slow (Radio Version) (id 15389508) | My Way | 519k |
+| für kenner | Usher – My Way | Usher – My Way (id 15388218) | My Way | 421k |
+| für kenner | Usher – Love in This Club | Usher – Love in This Club (feat. Young Jeezy) (id 15527509) | Here I Stand | 703k |
+| für kenner | Usher – Climax | Usher – Climax (id 612067792) | Looking 4 Myself (Expanded Edition) | 532k |
+| für kenner | Usher – Scream | Usher – Scream (id 612067782) | Looking 4 Myself (Expanded Edition) | 717k |
+| für kenner | Usher – Caught Up | Usher – Caught Up (id 13783454) | Confessions (Expanded Edition) | 646k |
+| für kenner | Alicia Keys – Karma | Alicia Keys – Karma (id 629460) | The Diary Of Alicia Keys | 546k |
+| für kenner | Alicia Keys – A Woman's Worth | Alicia Keys – A Woman's Worth (id 959196) | Songs In A Minor | 549k |
+| für kenner | Alicia Keys – Like You'll Never See Me Again | Alicia Keys – Like You'll Never See Me Again (id 2466263) | As I Am (Expanded Edition) | 459k |
+| für kenner | Alicia Keys – Try Sleeping with a Broken Heart | Alicia Keys – Try Sleeping with a Broken Heart (id 4761583) | The Element Of Freedom | 678k |
+| für kenner | Alicia Keys – Doesn't Mean Anything | Alicia Keys – Doesn't Mean Anything (id 4761582) | The Element Of Freedom | 575k |
+| für kenner | Alicia Keys – Underdog | Alicia Keys – Underdog (id 1179204652) | ALICIA | 561k |
+| für kenner | Alicia Keys – Unthinkable (I'm Ready) | Alicia Keys – Un-thinkable (I'm Ready) (id 4761586) | The Element Of Freedom | 689k |
+| electronic | Daft Punk – Get Lucky | Daft Punk – Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) (id 66609426) | Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) | 954k |
+| electronic | Daft Punk – One More Time | Daft Punk – One More Time (id 3135553) | Discovery | 934k |
+| electronic | Daft Punk – Instant Crush | Daft Punk – Instant Crush (feat. Julian Casablancas) (id 67238732) | Random Access Memories | 973k |
+| electronic | Daft Punk – Around the World | Daft Punk – Around the World (id 3129775) | Homework | 831k |
+| electronic | Daft Punk – Veridis Quo | Daft Punk – Veridis Quo (id 3135563) | Discovery | 917k |
+| electronic | Daft Punk – Harder, Better, Faster, Stronger | Daft Punk – Harder, Better, Faster, Stronger (id 3135556) | Discovery | 810k |
+| electronic | Daft Punk – Da Funk | Daft Punk – Da Funk (id 3129772) | Homework | 827k |
+| electronic | Daft Punk – Giorgio by Moroder | Daft Punk – Giorgio by Moroder (id 67238730) | Random Access Memories | 793k |
+| electronic | Daft Punk – Lose Yourself to Dance | Daft Punk – Lose Yourself to Dance (feat. Pharrell Williams) (id 67238733) | Random Access Memories | 844k |
+| electronic | Daft Punk – Digital Love | Daft Punk – Digital Love (id 3135555) | Discovery | 758k |
+| electronic | The Prodigy – Firestarter | The Prodigy – Firestarter (id 62126191) | The Fat of the Land - Expanded Edition | 779k |
+| electronic | The Prodigy – Breathe | The Prodigy – Breathe (id 62126185) | The Fat of the Land - Expanded Edition | 761k |
+| electronic | The Prodigy – No Good (Start the Dance) | The Prodigy – No Good (Start the Dance) (id 620495822) | Music for the Jilted Generation | 615k |
+| electronic | The Prodigy – Smack My Bitch Up | The Prodigy – Smack My Bitch Up (id 62126184) | The Fat of the Land - Expanded Edition | 719k |
+| electronic | The Prodigy – Out of Space | The Prodigy – Out of Space (id 128973850) | Their Law The Singles 1990 - 2005 | 604k |
+| electronic | The Prodigy – Voodoo People | The Prodigy – Voodoo People (Pendulum Mix) (id 128973878) | Their Law The Singles 1990 - 2005 | 602k |
+| electronic | The Prodigy – Thunder | The Prodigy – Thunder (id 3654032972) | Invaders Must Die | 394k |
+| electronic | The Prodigy – Omen | The Prodigy – Omen (id 3654032962) | Invaders Must Die | 610k |
+| electronic | The Prodigy – Invaders Must Die | The Prodigy – Invaders Must Die (id 3654032952) | Invaders Must Die | 542k |
+| electronic | The Prodigy – Diesel Power | The Prodigy – Diesel Power (id 620502362) | The Fat of the Land | 512k |
+| electronic | The Chemical Brothers – Go | The Chemical Brothers – Go (id 103480110) | Born In The Echoes | 806k |
+| electronic | The Chemical Brothers – Galvanize | The Chemical Brothers – Galvanize (id 3130293) | Push The Button | 681k |
+| electronic | The Chemical Brothers – Hey Boy Hey Girl | The Chemical Brothers – Hey Boy Hey Girl (id 3135034) | Surrender | 691k |
+| electronic | The Chemical Brothers – Loops Of Fury | The Chemical Brothers – Loops Of Fury (id 3138806) | Loops Of Fury | 412k |
+| electronic | The Chemical Brothers – Block Rockin' Beats | The Chemical Brothers – Block Rockin' Beats (id 3252242) | Dig Your Own Hole | 557k |
+| electronic | The Chemical Brothers – Asleep From Day | The Chemical Brothers – Asleep From Day (id 3135032) | Surrender | 635k |
+| electronic | The Chemical Brothers – Wide Open | The Chemical Brothers – Wide Open (id 103480128) | Born In The Echoes | 510k |
+| electronic | The Chemical Brothers – Leave Home | The Chemical Brothers – Leave Home (id 3128266) | Exit Planet Dust | 419k |
+| electronic | The Chemical Brothers – Do It Again | The Chemical Brothers – Do It Again (id 721266632) | We Are The Night | 516k |
+| electronic | The Chemical Brothers – The Salmon Dance | The Chemical Brothers – The Salmon Dance (id 721266652) | We Are The Night | 465k |
+| electronic | Faithless – Insomnia | Faithless – Insomnia (Radio Edit) (id 7035328) | Essential - The 90s | 767k |
+| electronic | Faithless – God Is a DJ | Faithless – God Is a DJ (id 560281) | Forever Faithless - The Greatest Hits | 587k |
+| electronic | Faithless – We Come 1 | Faithless – We Come 1 (Radio Edit) (id 560272) | Forever Faithless - The Greatest Hits | 519k |
+| electronic | Faithless – Salva Mea | Faithless – Salva Mea (id 560274) | Forever Faithless - The Greatest Hits | 421k |
+| electronic | Faithless – I Need Someone | Faithless – I Need Someone (id 3772023572) | All Blessed | 319k |
+| electronic | Faithless – Drifting Away | Faithless – Drifting Away (id 15641389) | Reverence / Irreverence | 272k |
+| electronic | Faithless – Crazy English Summer | Faithless – Crazy English Summer (id 71574911) | Outrospective | 258k |
+| electronic | Faithless – Evergreen | Faithless – Evergreen (id 71574918) | Outrospective | 280k |
+| electronic | Moby – Porcelain | Moby – Porcelain (id 3786204992) | Play | 810k |
+| electronic | Moby – Why Does My Heart Feel So Bad? | Moby – Why Does My Heart Feel So Bad? (id 3786205012) | Play | 725k |
+| electronic | Moby – Lift Me Up | Moby – Lift Me Up (id 3786227482) | Hotel | 666k |
+| electronic | Moby – Natural Blues | Moby – Natural Blues (id 3786205082) | Play | 797k |
+| electronic | Moby – Flower | Moby – Flower (id 3786228352) | Play (The B Sides) | 730k |
+| electronic | Moby – Almost Home (feat. Damien Jurado) | Moby – Almost Home (feat. Damien Jurado) (Sebastien Radio Edit) (id 84267427) | Almost Home [feat. Damien Jurado] (Sebastien Remix) | 410k |
+| electronic | Moby – In This World | Moby – In This World (id 3785448172) | 18 | 785k |
+| electronic | Moby – When It's Cold I'd Like to Die | Moby – When It's Cold I'd Like to Die (id 3786206402) | Everything Is Wrong | 637k |
+| electronic | Daft Punk – Robot Rock | Daft Punk – Robot Rock (id 3155977) | Human After All | 664k |
+| electronic | Daft Punk – Technologic | Daft Punk – Technologic (id 3155983) | Human After All | 622k |
+| electronic | Moby – Extreme Ways | Moby – Extreme Ways (Bourne's Ultimatum) (id 3808822422) | Extreme Ways (Bourne's Ultimatum) | 658k |
+| 60s | Aretha Franklin – Respect | Aretha Franklin – Respect (id 904732) | I Never Loved a Man the Way I Love You | 841k |
+| 60s | Aretha Franklin – Think | Aretha Franklin – Think (id 904784) | Aretha Now | 739k |
+| 60s | Marvin Gaye – I Heard It Through the Grapevine | Marvin Gaye – I Heard It Through The Grapevine (id 132196486) | Bridget Jones’s Baby (Original Motion Picture Soundtrack) | 597k |
+| 60s | Marvin Gaye – How Sweet It Is (To Be Loved by You) | Marvin Gaye – How Sweet It Is (To Be Loved By You) (id 540215322) | Best Of | 385k |
+| 60s | Marvin Gaye – Ain't Nothing Like the Real Thing | Marvin Gaye – Ain't Nothing Like The Real Thing (id 1101120) | Greatest Hits | 346k |
+| 60s | Marvin Gaye – You're All I Need to Get By | Marvin Gaye – You're All I Need To Get By (id 549282342) | The Very Best Of Marvin Gaye | 515k |
+| 60s | Marvin Gaye – Too Busy Thinking About My Baby | Marvin Gaye – Too Busy Thinking About My Baby (id 549282302) | The Very Best Of Marvin Gaye | 293k |
+| 60s | Marvin Gaye – Pride and Joy | Marvin Gaye – Pride And Joy (id 540215312) | Best Of | 285k |
+| 60s | Marvin Gaye – Can I Get a Witness | Marvin Gaye – Can I Get A Witness (Single Version / Mono) (id 549282432) | The Very Best Of Marvin Gaye | 280k |
+| 60s | Marvin Gaye – It Takes Two | Marvin Gaye – It Takes Two (id 549282272) | The Very Best Of Marvin Gaye | 348k |
+| 60s | Stevie Wonder – Fingertips | Stevie Wonder – Fingertips (Original Studio Version) (id 77771036) | The Jazz Soul Of Little Stevie | 244k |
+| 60s | Stevie Wonder – My Cherie Amour | Stevie Wonder – My Cherie Amour (id 6821052) | My Cherie Amour | 607k |
+| 60s | Stevie Wonder – For Once in My Life | Stevie Wonder – For Once In My Life (id 6821064) | For Once In My Life | 696k |
+| 60s | Stevie Wonder – I Was Made to Love Her | Stevie Wonder – I Was Made To Love Her (id 538709402) | The Definitive Collection (Deluxe Edition) | 424k |
+| 60s | Stevie Wonder – Yester-Me, Yester-You, Yesterday | Stevie Wonder – Yester-Me, Yester-You, Yesterday (id 6821060) | My Cherie Amour | 355k |
+| 70s | Aretha Franklin – Rock Steady | Aretha Franklin – Rock Steady (id 2133650) | Soul Queen | 548k |
+| 70s | Aretha Franklin – Day Dreaming | Aretha Franklin – Day Dreaming (id 904815) | Young, Gifted and Black | 476k |
+| 70s | Aretha Franklin – Spanish Harlem | Aretha Franklin – Spanish Harlem (id 74663640) | The Queen Of Soul | 369k |
+| 70s | Aretha Franklin – Bridge Over Troubled Water | Aretha Franklin – Bridge Over Troubled Water (id 904689) | The Very Best of Aretha Franklin - The 70's | 352k |
+| 70s | Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do) | Aretha Franklin – Until You Come Back to Me (That's What I'm Gonna Do) (2021 Remaster) (id 1234243782) | The Genius of Aretha Franklin | 520k |
+| 70s | Aretha Franklin – Angel | Aretha Franklin – Angel (id 2133655) | Soul Queen | 290k |
+| 70s | Marvin Gaye – What's Going On | Marvin Gaye – What's Going On (id 1133408852) | What's Going On | 717k |
+| 70s | Marvin Gaye – Mercy Mercy Me (The Ecology) | Marvin Gaye – Mercy Mercy Me (The Ecology) (id 1133408902) | What's Going On | 696k |
+| 70s | Marvin Gaye – Let's Get It On | Marvin Gaye – Let's Get It On (id 906616) | Love Songs #1's | 706k |
+| 70s | Marvin Gaye – Inner City Blues (Make Me Wanna Holler) | Marvin Gaye – Inner City Blues (Make Me Wanna Holler) (id 1133408932) | What's Going On | 516k |
+| 70s | Marvin Gaye – Got to Give It Up | Marvin Gaye – Got To Give It Up (Pt. 1) (id 4760900) | Boogie Nights / Music From The Original Motion Picture | 634k |
+| 70s | Marvin Gaye – Trouble Man | Marvin Gaye – Trouble Man (id 2531220) | Trouble Man | 561k |
+| 70s | Marvin Gaye – Distant Lover | Marvin Gaye – Distant Lover (id 2432831) | Let's Get It On | 709k |
+| 70s | Marvin Gaye – After the Dance | Marvin Gaye – After The Dance (id 3578381) | I Want You | 367k |
+| 70s | Stevie Wonder – Superstition | Stevie Wonder – Superstition (id 596034702) | Number 1's | 807k |
+| 70s | Stevie Wonder – Sir Duke | Stevie Wonder – Sir Duke (id 538709322) | The Definitive Collection (Deluxe Edition) | 695k |
+| 70s | Stevie Wonder – I Wish | Stevie Wonder – I Wish (id 538709332) | The Definitive Collection (Deluxe Edition) | 731k |
+| 70s | Stevie Wonder – Isn't She Lovely | Stevie Wonder – Isn't She Lovely (id 538709352) | The Definitive Collection (Deluxe Edition) | 695k |
+| 70s | Stevie Wonder – You Are the Sunshine of My Life | Stevie Wonder – You Are The Sunshine Of My Life (id 596034712) | Number 1's | 614k |
+| 70s | Stevie Wonder – Signed, Sealed, Delivered (I'm Yours) | Stevie Wonder – Signed, Sealed, Delivered (I'm Yours) (id 788643242) | Signed Sealed And Delivered | 695k |
+| 70s | Stevie Wonder – Higher Ground | Stevie Wonder – Higher Ground (id 2319297) | Innervisions | 554k |
+| 70s | Stevie Wonder – Living for the City | Stevie Wonder – Living For The City (id 538709482) | The Definitive Collection (Deluxe Edition) | 559k |
+| 70s | Stevie Wonder – Boogie On Reggae Woman | Stevie Wonder – Boogie On Reggae Woman (id 2303802) | Fulfillingness' First Finale | 410k |
+| 70s | Stevie Wonder – Don't You Worry 'bout a Thing | Stevie Wonder – Don't You Worry 'Bout A Thing (id 2319300) | Innervisions | 644k |
+| 70s | Stevie Wonder – As | Stevie Wonder – As (id 538693722) | At The Close Of A Century | 667k |
+| 70s | Stevie Wonder – Another Star | Stevie Wonder – Another Star (id 538709692) | The Definitive Collection (Deluxe Edition) | 566k |
+| 70s | Stevie Wonder – Golden Lady | Stevie Wonder – Golden Lady (id 2319296) | Innervisions | 488k |
+| 70s | Stevie Wonder – Pastime Paradise | Stevie Wonder – Pastime Paradise (id 538709622) | The Definitive Collection (Deluxe Edition) | 705k |
+| 70s | Stevie Wonder – Too High | Stevie Wonder – Too High (id 2319293) | Innervisions | 414k |
+| 70s | Stevie Wonder – Knocks Me Off My Feet | Stevie Wonder – Knocks Me Off My Feet (id 4382370351) | Songs In The Key Of Life | 532k |
+| 80s | Aretha Franklin – Freeway of Love | Aretha Franklin – Freeway Of Love (id 80266662) | Who's Zoomin' Who? (Expanded Edition) | 395k |
+| 80s | Aretha Franklin – Who's Zoomin' Who | Aretha Franklin – Who's Zoomin' Who? (id 80266668) | Who's Zoomin' Who? (Expanded Edition) | 314k |
+| 80s | Aretha Franklin – I Knew You Were Waiting (For Me) | Aretha Franklin – I Knew You Were Waiting (For Me) (id 1437677572) | ARETHA | 156k |
+| 80s | Aretha Franklin – Jumpin' Jack Flash | Aretha Franklin – Jumpin' Jack Flash (id 761700262) | Jewels In The Crown | 139k |
+| 80s | Marvin Gaye – Sexual Healing | Marvin Gaye – Sexual Healing (id 536979) | The Best Of | 784k |
+| 80s | Stevie Wonder – I Just Called to Say I Love You | Stevie Wonder – I Just Called To Say I Love You (id 538709362) | The Definitive Collection (Deluxe Edition) | 805k |
+| 80s | Stevie Wonder – Part-Time Lover | Stevie Wonder – Part-Time Lover (id 24967291) | In Square Circle | 869k |
+| 80s | Stevie Wonder – Master Blaster (Jammin') | Stevie Wonder – Master Blaster (Jammin') (id 596034792) | Number 1's | 724k |
+| 80s | Stevie Wonder – Lately | Stevie Wonder – Lately (id 2314453) | Hotter Than July | 478k |
+| 80s | Stevie Wonder – Overjoyed | Stevie Wonder – Overjoyed (id 538709422) | The Definitive Collection (Deluxe Edition) | 565k |
+| 80s | Stevie Wonder – That Girl | Stevie Wonder – That Girl (id 596034802) | Number 1's | 348k |
+| 80s | Stevie Wonder – Do I Do | Stevie Wonder – Do I Do (id 538693832) | At The Close Of A Century | 566k |
+| 80s | Stevie Wonder – Send One Your Love | Stevie Wonder – Send One Your Love (id 538709612) | The Definitive Collection (Deluxe Edition) | 325k |
+| 80s | Stevie Wonder – Happy Birthday | Stevie Wonder – Happy Birthday (id 538709682) | The Definitive Collection (Deluxe Edition) | 666k |
+| 80s | Run-DMC – Walk This Way | Run-DMC – Walk This Way (feat. Aerosmith) (id 994702) | RUN DMC "High Profile: The Original Rhymes" | 681k |
+| 80s | Run-DMC – It's Tricky | Run-DMC – It's Tricky (id 994699) | RUN DMC "High Profile: The Original Rhymes" | 612k |
+| 80s | Run-DMC – My Adidas | Run-DMC – My Adidas (id 958802) | Raising Hell | 366k |
+| 80s | Run-DMC – King of Rock | Run-DMC – King of Rock (id 994900) | RUN DMC "High Profile: The Original Rhymes" | 322k |
+| 80s | Beastie Boys – No Sleep Till Brooklyn | Beastie Boys – No Sleep Till Brooklyn (id 1085497) | Licensed To Ill | 642k |
+| 80s | Beastie Boys – Brass Monkey | Beastie Boys – Brass Monkey (id 1085502) | Licensed To Ill | 383k |
+| 80s | Beastie Boys – Hold It Now, Hit It | Beastie Boys – Hold It Now, Hit It (id 1085501) | Licensed To Ill | 289k |
+| 80s | Public Enemy – Fight the Power | Public Enemy – Fight The Power (id 2120901) | Fear Of A Black Planet | 476k |
+| 80s | Public Enemy – Don't Believe the Hype | Public Enemy – Don't Believe The Hype (id 89825261) | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) | 399k |
+| 80s | Public Enemy – Bring the Noise | Public Enemy – Bring the Noise (id 69170898) | Made In Chicago | 577k |
+| 80s | Public Enemy – Rebel Without a Pause | Public Enemy – Rebel Without A Pause (id 89825283) | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) | 405k |
+| 90s | TLC – Waterfalls | TLC – Waterfalls (id 1043894) | Crazysexycool | 696k |
+| 90s | TLC – Creep | TLC – Creep (id 1043879) | Crazysexycool | 603k |
+| 90s | TLC – Unpretty | TLC – Unpretty (id 1076856) | Fanmail | 532k |
+| 90s | TLC – Red Light Special | TLC – Red Light Special (id 1043890) | Crazysexycool | 468k |
+| 90s | TLC – Baby-Baby-Baby | TLC – Baby-Baby-Baby (id 1076496) | Ooooooohhh... On The TLC Tip | 290k |
+| 90s | TLC – Ain't 2 Proud 2 Beg | TLC – Ain't 2 Proud 2 Beg (id 13187796) | Ooooooohhh... On The TLC Tip | 241k |
+| 90s | TLC – Diggin' on You | TLC – Diggin' On You (id 1043882) | Crazysexycool | 409k |
+| 90s | TLC – What About Your Friends | TLC – What About Your Friends (id 1076494) | Ooooooohhh... On The TLC Tip | 279k |
+| 90s | Destiny's Child – Say My Name | Destiny's Child – Say My Name (id 580936) | The Writing's On The Wall | 961k |
+| 90s | Destiny's Child – Bills, Bills, Bills | Destiny's Child – Bills, Bills, Bills (id 580889) | The Writing's On The Wall | 754k |
+| 90s | Destiny's Child – No, No, No | Destiny's Child – No, No, No Pt. 2 (feat. Wyclef Jean) (id 15176602) | Destiny's Child | 481k |
+| 90s | Usher – You Make Me Wanna... | Usher – You Make Me Wanna... (id 1909711527) | My Way (25th Anniversary Edition) | 648k |
+| 90s | Usher – Nice & Slow | Usher – Nice & Slow (Radio Version) (id 15389508) | My Way | 519k |
+| 90s | Usher – My Way | Usher – My Way (id 15388218) | My Way | 421k |
+| 90s | Aretha Franklin – A Rose Is Still a Rose | Aretha Franklin – A Rose Is Still a Rose (id 1046696) | A Rose Is Still A Rose | 334k |
+| 90s | Beastie Boys – Sabotage | Beastie Boys – Sabotage (id 3119536) | Solid Gold Hits | 701k |
+| 90s | Beastie Boys – Intergalactic | Beastie Boys – Intergalactic (Remastered 2009) (id 4013664) | Hello Nasty (Deluxe Edition/Remastered) | 594k |
+| 90s | Beastie Boys – Sure Shot | Beastie Boys – Sure Shot (id 3129869) | Ill Communication | 547k |
+| 90s | Beastie Boys – Body Movin' | Beastie Boys – Body Movin' (Remastered 2009) (id 4013663) | Hello Nasty (Deluxe Edition/Remastered) | 356k |
+| 90s | Daft Punk – Da Funk | Daft Punk – Da Funk (id 3129772) | Homework | 827k |
+| 90s | Daft Punk – Around the World | Daft Punk – Around the World (id 3129775) | Homework | 831k |
+| 90s | Daft Punk – Revolution 909 | Daft Punk – Revolution 909 (id 3129771) | Homework | 628k |
+| 90s | Daft Punk – Burnin' | Daft Punk – Burnin' (id 3129781) | Homework | 472k |
+| 90s | The Prodigy – Firestarter | The Prodigy – Firestarter (id 62126191) | The Fat of the Land - Expanded Edition | 779k |
+| 90s | The Prodigy – Breathe | The Prodigy – Breathe (id 62126185) | The Fat of the Land - Expanded Edition | 761k |
+| 90s | The Prodigy – Out of Space | The Prodigy – Out of Space (id 128973850) | Their Law The Singles 1990 - 2005 | 604k |
+| 90s | The Prodigy – Voodoo People | The Prodigy – Voodoo People (Pendulum Mix) (id 128973878) | Their Law The Singles 1990 - 2005 | 602k |
+| 90s | The Prodigy – No Good (Start the Dance) | The Prodigy – No Good (Start the Dance) (id 620495822) | Music for the Jilted Generation | 615k |
+| 90s | The Prodigy – Poison | The Prodigy – Poison (id 620495812) | Music for the Jilted Generation | 473k |
+| 90s | The Prodigy – Charly | The Prodigy – Charly (id 935933) | Charly | 226k |
+| 90s | The Prodigy – Everybody in the Place | The Prodigy – Everybody in the Place (155 and Rising) (id 2748895041) | Experience | 262k |
+| 90s | The Prodigy – One Love | The Prodigy – One Love (Edit) (id 620495832) | Music for the Jilted Generation | 362k |
+| 90s | The Chemical Brothers – Block Rockin' Beats | The Chemical Brothers – Block Rockin' Beats (id 3252242) | Dig Your Own Hole | 557k |
+| 90s | The Chemical Brothers – Setting Sun | The Chemical Brothers – Setting Sun (id 3252246) | Dig Your Own Hole | 368k |
+| 90s | The Chemical Brothers – Hey Boy Hey Girl | The Chemical Brothers – Hey Boy Hey Girl (id 3135034) | Surrender | 691k |
+| 90s | The Chemical Brothers – Leave Home | The Chemical Brothers – Leave Home (id 3128266) | Exit Planet Dust | 419k |
+| 90s | The Chemical Brothers – Life Is Sweet | The Chemical Brothers – Life Is Sweet (id 3128274) | Exit Planet Dust | 262k |
+| 90s | The Chemical Brothers – Let Forever Be | The Chemical Brothers – Let Forever Be (id 3135030) | Surrender | 414k |
+| 90s | The Chemical Brothers – Elektrobank | The Chemical Brothers – Elektrobank (id 3252244) | Dig Your Own Hole | 375k |
+| 90s | Faithless – Insomnia | Faithless – Insomnia (Radio Edit) (id 7035328) | Essential - The 90s | 767k |
+| 90s | Faithless – Salva Mea | Faithless – Salva Mea (id 560274) | Forever Faithless - The Greatest Hits | 421k |
+| 90s | Faithless – God Is a DJ | Faithless – God Is a DJ (id 560281) | Forever Faithless - The Greatest Hits | 587k |
+| 90s | Faithless – Don't Leave | Faithless – Don't Leave (id 560271) | Forever Faithless - The Greatest Hits | 308k |
+| 90s | Faithless – Reverence | Faithless – Reverence (Radio Edit) (id 560273) | Forever Faithless - The Greatest Hits | 277k |
+| 90s | Moby – Go | Moby – Go (Radio Edit) (id 1893368057) | Go (Remixes) | 573k |
+| 90s | Moby – Feeling So Real | Moby – Feeling so Real (id 3786206272) | Everything Is Wrong | 350k |
+| 90s | Moby – Porcelain | Moby – Porcelain (id 3786204992) | Play | 810k |
+| 90s | Moby – Natural Blues | Moby – Natural Blues (id 3786205082) | Play | 797k |
+| 90s | Moby – Why Does My Heart Feel So Bad? | Moby – Why Does My Heart Feel So Bad? (id 3786205012) | Play | 725k |
+| 90s | Moby – Honey | Moby – Honey (id 3786041432) | Play: The Complete Recordings | 585k |
+| 90s | Moby – Bodyrock | Moby – Bodyrock (id 3786205052) | Play | 536k |
+| 90s | Moby – Run On | Moby – Run On (id 3786205142) | Play | 588k |
+| 90s | Moby – Find My Baby | Moby – Find My Baby (id 3786204972) | Play | 589k |
+| 2000+ | TLC – No Scrubs | TLC – No Scrubs (id 1075781) | Fanmail | 968k |
+| 2000+ | Destiny's Child – Survivor | Destiny's Child – Survivor (id 5817089) | Survivor | 846k |
+| 2000+ | Destiny's Child – Bootylicious | Destiny's Child – Bootylicious (id 4006939) | Survivor | 668k |
+| 2000+ | Destiny's Child – Independent Women, Pt. 1 | Destiny's Child – Independent Women, Pt. 1 (id 5817088) | Survivor | 712k |
+| 2000+ | Destiny's Child – Jumpin', Jumpin' | Destiny's Child – Jumpin', Jumpin' (id 580931) | The Writing's On The Wall | 644k |
+| 2000+ | Destiny's Child – Lose My Breath | Destiny's Child – Lose My Breath (id 581077) | Destiny Fulfilled | 660k |
+| 2000+ | Destiny's Child – Soldier | Destiny's Child – Soldier (feat. T.I. & Lil' Wayne) (id 581082) | Destiny Fulfilled | 643k |
+| 2000+ | Destiny's Child – Emotion | Destiny's Child – Emotion (id 4006940) | Survivor | 634k |
+| 2000+ | Destiny's Child – Cater 2 U | Destiny's Child – Cater 2 U (id 63353213) | Love Songs | 585k |
+| 2000+ | Usher – Yeah! | Usher – Yeah! (feat. Lil Jon & Ludacris) (id 13783449) | Confessions (Expanded Edition) | 910k |
+| 2000+ | Usher – Burn | Usher – Burn (id 13783453) | Confessions (Expanded Edition) | 655k |
+| 2000+ | Usher – Confessions Part II | Usher – Confessions Part II (id 837916) | Confessions | 604k |
+| 2000+ | Usher – U Remind Me | Usher – U Remind Me (id 969347) | 8701 | 799k |
+| 2000+ | Usher – U Got It Bad | Usher – U Got It Bad (id 969349) | 8701 | 693k |
+| 2000+ | Usher – OMG | Usher – OMG (feat. will.i.am) (id 15597227) | Raymond v Raymond (Expanded Edition) | 762k |
+| 2000+ | Usher – DJ Got Us Fallin' In Love | Usher – DJ Got Us Fallin' In Love (feat. Pitbull) (id 15597245) | Versus | 875k |
+| 2000+ | Usher – Love in This Club | Usher – Love in This Club (feat. Young Jeezy) (id 15527509) | Here I Stand | 703k |
+| 2000+ | David Guetta – Without You | David Guetta – Without You (feat. Usher) (id 62847145) | Nothing but the Beat (Ultimate Edition) | 819k |
+| 2000+ | Usher – Climax | Usher – Climax (id 612067792) | Looking 4 Myself (Expanded Edition) | 532k |
+| 2000+ | Usher – Scream | Usher – Scream (id 612067782) | Looking 4 Myself (Expanded Edition) | 717k |
+| 2000+ | Usher – My Boo | Usher – My Boo (id 601626) | My Boo | 821k |
+| 2000+ | Usher – Caught Up | Usher – Caught Up (id 13783454) | Confessions (Expanded Edition) | 646k |
+| 2000+ | Alicia Keys – Fallin' | Alicia Keys – Fallin' (id 959183) | Songs In A Minor | 919k |
+| 2000+ | Alicia Keys – No One | Alicia Keys – No One (id 2466262) | As I Am (Expanded Edition) | 878k |
+| 2000+ | Alicia Keys – If I Ain't Got You | Alicia Keys – If I Ain't Got You (id 629466) | The Diary Of Alicia Keys | 908k |
+| 2000+ | Alicia Keys – Girl on Fire | Alicia Keys – Girl on Fire (id 61542462) | Girl on Fire (Remixes) - EP | 879k |
+| 2000+ | Alicia Keys – Empire State of Mind (Part II) Broken Down | Alicia Keys – Empire State of Mind (Part II) Broken Down (id 4761593) | The Element Of Freedom | 844k |
+| 2000+ | Alicia Keys – Superwoman | Alicia Keys – Superwoman (id 2466261) | As I Am (Expanded Edition) | 459k |
+| 2000+ | Alicia Keys – Karma | Alicia Keys – Karma (id 629460) | The Diary Of Alicia Keys | 546k |
+| 2000+ | Alicia Keys – A Woman's Worth | Alicia Keys – A Woman's Worth (id 959196) | Songs In A Minor | 549k |
+| 2000+ | Alicia Keys – You Don't Know My Name | Alicia Keys – You Don't Know My Name (id 629463) | The Diary Of Alicia Keys | 667k |
+| 2000+ | Alicia Keys – Like You'll Never See Me Again | Alicia Keys – Like You'll Never See Me Again (id 2466263) | As I Am (Expanded Edition) | 459k |
+| 2000+ | Alicia Keys – Try Sleeping with a Broken Heart | Alicia Keys – Try Sleeping with a Broken Heart (id 4761583) | The Element Of Freedom | 678k |
+| 2000+ | Alicia Keys – Doesn't Mean Anything | Alicia Keys – Doesn't Mean Anything (id 4761582) | The Element Of Freedom | 575k |
+| 2000+ | Alicia Keys – Underdog | Alicia Keys – Underdog (id 1179204652) | ALICIA | 561k |
+| 2000+ | Alicia Keys – Unthinkable (I'm Ready) | Alicia Keys – Un-thinkable (I'm Ready) (id 4761586) | The Element Of Freedom | 689k |
+| 2000+ | Daft Punk – One More Time | Daft Punk – One More Time (id 3135553) | Discovery | 934k |
+| 2000+ | Daft Punk – Digital Love | Daft Punk – Digital Love (id 3135555) | Discovery | 758k |
+| 2000+ | Daft Punk – Harder, Better, Faster, Stronger | Daft Punk – Harder, Better, Faster, Stronger (id 3135556) | Discovery | 810k |
+| 2000+ | Daft Punk – Aerodynamic | Daft Punk – Aerodynamic (id 3135554) | Discovery | 766k |
+| 2000+ | Daft Punk – Face to Face | Daft Punk – Face to Face (id 3135565) | Discovery | 677k |
+| 2000+ | Daft Punk – Something About Us | Daft Punk – Something About Us (id 3135561) | Discovery | 817k |
+| 2000+ | Daft Punk – Technologic | Daft Punk – Technologic (id 3155983) | Human After All | 622k |
+| 2000+ | Daft Punk – Robot Rock | Daft Punk – Robot Rock (id 3155977) | Human After All | 664k |
+| 2000+ | Daft Punk – Human After All | Daft Punk – Human After All (id 3155975) | Human After All | 556k |
+| 2000+ | Daft Punk – Get Lucky | Daft Punk – Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) (id 66609426) | Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) | 954k |
+| 2000+ | Daft Punk – Instant Crush | Daft Punk – Instant Crush (feat. Julian Casablancas) (id 67238732) | Random Access Memories | 973k |
+| 2000+ | Daft Punk – Lose Yourself to Dance | Daft Punk – Lose Yourself to Dance (feat. Pharrell Williams) (id 67238733) | Random Access Memories | 844k |
+| 2000+ | Daft Punk – Giorgio by Moroder | Daft Punk – Giorgio by Moroder (id 67238730) | Random Access Memories | 793k |
+| 2000+ | Daft Punk – Doin' It Right | Daft Punk – Doin' it Right (feat. Panda Bear) (id 67238739) | Random Access Memories | 688k |
+| 2000+ | The Prodigy – Omen | The Prodigy – Omen (id 3654032962) | Invaders Must Die | 610k |
+| 2000+ | The Prodigy – Invaders Must Die | The Prodigy – Invaders Must Die (id 3654032952) | Invaders Must Die | 542k |
+| 2000+ | The Prodigy – Take Me to the Hospital | The Prodigy – Take Me to the Hospital (id 3654032992) | Invaders Must Die | 393k |
+| 2000+ | The Prodigy – Warrior's Dance | The Prodigy – Warrior's Dance (id 3654033002) | Invaders Must Die | 460k |
+| 2000+ | The Prodigy – Girls | The Prodigy – Girls (id 2802849) | Always Outnumbered, Never Outgunned | 373k |
+| 2000+ | The Prodigy – Baby's Got a Temper | The Prodigy – Baby's Got a Temper (Main Mix) (id 620494732) | Baby's Got a Temper | 378k |
+| 2000+ | The Prodigy – Nasty | The Prodigy – Nasty (id 3658500892) | The Day Is My Enemy | 317k |
+| 2000+ | The Chemical Brothers – Galvanize | The Chemical Brothers – Galvanize (id 3130293) | Push The Button | 681k |
+| 2000+ | The Chemical Brothers – Star Guitar | The Chemical Brothers – Star Guitar (id 3088130) | Come With Us | 454k |
+| 2000+ | The Chemical Brothers – It Began in Afrika | The Chemical Brothers – It Began In Afrika (id 3088128) | Come With Us | 279k |
+| 2000+ | The Chemical Brothers – The Salmon Dance | The Chemical Brothers – The Salmon Dance (id 721266652) | We Are The Night | 465k |
+| 2000+ | The Chemical Brothers – Do It Again | The Chemical Brothers – Do It Again (id 721266632) | We Are The Night | 516k |
+| 2000+ | The Chemical Brothers – Believe | The Chemical Brothers – Believe (id 3130295) | Push The Button | 421k |
+| 2000+ | The Chemical Brothers – Go | The Chemical Brothers – Go (id 103480110) | Born In The Echoes | 806k |
+| 2000+ | The Chemical Brothers – Swoon | The Chemical Brothers – Swoon (id 712049222) | Further | 367k |
+| 2000+ | The Chemical Brothers – Got to Keep On | The Chemical Brothers – Got To Keep On (id 661515342) | No Geography | 470k |
+| 2000+ | Faithless – We Come 1 | Faithless – We Come 1 (Radio Edit) (id 560272) | Forever Faithless - The Greatest Hits | 519k |
+| 2000+ | Faithless – Muhammad Ali | Faithless – Muhammad Ali (Radio Edit) (id 560282) | Forever Faithless - The Greatest Hits | 288k |
+| 2000+ | Faithless – Tarantula | Faithless – Tarantula (id 560277) | Forever Faithless - The Greatest Hits | 252k |
+| 2000+ | Faithless – One Step Too Far | Faithless – One Step Too Far (feat. Dido) (Radio Edit) (id 560280) | Forever Faithless - The Greatest Hits | 336k |
+| 2000+ | Faithless – Mass Destruction | Faithless – Mass Destruction (Single Version) (id 560270) | Forever Faithless - The Greatest Hits | 389k |
+| 2000+ | Faithless – I Want More | Faithless – I Want More (Radio Version) (id 560279) | Forever Faithless - The Greatest Hits | 278k |
+| 2000+ | Faithless – Bombs | Faithless – Bombs (feat. Harry Collier) (id 15102175) | To All New Arrivals | 298k |
+| 2000+ | Faithless – Not Going Home | Faithless – Not Going Home (Original Mix Radio Edit) (id 5959521) | Not Going Home | 149k |
+| 2000+ | Moby – Extreme Ways | Moby – Extreme Ways (Bourne's Ultimatum) (id 3808822422) | Extreme Ways (Bourne's Ultimatum) | 658k |
+| 2000+ | Moby – We Are All Made of Stars | Moby – We Are All Made of Stars (id 3785448162) | 18 | 519k |
+| 2000+ | Moby – In This World | Moby – In This World (id 3785448172) | 18 | 785k |
+| 2000+ | Moby – South Side | Moby – South Side (id 3786205022) | Play | 484k |
+| 2000+ | Moby – Lift Me Up | Moby – Lift Me Up (id 3786227482) | Hotel | 666k |
+| 2000+ | Moby – Slipping Away | Moby – Slipping Away (Crier la Vie) (id 15051412) | Best Of | 474k |
+| 2000+ | Moby – Flower | Moby – Flower (id 3786228352) | Play (The B Sides) | 730k |
+| r&b | Aretha Franklin – Respect | Aretha Franklin – Respect (id 904732) | I Never Loved a Man the Way I Love You | 841k |
+| r&b | Aretha Franklin – Think | Aretha Franklin – Think (id 904784) | Aretha Now | 739k |
+| r&b | Aretha Franklin – Chain of Fools | Aretha Franklin – Chain of Fools (id 2133614) | Soul Queen | 593k |
+| r&b | Aretha Franklin – (You Make Me Feel Like) A Natural Woman | Aretha Franklin – (You Make Me Feel Like) A Natural Woman (id 904774) | Lady Soul (With Bonus Selections) | 712k |
+| r&b | Aretha Franklin – I Say a Little Prayer | Aretha Franklin – I Say a Little Prayer (id 2133626) | Soul Queen | 876k |
+| r&b | Aretha Franklin – Freeway of Love | Aretha Franklin – Freeway Of Love (id 80266662) | Who's Zoomin' Who? (Expanded Edition) | 395k |
+| r&b | Marvin Gaye – Sexual Healing | Marvin Gaye – Sexual Healing (id 536979) | The Best Of | 784k |
+| r&b | Marvin Gaye – Let's Get It On | Marvin Gaye – Let's Get It On (id 906616) | Love Songs #1's | 706k |
+| r&b | Marvin Gaye – What's Going On | Marvin Gaye – What's Going On (id 1133408852) | What's Going On | 717k |
+| r&b | Marvin Gaye – I Heard It Through the Grapevine | Marvin Gaye – I Heard It Through The Grapevine (id 132196486) | Bridget Jones’s Baby (Original Motion Picture Soundtrack) | 597k |
+| r&b | Marvin Gaye – Mercy Mercy Me (The Ecology) | Marvin Gaye – Mercy Mercy Me (The Ecology) (id 1133408902) | What's Going On | 696k |
+| r&b | Marvin Gaye – Got to Give It Up | Marvin Gaye – Got To Give It Up (Pt. 1) (id 4760900) | Boogie Nights / Music From The Original Motion Picture | 634k |
+| r&b | Marvin Gaye – Ain't No Mountain High Enough | Marvin Gaye – Ain't No Mountain High Enough (id 646327092) | United | 747k |
+| r&b | Stevie Wonder – Superstition | Stevie Wonder – Superstition (id 596034702) | Number 1's | 807k |
+| r&b | Stevie Wonder – Sir Duke | Stevie Wonder – Sir Duke (id 538709322) | The Definitive Collection (Deluxe Edition) | 695k |
+| r&b | Stevie Wonder – I Wish | Stevie Wonder – I Wish (id 538709332) | The Definitive Collection (Deluxe Edition) | 731k |
+| r&b | Stevie Wonder – Isn't She Lovely | Stevie Wonder – Isn't She Lovely (id 538709352) | The Definitive Collection (Deluxe Edition) | 695k |
+| r&b | Stevie Wonder – Signed, Sealed, Delivered (I'm Yours) | Stevie Wonder – Signed, Sealed, Delivered (I'm Yours) (id 788643242) | Signed Sealed And Delivered | 695k |
+| r&b | Stevie Wonder – Master Blaster (Jammin') | Stevie Wonder – Master Blaster (Jammin') (id 596034792) | Number 1's | 724k |
+| r&b | Stevie Wonder – Part-Time Lover | Stevie Wonder – Part-Time Lover (id 24967291) | In Square Circle | 869k |
+| r&b | Stevie Wonder – You Are the Sunshine of My Life | Stevie Wonder – You Are The Sunshine Of My Life (id 596034712) | Number 1's | 614k |
+| r&b | TLC – No Scrubs | TLC – No Scrubs (id 1075781) | Fanmail | 968k |
+| r&b | TLC – Waterfalls | TLC – Waterfalls (id 1043894) | Crazysexycool | 696k |
+| r&b | TLC – Creep | TLC – Creep (id 1043879) | Crazysexycool | 603k |
+| r&b | TLC – Unpretty | TLC – Unpretty (id 1076856) | Fanmail | 532k |
+| r&b | Destiny's Child – Say My Name | Destiny's Child – Say My Name (id 580936) | The Writing's On The Wall | 961k |
+| r&b | Destiny's Child – Survivor | Destiny's Child – Survivor (id 5817089) | Survivor | 846k |
+| r&b | Destiny's Child – Bootylicious | Destiny's Child – Bootylicious (id 4006939) | Survivor | 668k |
+| r&b | Destiny's Child – Independent Women, Pt. 1 | Destiny's Child – Independent Women, Pt. 1 (id 5817088) | Survivor | 712k |
+| r&b | Destiny's Child – Lose My Breath | Destiny's Child – Lose My Breath (id 581077) | Destiny Fulfilled | 660k |
+| r&b | Usher – Yeah! | Usher – Yeah! (feat. Lil Jon & Ludacris) (id 13783449) | Confessions (Expanded Edition) | 910k |
+| r&b | Usher – Burn | Usher – Burn (id 13783453) | Confessions (Expanded Edition) | 655k |
+| r&b | Usher – U Remind Me | Usher – U Remind Me (id 969347) | 8701 | 799k |
+| r&b | Usher – U Got It Bad | Usher – U Got It Bad (id 969349) | 8701 | 693k |
+| r&b | Usher – You Make Me Wanna... | Usher – You Make Me Wanna... (id 1909711527) | My Way (25th Anniversary Edition) | 648k |
+| r&b | Usher – Confessions Part II | Usher – Confessions Part II (id 837916) | Confessions | 604k |
+| r&b | Usher – My Boo | Usher – My Boo (id 601626) | My Boo | 821k |
+| r&b | Alicia Keys – Fallin' | Alicia Keys – Fallin' (id 959183) | Songs In A Minor | 919k |
+| r&b | Alicia Keys – No One | Alicia Keys – No One (id 2466262) | As I Am (Expanded Edition) | 878k |
+| r&b | Alicia Keys – If I Ain't Got You | Alicia Keys – If I Ain't Got You (id 629466) | The Diary Of Alicia Keys | 908k |
+| r&b | Alicia Keys – Girl on Fire | Alicia Keys – Girl on Fire (id 61542462) | Girl on Fire (Remixes) - EP | 879k |
+| r&b | Alicia Keys – You Don't Know My Name | Alicia Keys – You Don't Know My Name (id 629463) | The Diary Of Alicia Keys | 667k |
+| r&b | Alicia Keys – Superwoman | Alicia Keys – Superwoman (id 2466261) | As I Am (Expanded Edition) | 459k |
+| pop | Stevie Wonder – I Just Called to Say I Love You | Stevie Wonder – I Just Called To Say I Love You (id 538709362) | The Definitive Collection (Deluxe Edition) | 805k |
+| pop | Stevie Wonder – Isn't She Lovely | Stevie Wonder – Isn't She Lovely (id 538709352) | The Definitive Collection (Deluxe Edition) | 695k |
+| pop | Stevie Wonder – Superstition | Stevie Wonder – Superstition (id 596034702) | Number 1's | 807k |
+| pop | Stevie Wonder – Part-Time Lover | Stevie Wonder – Part-Time Lover (id 24967291) | In Square Circle | 869k |
+| pop | Aretha Franklin – Respect | Aretha Franklin – Respect (id 904732) | I Never Loved a Man the Way I Love You | 841k |
+| pop | Marvin Gaye – I Heard It Through the Grapevine | Marvin Gaye – I Heard It Through The Grapevine (id 132196486) | Bridget Jones’s Baby (Original Motion Picture Soundtrack) | 597k |
+| pop | TLC – No Scrubs | TLC – No Scrubs (id 1075781) | Fanmail | 968k |
+| pop | Destiny's Child – Survivor | Destiny's Child – Survivor (id 5817089) | Survivor | 846k |
+| pop | Destiny's Child – Say My Name | Destiny's Child – Say My Name (id 580936) | The Writing's On The Wall | 961k |
+| pop | Usher – Yeah! | Usher – Yeah! (feat. Lil Jon & Ludacris) (id 13783449) | Confessions (Expanded Edition) | 910k |
+| pop | Usher – OMG | Usher – OMG (feat. will.i.am) (id 15597227) | Raymond v Raymond (Expanded Edition) | 762k |
+| pop | Usher – DJ Got Us Fallin' In Love | Usher – DJ Got Us Fallin' In Love (feat. Pitbull) (id 15597245) | Versus | 875k |
+| pop | Alicia Keys – No One | Alicia Keys – No One (id 2466262) | As I Am (Expanded Edition) | 878k |
+| pop | Alicia Keys – Girl on Fire | Alicia Keys – Girl on Fire (id 61542462) | Girl on Fire (Remixes) - EP | 879k |
+| pop | Alicia Keys – Fallin' | Alicia Keys – Fallin' (id 959183) | Songs In A Minor | 919k |
+| pop | Daft Punk – Get Lucky | Daft Punk – Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) (id 66609426) | Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) | 954k |
+| pop | Daft Punk – One More Time | Daft Punk – One More Time (id 3135553) | Discovery | 934k |
+| pop | Moby – Porcelain | Moby – Porcelain (id 3786204992) | Play | 810k |
+| pop | Moby – Why Does My Heart Feel So Bad? | Moby – Why Does My Heart Feel So Bad? (id 3786205012) | Play | 725k |
+| partyhits | Daft Punk – Get Lucky | Daft Punk – Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) (id 66609426) | Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers) | 954k |
+| partyhits | Daft Punk – One More Time | Daft Punk – One More Time (id 3135553) | Discovery | 934k |
+| partyhits | Usher – Yeah! | Usher – Yeah! (feat. Lil Jon & Ludacris) (id 13783449) | Confessions (Expanded Edition) | 910k |
+| partyhits | Usher – DJ Got Us Fallin' In Love | Usher – DJ Got Us Fallin' In Love (feat. Pitbull) (id 15597245) | Versus | 875k |
+| partyhits | Destiny's Child – Survivor | Destiny's Child – Survivor (id 5817089) | Survivor | 846k |
+| partyhits | Faithless – Insomnia | Faithless – Insomnia (Radio Edit) (id 7035328) | Essential - The 90s | 767k |
+| partyhits | The Prodigy – Firestarter | The Prodigy – Firestarter (id 62126191) | The Fat of the Land - Expanded Edition | 779k |
+| 90s | 2Pac – Changes | 2Pac – Changes (id 910693) | The Best of 2Pac | 878k |
+| 90s | 2Pac – Ambitionz Az A Ridah | 2Pac – Ambitionz Az A Ridah (id 1510293612) | All Eyez On Me | 792k |
+| 90s | 2Pac – Do For Love | 2Pac – Do For Love (id 12901222) | R U Still Down? [Remember Me] | 819k |
+| 90s | 2Pac – 2 Of Amerikaz Most Wanted | 2Pac – 2 Of Amerikaz Most Wanted (id 910682) | The Best of 2Pac | 700k |
+| 90s | 2Pac – California Love | 2Pac – California Love (Original Version) (id 87960517) | Greatest Hits | 883k |
+| 90s | 2Pac – Dear Mama | 2Pac – Dear Mama (id 12901264) | Me Against The World | 730k |
+| 90s | 2Pac – Keep Ya Head Up | 2Pac – Keep Ya Head Up (id 12901240) | Strictly 4 My N.I.G.G.A.Z... | 656k |
+| 90s | 2Pac – Hail Mary | 2Pac – Hail Mary (id 87960491) | Greatest Hits | 684k |
+| 90s | 2Pac – Can't C Me | 2Pac – Can't C Me (id 1510293762) | All Eyez On Me | 701k |
+| 90s | The Notorious B.I.G. – Hypnotize | The Notorious B.I.G. – Hypnotize (2007 Remaster) (id 3616651) | Greatest Hits | 843k |
+| 90s | The Notorious B.I.G. – Big Poppa | The Notorious B.I.G. – Big Poppa (2007 Remaster) (id 3616650) | Greatest Hits | 802k |
+| 90s | The Notorious B.I.G. – Juicy | The Notorious B.I.G. – Juicy (2005 Remaster) (id 2793753) | Ready to Die (The Remaster) | 756k |
+| 90s | The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase) | The Notorious B.I.G. – Mo Money Mo Problems (feat. Puff Daddy & Mase) (2014 Remaster) (id 1256900902) | Music Inspired By Biggie: I Got A Story To Tell | 644k |
+| 90s | The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony) | The Notorious B.I.G. – Notorious Thugs (feat. Bone Thugs-n-Harmony) (2007 Remaster) (id 3616658) | Greatest Hits | 635k |
+| 90s | The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.) | The Notorious B.I.G. – Get Money (feat. Junior M.A.F.I.A.) (2007 Remaster) (id 3616653) | Greatest Hits | 607k |
+| 90s | The Notorious B.I.G. – Sky's the Limit (feat. 112) | The Notorious B.I.G. – Sky's the Limit (feat. 112) (2014 Remaster) (id 82492160) | Life After Death (2014 Remastered Edition) | 596k |
+| 90s | Dr. Dre – Still D.R.E. | Dr. Dre – Still D.R.E. (id 128743581) | 2001 | 944k |
+| 90s | Dr. Dre – The Next Episode | Dr. Dre – The Next Episode (id 128743595) | 2001 | 901k |
+| 90s | Dr. Dre – Nuthin' But A "G" Thang | Dr. Dre – Nuthin' But A "G" Thang (id 2132919007) | The Chronic | 780k |
+| 90s | Dr. Dre – Forgot About Dre | Dr. Dre – Forgot About Dre (id 128743593) | 2001 | 770k |
+| 90s | Dr. Dre – What's The Difference | Dr. Dre – What's The Difference (id 128743587) | 2001 | 794k |
+| 90s | Dr. Dre – Keep Their Heads Ringin' | Dr. Dre – Keep Their Heads Ringin' (id 3138798) | Keep Their Heads Ringin' | 707k |
+| 90s | Dr. Dre – The Watcher | Dr. Dre – The Watcher (id 128743577) | 2001 | 678k |
+| 90s | Snoop Dogg – Who Am I (What’s My Name)? | Snoop Dogg – Who Am I (What’s My Name)? (id 2182691897) | Doggystyle | 770k |
+| 90s | Snoop Dogg – Beautiful | Snoop Dogg – Beautiful (id 429125242) | Hip Hop 2000 | 478k |
+| 90s | Snoop Dogg – Gin and Juice | Snoop Dogg – Gin and Juice (id 2182691847) | Doggystyle | 685k |
+| 90s | Snoop Dogg – Lodi Dodi | Snoop Dogg – Lodi Dodi (id 2182691867) | Doggystyle | 669k |
+| 90s | Snoop Dogg – B Please | Snoop Dogg – B Please (id 3128142) | No Limit Top Dogg | 436k |
+| 90s | JAY-Z – Hard Knock Life (Ghetto Anthem) | JAY Z – Hard Knock Life (Ghetto Anthem) (id 377242021) | Vol.2... Hard Knock Life | 693k |
+| 90s | JAY-Z – Big Pimpin' | JAY Z – Big Pimpin' (id 3947651011) | Big Pimpin' | 651k |
+| 90s | JAY-Z – Dead Presidents II | JAY Z – Dead Presidents II (id 2122556317) | Reasonable Doubt | 633k |
+| 90s | Outkast – ATLiens | Outkast – ATLiens (id 1047823) | ATLiens | 570k |
+| 90s | Outkast – Rosa Parks | Outkast – Rosa Parks (id 962886) | Aquemini | 538k |
+| 90s | Outkast – Player's Ball | Outkast – Player's Ball (id 962781) | Southernplayalisticadillacmuzik | 533k |
+| 90s | Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me) | Wu-Tang Clan – C.R.E.A.M. (Cash Rules Everything Around Me) (id 541322) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 727k |
+| 90s | Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man) | Wu-Tang Clan – Reunited (feat. GZA, Ol' Dirty Bastard, RZA & Method Man) (id 865463) | Wu-Tang Forever | 624k |
+| 90s | Wu-Tang Clan – Method Man | Wu-Tang Clan – Method Man (id 541324) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 600k |
+| 90s | Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit | Wu-Tang Clan – Wu-Tang Clan Ain't Nuthing ta F' Wit (id 541320) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 527k |
+| 90s | Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon | Wu-Tang Clan – Triumph (feat. Ol' Dirty Bastard, Inspectah Deck, Method Man, Cappadonna, U-God, RZA, GZA, Masta Killa, Ghostface Killah & Raekwon (id 865480) | Wu-Tang Forever | 589k |
+| 90s | Beastie Boys – Root Down | Beastie Boys – Root Down (id 3103641) | Anthology: The Sounds Of Science | 358k |
+| 90s | Run-DMC – Christmas Is | Run-DMC – Christmas Is (id 537895712) | A Very Special Christmas 2 | 549k |
+| 90s | Public Enemy – He Got Game | Public Enemy – He Got Game (id 67606902) | He Got Game (Soundtrack) | 599k |
+| 90s | Public Enemy – Give It Up | Public Enemy – Give It Up (id 67606817) | Muse Sick-N-Hour Mess Age | 537k |
+| 90s | Missy Elliott – The Rain (Supa Dupa Fly) | Missy Elliott – The Rain (Supa Dupa Fly) (id 2803643) | Supa Dupa Fly | 509k |
+| 90s | 2Pac – How Do U Want It | 2Pac – How Do U Want It (id 1510293652) | All Eyez On Me | 624k |
+| 90s | 2Pac – Picture Me Rollin' | 2Pac – Picture Me Rollin' (id 1510293822) | All Eyez On Me | 609k |
+| 90s | 2Pac – All About U | 2Pac – All About U (id 1510293622) | All Eyez On Me | 656k |
+| 90s | 2Pac – Only God Can Judge Me | 2Pac – Only God Can Judge Me (id 1510293712) | All Eyez On Me | 646k |
+| 90s | 2Pac – Shorty Wanna Be A Thug | 2Pac – Shorty Wanna Be A Thug (id 1510293772) | All Eyez On Me | 581k |
+| 90s | 2Pac – Lil' Homies | 2Pac – Lil' Homies (id 1126546) | Until The End Of Time | 618k |
+| 90s | 2Pac – Life Goes On | 2Pac – Life Goes On (id 1510293702) | All Eyez On Me | 596k |
+| 90s | 2Pac – I Ain't Mad At Cha | 2Pac – I Ain't Mad At Cha (id 910688) | The Best of 2Pac | 598k |
+| 90s | The Notorious B.I.G. – Who Shot Ya? | The Notorious B.I.G. – Who Shot Ya? (2007 Remaster) (id 3616656) | Greatest Hits | 583k |
+| 90s | The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) | The Notorious B.I.G. – Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) (2007 Remaster) (id 3616659) | Greatest Hits | 553k |
+| 90s | The Notorious B.I.G. – Everyday Struggle | The Notorious B.I.G. – Everyday Struggle (2005 Remaster) (id 2793754) | Ready to Die (The Remaster) | 496k |
+| 90s | The Notorious B.I.G. – Ten Crack Commandments | The Notorious B.I.G. – Ten Crack Commandments (2007 Remaster) (id 3616657) | Greatest Hits | 515k |
+| 90s | The Notorious B.I.G. – Gimme the Loot | The Notorious B.I.G. – Gimme the Loot (2005 Remaster) (id 2793746) | Ready to Die (The Remaster) | 530k |
+| 90s | The Notorious B.I.G. – Going Back to Cali | The Notorious B.I.G. – Going Back to Cali (2014 Remaster) (id 82492152) | Life After Death (2014 Remastered Edition) | 464k |
+| 90s | The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush) | The Notorious B.I.G. – I Love The Dough (feat. Jay-Z & Angela Winbush) (2014 Remaster) (id 82492130) | Life After Death (2014 Remastered Edition) | 485k |
+| 90s | The Notorious B.I.G. – Suicidal Thoughts | The Notorious B.I.G. – Suicidal Thoughts (2005 Remaster) (id 2793760) | Ready to Die (The Remaster) | 512k |
+| 90s | Dr. Dre – Xxplosive | Dr. Dre – Xxplosive (id 128743585) | 2001 | 698k |
+| 90s | Dr. Dre – Big Ego's | Dr. Dre – Big Ego's (id 128743583) | 2001 | 605k |
+| 90s | Dr. Dre – Fuck You | Dr. Dre – Fuck You (id 128743579) | 2001 | 627k |
+| 90s | Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin') | Dr. Dre – Fuck Wit Dre Day (And Everybody's Celebratin') (id 2132918977) | The Chronic | 591k |
+| 90s | Dr. Dre – Let Me Ride | Dr. Dre – Let Me Ride (id 2132918987) | The Chronic | 552k |
+| 90s | Dr. Dre – Bang Bang | Dr. Dre – Bang Bang (id 128743615) | 2001 | 625k |
+| 90s | Snoop Dogg – Deep Cover | Snoop Dogg – Deep Cover (id 2187832257) | Dr. Dre & Friends | 539k |
+| 90s | Snoop Dogg – Boom | Snoop Dogg – Boom (id 949334722) | Doggumentary | 450k |
+| 90s | Snoop Dogg – Gz and Hustlas | Snoop Dogg – Gz and Hustlas (id 2182691937) | Doggystyle | 472k |
+| 90s | Eminem – My Name Is | Eminem – My Name Is (id 1109729) | Curtain Call: The Hits | 748k |
+| 90s | Eminem – The Way I Am | Eminem – The Way I Am (id 1109727) | Curtain Call: The Hits | 689k |
+| 90s | JAY-Z – Always Be My Sunshine | JAY Z – Always Be My Sunshine (id 4053858581) | In My Lifetime, Vol.1 | 392k |
+| 90s | JAY-Z – Can't Knock The Hustle | JAY Z – Can't Knock The Hustle (id 2122556287) | Reasonable Doubt | 599k |
+| 90s | JAY-Z – Can I Get A... | JAY Z – Can I Get A... (id 377242091) | Vol.2... Hard Knock Life | 473k |
+| 90s | Outkast – SpottieOttieDopaliscious | Outkast – SpottieOttieDopaliscious (id 962896) | Aquemini | 467k |
+| 90s | Outkast – Da Art of Storytellin' (Pt. 1) | Outkast – Da Art of Storytellin' (Pt. 1) (id 962893) | Aquemini | 402k |
+| 90s | Outkast – Aquemini | Outkast – Aquemini (id 962887) | Aquemini | 377k |
+| 90s | Outkast – Skew It on the Bar-B (feat. Raekwon) | Outkast – Skew It on the Bar-B (feat. Raekwon) (id 967431) | Aquemini | 313k |
+| 90s | Outkast – Two Dope Boyz (In a Cadillac) | Outkast – Two Dope Boyz (In a Cadillac) (id 1043984) | ATLiens | 359k |
+| 90s | Wu-Tang Clan – Da Mystery of Chessboxin' | Wu-Tang Clan – Da Mystery of Chessboxin' (id 541318) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 534k |
+| 90s | Wu-Tang Clan – Protect Ya Neck | Wu-Tang Clan – Protect Ya Neck (id 541327) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 572k |
+| 90s | Wu-Tang Clan – Tearz | Wu-Tang Clan – Tearz (id 541328) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 534k |
+| 90s | Wu-Tang Clan – Bring Da Ruckus | Wu-Tang Clan – Bring Da Ruckus (id 541306) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 527k |
+| 90s | Wu-Tang Clan – Shame On a Nigga | Wu-Tang Clan – Shame On a Nigga (id 541308) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 521k |
+| 90s | Wu-Tang Clan – Clan In Da Front | Wu-Tang Clan – Clan In Da Front (id 541311) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 460k |
+| 90s | Wu-Tang Clan – Wu-Tang: 7th Chamber | Wu-Tang Clan – Wu-Tang: 7th Chamber (id 541314) | Enter The Wu-Tang (36 Chambers) [Expanded Edition] | 493k |
+| 90s | Beastie Boys – So What'Cha Want | Beastie Boys – So What'Cha Want (id 3119523) | Solid Gold Hits | 429k |
+| 90s | Beastie Boys – Gratitude | Beastie Boys – Gratitude (Remastered 2009) (id 3148259) | Check Your Head (Deluxe Edition/Remastered/2009) | 463k |
+| 90s | Beastie Boys – Sabrosa | Beastie Boys – Sabrosa (id 3129876) | Ill Communication | 400k |
+| 90s | Beastie Boys – Get It Together | Beastie Boys – Get It Together (id 3129875) | Ill Communication | 458k |
+| 90s | Beastie Boys – B-Boys Makin' With The Freak Freak | Beastie Boys – B-Boys Makin' With The Freak Freak (id 3129871) | Ill Communication | 329k |
+| 90s | Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth) | Run-DMC – Down With the King (feat. Pete Rock & C.L. Smooth) (id 958811) | Down With The King | 371k |
+| 90s | Run-DMC – Ooh, Watcha Gonna Do | Run-DMC – Ooh, Watcha Gonna Do (id 958817) | Down With The King | 299k |
+| 90s | Public Enemy – Bring Tha Noize | Public Enemy – Bring Tha Noize (id 549278962) | Apocalypse 91… The Enemy Strikes Black | 300k |
+| 90s | Public Enemy – Can't Truss It | Public Enemy – Can't Truss It (id 549278862) | Apocalypse 91… The Enemy Strikes Black | 337k |
+| 90s | Public Enemy – By The Time I Get To Arizona | Public Enemy – By The Time I Get To Arizona (id 549278892) | Apocalypse 91… The Enemy Strikes Black | 274k |
+| 90s | Missy Elliott – Hot Boyz | Missy Elliott – Hot Boyz (id 2803679) | Da Real World | 437k |
+| 90s | Missy Elliott – She's a Bitch | Missy Elliott – She's a Bitch (id 2803687) | Da Real World | 410k |
+| 90s | Missy Elliott – Ching A Ling | Missy Elliott – Ching A Ling (id 610416962) | RnB Summertime, Vol. 2 | 315k |
+| 90s | The Prodigy – Mindfields | The Prodigy – Mindfields (id 62126189) | The Fat of the Land - Expanded Edition | 492k |
+| 90s | The Prodigy – Their Law | The Prodigy – Their Law (id 620495762) | Music for the Jilted Generation | 441k |
+| 90s | The Chemical Brothers – One Too Many Mornings | The Chemical Brothers – One Too Many Mornings (id 3128273) | Exit Planet Dust | 384k |
+| 90s | The Chemical Brothers – Out Of Control | The Chemical Brothers – Out Of Control (id 3135028) | Surrender | 447k |
+| 90s | The Chemical Brothers – Chemical Beats | The Chemical Brothers – Chemical Beats (id 3128271) | Exit Planet Dust | 342k |
+| 90s | Faithless – Take the Long Way Home | Faithless – Take the Long Way Home (id 15744129) | Sunday 8pm / Saturday 3am | 246k |
+| 90s | Moby – Ah-Ah | Moby – Ah-Ah (id 3785922732) | I Like To Score | 377k |
+| 90s | The Prodigy – Smack My Bitch Up | The Prodigy – Smack My Bitch Up (id 62126184) | The Fat of the Land - Expanded Edition | 719k |
+| 90s | The Prodigy – Diesel Power | The Prodigy – Diesel Power (id 620502362) | The Fat of the Land | 512k |
+| 90s | The Chemical Brothers – Loops Of Fury | The Chemical Brothers – Loops Of Fury (id 3138806) | Loops Of Fury | 412k |
+| 90s | The Chemical Brothers – Asleep From Day | The Chemical Brothers – Asleep From Day (id 3135032) | Surrender | 635k |
+| 90s | Faithless – Drifting Away | Faithless – Drifting Away (id 15641389) | Reverence / Irreverence | 272k |
+| 90s | Moby – When It's Cold I'd Like to Die | Moby – When It's Cold I'd Like to Die (id 3786206402) | Everything Is Wrong | 637k |
+| 2000+ | 2Pac – Ghetto Gospel | 2Pac – Ghetto Gospel (id 2426335) | Loyal To The Game | 677k |
+| 2000+ | The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm) | The Notorious B.I.G. – Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm) (2007 Remaster) (id 3616627) | Greatest Hits | 701k |
+| 2000+ | Dr. Dre – I Need A Doctor | Dr. Dre – I Need A Doctor (id 9806802) | I Need A Doctor | 712k |
+| 2000+ | Snoop Dogg – Drop It Like It's Hot | Snoop Dogg – Drop It Like It's Hot (id 429125352) | Hip Hop 2000 | 702k |
+| 2000+ | Snoop Dogg – Winter Wonderland / Here Comes Santa Claus | Snoop Dogg – Winter Wonderland / Here Comes Santa Claus (From "Pitch Perfect 2" Soundtrack) (id 99312776) | Pitch Perfect 2 (Original Motion Picture Soundtrack) | 574k |
+| 2000+ | Snoop Dogg – I Wanna Fuck You | Snoop Dogg – I Wanna Fuck You (id 1573566) | Tha Blue Carpet Treatment | 738k |
+| 2000+ | Snoop Dogg – Young, Wild & Free (feat. Bruno Mars) | Snoop Dogg – Young, Wild & Free (feat. Bruno Mars) (id 14495441) | Young, Wild & Free (feat. Bruno Mars) | 707k |
+| 2000+ | Snoop Dogg – Signs | Snoop Dogg – Signs (id 2498752) | Signs | 704k |
+| 2000+ | Eminem – Without Me | Eminem – Without Me (id 916424) | The Eminem Show | 961k |
+| 2000+ | Eminem – Lose Yourself | Eminem – Lose Yourself (id 1109731) | Curtain Call: The Hits | 980k |
+| 2000+ | Eminem – Mockingbird | Eminem – Mockingbird (id 1109739) | Curtain Call: The Hits | 965k |
+| 2000+ | Eminem – Love The Way You Lie | Eminem – Love The Way You Lie (id 6461440) | Recovery | 931k |
+| 2000+ | Eminem – The Real Slim Shady | Eminem – The Real Slim Shady (id 1109737) | Curtain Call: The Hits | 936k |
+| 2000+ | Eminem – The Monster | Eminem – The Monster (id 72160317) | The Marshall Mathers LP2 (Deluxe) | 934k |
+| 2000+ | Eminem – Till I Collapse | Eminem – Till I Collapse (id 916445) | The Eminem Show | 909k |
+| 2000+ | Eminem – Not Afraid | Eminem – Not Afraid (id 6461432) | Recovery | 867k |
+| 2000+ | Eminem – Houdini | Eminem – Houdini (id 2825782592) | Houdini | 795k |
+| 2000+ | Eminem – Stan | Eminem – Stan (id 1109730) | Curtain Call: The Hits | 909k |
+| 2000+ | Eminem – Godzilla | Eminem – Godzilla (id 854914322) | Music To Be Murdered By | 839k |
+| 2000+ | Eminem – Superman | Eminem – Superman (id 916427) | The Eminem Show | 863k |
+| 2000+ | Eminem – Shake That | Eminem – Shake That (id 1109733) | Curtain Call: The Hits | 755k |
+| 2000+ | Eminem – Rap God | Eminem – Rap God (id 72160314) | The Marshall Mathers LP2 (Deluxe) | 770k |
+| 2000+ | JAY-Z – Empire State Of Mind | JAY Z – Empire State Of Mind (id 90533119) | The Blueprint 3 | 947k |
+| 2000+ | JAY-Z – Numb / Encore | JAY Z – Numb / Encore (id 676954) | Collision Course | 845k |
+| 2000+ | JAY-Z – 03' Bonnie & Clyde | JAY Z – 03' Bonnie & Clyde (id 1098059) | Blueprint 2.1 | 916k |
+| 2000+ | JAY-Z – Ni**as in Paris | JAY Z – Ni**as in Paris (id 589730632) | Once Upon a Time in 2011 | 861k |
+| 2000+ | JAY-Z – Run This Town | JAY Z – Run This Town (id 90533115) | The Blueprint 3 | 786k |
+| 2000+ | JAY-Z – Dirt Off Your Shoulder | JAY Z – Dirt Off Your Shoulder (id 2950438) | The Black Album | 602k |
+| 2000+ | JAY-Z – 99 Problems | JAY Z – 99 Problems (id 2950441) | The Black Album | 540k |
+| 2000+ | Kanye West – Homecoming | Kanye West – Homecoming (id 630827332) | Graduation | 780k |
+| 2000+ | Kanye West – Flashing Lights | Kanye West – Flashing Lights (id 630827302) | Graduation | 892k |
+| 2000+ | Kanye West – Runaway | Kanye West – Runaway (id 7667065) | My Beautiful Dark Twisted Fantasy | 870k |
+| 2000+ | Kanye West – Stronger | Kanye West – Stronger (id 1178682) | Stronger | 849k |
+| 2000+ | Kanye West – Can't Tell Me Nothing | Kanye West – Can't Tell Me Nothing (id 630827272) | Graduation | 841k |
+| 2000+ | Kanye West – Heartless | Kanye West – Heartless (id 130412300) | 808s & Heartbreak | 794k |
+| 2000+ | Kanye West – Gold Digger | Kanye West – Gold Digger (id 1184309) | Late Registration | 806k |
+| 2000+ | Kanye West – All Of The Lights | Kanye West – All Of The Lights (id 7667061) | My Beautiful Dark Twisted Fantasy | 785k |
+| 2000+ | Kanye West – Bound 2 | Kanye West – Bound 2 (id 68350113) | Yeezus | 745k |
+| 2000+ | Kanye West – POWER | Kanye West – POWER (id 7667059) | My Beautiful Dark Twisted Fantasy | 789k |
+| 2000+ | Outkast – Ms. Jackson | Outkast – Ms. Jackson (id 963042) | Stankonia | 899k |
+| 2000+ | Outkast – Hey Ya! | Outkast – Hey Ya! (id 628266) | Speakerboxxx/The Love Below | 891k |
+| 2000+ | Outkast – Roses | Outkast – Roses (id 628267) | Speakerboxxx/The Love Below | 640k |
+| 2000+ | Outkast – The Way You Move (feat. Sleepy Brown) | Outkast – The Way You Move (feat. Sleepy Brown) (id 628247) | Speakerboxxx/The Love Below | 546k |
+| 2000+ | Outkast – B.O.B. | Outkast – B.O.B. (Bombs Over Baghdad) (id 963052) | Stankonia | 500k |
+| 2000+ | Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God) | Wu-Tang Clan – Gravel Pit (feat. RZA, Method Man, Ghostface Killah, Raekwon & U-God) (id 2466305) | Wu: The Story Of The Wu-Tang Clan | 638k |
+| 2000+ | Public Enemy – Harder Than You Think | Public Enemy – Harder Than You Think (id 101517782) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 537k |
+| 2000+ | Missy Elliott – Get Ur Freak On | Missy Elliott – Get Ur Freak On (id 671140) | Miss E... So Addictive | 708k |
+| 2000+ | Missy Elliott – Work It | Missy Elliott – Work It (id 663571) | Under Construction | 654k |
+| 2000+ | Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop) | Missy Elliott – Lose Control (feat. Ciara & Fat Man Scoop) (id 662589) | The Cookbook | 606k |
+| 2000+ | Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole) | Missy Elliott – All N My Grill (feat. Big Boi of Outkast & Nicole) (id 2803677) | Da Real World | 658k |
+| 2000+ | Missy Elliott – One Minute Man (feat. Ludacris) | Missy Elliott – One Minute Man (feat. Ludacris) (id 5094073) | Respect M.E. | 605k |
+| 2000+ | Missy Elliott – Gossip Folks (feat. Ludacris) | Missy Elliott – Gossip Folks (feat. Ludacris) (id 663569) | Under Construction | 467k |
+| 2000+ | Missy Elliott – Sock It 2 Me (feat. Da Brat) | Missy Elliott – Sock It 2 Me (feat. Da Brat) (id 2803642) | Supa Dupa Fly | 517k |
+| 2000+ | 2Pac – Letter 2 My Unborn | 2Pac – Letter 2 My Unborn (id 1126549) | Until The End Of Time | 613k |
+| 2000+ | 2Pac – Starin' Through My Rear View | 2Pac – Starin' Through My Rear View (id 549300742) | Resurrection (Music From And Inspired By The Motion Picture) | 542k |
+| 2000+ | 2Pac – Me And My Girlfriend | 2Pac – Me And My Girlfriend (id 1508425092) | The Don Killuminati: The 7 Day Theory | 651k |
+| 2000+ | 2Pac – Soon As I Get Home | 2Pac – Soon As I Get Home (id 1573615) | Pac's Life | 535k |
+| 2000+ | The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans) | The Notorious B.I.G. – 1970 Somethin' (feat. The Game & Faith Evans) (id 3658302) | Duets: The Final Chapter | 514k |
+| 2000+ | The Notorious B.I.G. – Where's the Party At? | The Notorious B.I.G. – Where's the Party At? (id 423081362) | Ghetto in the Sky (Junior M.A.F.I.A. Presents) | 520k |
+| 2000+ | Dr. Dre – Kush | Dr. Dre – Kush (Main) (id 7725556) | Kush | 643k |
+| 2000+ | Dr. Dre – Gospel | Dr. Dre – Gospel (id 1644466572) | Gospel | 630k |
+| 2000+ | Snoop Dogg – Lay Low | Snoop Dogg – Lay Low (id 6494283) | Tha Last Meal | 422k |
+| 2000+ | Snoop Dogg – Sensual Seduction | Snoop Dogg – Sensual Seduction (id 917102) | Sensual Seduction | 640k |
+| 2000+ | Snoop Dogg – Last Dance With Mary Jane | Snoop Dogg – Last Dance With Mary Jane (id 3136766021) | Missionary | 566k |
+| 2000+ | Snoop Dogg – Vato | Snoop Dogg – Vato (id 1573526) | Tha Blue Carpet Treatment | 595k |
+| 2000+ | Snoop Dogg – That's That Shit | Snoop Dogg – That's That Shit (id 1573529) | Tha Blue Carpet Treatment | 657k |
+| 2000+ | Snoop Dogg – Green Christmas (feat. Jenn Em) | Snoop Dogg – Green Christmas (feat. Jenn Em) (id 1589501352) | Christmas 3 Pack | 428k |
+| 2000+ | Snoop Dogg – A Pimp's Christmas Song | Snoop Dogg – A Pimp's Christmas Song (id 7730550) | Christmas In The Dogghouse | 391k |
+| 2000+ | Eminem – River | Eminem – River (id 439484762) | Revival | 758k |
+| 2000+ | Eminem – Venom | Eminem – Venom (Music From The Motion Picture) (id 548348732) | Kamikaze | 784k |
+| 2000+ | Eminem – Sing For The Moment | Eminem – Sing For The Moment (id 916426) | The Eminem Show | 839k |
+| 2000+ | Eminem – When I'm Gone | Eminem – When I'm Gone (id 1109744) | Curtain Call: The Hits | 723k |
+| 2000+ | Eminem – You Don't Know | Eminem – You Don't Know (id 1575472) | Eminem Presents The Re-Up | 738k |
+| 2000+ | Eminem – Cleanin' Out My Closet | Eminem – Cleanin' Out My Closet (id 916414) | The Eminem Show | 749k |
+| 2000+ | Eminem – 8 Mile | Eminem – 8 Mile (From "8 Mile" Soundtrack) (id 1579906) | 8 Mile (Music From And Inspired By The Motion Picture) | 727k |
+| 2000+ | Eminem – No Love | Eminem – No Love (id 6461434) | Recovery | 675k |
+| 2000+ | Eminem – Never Enough | Eminem – Never Enough (id 2278019) | Encore | 585k |
+| 2000+ | Eminem – Bitch Please II | Eminem – Bitch Please II (id 1176209) | The Marshall Mathers LP | 731k |
+| 2000+ | Eminem – Beautiful | Eminem – Beautiful (id 3729755) | Relapse | 688k |
+| 2000+ | Eminem – Business | Eminem – Business (id 916413) | The Eminem Show | 666k |
+| 2000+ | JAY-Z – Dirt Off Your Shoulder / Lying From You | JAY Z – Dirt Off Your Shoulder / Lying From You (id 676946) | Collision Course | 628k |
+| 2000+ | JAY-Z – Holy Grail | JAY Z – Holy Grail (id 4126731201) | Holy Grail | 617k |
+| 2000+ | JAY-Z – Points of Authority / 99 Problems / One Step Closer | JAY Z – Points of Authority / 99 Problems / One Step Closer (id 676960) | Collision Course | 602k |
+| 2000+ | JAY-Z – Renegade | JAY Z – Renegade (id 2248445) | Curtain Call: The Hits (Deluxe Edition) | 547k |
+| 2000+ | JAY-Z – 4:44 | JAY Z – 4:44 (id 381076541) | 4:44 | 600k |
+| 2000+ | JAY-Z – Young Forever | JAY Z – Young Forever (id 90533149) | The Blueprint 3 | 612k |
+| 2000+ | JAY-Z – La-La-La (Excuse Me Again) | JAY Z – La-La-La (Excuse Me Again) (id 3987594801) | La-La-La (Excuse Me Again) | 532k |
+| 2000+ | JAY-Z – Izzo / In the End | JAY Z – Izzo / In the End (id 676956) | Collision Course | 542k |
+| 2000+ | JAY-Z – Jigga What / Faint | JAY Z – Jigga What / Faint (id 676951) | Collision Course | 564k |
+| 2000+ | Kanye West – OUT OF MY MIND | Kanye West – OUT OF MY MIND (id 4440022731) | OUT OF MY MIND | 747k |
+| 2000+ | Kanye West – I Wonder | Kanye West – I Wonder (id 630827252) | Graduation | 763k |
+| 2000+ | Kanye West – Devil In A New Dress | Kanye West – Devil In A New Dress (id 7667064) | My Beautiful Dark Twisted Fantasy | 701k |
+| 2000+ | Kanye West – Touch The Sky | Kanye West – Touch The Sky (id 1184308) | Late Registration | 702k |
+| 2000+ | Kanye West – True Love | Kanye West – True Love (id 1766880137) | True Love | 688k |
+| 2000+ | Kanye West – Ghost Town | Kanye West – Ghost Town (id 581609132) | ye | 696k |
+| 2000+ | Kanye West – Violent Crimes | Kanye West – Violent Crimes (id 581609142) | ye | 714k |
+| 2000+ | Kanye West – On Sight | Kanye West – On Sight (id 68350104) | Yeezus | 616k |
+| 2000+ | Kanye West – Father Stretch My Hands Pt. 1 | Kanye West – Father Stretch My Hands Pt. 1 (id 126772731) | The Life Of Pablo | 702k |
+| 2000+ | Kanye West – Good Morning | Kanye West – Good Morning (id 630827222) | Graduation | 681k |
+| 2000+ | Kanye West – Famous | Kanye West – Famous (id 126772735) | The Life Of Pablo | 668k |
+| 2000+ | Kanye West – All Falls Down | Kanye West – All Falls Down (id 528869461) | The College Dropout | 725k |
+| 2000+ | Outkast – The Whole World (feat. Killer Mike) | Outkast – The Whole World (feat. Killer Mike) (id 14882213) | Big Boi & Dre Present...OutKast | 379k |
+| 2000+ | Outkast – Prototype | Outkast – Prototype (id 628265) | Speakerboxxx/The Love Below | 469k |
+| 2000+ | Outkast – Dracula's Wedding (feat. Kelis) | Outkast – Dracula's Wedding (feat. Kelis) (id 628270) | Speakerboxxx/The Love Below | 272k |
+| 2000+ | Wu-Tang Clan – Mandingo | Wu-Tang Clan – Mandingo (id 3184063651) | Mandingo | 456k |
+| 2000+ | Beastie Boys – Make Some Noise | Beastie Boys – Make Some Noise (id 10446134) | Hot Sauce Committee (Pt. 2) | 406k |
+| 2000+ | Beastie Boys – Ch-Check It Out | Beastie Boys – Ch-Check It Out (id 3091457) | To The 5 Boroughs | 406k |
+| 2000+ | Run-DMC – The Kings (D-Generation X Theme) | Run-DMC – The Kings (D-Generation X Theme) (id 1517363222) | Agression | 245k |
+| 2000+ | Public Enemy – Sex, Drugs and Violence | Public Enemy – Sex, Drugs and Violence (id 101517786) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 231k |
+| 2000+ | Public Enemy – She Got Game | Public Enemy – She Got Game (id 3820842541) | She Got Game | 259k |
+| 2000+ | Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul??? | Public Enemy – How You Sell Soul to a Soulless People Who Sold Their Soul??? (id 101517778) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 152k |
+| 2000+ | Public Enemy – Black Is Back | Public Enemy – Black Is Back (id 101517780) | How You Sell Soul to a Soulless People Who Sold Their Soul? | 146k |
+| 2000+ | Missy Elliott – 4 My People (feat. Eve) | Missy Elliott – 4 My People (feat. Eve) (id 671150) | Miss E... So Addictive | 515k |
+| 2000+ | Missy Elliott – Pass That Dutch | Missy Elliott – Pass That Dutch (id 5094075) | Respect M.E. | 462k |
+| 2000+ | Missy Elliott – I'm Really Hot | Missy Elliott – I'm Really Hot (id 5094074) | Respect M.E. | 390k |
+| 2000+ | Missy Elliott – Bring the Pain (feat. Method Man) | Missy Elliott – Bring the Pain (feat. Method Man) (id 663567) | Under Construction | 490k |
+| 2000+ | Missy Elliott – Let It Bump | Missy Elliott – Let It Bump (id 5416736) | This Is Not a Test! | 290k |
+| 2000+ | Daft Punk – Give Life Back to Music | Daft Punk – Give Life Back to Music (id 67238728) | Random Access Memories | 756k |
+| 2000+ | Daft Punk – End of Line | Daft Punk – End of Line (id 1173629942) | TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack) | 667k |
+| 2000+ | Daft Punk – Touch | Daft Punk – Touch (feat. Paul Williams) (id 67238734) | Random Access Memories | 791k |
+| 2000+ | Daft Punk – Voyager | Daft Punk – Voyager (id 3135562) | Discovery | 732k |
+| 2000+ | Daft Punk – Within | Daft Punk – Within (id 67238731) | Random Access Memories | 764k |
+| 2000+ | Daft Punk – The Game of Love | Daft Punk – The Game of Love (id 67238729) | Random Access Memories | 707k |
+| 2000+ | Daft Punk – Beyond | Daft Punk – Beyond (id 67238736) | Random Access Memories | 656k |
+| 2000+ | Daft Punk – Around the World / Harder, Better, Faster, Stronger | Daft Punk – Around the World / Harder, Better, Faster, Stronger (id 3167843) | Alive 2007 | 695k |
+| 2000+ | The Prodigy – Spitfire | The Prodigy – Spitfire (id 2802848) | Always Outnumbered, Never Outgunned | 500k |
+| 2000+ | The Prodigy – Shut 'Em Up | The Prodigy – Shut 'Em Up (id 3994680421) | The Day Is My Enemy (Expanded Edition) | 456k |
+| 2000+ | The Prodigy – Stand Up | The Prodigy – Stand Up (id 3653862462) | Invaders Must Die | 468k |
+| 2000+ | The Prodigy – The Day Is My Enemy | The Prodigy – The Day Is My Enemy (id 3658500882) | The Day Is My Enemy | 468k |
+| 2000+ | The Prodigy – You'll Be UNDER MY WHEELS | The Prodigy – You'll Be UNDER MY WHEELS (id 2802857) | Always Outnumbered, Never Outgunned | 452k |
+| 2000+ | The Prodigy – Hotride | The Prodigy – Hotride (id 2802852) | Always Outnumbered, Never Outgunned | 356k |
+| 2000+ | The Chemical Brothers – Another World | The Chemical Brothers – Another World (id 712049192) | Further | 355k |
+| 2000+ | The Chemical Brothers – Escape Velocity | The Chemical Brothers – Escape Velocity (id 712049182) | Further | 500k |
+| 2000+ | Faithless – God Is a DJ 2.0 | Faithless – God Is a DJ 2.0 (id 107724716) | Faithless 2.0 | 224k |
+| 2000+ | Faithless – Synthesizer | Faithless – Synthesizer (id 3772023602) | All Blessed | 258k |
+| 2000+ | Faithless – Necesito a alguien (I Need Someone) | Faithless – Necesito a alguien (I Need Someone) (id 3718508782) | Necesito a alguien (I Need Someone) | 308k |
+| 2000+ | Moby – One of These Mornings | Moby – One of These Mornings (id 3785448212) | 18 | 665k |
+| 2000+ | Moby – Sunday (The Day Before My Birthday) | Moby – Sunday (The Day Before My Birthday) (id 3785448262) | 18 | 540k |
+| 2000+ | Daft Punk – Veridis Quo | Daft Punk – Veridis Quo (id 3135563) | Discovery | 917k |
+| 2000+ | The Prodigy – Thunder | The Prodigy – Thunder (id 3654032972) | Invaders Must Die | 394k |
+| 2000+ | The Chemical Brothers – Wide Open | The Chemical Brothers – Wide Open (id 103480128) | Born In The Echoes | 510k |
+| 2000+ | Faithless – I Need Someone | Faithless – I Need Someone (id 3772023572) | All Blessed | 319k |
+| 2000+ | Faithless – Crazy English Summer | Faithless – Crazy English Summer (id 71574911) | Outrospective | 258k |
+| 2000+ | Faithless – Evergreen | Faithless – Evergreen (id 71574918) | Outrospective | 280k |
+| 2000+ | Moby – Almost Home (feat. Damien Jurado) | Moby – Almost Home (feat. Damien Jurado) (Sebastien Radio Edit) (id 84267427) | Almost Home [feat. Damien Jurado] (Sebastien Remix) | 410k |
+| 80s | Beastie Boys – Fight For Your Right | Beastie Boys – Fight For Your Right (id 1085495) | Licensed To Ill | 610k |
+| 80s | Beastie Boys – Girls | Beastie Boys – Girls (id 1085494) | Licensed To Ill | 461k |
+| 80s | Beastie Boys – Shake Your Rump | Beastie Boys – Shake Your Rump (id 3128879) | Paul's Boutique (20th Anniversary Edition / Remastered) | 447k |
+| 80s | Run-DMC – It's Like That | Run-DMC – It's Like That (id 2170703) | Best Of | 648k |
+| 80s | Run-DMC – Christmas In Hollis | Run DMC – Christmas In Hollis (id 571386892) | Christmas Hits | 586k |
+| 80s | Run-DMC – Peter Piper | Run-DMC – Peter Piper (id 958798) | Raising Hell | 357k |
+| 80s | Beastie Boys – Rhymin & Stealin | Beastie Boys – Rhymin & Stealin (id 1085478) | Licensed To Ill | 377k |
+| 80s | Run-DMC – Mary, Mary | Run-DMC – Mary, Mary (id 872006312) | The Essential Run DMC | 258k |
+| 80s | Run-DMC – You Be Illin' | Run-DMC – You Be Illin' (id 994695) | RUN DMC "High Profile: The Original Rhymes" | 224k |
+| 90s | Missy Elliott – Sock It 2 Me (feat. Da Brat) | Missy Elliott – Sock It 2 Me (feat. Da Brat) (id 2803642) | Supa Dupa Fly | 517k |
+| 90s | Public Enemy – She Got Game | Public Enemy – She Got Game (id 3820842541) | She Got Game | 259k |
+| 90s | Moby – Flower | Moby – Flower (id 3786228352) | Play (The B Sides) | 730k |
+| 2000+ | Snoop Dogg – Beautiful | Snoop Dogg – Beautiful (id 429125242) | Hip Hop 2000 | 478k |
+| 2000+ | Eminem – The Way I Am | Eminem – The Way I Am (id 1109727) | Curtain Call: The Hits | 689k |
+| 2000+ | Missy Elliott – Ching A Ling | Missy Elliott – Ching A Ling (id 610416962) | RnB Summertime, Vol. 2 | 315k |
 
 ## Genres
 
 | Genre | Songs | Held back | Gone (kept) | Playlists |
 |---|---|---|---|---|
 | [rock](reports/genres/rock.md) | 1009 | – | – | 13 |
-| [pop](reports/genres/pop.md) | 807 | – | 5 | 10 |
-| [electronic](reports/genres/electronic.md) | 442 | – | 10 | 8 |
-| [r&b](reports/genres/r-and-b.md) | 542 | – | – | 10 |
+| [pop](reports/genres/pop.md) | 819 | – | 5 | 10 |
+| [electronic](reports/genres/electronic.md) | 480 | – | 9 | 8 |
+| [r&b](reports/genres/r-and-b.md) | 572 | – | – | 10 |
 | [alternative](reports/genres/alternative.md) | 1658 | – | 16 | 16 |
 | [heavy metal](reports/genres/heavy-metal.md) | 741 | – | – | 10 |
 | [indie](reports/genres/indie.md) | 450 | – | – | 7 |
@@ -2839,29 +3771,29 @@ From `src/data/einzelsongs.txt` — songs added although no playlist contains th
 | [deutschrock](reports/genres/deutschrock.md) | 292 | – | – | 3 |
 | [deutscher rap](reports/genres/deutscher-rap.md) | 299 | – | – | 5 |
 | [ballermann](reports/genres/ballermann.md) | 432 | – | – | 4 |
-| [partyhits](reports/genres/partyhits.md) | 546 | – | – | 6 |
+| [partyhits](reports/genres/partyhits.md) | 551 | – | – | 6 |
 | [new wave](reports/genres/new-wave.md) | 366 | – | – | 5 |
 | [goth](reports/genres/goth.md) | 348 | – | – | 6 |
 | [k-pop](reports/genres/k-pop.md) | 342 | – | – | 10 |
-| [hip-hop](reports/genres/hip-hop.md) | 396 | – | 6 | 10 |
+| [hip-hop](reports/genres/hip-hop.md) | 465 | – | 5 | 10 |
 | [xmas](reports/genres/xmas.md) | 319 | – | – | 5 |
-| [für kenner](reports/genres/fuer-kenner.md) | 1196 | – | – | 17 |
+| [für kenner](reports/genres/fuer-kenner.md) | 1411 | – | – | 17 |
 | [50s](reports/genres/50s.md) | 344 | 182 | – | 4 |
-| [60s](reports/genres/60s.md) | 481 | 152 | – | 7 |
-| [70s](reports/genres/70s.md) | 2204 | 951 | – | 7 |
-| [80s](reports/genres/80s.md) | 2937 | 709 | – | 7 |
-| [90s](reports/genres/90s.md) | 859 | 31 | 8 | 14 |
-| [2000+](reports/genres/2000-plus.md) | 1434 | 12 | – | 22 |
-| **Total** | **20163** | | | |
+| [60s](reports/genres/60s.md) | 494 | 152 | – | 7 |
+| [70s](reports/genres/70s.md) | 2234 | 951 | – | 7 |
+| [80s](reports/genres/80s.md) | 2969 | 710 | – | 7 |
+| [90s](reports/genres/90s.md) | 996 | 34 | 7 | 14 |
+| [2000+](reports/genres/2000-plus.md) | 1613 | 18 | – | 22 |
+| **Total** | **20923** | | | |
 
 ## Decade audit
 
 - **50s** — 526 songs, 65% in range (344/526, 0 without year) — 1900s: 1, 1930s: 1, 1940s: 2, 1950s: 344, 1960s: 125, 1970s: 8, 1980s: 7, 1990s: 19, 2000s: 14, 2010s: 5
-- **60s** — 633 songs, 76% in range (481/633, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 481, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
-- **70s** — 3155 songs, 70% in range (2204/3155, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2204, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
-- **80s** — 3646 songs, 81% in range (2937/3646, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 78, 1980s: 2937, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
-- **90s** — 890 songs, 97% in range (859/890, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 859, 2000s: 14, 2010s: 4
-- **2000+** — 1446 songs, 99% in range (1434/1446, 0 without year) — 1970s: 1, 1990s: 11, 2000s: 618, 2010s: 507, 2020s: 309
+- **60s** — 646 songs, 76% in range (494/646, 0 without year) — 1900s: 1, 1940s: 1, 1950s: 37, 1960s: 494, 1970s: 71, 1980s: 18, 1990s: 10, 2000s: 7, 2010s: 7
+- **70s** — 3185 songs, 70% in range (2234/3185, 0 without year) — 1900s: 1, 1950s: 4, 1960s: 34, 1970s: 2234, 1980s: 530, 1990s: 109, 2000s: 110, 2010s: 98, 2020s: 65
+- **80s** — 3679 songs, 81% in range (2969/3679, 0 without year) — 1900s: 1, 1960s: 1, 1970s: 79, 1980s: 2969, 1990s: 193, 2000s: 143, 2010s: 172, 2020s: 121
+- **90s** — 1030 songs, 97% in range (996/1030, 0 without year) — 1960s: 1, 1970s: 1, 1980s: 11, 1990s: 996, 2000s: 17, 2010s: 4
+- **2000+** — 1631 songs, 99% in range (1613/1631, 0 without year) — 1970s: 1, 1990s: 17, 2000s: 740, 2010s: 554, 2020s: 319
 
 ## Top 25 open checks by popularity
 

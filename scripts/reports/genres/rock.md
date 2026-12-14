@@ -1,6 +1,6 @@
 # rock — 1009 songs
 
-Generated 2026-12-13 22:30 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
+Generated 2026-12-14 00:22 by `scripts/build-pools.mjs` — do not edit, re-run the script instead. Back to [pool-review.md](../../pool-review.md).
 
 Playlists: 13 · sorted by Deezer popularity (Rank).
 
@@ -712,7 +712,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 702 | Viagra Boys | Pyramid of Health | 2025 | 518k | musicbrainz |  |
 | 703 | Ram Jam | Black Betty | 1977 | 517k | musicbrainz | ⭐ |
 | 704 | Jake Bugg | Broken | 2012 | 514k | musicbrainz |  |
-| 705 | Moby | Natural Blues | 1999 | 513k | musicbrainz |  |
+| 705 | Moby | Natural Blues | 1999 | 513k | override | ✏️ |
 | 706 | Iron Maiden | Run to the Hills | 1982 | 513k | override | ✏️ |
 | 707 | Florence Road | 7563 | 2026 | 511k | musicbrainz |  |
 | 708 | The Cars | Shake It Up | 1981 | 511k | musicbrainz |  |
@@ -781,7 +781,7 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 771 | Courtney Barnett | One Thing At A Time | 2026 | 465k | musicbrainz |  |
 | 772 | Billy the Happy | If You See Me | 2021 | 464k | itunes |  |
 | 773 | The Replacements | Can't Hardly Wait | 1987 | 464k | override | ✏️ |
-| 774 | Beastie Boys | Gratitude | 1992 | 463k | musicbrainz |  |
+| 774 | Beastie Boys | Gratitude | 1992 | 463k | override | ✏️ |
 | 775 | UFO | Rock Bottom | 1974 | 462k | musicbrainz |  |
 | 776 | Creedence Clearwater Revival | Proud Mary | 1969 | 462k | override | ✏️ |
 | 777 | Halestorm | Wannabe | 2022 | 461k | musicbrainz |  |
@@ -1015,5 +1015,5 @@ Notes: ⭐ Goldstück (src/data/goldstuecke.txt — drawn like a hit) · ✏️ 
 | 1005 | Sparks | JanSport Backpack | 2025 | 71k | musicbrainz |  |
 | 1006 | Golden Earring | Radar Love | 1973 | 66k | override | ⭐ ✏️ |
 | 1007 | White Reaper | Blue 42 | 2025 | 62k | musicbrainz |  |
-| 1008 | Run-DMC | Walk This Way | 1998 | 60k | musicbrainz |  |
+| 1008 | Run-DMC | Walk This Way | 1986 | 60k | override | ✏️ |
 | 1009 | caroline | Total euphoria | 2025 | 55k | musicbrainz |  |
